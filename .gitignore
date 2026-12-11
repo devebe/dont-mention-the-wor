@@ -1,0 +1,15 @@
+# Local data – snapshots and build output
+data/**
+!data/**/
+!data/**/.gitkeep
+!data/README.md
+
+# Secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

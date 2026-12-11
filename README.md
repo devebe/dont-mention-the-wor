@@ -1,0 +1,27 @@
+# dont-mention-the-wor
+
+Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR) work.
+
+## What it does
+1. **Ingest** – periodically fetches the official WOR XML (BWB) and stores versioned snapshots.
+2. **Graph** – turns the XML into a knowledge graph (articles, chapters, rights, actors, cross-references).
+3. **Chat** – answers questions grounded in the graph, always citing articles.
+4. **Web** – the user-facing site.
+
+## Layout
+| Path | Purpose |
+|---|---|
+| `CLAUDE.md` | Working agreement for Claude Code in this repo |
+| `docs/` | Architecture, decisions, workflows, contracts, domain glossary |
+| `services/ingest` | Fetch + version the WOR XML |
+| `services/graph` | XML → knowledge graph |
+| `services/chat` | Retrieval + LLM answering |
+| `services/web` | Frontend |
+| `data/` | Local snapshots and build output (git-ignored) |
+| `evals/` | Golden questions to measure answer quality |
+| `tests/` | Automated tests, incl. contract tests |
+| `infra/` | Scheduling and deployment |
+| `scripts/` | One-off and dev helper scripts |
+
+## Status
+Scaffolding only – no code yet. See `docs/workflows/` for how each part will be built.
