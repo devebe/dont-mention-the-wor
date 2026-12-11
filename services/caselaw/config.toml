@@ -1,0 +1,56 @@
+# Configuration for caselaw-ingest. Explained in docs/explainers/caselaw-ingest.md.
+# Identifiers come from https://data.rechtspraak.nl/Waardelijst/{Instanties,Rechtsgebieden}.
+
+[api]
+base_url = "https://data.rechtspraak.nl/uitspraken"
+requests_per_second = 1.0          # the servers are not built for peak load; never run in parallel
+page_size = 1000                   # the API maximum
+client_name = "dont-mention-the-wor-caselaw/0.1"
+client_url = "https://github.com/devebe/dont-mention-the-wor"
+contact_env = "RECHTSPRAAK_CONTACT"  # email added to the User-Agent when this variable is set
+
+[selection]
+# Courts (dcterms:creator). The Ondernemingskamer is part of Gerechtshof Amsterdam and the
+# kantonrechter part of each rechtbank: neither has its own identifier.
+creators = [
+    "http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam",
+    "http://standaarden.overheid.nl/owms/terms/Hoge_Raad_der_Nederlanden",
+    "http://standaarden.overheid.nl/owms/terms/Parket_bij_de_Hoge_Raad",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Amsterdam",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Den_Haag",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Gelderland",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Limburg",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Midden-Nederland",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Holland",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Nederland",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Oost-Brabant",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Overijssel",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam",
+    "http://standaarden.overheid.nl/owms/terms/Rechtbank_Zeeland-West-Brabant",
+]
+# Legal areas (dcterms:subject). Use ".../rechtsgebied#civielRecht" for all of civil law
+# (about 15x more downloads).
+subjects = [
+    "http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht",
+    "http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht",
+]
+
+# A ruling is relevant when its summary or full text matches at least one term.
+# Keys are labels (shown in matched_terms); values are Python regular expressions.
+[filter.terms]
+ondernemingsraad = '(?i)ondernemingsra(?:ad|den)'   # incl. centrale/groeps-/Europese ondernemingsraad
+medezeggenschap = '(?i)medezeggenschap'             # medezeggenschapsraad, -orgaan, -recht, -structuur
+personeelsvertegenwoordiging = '(?i)personeelsvertegenwoordiging'
+personeelsvergadering = '(?i)personeelsvergadering'
+ondernemingsovereenkomst = '(?i)ondernemingsovereenkomst'
+adviesrecht = '(?i)advies(?:recht|plichtig)'
+instemmingsrecht = '(?i)instemmings(?:recht|plichtig)'
+
+# Courts whose rulings must explicitly refer to the WOR. The general terms are not enough there:
+# these courts cover all of civil law, so a passing mention is not a WOR ruling.
+[filter.strict]
+courts = ["HR", "PHR"]
+
+[filter.strict.terms]
+wet_op_de_ondernemingsraden = '(?i)wet op de ondernemingsraden'
+WOR = '\bWOR\b'

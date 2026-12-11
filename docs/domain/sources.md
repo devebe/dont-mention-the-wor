@@ -31,3 +31,41 @@ https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002747/<date>_<n>/
 
 ## Change detection
 New version ⇔ the SRU list gains a record / the current record's `locatie_toestand` changes. Hash the file to confirm.
+
+---
+
+# Rechtspraak Open Data (court rulings)
+
+Verified 2026-12-11 against the technical documentation (v1.15, linked from
+https://www.rechtspraak.nl/uitspraken/open-data) and live calls. Data is public domain (CC-0).
+
+## Endpoints
+- Search index: `https://data.rechtspraak.nl/uitspraken/zoeken` → Atom feed of ECLIs.
+  Parameters: `creator`, `subject` (repeat = OR), `date` (1 or 2), `modified` (1 or 2,
+  `YYYY-MM-DDTHH:MM:SS`), `type` (`Uitspraak`/`Conclusie`), `return=DOC` (only ECLIs with a document),
+  `max` (≤ 1000), `from`, `sort` (`ASC`/`DESC`). Different parameter types combine with AND.
+  **No full-text search.**
+- One ruling: `https://data.rechtspraak.nl/uitspraken/content?id=<ECLI>` → RDF metadata,
+  `<inhoudsindicatie>`, `<uitspraak>`/`<conclusie>` in namespace `http://www.rechtspraak.nl/schema/rechtspraak-1.0`.
+- Value lists: `https://data.rechtspraak.nl/Waardelijst/Instanties`, `/Rechtsgebieden`,
+  `/Proceduresoorten`.
+- Stable link for people: `https://deeplink.rechtspraak.nl/uitspraak?id=<ECLI>`.
+
+## Quirks found
+- The base URL `https://data.rechtspraak.nl/uitspraken` returns **404**; it does not list the value
+  lists, despite what older notes say.
+- `from` is a **zero-based offset** (`from=1` skips the first result). The documentation's example
+  (`from=501` for results 501–1000) is off by one.
+- More than 1,000 matches are silently cut at 1,000: always page.
+- A subject like `#civielRecht` includes all its sub-areas.
+- The Ondernemingskamer has no identifier: it is `Gerechtshof_Amsterdam`, recognisable by "OK" in the
+  case number. The kantonrechter falls under each rechtbank.
+- Feed entries can carry `deleted="doc"` (document withdrawn) or `deleted="ecli"` (ECLI replaced).
+- No published rate limit; the documentation asks for no simultaneous requests ("don't hammer the server").
+
+## Volumes (2024, from live counts)
+| Selection | Rulings |
+|---|---|
+| All civil law, all courts | ~22,000 |
+| Ondernemingsrecht + arbeidsrecht, all courts | ~1,450 |
+| …of which relevant (March 2024 sample, current filter) | 9 of 104 |

@@ -1,0 +1,74 @@
+# Weekly collection of court rulings about works councils from the Rechtspraak Open Data API.
+# Commits straight to main when data changed (decision record 0004).
+# Explainer: docs/explainers/caselaw-ingest.md  Runbook: docs/workflows/ingest-caselaw.md
+name: Weekly caselaw
+
+on:
+  schedule:
+    - cron: "17 5 * * 1" # Mondays, 05:17 UTC
+  workflow_dispatch:
+    inputs:
+      backfill_since:
+        description: "Backfill from this decision date (YYYY-MM-DD). Empty = normal weekly update."
+        required: false
+        default: ""
+      max_minutes:
+        description: "Backfill time budget in minutes; run again to continue."
+        required: false
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: caselaw # never two runs at once: one client, one set of files
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      RECHTSPRAAK_CONTACT: ${{ secrets.RECHTSPRAAK_CONTACT }} # secret: masked in public logs
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+
+      - name: Collect rulings
+        id: scrape
+        env:
+          BACKFILL_SINCE: ${{ inputs.backfill_since }}
+          MAX_MINUTES: ${{ inputs.max_minutes }}
+        run: |
+          if [ -n "$BACKFILL_SINCE" ]; then
+            uv run caselaw-ingest backfill --since "$BACKFILL_SINCE" --max-minutes "${MAX_MINUTES:-300}"
+          else
+            uv run caselaw-ingest update
+          fi
+
+      - name: Test data against contract
+        run: uv run pytest -q
+
+      - name: Commit and push
+        env:
+          NEW: ${{ steps.scrape.outputs.new }}
+          COMPLETE: ${{ steps.scrape.outputs.complete }}
+        run: |
+          if [ -z "$(git status --porcelain -- data/)" ]; then
+            echo "No changes in data/."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          message="Weekly scrape: ${NEW:-0} new rulings ($(date -u +%F))"
+          if [ -n "${{ inputs.backfill_since }}" ]; then
+            message="Caselaw backfill: ${NEW:-0} new rulings ($(date -u +%F))"
+            [ "$COMPLETE" = "false" ] && message="$message, not finished: run again"
+          fi
+          git commit -m "$message"
+          git pull --rebase origin main
+          git push origin HEAD:main

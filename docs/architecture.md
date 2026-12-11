@@ -1,19 +1,21 @@
 # Architecture
 
 ```
- wetten.overheid.nl (BWB XML)
-          │  scheduled fetch
-          ▼
-   services/ingest ──► data/raw/<date>/        (contract: ingest-to-graph)
-          │
-          ▼
-   services/graph  ──► data/graph/             (contract: graph-to-chat)
-          │
-          ▼
-   services/chat   ──► answers + citations     (contract: chat-api)
-          │
-          ▼
-   services/web
+ wetten.overheid.nl (BWB XML)        data.rechtspraak.nl (rulings)
+          │  monthly fetch                    │  weekly collect
+          ▼                                   ▼
+   services/ingest                      services/caselaw
+   → data/raw/BWBR0002747/             → data/caselaw/, data/raw/rechtspraak/
+          │ (contract: ingest-to-graph)       │ (contract: caselaw-to-graph)
+          └───────────────┬───────────────────┘
+                          ▼
+                   services/graph  ──► data/graph/      (contract: graph-to-chat)
+                          │
+                          ▼
+                   services/chat   ──► answers + citations (contract: chat-api)
+                          │
+                          ▼
+                   services/web
 ```
 
 ## Open questions

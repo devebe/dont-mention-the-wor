@@ -14,6 +14,7 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 | `CLAUDE.md` | Working agreement for Claude Code in this repo |
 | `docs/` | Architecture, decisions, explainers, workflows, contracts, domain glossary |
 | `services/ingest` | Fetch + version the WOR XML |
+| `services/caselaw` | Collect court rulings about works councils |
 | `services/graph` | XML → knowledge graph |
 | `services/chat` | Retrieval + LLM answering |
 | `services/web` | Frontend |
@@ -25,6 +26,7 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 
 ## Status
 - **ingest**: working. Fetches the WOR monthly via GitHub Actions; see `docs/workflows/ingest-wor-xml.md`.
+- **caselaw**: working. Collects court rulings weekly via GitHub Actions; see `docs/explainers/caselaw-ingest.md`. History not yet backfilled.
 - graph, chat, web: not started.
 
 ## Getting started
@@ -33,4 +35,5 @@ brew install uv
 uv sync
 uv run pytest
 uv run wor-ingest fetch
+uv run caselaw-ingest update
 ```

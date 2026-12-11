@@ -17,3 +17,4 @@ How it differs from the other docs:
 | Explainer | Covers |
 |---|---|
 | [`wor-ingest.md`](wor-ingest.md) | The program that fetches the WOR from overheid.nl |
+| [`caselaw-ingest.md`](caselaw-ingest.md) | The program that collects court rulings about works councils |

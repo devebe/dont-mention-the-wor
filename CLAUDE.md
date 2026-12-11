@@ -13,7 +13,7 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 - **Document workflows**: any new recurring process gets a file in `docs/workflows/`.
 - **Explain every program and skill**: anything that runs (a program, script, scheduled job or Claude skill) ships with a plain-language explainer in `docs/explainers/` (copy `_template.md`), in the same commit. Keep it current whenever the steps change, and list it in `docs/explainers/README.md`.
 - **Record decisions**: significant choices get an ADR in `docs/decisions/`.
-- `data/raw/` is written only by `services/ingest` (never edit by hand); `data/processed` and `data/graph` are never committed.
+- `data/raw/` and `data/caselaw/` are written only by the ingest services (never edit by hand); `data/processed` and `data/graph` are never committed.
 
 ## Where to look
 - Architecture: `docs/architecture.md`
@@ -28,4 +28,5 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 uv sync                      # install (uv also installs Python)
 uv run pytest                # all tests, incl. contract tests
 uv run wor-ingest fetch      # fetch the WOR version in force into data/raw/
+uv run caselaw-ingest update # collect new/changed court rulings into data/caselaw/ (also: backfill, reparse)
 ```
