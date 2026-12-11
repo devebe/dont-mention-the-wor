@@ -11,6 +11,9 @@ Request/response shape, citations, disclaimers, error cases.
 _TBD_
 
 ## Guarantees
-_TBD_
+- Every response includes the disclaimer: generated from public sources, not reviewed by a legal
+  professional, verify before acting (`docs/domain/relationship-model.md` §7). The web UI shows it
+  with every answer.
+- _Rest TBD._
 
 ## Changelog

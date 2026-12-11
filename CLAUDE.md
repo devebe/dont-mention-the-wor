@@ -8,7 +8,7 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 
 ## Ground rules
 - **Answers must be grounded**: every legal claim cites an article (e.g. "art. 27 lid 1 WOR"). No citation, no claim.
-- **Not legal advice**: the UI and the chat must say so.
+- **Not legal advice, not reviewed**: every chat answer carries a disclaimer that the content is generated from public sources, not reviewed by a legal professional, and must be verified before acting on it (see `docs/domain/relationship-model.md` §7).
 - **Contracts first**: changing data passed between services means updating the contract in `docs/contracts/` *before* the code, and passing the review checklist.
 - **Document workflows**: any new recurring process gets a file in `docs/workflows/`.
 - **Explain every program and skill**: anything that runs (a program, script, scheduled job or Claude skill) ships with a plain-language explainer in `docs/explainers/` (copy `_template.md`), in the same commit. Keep it current whenever the steps change, and list it in `docs/explainers/README.md`.
@@ -18,6 +18,7 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 ## Where to look
 - Architecture: `docs/architecture.md`
 - Domain terms (Dutch ↔ English): `docs/domain/glossary.md`
+- Graph relationships, confidence and legal standing (and who may change them): `docs/domain/relationship-model.md`
 - What each program does, step by step: `docs/explainers/`
 - How to work: `docs/workflows/`
 - Planned slash commands: `docs/claude-commands.md`
