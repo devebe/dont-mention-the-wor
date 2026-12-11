@@ -13,6 +13,7 @@
                           │
                           ▼
                    services/chat   ──► answers + citations (contract: chat-api)
+                   (Cloudflare Worker: Workers AI + Vectorize, reads Neo4j)
                           │
                           ▼
                    services/web
@@ -20,8 +21,11 @@
 
 ## Decided
 - Graph store: Neo4j on Aura Free, fully rebuilt from files (decision 0006); relationships per `docs/domain/relationship-model.md` (decision 0005).
+- Chat: a Cloudflare Worker with an open model on Workers AI; hybrid retrieval: vector search
+  (Vectorize, multilingual bge-m3) plus graph expansion in Neo4j; per-visitor and daily limits
+  (decision 0007).
 
 ## Open questions
-- Retrieval strategy (graph traversal, vector search, or hybrid)
-- Hosting and scheduler
+- Hosting of the web frontend
+- Scheduling of the chat index refresh (now by hand)
 Record answers as ADRs in `docs/decisions/`.

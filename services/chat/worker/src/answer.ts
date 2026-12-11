@@ -1,0 +1,78 @@
+import { buildContext } from "./context";
+import { TEXTS } from "./lang";
+import { NO_ANSWER, SYSTEM_PROMPT, userMessage } from "./prompt";
+import { aiFailure, type ChatAnswer, type ContextEntry, type Env, type Hit, type Lang, type Source } from "./types";
+
+export async function answerQuestion(env: Env, question: string, lang: Lang, hits: Hit[]): Promise<ChatAnswer> {
+  const { entries, prompt } = buildContext(hits);
+  if (entries.length === 0) return notGrounded(env, lang);
+  const raw = await generate(env, userMessage(prompt, question));
+  return checkAnswer(raw, entries, env, lang);
+}
+
+async function generate(env: Env, content: string): Promise<string> {
+  let result: unknown;
+  try {
+    result = await env.AI.run(env.CHAT_MODEL as Parameters<Ai["run"]>[0], {
+      messages: [
+        { role: "system", content: SYSTEM_PROMPT },
+        { role: "user", content },
+      ],
+      temperature: Number(env.TEMPERATURE) || 0.1,
+      max_tokens: Number(env.MAX_ANSWER_TOKENS) || 700,
+    } as never);
+  } catch (error) {
+    throw aiFailure("chat model", error);
+  }
+  const response = (result as { response?: unknown }).response;
+  return typeof response === "string" ? response : "";
+}
+
+/**
+ * Enforces "no citation, no claim" on what the model wrote: references it invented are removed,
+ * the remaining ones are renumbered in order of first use, and an answer without any valid
+ * reference is replaced by the fixed "not found" text.
+ */
+export function checkAnswer(raw: string, entries: ContextEntry[], env: Pick<Env, "CHAT_MODEL">, lang: Lang): ChatAnswer {
+  const text = raw.trim();
+  if (!text || text.includes(NO_ANSWER)) return notGrounded(env, lang);
+
+  const byRef = new Map(entries.map((e) => [e.ref, e]));
+  const renumber = new Map<string, string>();
+  const sources: Source[] = [];
+
+  // "[S1, S3]" and "[S1; S3]" → "[S1][S3]"; then keep only known references.
+  const normalised = text.replace(/\[\s*(S\d+(?:\s*[,;]\s*S\d+)+)\s*\]/g, (_, list: string) =>
+    list.split(/[,;]/).map((r) => `[${r.trim()}]`).join(""),
+  );
+  const answer = normalised
+    .replace(/\[(S\d+)\]/g, (_, ref: string) => {
+      const entry = byRef.get(ref);
+      if (!entry) return "";
+      let mine = renumber.get(ref);
+      if (!mine) {
+        mine = `S${renumber.size + 1}`;
+        renumber.set(ref, mine);
+        sources.push({
+          ref: mine,
+          node_id: entry.node.id,
+          kind: entry.node.label,
+          citation: entry.citation,
+          url: entry.url,
+          excerpt: entry.excerpt,
+        });
+      }
+      return `[${mine}]`;
+    })
+    .replace(/[ \t]+([.,;:])/g, "$1")
+    .replace(/[ \t]{2,}/g, " ")
+    .trim();
+
+  if (sources.length === 0) return notGrounded(env, lang);
+  return { answer, grounded: true, sources, disclaimer: TEXTS[lang].disclaimer, lang, model: env.CHAT_MODEL };
+}
+
+export function notGrounded(env: Pick<Env, "CHAT_MODEL">, lang: Lang): ChatAnswer {
+  const t = TEXTS[lang];
+  return { answer: t.noAnswer, grounded: false, sources: [], disclaimer: t.disclaimer, lang, model: env.CHAT_MODEL };
+}

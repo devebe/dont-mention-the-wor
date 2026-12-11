@@ -13,3 +13,19 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --locked
       - run: uv run pytest -q
+
+  chat-worker:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: services/chat/worker
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: services/chat/worker/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test

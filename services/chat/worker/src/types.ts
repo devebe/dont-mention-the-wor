@@ -1,0 +1,113 @@
+import type { UsageCounter } from "./limits";
+
+export interface Env {
+  AI: Ai;
+  VECTORS: VectorizeIndex;
+  BURST_LIMIT: RateLimit;
+  USAGE: DurableObjectNamespace<UsageCounter>;
+
+  CHAT_MODEL: string;
+  EMBEDDING_MODEL: string;
+  TEMPERATURE: string;
+  MAX_ANSWER_TOKENS: string;
+  TOP_K: string;
+  MIN_SCORE: string;
+  NEIGHBOURS_PER_HIT: string;
+  DAILY_LIMIT_PER_VISITOR: string;
+  DAILY_LIMIT_TOTAL: string;
+  NEO4J_DATABASE: string;
+  ALLOWED_ORIGINS: string;
+
+  // secrets
+  NEO4J_QUERY_URL: string;
+  NEO4J_USERNAME: string;
+  NEO4J_PASSWORD: string;
+  VISITOR_SALT: string;
+}
+
+export type Lang = "nl" | "en";
+
+/** A node as it comes back from Neo4j: its properties plus its vocabulary label. */
+export interface GraphNode {
+  id: string;
+  label: string;
+  [property: string]: unknown;
+}
+
+/** A relationship from a retrieved node to a neighbour. */
+export interface GraphLink {
+  type: string;
+  outgoing: boolean; // true: (hit)-[type]->(neighbour)
+  layer?: string;
+  review?: string;
+  extraction_confidence?: string;
+  evidence_kind?: string;
+  node: GraphNode;
+}
+
+/** A vector search hit, expanded with its graph neighbourhood. */
+export interface Hit {
+  node: GraphNode;
+  score: number;
+  links: GraphLink[];
+}
+
+/** One numbered entry in the context the model sees; becomes a source when cited. */
+export interface ContextEntry {
+  ref: string; // S1, S2, ...
+  node: GraphNode;
+  citation: string;
+  url: string | null;
+  text: string; // what the model reads
+  excerpt: string; // what the user sees (≤ 300 chars)
+}
+
+export interface Source {
+  ref: string;
+  node_id: string;
+  kind: string;
+  citation: string;
+  url: string | null;
+  excerpt: string;
+}
+
+export interface ChatAnswer {
+  answer: string;
+  grounded: boolean;
+  sources: Source[];
+  disclaimer: string;
+  lang: Lang;
+  model: string;
+}
+
+export type ErrorCode =
+  | "invalid_request"
+  | "not_found"
+  | "method_not_allowed"
+  | "rate_limited"
+  | "daily_limit"
+  | "capacity_reached"
+  | "unavailable"
+  | "internal";
+
+export class ChatError extends Error {
+  constructor(
+    readonly code: ErrorCode,
+    readonly status: number,
+    message: string,
+    readonly retryAfter?: number,
+  ) {
+    super(message);
+  }
+}
+
+/** Maps a Workers AI failure to the right error. A used-up daily allocation (code 4006, a message
+ * about neurons) means "come back tomorrow", not "down". */
+export function aiFailure(what: string, error: unknown): ChatError {
+  const message = String((error as Error)?.message ?? error);
+  console.error(`${what} failed`, message);
+  if (/4006|neuron|allocation/i.test(message)) {
+    return new ChatError("capacity_reached", 503, "Workers AI daily allocation used up", 3600);
+  }
+  return new ChatError("unavailable", 503, `${what} unavailable`, 300);
+}

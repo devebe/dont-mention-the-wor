@@ -14,6 +14,7 @@ dependencies = [
 wor-ingest = "wor_ingest.cli:main"
 caselaw-ingest = "caselaw_ingest.cli:main"
 wor-graph = "wor_graph.cli:main"
+chat-index = "chat_index.cli:main"
 
 [dependency-groups]
 dev = [
@@ -25,8 +26,8 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["services/ingest/wor_ingest", "services/caselaw/caselaw_ingest", "services/graph/wor_graph"]
+packages = ["services/ingest/wor_ingest", "services/caselaw/caselaw_ingest", "services/graph/wor_graph", "services/chat/chat_index"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["services/ingest", "services/caselaw", "services/graph"]
+pythonpath = ["services/ingest", "services/caselaw", "services/graph", "services/chat"]

@@ -28,7 +28,8 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 - **ingest**: working. Fetches the WOR monthly via GitHub Actions; see `docs/workflows/ingest-wor-xml.md`.
 - **caselaw**: working. Collects court rulings weekly via GitHub Actions; see `docs/explainers/caselaw-ingest.md`. History not yet backfilled.
 - **graph**: layer A (facts from the sources) built and loaded into Neo4j; see `docs/explainers/wor-graph.md`.
-- chat, web: not started.
+- **chat**: Cloudflare Worker (Workers AI + Vectorize + Neo4j) written, not yet deployed; see `docs/explainers/chat-worker.md` and `docs/workflows/deploy-chat-worker.md`.
+- web: not started.
 
 ## Getting started
 ```

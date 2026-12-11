@@ -31,4 +31,6 @@ uv run pytest                # all tests, incl. contract tests
 uv run wor-ingest fetch      # fetch the WOR version in force into data/raw/
 uv run caselaw-ingest update # collect new/changed court rulings into data/caselaw/ (also: backfill, reparse)
 uv run wor-graph build --load # rebuild the knowledge graph and replace Neo4j contents (needs NEO4J_* in .env)
+uv run chat-index push       # refresh the chat's vector index in Vectorize (needs CLOUDFLARE_* in .env)
+cd services/chat/worker && npm ci && npm test   # chat Worker tests (TypeScript); deploy: docs/workflows/deploy-chat-worker.md
 ```

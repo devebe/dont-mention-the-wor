@@ -19,3 +19,5 @@ How it differs from the other docs:
 | [`wor-ingest.md`](wor-ingest.md) | The program that fetches the WOR from overheid.nl |
 | [`caselaw-ingest.md`](caselaw-ingest.md) | The program that collects court rulings about works councils |
 | [`wor-graph.md`](wor-graph.md) | The program that builds the knowledge graph and loads it into Neo4j |
+| [`chat-index.md`](chat-index.md) | The program that builds the chat's search index (embeddings in Vectorize) |
+| [`chat-worker.md`](chat-worker.md) | The service that answers chat questions from the law and rulings, with citations |
