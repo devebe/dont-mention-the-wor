@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "chat-api/0.1",
-  "title": "chat-api 0.1 (see ../chat-api.md)",
+  "$id": "chat-api/0.2",
+  "title": "chat-api 0.2 (see ../chat-api.md)",
   "$defs": {
     "lang": { "enum": ["nl", "en"] },
     "request": {
@@ -10,7 +10,20 @@
       "additionalProperties": false,
       "properties": {
         "question": { "type": "string", "minLength": 3, "maxLength": 1000 },
-        "lang": { "$ref": "#/$defs/lang" }
+        "lang": { "$ref": "#/$defs/lang" },
+        "history": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["question", "answer"],
+            "additionalProperties": false,
+            "properties": {
+              "question": { "type": "string", "minLength": 3, "maxLength": 1000 },
+              "answer": { "type": "string", "maxLength": 6000 }
+            }
+          }
+        }
       }
     },
     "source": {
@@ -28,7 +41,7 @@
     },
     "answer": {
       "type": "object",
-      "required": ["answer", "grounded", "sources", "disclaimer", "lang", "model"],
+      "required": ["answer", "grounded", "sources", "disclaimer", "lang", "model", "search_question"],
       "additionalProperties": false,
       "properties": {
         "answer": { "type": "string", "minLength": 1 },
@@ -36,7 +49,8 @@
         "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
         "disclaimer": { "type": "string", "minLength": 1 },
         "lang": { "$ref": "#/$defs/lang" },
-        "model": { "type": "string" }
+        "model": { "type": "string" },
+        "search_question": { "type": "string", "minLength": 3, "maxLength": 1000 }
       }
     },
     "error": {

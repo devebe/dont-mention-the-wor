@@ -15,17 +15,23 @@ export interface Env {
   NEIGHBOURS_PER_HIT: string;
   DAILY_LIMIT_PER_VISITOR: string;
   DAILY_LIMIT_TOTAL: string;
-  NEO4J_DATABASE: string;
   ALLOWED_ORIGINS: string;
 
   // secrets
   NEO4J_QUERY_URL: string;
   NEO4J_USERNAME: string;
   NEO4J_PASSWORD: string;
+  NEO4J_DATABASE: string;
   VISITOR_SALT: string;
 }
 
 export type Lang = "nl" | "en";
+
+/** One earlier turn of a conversation, as the client sends it (chat-api `history`). */
+export interface Turn {
+  question: string;
+  answer: string;
+}
 
 /** A node as it comes back from Neo4j: its properties plus its vocabulary label. */
 export interface GraphNode {
@@ -78,6 +84,11 @@ export interface ChatAnswer {
   disclaimer: string;
   lang: Lang;
   model: string;
+}
+
+/** What the endpoint returns on 200: the answer plus the question as it was understood. */
+export interface ChatResponse extends ChatAnswer {
+  search_question: string;
 }
 
 export type ErrorCode =

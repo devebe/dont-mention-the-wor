@@ -51,13 +51,20 @@ const DUTCH = new Set([
   "ondernemingsraad", "ondernemer", "or", "instemming", "advies", "van", "en", "voor", "bij", "onze", "mijn",
 ]);
 
-/** Cheap guess at the question's language, for the fixed texts. Ties go to Dutch. */
-export function detectLang(text: string): Lang {
+/** Cheap guess at the question's language, for the fixed texts. Ties go to Dutch. A short
+ * follow-up ("lid 2?") without any known word takes the language of the previous question. */
+export function detectLang(text: string, previous?: string): Lang {
+  const { en, nl } = score(text);
+  if (en === 0 && nl === 0 && previous) return detectLang(previous);
+  return en > nl ? "en" : "nl";
+}
+
+function score(text: string): { en: number; nl: number } {
   let en = 0;
   let nl = 0;
   for (const word of text.toLowerCase().match(/\p{L}+/gu) ?? []) {
     if (ENGLISH.has(word)) en++;
     if (DUTCH.has(word)) nl++;
   }
-  return en > nl ? "en" : "nl";
+  return { en, nl };
 }

@@ -1,6 +1,6 @@
 # Contract: chat-api
 
-- Version: 0.1 (draft)
+- Version: 0.2 (draft)
 - Producer: `services/chat/worker` (Cloudflare Worker)
 - Consumer: `services/web`
 - Schema: `schemas/chat-api.schema.json`
@@ -17,9 +17,13 @@ and the error cases. The web never calls a language model itself; it only calls 
 | Field | Type | Required | Meaning |
 |---|---|---|---|
 | `question` | string, 3–1000 characters after trimming | yes | The user's question, in Dutch or English |
-| `lang` | `"nl"` \| `"en"` | no | Language for the fixed texts (disclaimer, "not found"). Default: detected from the question; `nl` if unsure. The answer itself follows the language of the question. |
+| `lang` | `"nl"` \| `"en"` | no | Language for the fixed texts (disclaimer, "not found"). Default: detected from the question (from the last earlier question if the question itself gives no clue); `nl` if unsure. The answer itself follows the language of the question. |
+| `history` | array of at most 3 `{question, answer}` objects, oldest first | no | Earlier turns of the same conversation, for follow-up questions. `question`: 3–1000 characters; `answer`: the `answer` text the chat gave (citation markers allowed), at most 6000 characters, may be empty if there was none. The client keeps the conversation and sends only the last 3 turns. |
 
-No conversation history is sent in this version: every question stands alone.
+The service keeps no conversations. `history` is used only to turn a follow-up ("and if the OR
+refuses?") into a question that stands on its own (`search_question`), which is then searched and
+answered like any first question. Earlier answers are never shown to the model that writes the
+answer, and are never a source: a claim must still cite this answer's own `sources`.
 
 ### Response `200`
 ```json
@@ -38,7 +42,8 @@ No conversation history is sent in this version: every question stands alone.
   ],
   "disclaimer": "Dit antwoord is automatisch gegenereerd uit openbare bronnen ...",
   "lang": "nl",
-  "model": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "search_question": "Wanneer heeft de ondernemingsraad instemmingsrecht?"
 }
 ```
 
@@ -55,13 +60,14 @@ No conversation history is sent in this version: every question stands alone.
 | `disclaimer` | **Always present.** The web shows it with every answer. |
 | `lang` | Language of `disclaimer` and fixed texts. |
 | `model` | Model that wrote the answer (for traceability). |
+| `search_question` | The question as the chat understood, searched and answered it. Equal to `question` (trimmed) when there is no `history`; otherwise the follow-up rewritten to stand on its own, in the language of `question`. The web may show it ("understood as: …") so users can see how a follow-up was read. |
 
 ### Errors
 Every error response has the shape `{"error": {"code": "...", "message": "..."}, "disclaimer": "..."}`.
 
 | HTTP | `code` | When | Web should |
 |---|---|---|---|
-| 400 | `invalid_request` | Not JSON, `question` missing, too short or too long, unknown `lang` | Show the message |
+| 400 | `invalid_request` | Not JSON, `question` missing, too short or too long, unknown `lang`, malformed `history` or more than 3 turns | Show the message |
 | 404 | `not_found` | Unknown path | — |
 | 405 | `method_not_allowed` | Not `POST` (except `OPTIONS` for CORS) | — |
 | 429 | `rate_limited` | Too many questions from this visitor in a short time | Wait `Retry-After` seconds |
@@ -83,9 +89,13 @@ Every error response has the shape `{"error": {"code": "...", "message": "..."},
 - Interpretation that is not reviewed is presented as "according to our analysis" and legal
   standing is reported as in `relationship-model.md` §7. This holds once the graph contains
   interpretation nodes.
-- No personal data is stored. Rate limiting uses a salted hash of the visitor's IP address, kept at
+- Follow-ups never widen what counts as a source: `history` only shapes `search_question`; earlier
+  answers are not passed to the answering model and cannot be cited.
+- No personal data is stored. `history` is used for the one request and not kept. Rate limiting uses a salted hash of the visitor's IP address, kept at
   most until the end of the day (UTC).
 - CORS: only origins listed in the Worker's `ALLOWED_ORIGINS` may call the endpoint from a browser.
 
 ## Changelog
+- 0.2 (2026-12-12): optional `history` (last 3 turns) for follow-up questions; response field
+  `search_question`. Backward compatible for clients: 0.1 requests are still valid and answered as before.
 - 0.1 (2026-12-11): first shape: single question, cited sources, disclaimer, error codes.

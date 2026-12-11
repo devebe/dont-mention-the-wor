@@ -1,8 +1,9 @@
 import { answerQuestion, notGrounded } from "./answer";
+import { standaloneQuestion } from "./followup";
 import { detectLang, TEXTS } from "./lang";
 import { enforceLimits } from "./limits";
 import { retrieve } from "./retrieve";
-import { ChatError, type Env, type Lang } from "./types";
+import { ChatError, type ChatResponse, type Env, type Lang, type Turn } from "./types";
 
 export { UsageCounter } from "./limits";
 
@@ -19,12 +20,15 @@ export default {
       if (request.method !== "POST") throw new ChatError("method_not_allowed", 405, "use POST");
 
       const body = await parseRequest(request);
-      lang = body.lang ?? detectLang(body.question);
+      lang = body.lang ?? detectLang(body.question, body.history.at(-1)?.question);
 
       await enforceLimits(env, request);
-      const hits = await retrieve(env, body.question);
-      const result = hits.length ? await answerQuestion(env, body.question, lang, hits) : notGrounded(env, lang);
-      return json(result, 200, cors);
+      // A follow-up is first rewritten to stand on its own; from here on only that question counts.
+      const searchQuestion = await standaloneQuestion(env, body.question, body.history);
+      const hits = await retrieve(env, searchQuestion);
+      const result = hits.length ? await answerQuestion(env, searchQuestion, lang, hits) : notGrounded(env, lang);
+      const response: ChatResponse = { ...result, search_question: searchQuestion };
+      return json(response, 200, cors);
     } catch (error) {
       const known = error instanceof ChatError ? error : new ChatError("internal", 500, String(error));
       if (!(error instanceof ChatError)) console.error("unexpected error", error);
@@ -35,7 +39,9 @@ export default {
   },
 } satisfies ExportedHandler<Env>;
 
-export async function parseRequest(request: Request): Promise<{ question: string; lang?: Lang }> {
+const MAX_HISTORY = 3;
+
+export async function parseRequest(request: Request): Promise<{ question: string; lang?: Lang; history: Turn[] }> {
   const invalid = () => new ChatError("invalid_request", 400, "invalid request");
   let body: unknown;
   try {
@@ -44,13 +50,26 @@ export async function parseRequest(request: Request): Promise<{ question: string
     throw invalid();
   }
   if (typeof body !== "object" || body === null || Array.isArray(body)) throw invalid();
-  const { question, lang, ...rest } = body as Record<string, unknown>;
+  const { question, lang, history, ...rest } = body as Record<string, unknown>;
   if (Object.keys(rest).length > 0) throw invalid();
   if (typeof question !== "string") throw invalid();
   const trimmed = question.trim();
   if (trimmed.length < 3 || trimmed.length > 1000) throw invalid();
   if (lang !== undefined && lang !== "nl" && lang !== "en") throw invalid();
-  return { question: trimmed, lang };
+  return { question: trimmed, lang, history: parseHistory(history, invalid) };
+}
+
+function parseHistory(history: unknown, invalid: () => Error): Turn[] {
+  if (history === undefined) return [];
+  if (!Array.isArray(history) || history.length > MAX_HISTORY) throw invalid();
+  return history.map((turn) => {
+    if (typeof turn !== "object" || turn === null || Array.isArray(turn)) throw invalid();
+    const { question, answer, ...rest } = turn as Record<string, unknown>;
+    if (Object.keys(rest).length > 0 || typeof question !== "string" || typeof answer !== "string") throw invalid();
+    const q = question.trim();
+    if (q.length < 3 || q.length > 1000 || answer.length > 6000) throw invalid();
+    return { question: q, answer };
+  });
 }
 
 function corsHeaders(request: Request, env: Env): Record<string, string> {

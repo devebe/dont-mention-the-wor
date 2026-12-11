@@ -18,14 +18,16 @@ itself.
 - **Produces:** an answer with numbered citations, the list of cited sources with links, and the
   disclaimer (`docs/contracts/chat-api.md`). It stores nothing except daily question counters.
 - **Settings:** `services/chat/worker/wrangler.jsonc` (model, limits, search settings).
-- **Code:** `services/chat/worker/src/`. Instructions to the model: `src/prompt.ts`.
+- **Code:** `services/chat/worker/src/`. Instructions to the model: `src/prompt.ts` (answer) and
+  `src/followup.ts` (rewriting follow-up questions). Decisions: ADR 0007 and 0008.
 
 ```mermaid
 flowchart LR
   Q[Question] --> A{1. Check the<br>question}
   A --> B{2. Within the<br>limits?}
   B -- no --> X[Try again later]
-  B -- yes --> C[3. Find similar<br>passages]
+  B -- yes --> F1[2b. Follow-up? Rewrite it<br>to stand on its own]
+  F1 --> C[3. Find similar<br>passages]
   C --> D[4. Add what they are<br>connected to in the graph]
   D --> E[5. Number the sources<br>S1, S2, …]
   E --> F[6. Model writes the<br>answer from them only]
@@ -50,6 +52,22 @@ from using it up:
 A "visitor" is recognised by a scrambled (hashed, salted) version of their internet address: the
 address itself is never stored, and the daily counter deletes itself after midnight (UTC). Above
 a limit, the visitor gets a "try again later/tomorrow" message and the model is not called.
+
+### 2b. Make a follow-up stand on its own
+In a conversation, people ask follow-ups such as "En als de OR weigert?". On its own that question
+has no subject, so the search would find nothing useful. The website therefore sends the last three
+questions and answers along (the chat itself keeps no conversations). If it does, the model is
+first asked to rewrite the follow-up into one complete question, in the same language, without
+answering it or adding facts (`src/followup.ts`): "Wat kan de ondernemer doen als de OR geen
+instemming geeft voor een roosterregeling?". The response includes this as `search_question`, so
+the website can show how the follow-up was understood.
+
+From here on only that rewritten question counts: it is searched and answered like a first question.
+The earlier answers are used for the rewrite only and never shown to the model that writes the
+answer, so an answer can only rest on its own sources. (A visitor could send made-up "earlier
+answers"; this way they can at most change the question.) If the rewrite comes back unusable, the
+previous question and the follow-up are searched together instead. This step is one extra small
+model call, so a follow-up uses a little more of the daily allocation than a first question.
 
 ### 3. Find similar passages (vector search)
 The question is turned into a list of numbers that captures its meaning (an *embedding*), with a
@@ -97,7 +115,8 @@ Every response, including errors, carries the disclaimer: generated from public 
 reviewed by a legal professional, verify before acting.
 
 ## What it deliberately does not do
-- It does not remember earlier questions: every question stands alone.
+- It does not keep conversations. The website keeps them and sends the last three turns with a
+  follow-up; they are used for that one request and then forgotten.
 - It does not check each sentence. It guarantees that every cited source exists and that an answer
   without citations is not shown, but whether every claim is cited, and cited correctly, is for the
   evals (`evals/`) to measure.
@@ -126,7 +145,8 @@ reviewed by a legal professional, verify before acting.
 | Vectorize | Cloudflare's database for embeddings, searched by closeness |
 | Hybrid retrieval | Finding sources by meaning (vectors), then adding their connections (graph) |
 | Temperature | How much randomness the model uses; low means consistent and literal |
+| Follow-up | A question that builds on an earlier one in the same conversation ("and if the OR refuses?") |
 
 ## Keep this up to date
 Update this file in the same commit as any change to the steps above, including the limits and the
-instructions in `src/prompt.ts`.
+instructions in `src/prompt.ts` and `src/followup.ts`.

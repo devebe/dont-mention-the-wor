@@ -1,3 +1,4 @@
+import { REWRITE_PROMPT } from "../src/followup";
 import type { Env, GraphNode } from "../src/types";
 
 export const NODES: Record<string, GraphNode> = {
@@ -13,6 +14,7 @@ export const NODES: Record<string, GraphNode> = {
 export interface FakeOptions {
   matches?: { id: string; score: number; metadata?: Record<string, string> }[];
   modelAnswer?: string;
+  rewrite?: string; // what the model returns when asked to rewrite a follow-up
   aiError?: string;
   neo4jErrors?: { code: string; message: string }[];
   burstOk?: boolean;
@@ -21,17 +23,27 @@ export interface FakeOptions {
 
 export interface Calls {
   chat: { messages: { role: string; content: string }[]; temperature: number }[];
+  rewrite: { messages: { role: string; content: string }[]; temperature: number }[];
+  embedded: string[];
   cypher: { statement: string; parameters: Record<string, unknown> }[];
 }
 
 export function fakeEnv(options: FakeOptions = {}): { env: Env; calls: Calls; restore: () => void } {
-  const calls: Calls = { chat: [], cypher: [] };
+  const calls: Calls = { chat: [], rewrite: [], embedded: [], cypher: [] };
   const daily = [...(options.dailyOk ?? [true, true])];
 
   const AI = {
     run: async (model: string, input: Record<string, unknown>) => {
       if (options.aiError) throw new Error(options.aiError);
-      if (model.includes("bge-m3")) return { data: [new Array(1024).fill(0.01)], shape: [1, 1024] };
+      if (model.includes("bge-m3")) {
+        calls.embedded.push(...(input.text as string[]));
+        return { data: [new Array(1024).fill(0.01)], shape: [1, 1024] };
+      }
+      const messages = input.messages as { content: string }[];
+      if (messages[0].content === REWRITE_PROMPT) {
+        calls.rewrite.push(input as never);
+        return { response: options.rewrite ?? "Heeft de OR instemmingsrecht bij roosters als de OR weigert?" };
+      }
       calls.chat.push(input as never);
       return { response: options.modelAnswer ?? "Instemming is nodig voor werktijdenregelingen [S1]." };
     },

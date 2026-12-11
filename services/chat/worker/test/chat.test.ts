@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import schema from "../../../../docs/contracts/schemas/chat-api.schema.json";
 import { checkAnswer } from "../src/answer";
 import { buildContext, citationFor, urlFor } from "../src/context";
+import { cleanRewrite, rewriteMessage } from "../src/followup";
 import { detectLang, TEXTS } from "../src/lang";
 import { secondsUntilNextUtcDay, UsageCounter, visitorId } from "../src/limits";
 import { NO_ANSWER } from "../src/prompt";
@@ -12,8 +13,11 @@ import { ask, fakeEnv, NODES } from "./fakes";
 // Contract test: every response must match docs/contracts/schemas/chat-api.schema.json.
 const ajv = new Ajv2020({ allErrors: true });
 ajv.addSchema(schema);
-const validAnswer = ajv.getSchema("chat-api/0.1#/$defs/answer")!;
-const validError = ajv.getSchema("chat-api/0.1#/$defs/error")!;
+const validAnswer = ajv.getSchema("chat-api/0.2#/$defs/answer")!;
+const validError = ajv.getSchema("chat-api/0.2#/$defs/error")!;
+const validRequest = ajv.getSchema("chat-api/0.2#/$defs/request")!;
+// checkAnswer builds the answer; the endpoint adds search_question.
+const asResponse = (answer: object) => ({ ...answer, search_question: "Wat is art. 27?" });
 
 let restore = () => {};
 afterEach(() => restore());
@@ -87,7 +91,7 @@ describe("checkAnswer", () => {
       ["S1", "wor:art:27:lid:1:onder:b"],
       ["S2", "wor:art:27"],
     ]);
-    expect(validAnswer(result)).toBe(true);
+    expect(validAnswer(asResponse(result))).toBe(true);
   });
 
   it("drops invented references", () => {
@@ -99,7 +103,7 @@ describe("checkAnswer", () => {
   it.each([NO_ANSWER, "", "An answer without any citation.", "Only invented [S7]."])("is not grounded for %j", (raw) => {
     const result = checkAnswer(raw, entries, env, "en");
     expect(result).toMatchObject({ grounded: false, sources: [], answer: TEXTS.en.noAnswer });
-    expect(validAnswer(result)).toBe(true);
+    expect(validAnswer(asResponse(result))).toBe(true);
   });
 });
 
@@ -116,6 +120,8 @@ describe("POST /api/chat", () => {
     expect(calls.chat[0].temperature).toBeLessThanOrEqual(0.2);
     expect(calls.chat[0].messages[1].content).toContain("[S3] ECLI:NL:RBMNE:2024:1726 (court ruling");
     expect(calls.cypher[0].parameters.ids).toEqual(["wor:art:27:lid:1:onder:b"]);
+    expect(data.search_question).toBe("Heeft de OR instemmingsrecht bij roosters?");
+    expect(calls.rewrite).toHaveLength(0); // no history: no extra model call
   });
 
   it("does not call the chat model when nothing relevant is found", async () => {
@@ -135,8 +141,15 @@ describe("POST /api/chat", () => {
     [{ question: "x".repeat(1001) }],
     [{ question: "Wat is art. 27?", lang: "de" }],
     [{ question: "Wat is art. 27?", extra: 1 }],
+    [{ question: "Wat is art. 27?", history: "art. 26" }],
+    [{ question: "Wat is art. 27?", history: [{ question: "Wat is art. 26?" }] }],
+    [{ question: "Wat is art. 27?", history: [{ question: "Wat is art. 26?", answer: "x", sources: [] }] }],
+    [{ question: "Wat is art. 27?", history: [{ question: "a", answer: "x" }] }],
+    [{ question: "Wat is art. 27?", history: [{ question: "Wat is art. 26?", answer: "x".repeat(6001) }] }],
+    [{ question: "Wat is art. 27?", history: Array(4).fill({ question: "Wat is art. 26?", answer: "x" }) }],
     ["not json"],
   ])("rejects %j", async (body) => {
+    if (typeof body === "object") expect(validRequest(body)).toBe(false); // the schema agrees
     const { response, data } = await run({}, body);
     expect(response.status).toBe(400);
     expect(validError(data)).toBe(true);
@@ -180,6 +193,52 @@ describe("POST /api/chat", () => {
   });
 });
 
+describe("follow-up questions", () => {
+  const history = [
+    { question: "Heeft de OR instemmingsrecht bij roosters?", answer: "Ja, een arbeids- en rusttijdenregeling valt eronder [S1]." },
+  ];
+
+  it("rewrites the follow-up, then searches and answers only the rewritten question", async () => {
+    const { response, data, calls } = await run({}, { question: "En als de OR weigert?", history });
+    expect(response.status).toBe(200);
+    expect(validAnswer(data)).toBe(true);
+    expect(data.search_question).toBe("Heeft de OR instemmingsrecht bij roosters als de OR weigert?");
+
+    expect(calls.rewrite).toHaveLength(1);
+    expect(calls.rewrite[0].temperature).toBe(0);
+    expect(calls.rewrite[0].messages[1].content).toContain("Q1: Heeft de OR instemmingsrecht bij roosters?");
+    expect(calls.embedded).toEqual(["Heeft de OR instemmingsrecht bij roosters als de OR weigert?"]);
+
+    // The earlier answer is never shown to the model that writes the answer.
+    const answerPrompt = calls.chat[0].messages.map((m) => m.content).join("\n");
+    expect(answerPrompt).not.toContain("arbeids- en rusttijdenregeling valt eronder");
+    expect(answerPrompt).toContain("Heeft de OR instemmingsrecht bij roosters als de OR weigert?");
+  });
+
+  it("accepts a valid request per the schema", () => {
+    expect(validRequest({ question: "En als de OR weigert?", history })).toBe(true);
+  });
+
+  it("does not let earlier citation markers leak into the rewrite", () => {
+    expect(rewriteMessage("En dan?", history)).not.toContain("[S1]");
+  });
+
+  it.each([
+    ["Vraag: Wat als de OR weigert?", "Wat als de OR weigert?"],
+    ['"What if the OR refuses?"\nExtra explanation.', "What if the OR refuses?"],
+    ["", "Heeft de OR instemmingsrecht bij roosters? En als de OR weigert?"],
+    ["x".repeat(1200), "Heeft de OR instemmingsrecht bij roosters? En als de OR weigert?"],
+  ])("cleans the rewrite %j", (raw, expected) => {
+    expect(cleanRewrite(raw, "En als de OR weigert?", history)).toBe(expected);
+  });
+
+  it("a failing rewrite is reported like any model failure", async () => {
+    const { response, data } = await run({ aiError: "network connection lost" }, { question: "En als de OR weigert?", history });
+    expect(response.status).toBe(503);
+    expect(data.error.code).toBe("unavailable");
+  });
+});
+
 describe("limits", () => {
   it("hashes the visitor's address; never returns it", async () => {
     const id = await visitorId(ask({}), "salt");
@@ -216,4 +275,9 @@ describe("language", () => {
     ["Does the works council have a right of consent for rosters?", "en"],
     ["art. 27?", "nl"],
   ])("%s → %s", (q, lang) => expect(detectLang(q)).toBe(lang));
+
+  it("takes a short follow-up's language from the previous question", () => {
+    expect(detectLang("Lid 2?", "Does the works council have a right of consent?")).toBe("en");
+    expect(detectLang("And the employer?", "Heeft de OR instemmingsrecht?")).toBe("en");
+  });
 });
