@@ -1,5 +1,5 @@
 // Cloudflare Worker that answers chat questions. See docs/explainers/chat-worker.md.
-// Secrets (never here): NEO4J_QUERY_URL, NEO4J_USERNAME, NEO4J_PASSWORD, VISITOR_SALT
+// Secrets (never here): NEO4J_QUERY_URL, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE, VISITOR_SALT
 // -> `npx wrangler secret put <NAME>`, or .dev.vars for local development.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
@@ -29,7 +29,6 @@
     "NEIGHBOURS_PER_HIT": "4",
     "DAILY_LIMIT_PER_VISITOR": "20",
     "DAILY_LIMIT_TOTAL": "60",
-    "NEO4J_DATABASE": "neo4j",
     "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:8787"
   }
 }

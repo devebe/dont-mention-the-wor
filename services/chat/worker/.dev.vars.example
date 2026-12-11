@@ -3,4 +3,6 @@
 NEO4J_QUERY_URL=
 NEO4J_USERNAME=
 NEO4J_PASSWORD=
+# On Aura Free the database is named after the instance id, not "neo4j" (NEO4J_DATABASE in .env).
+NEO4J_DATABASE=
 VISITOR_SALT=any-long-random-string

@@ -5,7 +5,7 @@ _Deploy the chat Worker (`services/chat/worker`) to Cloudflare, or run it locall
 - Owner: _(fill in)_
 - Trigger: by hand, after a change to `services/chat/worker/` (code, prompt, limits, model)
 - Inputs: a Cloudflare account; secrets `NEO4J_QUERY_URL`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`,
-  `VISITOR_SALT`; a filled vector index (`update-chat-index.md`)
+  `NEO4J_DATABASE`, `VISITOR_SALT`; a filled vector index (`update-chat-index.md`)
 - Outputs: the Worker `wor-chat` serving `POST /api/chat` (`docs/contracts/chat-api.md`)
 
 What it does, step by step: `docs/explainers/chat-worker.md`. Node.js 20 or later is needed (`npm`).
@@ -30,9 +30,10 @@ Questions asked locally count towards the same free daily allocation.
    npx wrangler secret put NEO4J_QUERY_URL   # https://<instance id>.databases.neo4j.io (no /db/... path)
    npx wrangler secret put NEO4J_USERNAME
    npx wrangler secret put NEO4J_PASSWORD
+   npx wrangler secret put NEO4J_DATABASE    # on Aura Free: the instance id, not "neo4j"
    npx wrangler secret put VISITOR_SALT      # a long random string, e.g. `openssl rand -hex 32`
    ```
-   The Neo4j values are the same as `NEO4J_USERNAME`/`NEO4J_PASSWORD` in `.env`; the URL is the
+   The Neo4j values are the same as `NEO4J_USERNAME`/`NEO4J_PASSWORD`/`NEO4J_DATABASE` in `.env`; the URL is the
    host part of `NEO4J_URI` with `https://` instead of `neo4j+s://`.
 3. Set `ALLOWED_ORIGINS` in `wrangler.jsonc` to the website's address(es).
 
@@ -57,7 +58,7 @@ npx wrangler deploy
 
 ## Failure handling
 - **`unavailable` on every question**: Aura Free paused (resume it in console.neo4j.io), or a wrong
-  `NEO4J_QUERY_URL` / password: `npx wrangler tail` logs the Neo4j error code.
+  `NEO4J_QUERY_URL` / password / `NEO4J_DATABASE` (`DatabaseNotFound`: on Aura Free it is the instance id): `npx wrangler tail` logs the Neo4j error code.
 - **`capacity_reached` early in the day**: check usage in the Cloudflare dashboard (Workers AI); lower
   the limits or choose a cheaper model.
 - **Bad deploy**: `npx wrangler rollback`.
