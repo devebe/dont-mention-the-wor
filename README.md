@@ -12,7 +12,7 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 | Path | Purpose |
 |---|---|
 | `CLAUDE.md` | Working agreement for Claude Code in this repo |
-| `docs/` | Architecture, decisions, workflows, contracts, domain glossary |
+| `docs/` | Architecture, decisions, explainers, workflows, contracts, domain glossary |
 | `services/ingest` | Fetch + version the WOR XML |
 | `services/graph` | XML → knowledge graph |
 | `services/chat` | Retrieval + LLM answering |
