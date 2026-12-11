@@ -1,6 +1,6 @@
 # Handoff – start here in a new conversation
 
-_Last updated 2026-12-11, after commit `70a501c`. Detailed history: `docs/sessions/2026-12-11-session-log.md`._
+_Last updated 2026-12-11, after commit `14b78c0`. Detailed history: `docs/sessions/2026-12-11-session-log.md`._
 
 **Prompt to start a new session:**
 > Read `CLAUDE.md` and `docs/sessions/HANDOFF.md`, then check the open items below before we continue.
@@ -16,7 +16,7 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 | `services/ingest` (`wor-ingest`) | Working. Monthly on GitHub; a change to the law opens a PR | `docs/explainers/wor-ingest.md`, `.github/workflows/fetch-wor.yml` |
 | `services/caselaw` (`caselaw-ingest`) | Working. Weekly (Mon 05:17 UTC), commits to main. **Backfill from 2015 was running** | `docs/explainers/caselaw-ingest.md`, `.github/workflows/weekly-scrape.yml` |
 | `services/graph` (`wor-graph`) | Layer A built and loaded into Aura. Rebuilds on data changes and after the weekly caselaw job | `docs/explainers/wor-graph.md`, `.github/workflows/build-graph.yml` |
-| `services/chat` | **In progress in another session** (not by this one): a Cloudflare Worker (`services/chat/worker`, Workers AI + Vectorize, reads Neo4j over HTTPS) and a Python `chat_index` package. Six of its config files were swept into commit `70a501c` by accident (no secrets); the rest was uncommitted at handoff | `docs/contracts/chat-api.md` (disclaimer already required) |
+| `services/chat` | Written and tested, **not yet deployed**. Cloudflare Worker (`services/chat/worker`: Workers AI + Vectorize, reads Neo4j over HTTPS) and Python `chat-index` (embeds graph nodes into Vectorize). Decision: ADR 0007 (open model on Workers AI, not Claude) | `docs/explainers/chat-worker.md`, `docs/explainers/chat-index.md`, `docs/workflows/deploy-chat-worker.md`, `docs/contracts/chat-api.md` |
 | `services/web` | Not started | — |
 
 ## Rules to keep (also in `CLAUDE.md`)
@@ -31,7 +31,10 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
   looks like) before asking for a choice.
 
 ## Open items to check first
-0. **Coordinate with the chat work**: another session is building `services/chat` (see table). Check its status before changing `pyproject.toml` or `services/chat`, and stage files by explicit path, never `git add -A`.
+0. **Chat not deployed yet**: needs a Cloudflare account, the Vectorize index `wor-chat`
+   (`docs/workflows/update-chat-index.md`, first-time setup), Worker secrets and `ALLOWED_ORIGINS`
+   (`docs/workflows/deploy-chat-worker.md`). The new CI job `chat-worker` has not run on GitHub yet:
+   check it after the next push. Keep staging files by explicit path, never `git add -A`.
 1. **Backfill**: GitHub run `48877792297` (*Weekly caselaw*, `backfill_since=2015-01-01`,
    300-minute budget). Check `gh run view 48877792297`. If its commit says "not finished", start it
    again with the same date. Its success should trigger *Build graph* (via `workflow_run`); verify
@@ -47,8 +50,9 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
    `wor-ingest fetch --all`).
 2. **Layer C** (LLM interpretation, unreviewed): Topics and narrow LegalQuestions, Holdings with
    pinpoint + quote, `POSSIBLY_CONFLICTS`, question statuses per the thresholds in the model (§5).
-3. **Chat**: retrieval over the graph + Claude, following model §7 (show legal standing, separate
-   source facts from "our analysis", always the disclaimer). Open: retrieval strategy (architecture.md).
+3. **Chat**: deploy it (see open item 0), then write evals (`docs/workflows/run-evals.md`, `evals/`
+   is still empty) to measure whether claims are cited and correct; tune `MIN_SCORE`/`TOP_K`/prompt
+   against them. Open: scheduling the index refresh (now by hand).
 4. Web UI.
 
 ## Practical notes
@@ -57,5 +61,7 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 - Aura: **Free** instance (not the earlier trial). TLS is verified with `certifi`, because macOS's
   CA list lacks Aura's root. Aura Free pauses when idle: resume in console.neo4j.io.
 - No system Python: always `uv run …`. `uv sync` to install.
+- No Node on the PATH by default: use nvm's Node 24 (`~/.nvm/versions/node/v24.9.0/bin`) for the
+  Worker (`npm ci && npm test && npm run typecheck` in `services/chat/worker`).
 - Commands: `uv run pytest` · `uv run wor-ingest fetch` · `uv run caselaw-ingest update|backfill|reparse`
-  · `uv run wor-graph build [--load]`.
+  · `uv run wor-graph build [--load]` · `uv run chat-index build|push`.
