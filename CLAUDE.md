@@ -18,6 +18,7 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 - Architecture: `docs/architecture.md`
 - Domain terms (Dutch ↔ English): `docs/domain/glossary.md`
 - How to work: `docs/workflows/`
+- Planned slash commands: `docs/claude-commands.md`
 - Interfaces between parts: `docs/contracts/`
 
 ## Commands
