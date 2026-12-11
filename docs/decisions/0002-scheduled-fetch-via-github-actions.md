@@ -1,6 +1,6 @@
 # 0002 – Scheduled fetch in GitHub Actions, changes via pull request
 
-- Status: accepted
+- Status: accepted; schedule frequency amended by 0003
 - Date: 2026-12-11
 
 ## Context

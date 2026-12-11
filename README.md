@@ -24,7 +24,7 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 | `scripts/` | One-off and dev helper scripts |
 
 ## Status
-- **ingest**: working. Fetches the WOR daily via GitHub Actions; see `docs/workflows/ingest-wor-xml.md`.
+- **ingest**: working. Fetches the WOR monthly via GitHub Actions; see `docs/workflows/ingest-wor-xml.md`.
 - graph, chat, web: not started.
 
 ## Getting started

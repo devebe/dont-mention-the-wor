@@ -1,4 +1,4 @@
-# Daily check for a new or corrected version of the WOR.
+# Monthly check for a new or corrected version of the WOR.
 # When something changed, opens (or refreshes) a pull request with the new snapshot,
 # so a person reviews every change to the law before it reaches the graph and chat.
 # Runbook: docs/workflows/ingest-wor-xml.md
@@ -6,7 +6,7 @@ name: Fetch WOR
 
 on:
   schedule:
-    - cron: "17 5 * * *" # daily, 05:17 UTC
+    - cron: "17 5 1 * *" # 1st of every month, 05:17 UTC (see docs/decisions/0003)
   workflow_dispatch:
 
 permissions:

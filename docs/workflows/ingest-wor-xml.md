@@ -3,7 +3,7 @@
 _Fetch the latest WOR XML, detect changes, store a dated snapshot._
 
 - Owner: _(fill in)_
-- Trigger: daily at 05:17 UTC by `.github/workflows/fetch-wor.yml`; manually via *Actions → Fetch WOR → Run workflow*, or locally.
+- Trigger: on the 1st of every month at 05:17 UTC by `.github/workflows/fetch-wor.yml`; manually via *Actions → Fetch WOR → Run workflow*, or locally.
 - Inputs: overheid.nl SRU search + XML repository (see `docs/domain/sources.md`)
 - Outputs: `data/raw/BWBR0002747/` per `docs/contracts/ingest-to-graph.md`; a pull request when something changed
 
