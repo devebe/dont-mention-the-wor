@@ -1,6 +1,6 @@
 # 0009 – Web front end: own Worker, Vite + TypeScript, NL Design System with a neutral theme
 
-- Status: accepted
+- Status: superseded by 0010 (React + Base Web); the hosting decision is kept there
 - Date: 2026-12-12
 
 ## Context

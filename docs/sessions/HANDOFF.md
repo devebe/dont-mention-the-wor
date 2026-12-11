@@ -17,7 +17,7 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 | `services/caselaw` (`caselaw-ingest`) | Working. Weekly (Mon 05:17 UTC), commits to main. **Backfill from 2015 was running** | `docs/explainers/caselaw-ingest.md`, `.github/workflows/weekly-scrape.yml` |
 | `services/graph` (`wor-graph`) | Layer A built and loaded into Aura. Rebuilds on data changes and after the weekly caselaw job | `docs/explainers/wor-graph.md`, `.github/workflows/build-graph.yml` |
 | `services/chat` | **Deployed**: `https://wor-chat.wor-chat-worker.workers.dev/api/chat` (chat-api 0.2, with follow-ups). Index holds the 394 law passages only (no rulings yet). Worker `services/chat/worker` (Workers AI + Vectorize + Neo4j over HTTPS) and Python `chat-index`. Decisions: ADR 0007, 0008 (follow-ups by rewriting) | `docs/explainers/chat-worker.md`, `docs/explainers/chat-index.md`, `docs/workflows/deploy-chat-worker.md`, `docs/contracts/chat-api.md` |
-| `services/web` | Decided, not built: own Worker `wor-web`, Vite + TypeScript, NL Design System in our own neutral theme (ADR 0009). Requirements and test-page lessons written | `services/web/requirements.md` |
+| `services/web` | Decided, not built: own Worker `wor-web`, Vite + TypeScript + React, Base Web in our own theme (ADR 0010, supersedes 0009). Requirements and test-page lessons written | `services/web/requirements.md` |
 
 ## Rules to keep (also in `CLAUDE.md`)
 - Every program/skill gets a plain-language **explainer** in `docs/explainers/` in the same commit.
@@ -58,7 +58,7 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 3. **Chat**: write evals (`docs/workflows/run-evals.md`, `evals/` is still empty), including
    follow-up cases, to measure whether claims are cited and correct; tune `MIN_SCORE`/`TOP_K`/prompt
    against them. Open: scheduling the index refresh (now by hand).
-4. **Web**: build `services/web` per ADR 0009 and `services/web/requirements.md`; then add its
+4. **Web**: build `services/web` per ADR 0010 and `services/web/requirements.md`; then add its
    address to the chat's `ALLOWED_ORIGINS` and redeploy the chat.
 
 ## Practical notes

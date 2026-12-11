@@ -26,8 +26,8 @@
   (decision 0007).
 - Follow-up questions: the web keeps the conversation and sends the last 3 turns; the chat
   rewrites a follow-up into a standalone question and answers only that (decision 0008).
-- Web: its own Cloudflare Worker serving static files, built with Vite + TypeScript, styled with
-  NL Design System in our own neutral theme, never a government one (decision 0009).
+- Web: its own Cloudflare Worker serving static files, built with Vite + TypeScript + React,
+  components from Base Web in our own theme (decision 0010, superseding 0009).
 
 ## Open questions
 - Scheduling of the chat index refresh (now by hand)

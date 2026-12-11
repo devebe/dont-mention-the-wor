@@ -1,0 +1,42 @@
+# 0010 – Web front end: React with Base Web (supersedes 0009)
+
+- Status: accepted
+- Date: 2026-12-12
+- Supersedes: 0009 (design system and "no framework"; the hosting part is kept)
+
+## Context
+Decision 0009 chose Vite + TypeScript without a framework and NL Design System. Three versions of
+the same test page were then built against the live chat (plain HTML, NL Design System, Base Web)
+and compared side by side. Base Web was preferred.
+
+Base Web (`baseui`, by Uber) is a complete React component library with light and dark themes. Its
+repository says Uber is limiting its engagement with the open-source project while still mirroring
+internal development; releases continue (18.2.0, September 2026).
+
+## Decision
+- **Hosting (unchanged from 0009):** a separate Cloudflare Worker, `wor-web`, serving the built
+  static files. Its address is added to the chat Worker's `ALLOWED_ORIGINS`.
+- **Build:** Vite + TypeScript + **React**; tests with vitest.
+- **Components: Base Web** (`baseui`), styled through Styletron as Base Web requires.
+- **Our own look:** a theme built with Base Web's theme functions (our colours, type and spacing),
+  not Uber's branding or fonts. Light and dark from the start. The site says who makes it and that
+  it is not an official source.
+- **Type:** Fira Sans for all text, at its default letter-spacing (Sora and Public Sans were tried
+  first; Sora was too rounded, and the tightened tracking tried with them is not needed for Fira).
+  IBM Plex Mono for citations (article references, ECLIs, the `[n]` markers). Both self-hosted
+  from the site (`@fontsource` packages, SIL Open Font License), so visitors' browsers make no
+  requests to Google.
+- **Contain the dependency:** the app uses Base Web through a small set of our own components
+  (answer, source list, disclaimer, conversation list). If Base Web stops being maintained, only
+  those need replacing.
+
+## Consequences
+- The page ships JavaScript: the prototype was about 150 KB compressed. Fine for a chat that needs
+  JavaScript anyway, but keep an eye on it.
+- Upkeep risk: updates follow Uber's needs. Check the release activity when upgrading; the wrapper
+  components above are the way out if needed (Base UI from the MUI team was the runner-up).
+- `services/web/requirements.md` still applies in full (disclaimer, citations, conversations,
+  `history`, `search_question`, no HTML from the API).
+- The prototype (`baseweb-proto`, not committed) showed the components needed: side navigation,
+  textarea, button with loading state, banner (disclaimer, errors), tags (grounded, source kind),
+  typography, switch (theme).

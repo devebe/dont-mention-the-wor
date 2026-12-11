@@ -44,7 +44,8 @@ try the deployed chat Worker. Contract: `docs/contracts/chat-api.md` (0.2)._
   during development. Plan tests against a local Worker or the test fakes where possible.
 
 ## Open (to decide)
-- Hosting, build and design system: decided in `docs/decisions/0009-web-frontend-worker-vite-nl-design-system.md`
-  (own Worker, Vite + TypeScript, NL Design System with our own neutral theme).
+- Hosting, build and design system: decided in `docs/decisions/0010-web-frontend-react-base-web.md`
+  (own Worker, Vite + TypeScript + React, Base Web in our own theme). Three test pages were compared
+  first: plain HTML, NL Design System and Base Web.
 - Whether conversations should ever leave the browser (accounts, sharing): not planned; it would
   mean storing personal data.
