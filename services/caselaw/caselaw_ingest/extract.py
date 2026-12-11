@@ -42,13 +42,19 @@ _NUMBER = re.compile(r"(\d+)([a-z]?)", re.IGNORECASE)
 _HIGHEST_WOR_ARTICLE = 60  # sanity bound: the WOR ends around art. 53
 
 
-def wor_articles(text: str) -> list[str]:
-    found: set[tuple[int, str]] = set()
+def wor_article_mentions(text: str) -> list[tuple[str, str]]:
+    """Every (article, quoted citation) pair, in order of appearance, e.g. ("27", "artikel 27 lid 4 WOR")."""
+    mentions = []
     for match in _WOR_REFERENCE.finditer(text):
         for number, suffix in _NUMBER.findall(match["numbers"]):
             if 1 <= int(number) <= _HIGHEST_WOR_ARTICLE:
-                found.add((int(number), suffix.lower()))
-    return [f"{n}{s}" for n, s in sorted(found)]
+                mentions.append((f"{int(number)}{suffix.lower()}", match.group(0)))
+    return mentions
+
+
+def wor_articles(text: str) -> list[str]:
+    found = {article for article, _ in wor_article_mentions(text)}
+    return sorted(found, key=lambda a: (int(_NUMBER.match(a)[1]), _NUMBER.match(a)[2]))
 
 
 # ---------------------------------------------------------------- parties

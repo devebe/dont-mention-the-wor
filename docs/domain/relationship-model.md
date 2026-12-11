@@ -1,6 +1,6 @@
 # Relationship model and its governance
 
-- Status: accepted, version 1 (change via the governance rules in §8)
+- Status: accepted, version 1.1 (change via the governance rules in §8)
 - Date: 2026-12-11
 - Decision record: `docs/decisions/0005-interpretation-as-reviewed-claims.md`
 
@@ -85,6 +85,7 @@ Layers: **source** (read directly from the published data), **pattern** (derived
 | `CITES_PROVISION` | Ruling → Provision | The text cites the provision | pattern | no |
 | `CITES_RULING` | Ruling → Ruling | The text mentions the other ECLI | source | no |
 | `LATER_INSTANCE_OF` (outcome) | Ruling → Ruling | Appeal/cassation in the same case; outcome (affirmed, set aside, …) where the metadata gives it | source | no |
+| `HAS_AG_OPINION` (outcome) | Ruling → Conclusie | The Advocate-General's opinion in this case; outcome as recorded by the court, e.g. *conform* (followed) or *contrair* (not followed). A fact about documents, not an interpretation: the Opinion nodes of §2 hold what the opinion says | source | no |
 | `DECIDED_UNDER` | Ruling → ProvisionVersion | The wording in force on the decision date | source | no |
 
 ### 3.3 Interpretation
@@ -242,3 +243,9 @@ Decided (2026-12-11):
 
 Still open:
 1. When a reviewer is appointed: is a second reviewer realistic for conflicts and `settled`?
+
+## Changelog
+- 1.1 (2026-12-11): added `HAS_AG_OPINION`, found in the rulings' metadata while building layer A.
+  Machine-readable vocabulary: `services/graph/vocabulary.toml` (kept equal to this document by
+  `tests/graph/test_build.py::test_vocabulary_matches_model_document`).
+- 1 (2026-12-11): first accepted version.

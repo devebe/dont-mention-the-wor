@@ -1,0 +1,55 @@
+# Rebuild the knowledge graph from data/raw + data/caselaw and load it into Neo4j (Aura).
+# Explainer: docs/explainers/wor-graph.md  Runbook: docs/workflows/build-knowledge-graph.md
+name: Build graph
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/raw/**"
+      - "data/caselaw/**"
+      - "services/graph/**"
+      - "services/caselaw/caselaw_ingest/**"
+      - "uv.lock"
+  # Commits made by the weekly caselaw job use the default token, which does not trigger "push"
+  # workflows; so also run after that job succeeds.
+  workflow_run:
+    workflows: ["Weekly caselaw"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: graph # one load at a time: each load replaces the database contents
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NEO4J_URI: ${{ secrets.NEO4J_URI }}
+      NEO4J_USERNAME: ${{ secrets.NEO4J_USERNAME }}
+      NEO4J_PASSWORD: ${{ secrets.NEO4J_PASSWORD }}
+      NEO4J_DATABASE: ${{ secrets.NEO4J_DATABASE }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main # after a workflow_run, use the commit the caselaw job just pushed
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run pytest -q
+      - name: Build graph
+        run: uv run wor-graph build
+      - name: Load into Neo4j
+        run: uv run wor-graph load
+      - name: Keep the build report
+        uses: actions/upload-artifact@v4
+        with:
+          name: graph-report
+          path: data/graph/report.json

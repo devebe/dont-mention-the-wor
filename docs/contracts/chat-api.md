@@ -1,19 +1,91 @@
 # Contract: chat-api
 
-- Version: 0.0 (draft)
-- Producer:
-- Consumer:
+- Version: 0.1 (draft)
+- Producer: `services/chat/worker` (Cloudflare Worker)
+- Consumer: `services/web`
+- Schema: `schemas/chat-api.schema.json`
 
 ## Scope
-Request/response shape, citations, disclaimers, error cases.
+How the web asks a question and what it gets back: the answer, the sources it cites, the disclaimer,
+and the error cases. The web never calls a language model itself; it only calls this endpoint.
 
 ## Shape
-_TBD_
+
+### Request
+`POST /api/chat`, `Content-Type: application/json`
+
+| Field | Type | Required | Meaning |
+|---|---|---|---|
+| `question` | string, 3–1000 characters after trimming | yes | The user's question, in Dutch or English |
+| `lang` | `"nl"` \| `"en"` | no | Language for the fixed texts (disclaimer, "not found"). Default: detected from the question; `nl` if unsure. The answer itself follows the language of the question. |
+
+No conversation history is sent in this version: every question stands alone.
+
+### Response `200`
+```json
+{
+  "answer": "De ondernemer moet instemming vragen voor ... [S1]",
+  "grounded": true,
+  "sources": [
+    {
+      "ref": "S1",
+      "node_id": "wor:art:27:lid:1:onder:b",
+      "kind": "Item",
+      "citation": "art. 27 lid 1 onder b WOR",
+      "url": "https://wetten.overheid.nl/jci1.3:c:BWBR0002747&artikel=27&lid=1",
+      "excerpt": "een regeling op het gebied van ..."
+    }
+  ],
+  "disclaimer": "Dit antwoord is automatisch gegenereerd uit openbare bronnen ...",
+  "lang": "nl",
+  "model": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `answer` | Plain text (no HTML; may contain line breaks and `- ` list lines). Every legal claim is followed by one or more markers `[S1]`, `[S2]`, … that refer to `sources[].ref`. |
+| `grounded` | `true` if the answer is built from retrieved sources. `false` means nothing relevant was found: `answer` is then a fixed "I can't answer this from the WOR and the collected rulings" text, and `sources` is empty. |
+| `sources` | Only the sources the answer actually cites, in order of first citation. Each `ref` in the answer appears here exactly once, and nothing else does. |
+| `sources[].node_id` | Stable graph ID (see `graph-to-chat.md`), e.g. `wor:art:27:lid:1`, `ecli:ECLI:NL:HR:2023:1514`. |
+| `sources[].kind` | Graph node label: `Article`, `Paragraph`, `Item`, `Term`, `Chapter`, `Ruling`, `Conclusie`, later also `LegalQuestion`, `Holding`, … |
+| `sources[].citation` | Human-readable citation: `art. 27 lid 1 onder b WOR` for law, the ECLI for rulings. |
+| `sources[].url` | Link to the official text (wetten.overheid.nl, uitspraken.rechtspraak.nl), or `null`. |
+| `sources[].excerpt` | Up to 300 characters of the source text, for display; not the full text. |
+| `disclaimer` | **Always present.** The web shows it with every answer. |
+| `lang` | Language of `disclaimer` and fixed texts. |
+| `model` | Model that wrote the answer (for traceability). |
+
+### Errors
+Every error response has the shape `{"error": {"code": "...", "message": "..."}, "disclaimer": "..."}`.
+
+| HTTP | `code` | When | Web should |
+|---|---|---|---|
+| 400 | `invalid_request` | Not JSON, `question` missing, too short or too long, unknown `lang` | Show the message |
+| 404 | `not_found` | Unknown path | — |
+| 405 | `method_not_allowed` | Not `POST` (except `OPTIONS` for CORS) | — |
+| 429 | `rate_limited` | Too many questions from this visitor in a short time | Wait `Retry-After` seconds |
+| 429 | `daily_limit` | This visitor's daily number of questions is used up | Say "try again tomorrow" |
+| 503 | `capacity_reached` | The site's total daily budget is used up (protects the free model quota) | Say "try again tomorrow" |
+| 503 | `unavailable` | The model, vector index or graph database is unreachable | Offer to retry later |
+| 500 | `internal` | Anything else | Offer to retry later |
+
+`429` and `503` responses carry a `Retry-After` header (seconds).
 
 ## Guarantees
 - Every response includes the disclaimer: generated from public sources, not reviewed by a legal
   professional, verify before acting (`docs/domain/relationship-model.md` §7). The web UI shows it
   with every answer.
-- _Rest TBD._
+- `grounded: true` implies at least one source, and every `[S…]` marker in `answer` resolves to an
+  entry in `sources`. Markers the model invented are removed before the response is sent.
+- The answer only uses the retrieved sources. If they don't answer the question, the response is
+  `grounded: false` rather than a guess.
+- Interpretation that is not reviewed is presented as "according to our analysis" and legal
+  standing is reported as in `relationship-model.md` §7. This holds once the graph contains
+  interpretation nodes.
+- No personal data is stored. Rate limiting uses a salted hash of the visitor's IP address, kept at
+  most until the end of the day (UTC).
+- CORS: only origins listed in the Worker's `ALLOWED_ORIGINS` may call the endpoint from a browser.
 
 ## Changelog
+- 0.1 (2026-12-11): first shape: single question, cited sources, disclaimer, error codes.

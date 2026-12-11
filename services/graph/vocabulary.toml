@@ -1,0 +1,260 @@
+# Machine-readable form of docs/domain/relationship-model.md (version 1).
+# The graph builder refuses any node label or relationship that is not defined here, or that is
+# `implemented = false`. Change this file and the model document together, via
+# docs/workflows/contract-change.md (governance: model document §8).
+#
+# review: "not-required"       facts read from a source; no human check needed
+#         "if-low-confidence"  needs a check only when extraction_confidence is "low"
+#         "required"           needs a reviewer before the chat may present it as more than "our analysis"
+
+model_version = "1.1"
+
+[nodes]
+# Law
+Law = "The WOR, as one consolidated version (toestand)"
+Chapter = "Hoofdstuk"
+Article = "Artikel"
+Paragraph = "Lid"
+Item = "Onderdeel of a list, e.g. art. 27 lid 1 onder b; can be nested"
+Term = "A term defined in art. 1"
+ExternalLaw = "Another law, referred to from the WOR"
+ProvisionVersion = "The wording of a provision in a period (not yet implemented)"
+Deadline = "A time limit set by a provision (not yet implemented)"
+Actor = "Ondernemer, ondernemingsraad, kantonrechter, ... (not yet implemented)"
+# Case law (facts)
+Ruling = "A court decision (Uitspraak), identified by ECLI"
+Conclusie = "An Advocate-General's opinion to the Hoge Raad, identified by ECLI"
+Court = "A court, by the code used in ECLIs (HR, GHAMS, RBAMS, ...)"
+Party = "A party in one ruling"
+# Interpretation (not yet implemented)
+Topic = "Wide subject tied to a place in the law"
+LegalQuestion = "Narrow legal question about one provision"
+Holding = "A ruling's answer to a LegalQuestion"
+Opinion = "An Advocate-General's view on a LegalQuestion (context only)"
+
+# ------------------------------------------------------------------ law
+[relationships.CONTAINS]
+from = ["Law", "Chapter", "Article", "Paragraph", "Item"]
+to = ["Chapter", "Article", "Paragraph", "Item"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.REFERS_TO]
+from = ["Article", "Paragraph", "Item"]
+to = ["Chapter", "Article"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.REFERS_TO_LAW]
+from = ["Article", "Paragraph", "Item"]
+to = ["ExternalLaw"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.DEFINES]
+from = ["Item", "Paragraph", "Article"]
+to = ["Term"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.USES_TERM]
+from = ["Article", "Paragraph", "Item"]
+to = ["Term"]
+layers = ["pattern"]
+review = "not-required"
+implemented = false
+
+[relationships.IN_FORCE_AS]
+from = ["Article", "Paragraph", "Item"]
+to = ["ProvisionVersion"]
+layers = ["source"]
+review = "not-required"
+implemented = false
+
+[relationships.SETS_DEADLINE]
+from = ["Article", "Paragraph", "Item"]
+to = ["Deadline"]
+layers = ["pattern"]
+review = "required"
+implemented = false
+
+[relationships.OBLIGES]
+from = ["Article", "Paragraph", "Item"]
+to = ["Actor"]
+layers = ["pattern", "interpretation"]
+review = "required"
+implemented = false
+
+[relationships.ENTITLES]
+from = ["Article", "Paragraph", "Item"]
+to = ["Actor"]
+layers = ["pattern", "interpretation"]
+review = "required"
+implemented = false
+
+# ------------------------------------------------------------------ case law (facts)
+[relationships.DECIDED_BY]
+from = ["Ruling", "Conclusie"]
+to = ["Court"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.PARTY_TO]
+from = ["Party"]
+to = ["Ruling", "Conclusie"]
+layers = ["pattern"]
+review = "if-low-confidence"
+implemented = true
+
+[relationships.CITES_PROVISION]
+from = ["Ruling", "Conclusie"]
+to = ["Article"]
+layers = ["pattern"]
+review = "not-required"
+implemented = true
+
+[relationships.CITES_RULING]
+from = ["Ruling", "Conclusie"]
+to = ["Ruling", "Conclusie"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.LATER_INSTANCE_OF]
+from = ["Ruling"]
+to = ["Ruling"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.HAS_AG_OPINION]
+from = ["Ruling"]
+to = ["Conclusie"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.DECIDED_UNDER]
+from = ["Ruling", "Conclusie"]
+to = ["ProvisionVersion"]
+layers = ["source"]
+review = "not-required"
+implemented = false
+
+# ------------------------------------------------------------------ interpretation (not yet)
+[relationships.ABOUT]
+from = ["Topic"]
+to = ["Article", "Paragraph", "Item"]
+layers = ["interpretation", "reviewer"]
+review = "required"
+implemented = false
+
+[relationships.UNDER_TOPIC]
+from = ["LegalQuestion"]
+to = ["Topic"]
+layers = ["interpretation", "reviewer"]
+review = "required"
+implemented = false
+
+[relationships.SAME_QUESTION]
+from = ["LegalQuestion"]
+to = ["LegalQuestion"]
+layers = ["interpretation", "reviewer"]
+review = "required"
+implemented = false
+
+[relationships.CONCERNS]
+from = ["LegalQuestion"]
+to = ["Article", "Paragraph", "Item"]
+layers = ["interpretation", "reviewer"]
+review = "required"
+implemented = false
+
+[relationships.HOLDS]
+from = ["Ruling"]
+to = ["Holding"]
+layers = ["interpretation"]
+review = "required"
+implemented = false
+
+[relationships.ANSWERS]
+from = ["Holding"]
+to = ["LegalQuestion"]
+layers = ["interpretation"]
+review = "required"
+implemented = false
+
+[relationships.OPINES]
+from = ["Conclusie"]
+to = ["Opinion"]
+layers = ["interpretation"]
+review = "required"
+implemented = false
+
+[relationships.ADDRESSES]
+from = ["Opinion"]
+to = ["LegalQuestion"]
+layers = ["interpretation"]
+review = "required"
+implemented = false
+
+[relationships.FOLLOWED_OPINION]
+from = ["Holding"]
+to = ["Opinion"]
+layers = ["interpretation", "reviewer"]
+review = "required"
+implemented = false
+
+[relationships.DEPARTED_FROM_OPINION]
+from = ["Holding"]
+to = ["Opinion"]
+layers = ["interpretation", "reviewer"]
+review = "required"
+implemented = false
+
+[relationships.POSSIBLY_CONFLICTS]
+from = ["Holding"]
+to = ["Holding"]
+layers = ["pattern", "interpretation"]
+review = "required"
+implemented = false
+
+[relationships.AGREES_WITH]
+from = ["Holding"]
+to = ["Holding"]
+layers = ["interpretation", "reviewer"]
+review = "required"
+implemented = false
+
+[relationships.REFINES]
+from = ["Holding"]
+to = ["Holding"]
+layers = ["reviewer"]
+review = "required"
+implemented = false
+
+[relationships.DISTINGUISHES]
+from = ["Holding"]
+to = ["Holding"]
+layers = ["reviewer"]
+review = "required"
+implemented = false
+
+[relationships.CONFLICTS_WITH]
+from = ["Holding"]
+to = ["Holding"]
+layers = ["reviewer"]
+review = "required"
+implemented = false
+
+[relationships.OVERRULES]
+from = ["Holding"]
+to = ["Holding"]
+layers = ["reviewer"]
+review = "required"
+implemented = false

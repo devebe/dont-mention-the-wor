@@ -30,4 +30,5 @@ uv sync                      # install (uv also installs Python)
 uv run pytest                # all tests, incl. contract tests
 uv run wor-ingest fetch      # fetch the WOR version in force into data/raw/
 uv run caselaw-ingest update # collect new/changed court rulings into data/caselaw/ (also: backfill, reparse)
+uv run wor-graph build --load # rebuild the knowledge graph and replace Neo4j contents (needs NEO4J_* in .env)
 ```

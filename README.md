@@ -15,7 +15,7 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 | `docs/` | Architecture, decisions, explainers, workflows, contracts, domain glossary |
 | `services/ingest` | Fetch + version the WOR XML |
 | `services/caselaw` | Collect court rulings about works councils |
-| `services/graph` | XML → knowledge graph |
+| `services/graph` | Law + rulings → knowledge graph in Neo4j |
 | `services/chat` | Retrieval + LLM answering |
 | `services/web` | Frontend |
 | `data/` | Raw snapshots (committed) and build output (ignored) |
@@ -27,7 +27,8 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 ## Status
 - **ingest**: working. Fetches the WOR monthly via GitHub Actions; see `docs/workflows/ingest-wor-xml.md`.
 - **caselaw**: working. Collects court rulings weekly via GitHub Actions; see `docs/explainers/caselaw-ingest.md`. History not yet backfilled.
-- graph, chat, web: not started.
+- **graph**: layer A (facts from the sources) built and loaded into Neo4j; see `docs/explainers/wor-graph.md`.
+- chat, web: not started.
 
 ## Getting started
 ```
@@ -36,4 +37,5 @@ uv sync
 uv run pytest
 uv run wor-ingest fetch
 uv run caselaw-ingest update
+uv run wor-graph build --load   # needs NEO4J_* in .env
 ```

@@ -5,12 +5,15 @@ description = "Chat with the Wet op de ondernemingsraden (WOR)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "certifi>=2026.11.20",
     "defusedxml>=0.7",
+    "neo4j>=6.4.1",
 ]
 
 [project.scripts]
 wor-ingest = "wor_ingest.cli:main"
 caselaw-ingest = "caselaw_ingest.cli:main"
+wor-graph = "wor_graph.cli:main"
 
 [dependency-groups]
 dev = [
@@ -22,8 +25,8 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["services/ingest/wor_ingest", "services/caselaw/caselaw_ingest"]
+packages = ["services/ingest/wor_ingest", "services/caselaw/caselaw_ingest", "services/graph/wor_graph"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["services/ingest", "services/caselaw"]
+pythonpath = ["services/ingest", "services/caselaw", "services/graph"]

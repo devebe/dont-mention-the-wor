@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "chat-api/0.1",
+  "title": "chat-api 0.1 (see ../chat-api.md)",
+  "$defs": {
+    "lang": { "enum": ["nl", "en"] },
+    "request": {
+      "type": "object",
+      "required": ["question"],
+      "additionalProperties": false,
+      "properties": {
+        "question": { "type": "string", "minLength": 3, "maxLength": 1000 },
+        "lang": { "$ref": "#/$defs/lang" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["ref", "node_id", "kind", "citation", "url", "excerpt"],
+      "additionalProperties": false,
+      "properties": {
+        "ref": { "type": "string", "pattern": "^S[0-9]+$" },
+        "node_id": { "type": "string", "minLength": 1 },
+        "kind": { "type": "string", "minLength": 1 },
+        "citation": { "type": "string", "minLength": 1 },
+        "url": { "type": ["string", "null"] },
+        "excerpt": { "type": "string", "maxLength": 300 }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "required": ["answer", "grounded", "sources", "disclaimer", "lang", "model"],
+      "additionalProperties": false,
+      "properties": {
+        "answer": { "type": "string", "minLength": 1 },
+        "grounded": { "type": "boolean" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "disclaimer": { "type": "string", "minLength": 1 },
+        "lang": { "$ref": "#/$defs/lang" },
+        "model": { "type": "string" }
+      }
+    },
+    "error": {
+      "type": "object",
+      "required": ["error", "disclaimer"],
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "type": "object",
+          "required": ["code", "message"],
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "enum": ["invalid_request", "not_found", "method_not_allowed", "rate_limited",
+                       "daily_limit", "capacity_reached", "unavailable", "internal"]
+            },
+            "message": { "type": "string" }
+          }
+        },
+        "disclaimer": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

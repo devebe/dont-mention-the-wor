@@ -1,0 +1,35 @@
+// Cloudflare Worker that answers chat questions. See docs/explainers/chat-worker.md.
+// Secrets (never here): NEO4J_QUERY_URL, NEO4J_USERNAME, NEO4J_PASSWORD, VISITOR_SALT
+// -> `npx wrangler secret put <NAME>`, or .dev.vars for local development.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wor-chat",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+
+  "ai": { "binding": "AI" },
+  "vectorize": [{ "binding": "VECTORS", "index_name": "wor-chat" }],
+
+  // Burst limit per visitor (Cloudflare allows a period of 10 or 60 seconds).
+  "ratelimits": [
+    { "name": "BURST_LIMIT", "namespace_id": "2001", "simple": { "limit": 4, "period": 60 } }
+  ],
+  // Daily counters per visitor and for the whole site.
+  "durable_objects": { "bindings": [{ "name": "USAGE", "class_name": "UsageCounter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["UsageCounter"] }],
+
+  "vars": {
+    "CHAT_MODEL": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "EMBEDDING_MODEL": "@cf/baai/bge-m3",
+    "TEMPERATURE": "0.1",
+    "MAX_ANSWER_TOKENS": "700",
+    "TOP_K": "8",
+    "MIN_SCORE": "0.45",
+    "NEIGHBOURS_PER_HIT": "4",
+    "DAILY_LIMIT_PER_VISITOR": "20",
+    "DAILY_LIMIT_TOTAL": "60",
+    "NEO4J_DATABASE": "neo4j",
+    "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:8787"
+  }
+}

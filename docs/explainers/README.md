@@ -18,3 +18,4 @@ How it differs from the other docs:
 |---|---|
 | [`wor-ingest.md`](wor-ingest.md) | The program that fetches the WOR from overheid.nl |
 | [`caselaw-ingest.md`](caselaw-ingest.md) | The program that collects court rulings about works councils |
+| [`wor-graph.md`](wor-graph.md) | The program that builds the knowledge graph and loads it into Neo4j |

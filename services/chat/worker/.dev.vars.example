@@ -1,0 +1,6 @@
+# Copy to .dev.vars for `npm run dev` (never commit .dev.vars).
+# NEO4J_QUERY_URL is the Aura instance's HTTPS address, e.g. https://abcd1234.databases.neo4j.io
+NEO4J_QUERY_URL=
+NEO4J_USERNAME=
+NEO4J_PASSWORD=
+VISITOR_SALT=any-long-random-string

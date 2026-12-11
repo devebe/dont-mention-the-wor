@@ -18,8 +18,10 @@
                    services/web
 ```
 
+## Decided
+- Graph store: Neo4j on Aura Free, fully rebuilt from files (decision 0006); relationships per `docs/domain/relationship-model.md` (decision 0005).
+
 ## Open questions
-- Graph store (embedded vs. graph database)
 - Retrieval strategy (graph traversal, vector search, or hybrid)
 - Hosting and scheduler
 Record answers as ADRs in `docs/decisions/`.
