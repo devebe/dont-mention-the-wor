@@ -17,11 +17,20 @@ Chat with the **Wet op de ondernemingsraden (WOR)** to support works council (OR
 | `services/graph` | XML → knowledge graph |
 | `services/chat` | Retrieval + LLM answering |
 | `services/web` | Frontend |
-| `data/` | Local snapshots and build output (git-ignored) |
+| `data/` | Raw snapshots (committed) and build output (ignored) |
 | `evals/` | Golden questions to measure answer quality |
 | `tests/` | Automated tests, incl. contract tests |
 | `infra/` | Scheduling and deployment |
 | `scripts/` | One-off and dev helper scripts |
 
 ## Status
-Scaffolding only – no code yet. See `docs/workflows/` for how each part will be built.
+- **ingest**: working. Fetches the WOR daily via GitHub Actions; see `docs/workflows/ingest-wor-xml.md`.
+- graph, chat, web: not started.
+
+## Getting started
+```
+brew install uv
+uv sync
+uv run pytest
+uv run wor-ingest fetch
+```

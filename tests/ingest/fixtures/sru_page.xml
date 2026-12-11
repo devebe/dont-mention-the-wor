@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<searchRetrieveResponse xmlns="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <version>2.0</version>
+  <numberOfRecords>2</numberOfRecords>
+  <records>
+    <record><recordData>
+      <gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/">
+        <originalData><overheidbwb:meta><owmskern>
+          <dcterms:identifier>BWBR0002747</dcterms:identifier>
+          <dcterms:title>Wet op de ondernemingsraden</dcterms:title>
+        </owmskern><bwbipm>
+          <overheidbwb:geldigheidsperiode_startdatum>2023-02-18</overheidbwb:geldigheidsperiode_startdatum>
+          <overheidbwb:geldigheidsperiode_einddatum>9999-12-31</overheidbwb:geldigheidsperiode_einddatum>
+        </bwbipm></overheidbwb:meta></originalData>
+        <enrichedData>
+          <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002747/2023-02-18_0/xml/BWBR0002747_2023-02-18_0.xml</overheidbwb:locatie_toestand>
+        </enrichedData>
+      </gzd>
+    </recordData></record>
+    <record><recordData>
+      <gzd xmlns="http://standaarden.overheid.nl/sru" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:overheidbwb="http://standaarden.overheid.nl/bwb/terms/">
+        <originalData><overheidbwb:meta><owmskern>
+          <dcterms:identifier>BWBR0002747</dcterms:identifier>
+          <dcterms:title>Wet op de ondernemingsraden</dcterms:title>
+        </owmskern><bwbipm>
+          <overheidbwb:geldigheidsperiode_startdatum>2023-01-01</overheidbwb:geldigheidsperiode_startdatum>
+          <overheidbwb:geldigheidsperiode_einddatum>2023-02-17</overheidbwb:geldigheidsperiode_einddatum>
+        </bwbipm></overheidbwb:meta></originalData>
+        <enrichedData>
+          <overheidbwb:locatie_toestand>https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002747/2023-01-01_0/xml/BWBR0002747_2023-01-01_0.xml</overheidbwb:locatie_toestand>
+        </enrichedData>
+      </gzd>
+    </recordData></record>
+  </records>
+</searchRetrieveResponse>

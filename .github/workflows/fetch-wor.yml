@@ -1,0 +1,58 @@
+# Daily check for a new or corrected version of the WOR.
+# When something changed, opens (or refreshes) a pull request with the new snapshot,
+# so a person reviews every change to the law before it reaches the graph and chat.
+# Runbook: docs/workflows/ingest-wor-xml.md
+name: Fetch WOR
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # daily, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: fetch-wor
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+
+      - name: Fetch
+        id: ingest
+        run: uv run wor-ingest fetch
+
+      - name: Test snapshot against contract
+        if: steps.ingest.outputs.changed == 'true'
+        run: uv run pytest -q
+
+      - name: Open pull request
+        if: steps.ingest.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.ingest.outputs.version }}
+        run: |
+          branch="ingest/wor-${VERSION}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$branch"
+          git add data/raw
+          git commit -m "Ingest WOR snapshot ${VERSION}"
+          git push --force origin "$branch"
+          if [ "$(gh pr view "$branch" --json state -q .state 2>/dev/null)" = "OPEN" ]; then
+            echo "Pull request already open; branch updated."
+          else
+            gh pr create --base main --head "$branch" \
+              --title "WOR snapshot ${VERSION}" \
+              --body "Automated by the *Fetch WOR* workflow. Review per docs/workflows/ingest-wor-xml.md:
+
+          - [ ] Diff the XML against the previous version: which articles changed?
+          - [ ] Check docs/domain/glossary.md and evals/ for anything that is now outdated
+          - [ ] After merging: rebuild the knowledge graph (docs/workflows/build-knowledge-graph.md)"
+          fi

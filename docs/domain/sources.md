@@ -13,7 +13,7 @@ https://zoekservice.overheid.nl/sru/Search?x-connection=BWB&operation=searchRetr
 - Returns one record per *toestand* (consolidated version); 31 at time of writing.
 - Per record: `overheidbwb:geldigheidsperiode_startdatum` / `_einddatum` and `overheidbwb:locatie_toestand` (XML URL).
 - Current version = the record with einddatum `9999-12-31` (or latest startdatum ≤ today).
-- Quirk: the service answered HTTP **406** while still returning a valid body. Don't rely on the status code alone; check the body parses and has `numberOfRecords`.
+- Quirk: with `Accept: */*` (curl's default) the service answers HTTP **406**, though the body is valid. Send `Accept: application/xml` to get a 200.
 
 ## Step 2 – download the version
 ```

@@ -1,8 +1,14 @@
-# Local data – snapshots and build output
-data/**
-!data/**/
+# Local data: raw snapshots are committed (written only by services/ingest);
+# derived output is rebuilt and never committed.
+data/processed/**
+data/graph/**
 !data/**/.gitkeep
-!data/README.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
 
 # Secrets
 .env

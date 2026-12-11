@@ -12,7 +12,7 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 - **Contracts first**: changing data passed between services means updating the contract in `docs/contracts/` *before* the code, and passing the review checklist.
 - **Document workflows**: any new recurring process gets a file in `docs/workflows/`.
 - **Record decisions**: significant choices get an ADR in `docs/decisions/`.
-- Never commit anything in `data/` except `.gitkeep`.
+- `data/raw/` is written only by `services/ingest` (never edit by hand); `data/processed` and `data/graph` are never committed.
 
 ## Where to look
 - Architecture: `docs/architecture.md`
@@ -22,4 +22,8 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 - Interfaces between parts: `docs/contracts/`
 
 ## Commands
-_To be added once code exists (install, test, run, eval)._
+```
+uv sync                      # install (uv also installs Python)
+uv run pytest                # all tests, incl. contract tests
+uv run wor-ingest fetch      # fetch the WOR version in force into data/raw/
+```

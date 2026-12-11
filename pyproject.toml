@@ -1,0 +1,28 @@
+[project]
+name = "dont-mention-the-wor"
+version = "0.1.0"
+description = "Chat with the Wet op de ondernemingsraden (WOR)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "defusedxml>=0.7",
+]
+
+[project.scripts]
+wor-ingest = "wor_ingest.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["services/ingest/wor_ingest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["services/ingest"]
