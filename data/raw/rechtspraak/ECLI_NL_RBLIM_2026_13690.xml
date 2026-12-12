@@ -1,0 +1,997 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBLIM:2026:13690</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-11T08:37:04</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Limburg" scheme="overheid.RechterlijkeMacht">Rechtbank Limburg</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-12-10</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">12322837 \ AZ VERZ 26-101</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Maastricht</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBLIM:2026:13690">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBLIM:2026:13690</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-11T08:36:47</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-11</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBLIM:2026:13690 Rechtbank Limburg , 10-12-2026 / 12322837 \ AZ VERZ 26-101</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBLIM:2026:13690:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Arbeidszaak. Ontbinding arbeidsovereenkomst afgewezen. Geen ernstig en duurzaam verstoorde arbeidsverhouding. De werkgever heeft zich onvoldoende ingespannen om de verhoudingen te verbeteren. Werknemer moet worden toegelaten tot het werk en gerehabiliteerd. Immateriële schadevergoeding conform de Rotterdamse Schaal.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBLIM:2026:13690:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">LIMBURG</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Maastricht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: 12322837 \ AZ VERZ  26-101</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 10 december 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GEMEENTE [werkgever]</emphasis>, </para>
+      <para>te [werkgever] ,</para>
+      <para>verzoekende partij,</para>
+      <para>verwerende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: de gemeente,</para>
+      <para>gemachtigde: mr. M.L.M. van de Laar,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [werknemer]
+        </emphasis>, </para>
+      <para>
+        [plaats] , gemeente Valkenburg aan de Geul,</para>
+      <para>verwerende partij,</para>
+      <para>verzoekende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: [werknemer] ,</para>
+      <para>gemachtigde: mr. S.G.J. Habets.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">De zaak in het kort</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>In deze zaak verzoekt de werkgever om ontbinding van de arbeidsovereenkomst met de werknemer. De kantonrechter wijst het verzoek af, omdat er geen redelijke grond is voor ontbinding.</para>
+      <para>Het tegenverzoek van werknemer om weer toegelaten te worden tot het werk, wordt toegewezen.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <para>- het verzoekschrift met bijlagen 1 tot en met 40</para>
+      <para>- het verweerschrift, met (voorwaardelijke) tegenverzoeken, met bijlagen 1 tot en met 41</para>
+      <para>- de aanvullende producties 41 tot en met 45 van de gemeente</para>
+      <para>- de spreekaantekeningen van mr. Van de Laar</para>
+      <para>- de spreekaantekeningen van mr. Habets</para>
+      <para>- de mondelinge behandeling van 12 november 2026, waarvan de griffier aantekeningen heeft gemaakt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>
+        [werknemer] heeft op 9 november 2026 een aanvullend stuk willen inbrengen als productie 42. Aangezien het hier niet om een aanvullende productie gaat, maar om een verklaring van [werknemer] zelf, en [werknemer] haar verhaal op de mondelinge behandeling heeft kunnen toelichten, zal de kantonrechter geen acht slaan op dit stuk. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3.</nr>
+      <para>De beschikking is bepaald op vandaag.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [werknemer] , geboren [geboortedag] 1973, is sinds 1 juli 2009 in dienst bij de gemeente. De functie van [werknemer] is raadsgriffier met een loon van € 7.740,00 bruto per maand, exclusief 17,05% IKB.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>De CAO Gemeenten is van toepassing.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Als raadsgriffier is [werknemer] in dienst van de gemeenteraad van de gemeente. Haar taak is onder meer om leiding te geven aan de griffie en de gemeenteraad te ondersteunen. Ook maakt zij deel uit van de “kleine driehoek”, bestaande uit de burgemeester, de gemeentesecretaris en [werknemer] als raadsgriffier. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De gemeenteraad heeft een deel van zijn bevoegdheden en werkgeverstaken gedelegeerd aan de werkgeverscommissie. De raad heeft regels voor deze commissie vastgelegd in een verordening. In de praktijk betekent dit dat de werkgeverscommissie een groot deel van de werkgeverstaken ten aanzien van de raadsgriffier uitoefent. De werkgeverscommissie wordt - op dit moment - gevormd door haar voorzitter mevrouw [persoon 1] en haar leden de heer [persoon 2] en de heer [persoon 3] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Begin 2023 heeft de gemeenteraad aan de externe adviseur de heer [externe adviseur 1] van Bureau MB de opdracht verstrekt voor een ontwikkelprogramma van de raad, geheten “Gemeenteraad aan het stuur”. Het uitgangspunt van dit ontwikkelprogramma was dat de gemeenteraad wilde kijken naar verbeteringen van het werkklimaat en hierbij vooral vooruit wilde kijken met aandacht voor de onderlinge verhoudingen en het functioneren van de gemeenteraad. Het jaar 2024 werd gebruikt als proefperiode voor de voorgestelde wijzigingen in het organisatie- en vergadermodel, waarna eind 2024 een evaluatie zou volgen. De wijzigingen van het organisatiemodel bestonden onder meer uit een uitbreiding van de griffie.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Vooruitlopend op deze evaluatie heeft de heer [externe adviseur 1] van Bureau MB op 12 oktober 2024 een notitie uitgebracht aan de stuurgroep, die belast was met het verloop van het traject, en de werkgeverscommissie (hierna: notitie [externe adviseur 1] ). In deze notitie heeft [externe adviseur 1] , voor zover van belang, het volgende vermeld:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“</emphasis>
+          <emphasis role="bold italic">2. Een zinvolle evaluatie is momenteel niet haalbaar</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.1.</nr>
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Te lage respons m representatieve conclusies te trekken</emphasis>
+          <emphasis role="italic">.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Van de 17 raadsleden hebben slechts 7 raadsleden de enquêteformulieren ingevuld. Dit is minder dan de helft van de raad, daarmee kunnen we geen representatieve evaluatie opstellen is. Er is geen voldoende brede afspiegeling van de raad om een breed gedragen conclusie te kunnen trekken over de werking van het nieuwe vergadermodel en het nieuwe raadsgriffiemodel. </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Daarnaast is geen enkel enquêteformulier ingediend door de leden van het college en het managementteam. Dit is problematisch, aangezien deze groepen een belangrijke rol spelen in het functioneren van de gemeentelijke organisatie en in de samenwerking met de raad en de griffie. Het niet betrekken van deze actoren in de evaluatie betekent dat cruciale perspectieven en ervaringen volledig buiten beschouwing blijven. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>3</nr>Analyse en beoordeling van het verzet tegen het nieuwe organisatiemodel</title>
+    <bridgehead role="italic">De invoering van het nieuwe organisatiemodel heeft geleid tot veel weerstand en verdeeldheid. Deze weerstand komt niet alleen van een minderheid van de raadsleden, maar strekt zich ook uit tot het college, het managementteam en zelfs tot medewerkers van de secretarie. De situatie heeft geleid tot een verstoorde samenwerking en een ongezonde werkomgeving binnen de gemeentelijke organisatie. (…)</bridgehead>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Verzet binnen de Raad</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Het verzet binnen de raad concentreert zich rondom vijf raadsleden. De tegenwerking geschied openlijk en is bijzonder krachtig. (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline italic">Gevolgen</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">1) (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">2) Verlies van vertrouwen. De openlijke aanvallen en kritiek op raadsleden, griffier en extern adviseur veroorzaken spanningen en ondermijnen het vertrouwen binnen de raad. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">3) Hoge werkdruk van de griffie. De extra belasting van de griffie met irrelevante verzoeken verlaagt de efficiëntie van de ondersteuning die de raad zou moeten krijgen en leidt tot vertraging in de implementatie van het nieuwe organisatiemodel. </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Verzet binnen het College en het Managementteam</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Het verzet beperkt zich echter niet tot de raad, maar strekt zich ook uit naar het college en het managementteam. Dit heeft geleid tot:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">1) Denigrerende opmerkingen over raadsleden, griffier en externe adviseur, die bijdragen aan een giftige werksfeer.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline italic">Gevolgen</emphasis>
+          <emphasis role="italic">:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De druk op het gemeentebestuur en op de griffie in het bijzonder is enorm toegenomen als gevolg van de strategische obstructie vanuit een smaldeel van de raad en de voortdurende druk vanuit het college en het managementteam. Dit heeft geleid tot:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">1) Ernstige kloof tussen raad en college. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">2) Verzwakking van het leiderschap. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">3) Demotivatie binnen de secretarie. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">4) Verziekte organisatiecultuur. De combinatie van verzet, sabotage en ondermijning heeft geleid tot een cultuur waarin wantrouwen, disrespect en manipulatie de boventoon voeren. Dit is schadelijk voor de lange termijn gezondheid van de [werkgever] organisatie.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">5) Onveilige werkomgeving. De persoonlijke aanvallen en denigrerende opmerkingen hebben geleid tot een werkklimaat waarin het griffieteam zich niet veilig voelt. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">6) Hoge werkdruk. Het grote aantal vragen en verzoeken van de tegenstanders neemt veel tijd in beslag, wat ten koste gaat van het implementatiewerk en de inhoudelijke ondersteuning van de raad.</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Advies</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De situatie binnen de gemeentelijke organisatie van [werkgever] is zorgwekkend. Het verzet tegen het nieuwe organisatiemodel is een symptoom van dieperliggende problemen binnen de organisatiecultuur en het leiderschap. Om de organisatie weer gezond te maken en een productieve samenwerking tussen raad, griffie, collega en secretarie te herstellen, is het noodzakelijk dat de meerderheid van de raad krachtig optreedt tegen het verzet en het onfatsoenlijke gedrag.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Nog voordat de stuurgroep en de werkgeverscommissie de notitie hadden kunnen bespreken is deze door de toenmalige burgemeester en het raadslid [raadslid 1] naar buiten gebracht.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Op 5 november 2024 heeft het college van burgemeester en wethouders (hierna: het college van B&amp;W) een brief gestuurd aan de gemeenteraad waarin - onder meer - staat vermeldt:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“De notitie kenmerkt zich door een smadelijke inhoud hetgeen volstrekt onacceptabel is. (…) Wij distantiëren ons dan ook volledig en onvoorwaardelijk van deze notitie.”  </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>In een brief van 5 november 2024 van het managementteam aan het college van B&amp;W staat het volgende - voor zover van belang - opgenomen:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“Het management, managers en teamleiders, hebben met groot ongeloof en boosheid kennisgenomen van de aantijgingen van de extern adviseur van de gemeenteraad, de heer [externe adviseur 1] in zijn Evaluatie vergadermodel en raadsgriffiemodel van 12 oktober 2024. (…) </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De ernst van deze aantijgingen welke bij navraag aan de griffier mevrouw [werknemer] (…) grotendeels werden herkend door haar en het schrijven van de Werkgeverscommissie van 30 oktober 2024 waarin de Werkgeverscommissie zich niet expliciet uitspreekt tegen deze aantijgingen heeft bij ons diepe verontwaardiging, wantrouwen en een sterk gevoel van onveiligheid veroorzaakt. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Wij zijn verheugd dat de Werkgeverscommissie in haar schrijven van 4 november 2024 zich nadrukkelijk distantieert van de inhoud van de Evaluatie vergadermodel en raadsgriffiemodel van 12 oktober 2024. (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het is betreurenswaardig en bijzonder teleurstellend om te constateren dat deze werkwijze, het gedrag van de heer [externe adviseur 1] en het niet afstand nemen van deze aantijgingen door een deel van de Raad en de griffier polariserend werkt en aldus leidt tot verdeeldheid en wantrouwen binnen de verschillende gremia van de gemeente.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Op 8 november 2024 hebben de raadsfracties een brief gestuurd naar de heer [externe adviseur 1] met de volgende inhoud:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“De raadsfracties vinden dat u in deze notitie meerdere ongenuanceerde, niet onderbouwde en daardoor beschadigende beweringen over personen en gremia in ons gemeentebestuur gedaan heeft. Dat is voor ons reden om ons van de inhoud van uw notitie te distantiëren.” </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Deze brief is ondertekend door alle raadsfracties.</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>In zijn brief van 28 november 2024 heeft de ondernemingsraad van de gemeente aangedrongen op een <emphasis role="italic">“breed onafhankelijk onderzoek naar alle aantijgingen die in de notitie worden geuit, met bijzondere aandacht voor het geuite gevoel van onveiligheid bij het management en de griffie.”</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>In het najaar 2024 gaf de gouverneur van Limburg aan twee externe adviseurs ( [externe adviseur 2] en [externe adviseur 3] ) de opdracht voor een begeleidingstraject van de gemeenteraad met als doel het functioneren van en de onderlinge verhoudingen in de gemeenteraad te verbeteren. Op 24 februari 2025 hebben [externe adviseur 2] en [externe adviseur 3] hun rapport opgemaakt. Daarin adviseren zij - samengevat - om te stoppen met het traject ‘Gemeenteraad aan het stuur’, oud zeer zoveel mogelijk uit de weg te ruimen en om, met behulp van een externe mediator, de lucht te klaren tussen de fractievoorzitter van BRUG-M en [werknemer] .  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Op 6 januari 2025 heeft de vertrouwenspersoon van de gemeente laten weten dat zij vanaf 11 november 2024 negen meldingen had gehad van medewerkers van verschillende afdelingen binnen de gemeente. Het betreft meldingen over angstcultuur, grensoverschrijdend gedrag en integriteitsschendingen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>In opdracht van de werkgeverscommissie en het college van B&amp;W is de heer [externe adviseur 4] als externe adviseur aangesteld om een onderzoek te doen naar de signalen van onveiligheid vanuit de griffie en het managementteam. Hij concludeert in zijn rapport van 20 maart 2025 dat er sprake is van een <emphasis role="italic">“significant gevoel van onveiligheid”</emphasis> en dat <emphasis role="italic">“de onderlinge relaties binnen de “kleine driehoek” op zijn zachts gezegd niet optimaal zijn”</emphasis>. Beide bevindingen zijn gerelateerd aan het traject ‘Gemeenteraad aan het stuur’. De heer [externe adviseur 4] adviseert onder meer een langdurige begeleiding van de kleine driehoek, om te stoppen met het traject ‘Gemeenteraad aan het stuur’ en om te investeren in de onderlinge relaties binnen de raad.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>Op 7 april 2025 heeft het griffieteam, waaronder [werknemer] , via hun gemachtigde een brief gestuurd naar de werkgeverscommissie. In deze brief informeren zij de werkgeverscommissie over een (te) hoge werkdruk en een onveilige werkomgeving. Het griffieteam verzoekt de werkgeverscommissie om haar werkgeversrol apolitiek te vervullen en om zorg te dragen voor een prettige, gezonde en veilige werkomgeving.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>Op 1 mei 2025 stond een overleg gepland tussen het griffieteam en de toenmalige leden van de werkgeverscommissie onder leiding van een onafhankelijke mediator, de heer [mediator 1] . Inhoudelijk heeft dit overleg geen doorgang kunnen vinden omdat de heer [raadslid 1] , lid van de werkgeverscommissie, weigerde zich te committeren aan de verzochte geheimhouding. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>Na het vertrek van de burgemeester heeft de gouverneur de heer [gouverneur] per 1 juli 2025 benoemd als waarnemend burgemeester van de gemeente. [gouverneur] heeft de opdracht gekregen <emphasis role="italic">“om te bevorderen dat er een verbetering tot stand wordt gebracht in de onderlinge verhoudingen binnen de gemeenteraad”</emphasis>. Daarbij heeft hij ook de opdracht gekregen <emphasis role="italic">“om te bevorderen dat er een verbetering tot stand wordt gebracht in de onderlinge verhoudingen tussen het gemeentebestuur (gemeenteraad en college van burgemeester en wethouders) en de ambtelijke organisatie, waaronder tevens begrepen de griffie en dat de rust binnen de ambtelijke organisatie waaronder tevens begrepen de griffie wordt hersteld”</emphasis>. Hierbij dient [gouverneur] de adviezen uit de rapporten van [externe adviseur 2] / [externe adviseur 3] en [externe adviseur 4] als uitgangspunt te nemen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>De gemeente heeft eind juni 2025 mevrouw [mediator 2] ingeschakeld voor een verkenning voor mediation binnen de kleine driehoek: burgemeester, griffier en gemeentesecretaris. Zij heeft op 2 juli 2025 haar bevindingen gedeeld. In deze bevindingen staat - voor zover van belang - het volgende opgenomen:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“Het politiek-bestuurlijke klimaat in [werkgever] kent veel, zeer veel oud zeer. (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">De driehoek</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De problemen in de driehoek, ontstaan nadat het lange tijd goed heeft gefunctioneerd -ook in de relatie - , zien de gemeentesecretaris (GS) en de griffier (GR) als een gevolg van de druk die ontstaat op hen vanuit het klimaat, en niet als de oorzaak.  </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Advies</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">
+            [mediator 2] adviseert om de nieuwe driehoek door een extern deskundige te laten begeleiden en deze deskundige gedrieën te werven. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">In het gesprek 2-7 tussen de nieuwe wnd BGM/GR/GS iav [mediator 2] is hiervoor in positieve zin besloten.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Aan dit advies is geen gevolg gegeven.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Per 2 oktober 2025 werden nieuwe leden van de werkgeverscommissie benoemd. Op verzoek van deze (nieuwe) werkgeverscommissie is de heer [mediator 1] nogmaals gevraagd te bemiddelen tussen het griffieteam en de werkgeverscommissie. De conclusie was dat er geen bemiddeling nodig was omdat er geen problemen waren tussen het griffieteam en de (nieuwe) werkgeverscommissie. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20.</nr>
+      <para>Op 17 maart 2026 heeft de werkgeverscommissie een e-mail gestuurd naar de waarnemend burgemeester waarin de werkgeverscommissie advies geeft over [werknemer] . In deze e-mail staat dat <emphasis role="italic">“de griffier haar functie naar alle tevredenheid vervult en goed functioneert.” </emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21.</nr>
+      <para>Eveneens op 17 maart 2026 hebben tien van de zeventien raadsleden een verklaring opgesteld waarin, onder meer, het volgende staat vermeld:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“(…) Voor het functioneren van de griffier is breed en duurzaam vertrouwen binnen de raad een noodzakelijke voorwaarde.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Er bestaat onvoldoende vertrouwen dat voortzetting van mediation zal leiden tot het noodzakelijke structurele herstel. Om die reden is het traject beëindigd.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Met het vertrek van de burgemeester en het aanstaande vertrek van de gemeentesecretaris is een logisch moment ontstaan om de bestuurlijke verhoudingen in samenhang te herijken. Voor een stabiele en geloofwaardige herstart is het noodzakelijk dat binnen de bestuurlijke driehoek sprake is van onomstreden vertrouwen.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Wij moeten constateren dat de voorwaarden voor voortzetting van het huidige griffierschap niet langer aanwezig zijn. Onder deze omstandigheden kan de griffiersfunctie niet effectief en met het vereiste draagvlak worden vervuld. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Wij verzoeken de Werkgeverscommissie daarom, om binnen haar verantwoordelijkheid als werkgever, de noodzakelijke stappen te zetten om te komen tot een zorgvuldige beëindiging van de huidige aanstelling en de tijdelijke invulling van de functie door een onafhankelijke interim-griffier.(…)” </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22.</nr>
+      <para>Op 18 maart 2026 zijn gemeenteraadsverkiezingen gehouden, als gevolg waarvan op 1 april 2026 zeven nieuwe leden in de gemeenteraad zijn gekomen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23.</nr>
+      <para>De werkgeverscommissie heeft [werknemer] op 31 maart 2026 geschorst. In deze brief staat - voor zover van belang - het volgende opgenomen:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“Onze commissie heeft het standpunt van de raadsmeerderheid gevolgd. Gezien dit standpunt vinden wij het zeer ongewenst dat u uw werkzaamheden voortzet. Zoals in de brief van 17 maart 2026 terecht is gesteld, is daarvoor immers vereist dat er voldoende vertrouwen in u is. Dat vertrouwen is er niet (meer), ook niet van een meerderheid van de huidige raad.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Deze schorsing is telkens verlengd, momenteel tot en met een week na deze uitspraak.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.24.</nr>
+      <para>Op 29 juni 2026 hebben dertien van de zeventien raadsleden een verklaring ondertekend met - onder meer - de volgende inhoud:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“De gemeenteraad van de huidige bestuursperiode 2026-2030 wil werken aan herstel van onderling vertrouwen en aan verbinding en samenwerking tussen gemeenteraad, griffie(r), college en ambtelijke organisatie. (…) Wij willen het belaste verleden afsluiten en met hernieuwd elan werken aan de invulling van de toekomst. (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De zogeheten kleine driehoek wordt gevormd door de burgemeester, gemeentesecretaris en griffier. Voor en goed samenspel tussen gemeenteraad, griffie(r), college en ambtelijke organisatie is een goed functionerende kleine driehoek essentieel. (…) In het licht van het bovenstaande is een volledig vernieuwde kleine driehoek een </emphasis>must<emphasis role="italic">. Een kleine driehoek die niet wordt belast met het verleden, het volledige vertrouwen geniet van de gehele gemeenteraad, het college en de ambtelijke organisatie en het voortouw neemt in verbetertrajecten. </emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Wij onderschrijven het oordeel van 10 raadsleden uit de vorige bestuursperiode 2022-2026 dat het vertrouwen in de griffier onherstelbaar is geschaad en derhalve onvermijdelijk is dat een nieuwe griffier dient te worden aangesteld.” </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.25.</nr>
+      <para>De gemeenteraad heeft op 2 juli 2026 in een raadsvergadering besloten het vertrouwen in [werknemer] op te zeggen en de werkgeverscommissie opdracht te geven over te gaan tot het opstarten van een ontslagprocedure.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek, het verweer en het tegenverzoek</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <parablock>
+        <para>De gemeente verzoekt de arbeidsovereenkomst met [werknemer] te ontbinden, primair vanwege een verstoorde arbeidsverhouding (g-grond), subsidiair vanwege andere omstandigheden (h-grond), meer subsidiair vanwege een combinatie van omstandigheden </para>
+        <para>(i-grond), onder toekenning aan [werknemer] van een vergoeding van € 75.000,00 bruto en van een aanspraak van [werknemer] op een bovenwettelijke uitkering. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Volgens de gemeente is sprake van een ernstig en duurzaam verstoorde arbeidsrelatie. In de notitie [externe adviseur 1] staan niet onderbouwde, persoonlijke beschuldigingen aan het adres van gemeenteraadsleden, het college van B&amp;W en het managementteam. Doordat [werknemer] geen afstand heeft genomen van deze notitie zijn de verhoudingen ernstig verstoord geraakt. Gevoerde gesprekken en mediation hebben niet geleid tot een verbetering en er is geen uitzicht op een verandering. De gemeente neemt het [werknemer] kwalijk dat zij geen afstand wil nemen van het zeer belaste verleden en dat zij haar mening over de notitie [externe adviseur 1] nadrukkelijk heeft geventileerd. Dit heeft ertoe geleid dat een meerderheid van de gemeenteraad het vertrouwen in [werknemer] heeft opgezegd. Daarnaast is er een verschil van inzicht over de invulling die [werknemer] geeft aan haar functie. Het lukt [werknemer] , in de ogen van de gemeente, niet om meer afstand en onafhankelijkheid te laten zien. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>
+        [werknemer] verweert zich tegen het verzoek en stelt dat de verzochte ontbinding moet worden afgewezen. In dat geval verzoekt [werknemer] om de gemeente te veroordelen tot betaling van een immateriële schadevergoeding van € 5.000,00 en de gemaakte buitengerechtelijke kosten van € 20.673,57, en tot toelating van [werknemer] tot het werk en tot rehabilitatie van [werknemer] middels een voorgestelde tekst. Zowel de toelating als de rehabilitatie zijn gekoppeld aan een dwangsom. Voor het geval de arbeidsovereenkomst toch wordt ontbonden, verzoekt [werknemer] om bij de datum van ontbinding rekening te houden met de opzegtermijn, toekenning van de aangeboden vergoeding van € 75.000,00 bruto, een immateriële schadevergoeding van € 5.000,00, vergoeding voor buitengerechtelijke kosten van € 20.673,57 en billijke vergoeding van € 319.573,47. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>
+        [werknemer] betwist dat sprake is van een zodanig verstoorde arbeidsrelatie dat dit moet leiden tot ontbinding van haar arbeidsovereenkomst. Volgens [werknemer] is zij gerechtigd om haar eigen mening te hebben over de notitie [externe adviseur 1] , maar heeft zij deze niet verkondigd. Zij weigerde enkel afstand te nemen van deze notitie omdat zij het eens is met de inhoud ervan. Bovendien heeft de gemeente zich onvoldoende ingespannen om de arbeidsrelatie te herstellen en een gezonde(re) werkomgeving te creëren. Tot slot is [werknemer] van mening dat een vruchtbare samenwerking met (een meerderheid van) de raadsleden, de (nieuw te benoemen) burgemeester en de nieuwe gemeentesecretaris mogelijk is, eventueel onder begeleiding van een extern deskundige. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>De gemeente heeft zich verweerd tegen het (voorwaardelijk en zelfstandig) tegenverzoek.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6.</nr>
+      <para>Op de stellingen van partijen zal hierna - voor zover relevant - nader worden ingegaan.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling van het verzoek</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Juridisch kader</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Het gaat in deze zaak om de vraag of de arbeidsovereenkomst tussen partijen moet worden ontbonden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is. In de wet is bepaald wat een redelijke grond is.<footnote-ref linkend="_ecedd078-ca01-45cb-b6b0-68bca8f121d4" /> Ook is voor ontbinding vereist dat herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt.<footnote-ref linkend="_e004f851-896a-4f68-9c38-067823fa9e6f" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>De kantonrechter oordeelt dat er geen redelijke grond is voor ontbinding. Dat wordt als volgt toegelicht.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Notitie [externe adviseur 1]</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <parablock>
+        <para>De kern van het geschil betreft de notitie [externe adviseur 1]<footnote-ref linkend="_50949bc2-1d59-443f-a300-16f4a23197d5" /> en hoe [werknemer] daarop heeft gereageerd. In deze notitie, die kennelijk bedoeld was als discussiestuk voor de stuurgroep en voortijdig naar buiten is gebracht door (enkele van) de ontvangers, staan ernstige bewoordingen: binnen de raad, het college van B&amp;W en het managementteam zou sprake zijn van ondermijning. Dit heeft kwaad bloed gezet bij de gemeente, wat ertoe heeft geleid dat een meerderheid van de raad, het voltallige college van B&amp;W en het voltallige managementteam openlijk afstand hebben genomen van deze notitie. Kennelijk heeft de gemeente geen noodzaak gezien om zich af te vragen of wat [externe adviseur 1] adresseerde wellicht (mede) een oorzaak kon zijn voor de samenwerkingsproblemen die de gemeente al langer teisterden en in verband waarmee in de loop van de tijd diverse externe deskundigen zijn ingeschakeld om oplossingen te vinden. </para>
+        <para>De gemeente verwijt het [werknemer] dat zij geen afstand heeft genomen van de notitie. Daardoor is [werknemer] volgens de gemeente onderdeel van de discussie geworden en heeft de meerderheid van de raadsleden het vertrouwen in haar opgezegd. [werknemer] voert aan dat zij haar eigen mening over deze notitie [externe adviseur 1] mag hebben, maar betwist dat zij deze mening naar buiten toe heeft verkondigd. Ze heeft alleen, in gesprekken daarnaar gevraagd, gezegd dat ze de inhoud herkende. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ten aanzien van een verstoorde arbeidsverhouding (g-grond)</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>Voor een succesvol beroep op de g-grond moet sprake zijn van een arbeidsverhouding die ernstig en duurzaam verstoord is op een zodanige manier dat van de werkgever redelijkerwijs niet gevergd kan worden de arbeidsovereenkomst te laten voortduren<footnote-ref linkend="_67155128-b758-45b2-baff-c71307f9271e" />. Van de werkgever mag worden verwacht dat hij zich inzet voor het herstel van de verstoorde verhouding, bijvoorbeeld door inzet van mediation. Pas wanneer dat niet mogelijk blijkt te zijn of wanneer dat in redelijkheid niet van de werkgever kan worden gevergd, kan een beëindiging van de arbeidsovereenkomst op deze grond aan de orde zijn.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>
+        [werknemer] heeft geen afstand genomen van de notitie omdat zij zich kan vinden in de inhoud. Dat is haar mening en volgens de gemeente mag zij deze mening wel hebben, maar wordt van haar als griffier verwacht dat ze toch, in navolging van de raad, afstand neemt van deze notitie. Als griffier ondersteunt [werknemer] de voltallige raad. Onbetwist is dat een deel van de raad achter de inhoud van de notitie stond. [werknemer] diende te kunnen samenwerken met deze voor- en tegenstanders. Het openlijk afstand nemen had hierin geen verschil gemaakt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>Verder stelt de gemeente dat [werknemer] haar eigen mening heeft uitgedragen, waardoor zij haar onafhankelijkheid in de raad niet heeft weten te behouden. [werknemer] heeft dit uitdragen uitdrukkelijk betwist en niet gebleken is dat zij bijvoorbeeld publicatie heeft opgezocht. Wanneer en op welke wijze [werknemer] haar mening heeft uitgedragen, heeft de gemeente niet onderbouwd. De gemeente heeft weliswaar verwezen naar een verklaring van de fractie BRUG-M<footnote-ref linkend="_947230e6-e0dc-4328-a49a-a70b08dff9da" /> die zij als productie heeft overgelegd, maar deze is in algemene bewoordingen gesteld en de gemeente heeft verzaakt om expliciete voorbeelden te geven. Daarmee is niet concreet geworden op welke wijze [werknemer] haar mening dan zou hebben uitgedragen. Tezamen met de betwisting van [werknemer] , is niet vast komen te staan dat [werknemer] haar mening over de notitie [externe adviseur 1] naar buiten heeft “verkondigd”. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Verstoring </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Buiten kijf staat dat de inhoudelijke kwaliteiten van [werknemer] niet ter discussie staan en dat zij een uitstekend raadsgriffier is. Immers, nog op 17 maart 2026 heeft de Werkgeverscommissie dat schriftelijk bevestigd. De verstoring is volgens de gemeente gelegen in de houding van [werknemer] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Zoals partijen zelf aangeven, leeft er veel oud zeer bij de gemeente. Dit komt terug in meerdere onderzoeksrapporten<footnote-ref linkend="_d0a563f1-68d6-4e1f-bb6f-e5e15d9acdb3" />. Ook blijkt uit de verschillende rapporten<footnote-ref linkend="_c9acc044-8bbe-4f85-98bf-a2a0788e4d49" /> dat de verhoudingen tussen [werknemer] en de raadsleden van BRUG-M en raadslid [raadslid 2] , en binnen de kleine driehoek niet optimaal zijn. Dat er een verstoring is in de verhoudingen tussen [werknemer] enerzijds en enkele raadsleden, de waarnemend burgemeester en de (oude) gemeentesecretaris anderzijds wil de kantonrechter wel aannemen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>Alleen een verstoorde arbeidsverhouding is echter onvoldoende om een arbeidsovereenkomst te ontbinden. De wet stelt daaraan nog meer eisen: de verstoring van de arbeidsverhouding moet, naast ernstig, ook duurzaam én van dien aard zijn dat van de gemeente als werkgever in redelijkheid niet langer kan worden gevergd dat zij het dienstverband voortzet. Daarbij geldt ook nog eens dat de gemeente zich in voldoende mate moet hebben ingespannen om de arbeidsrelatie te herstellen. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>Naar het oordeel van de kantonrechter is aan deze laatste vereisten niet voldaan. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Geen duurzame verstoring</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>De gemeente stelt dat de verstoring duurzaam is, omdat zowel de oude gemeenteraad<footnote-ref linkend="_0b2df84e-6a8d-4367-81d1-03388c26e56d" /> als de nieuwe gemeenteraad<footnote-ref linkend="_314f7fa4-454e-44de-bcd1-b19b58ee45fb" /> het vertrouwen in [werknemer] heeft opgezegd. Van de oude gemeenteraad hebben tien van de zeventien leden het vertrouwen in [werknemer] opgezegd. Naar aanleiding daarvan heeft de werkgeverscommissie [werknemer] geschorst. Na installatie van de nieuwe gemeenteraad, hebben dertien van de zeventien raadsleden het vertrouwen opgezegd. Onder deze dertien raadsleden zitten zeven nieuwe raadsleden. Deze raadsleden zijn op 1 april 2026 geïnstalleerd en hebben niet met [werknemer] samengewerkt, omdat zij op dat moment al geschorst was. Zij hebben dan ook niet uit eigen waarneming en ervaring een oordeel kunnen vormen over het functioneren van [werknemer] . Bovendien heeft [werknemer] onbetwist aangeboden om met deze raadsleden in gesprek te gaan om erachter te komen waar het gebrek aan vertrouwen op was gebaseerd, maar zijn de mogelijkheden hiertoe niet onderzocht. Ook staat vast dat vier raadsleden wel nog steeds vertrouwen hebben in [werknemer] als griffier. Wellicht dat de nodige gesprekken tussen [werknemer] en de raadsleden gevoerd moeten worden, eventueel met behulp van externe begeleiding, maar [werknemer] heeft aangevoerd hiervoor open te staan. Daaruit volgt dat niet gezegd kan worden dat de relatie tussen [werknemer] en de meerderheid van de raadsleden duurzaam is verstoord. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <para>Dat geldt ook voor de verhoudingen in de kleine driehoek. In het rapport van [externe adviseur 4] en de bevindingen van [mediator 2] is geconstateerd dat er problemen zijn in de onderlinge relaties binnen de kleine driehoek van burgemeester, gemeentesecretaris en griffier. Nadien is een nieuwe gemeentesecretaris begonnen en ook zal - naar verwachting - binnen afzienbare termijn een nieuwe burgemeester worden benoemd. Geen van beiden heeft eerder met [werknemer] gewerkt en kan dus niet uit eigen ervaring spreken over de samenwerking met [werknemer] . Verder heeft [werknemer] aangevoerd dat zij het advies van [mediator 2] steunt om de driehoek te laten begeleiden door een externe deskundige. Dat het voor het goed functioneren van de driehoek nodig is om ook de griffier te vervangen, heeft de gemeente dan ook onvoldoende onderbouwd. Daarom is ook binnen de kleine driehoek geen sprake van een duurzaam verstoorde arbeidsverhouding.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Van de gemeente kon worden verwacht om de arbeidsovereenkomst te laten voortduren</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>Evenmin is voldaan aan het vereiste dat van de gemeente niet langer kan worden verwacht dat zij de arbeidsovereenkomst laat voortduren. Daartoe is als eerder gemeld bovendien nodig dat de gemeente voldoende inspanningen heeft verricht om aan de verhoudingen te werken. Daarvan is geen sprake. De gemeente heeft weliswaar de heer [mediator 1] als mediator aangesteld naar aanleiding van de melding van het volledige griffieteam over een onveilige werksituatie, maar door de weigering van de heer [raadslid 1] om akkoord te gaan met geheimhouding<footnote-ref linkend="_bfd09204-f1e7-4e5a-bb5d-15a3711c4402" />, wat voor een succesvolle mediation wel een vereiste is, is deze mediation inhoudelijk niet van start kunnen gaan. Het advies van de ingeschakelde mediator mevrouw [mediator 2] om de verhoudingen binnen de kleine driehoek vlot te trekken<footnote-ref linkend="_9dac5d29-ea67-40cc-840d-e42389836fdc" />, heeft de gemeente evenmin opgevolgd. Tot slot heeft de gemeente ter zitting erkend dat er onrust heerst en dat de gemeente er te weinig aan heeft gedaan om het tij te keren. De gemeente heeft een aantal onderzoeken laten uitvoeren waaruit blijkt dat sprake is van een onveilige situatie, maar een onderzoek naar de oorzaak van deze onveilige situatie is tot nu toe uitgebleven. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <para>
+        [werknemer] is zeer duidelijk in haar wens om werkzaam te blijven bij de gemeente. Er is een nieuwe gemeenteraad geïnstalleerd met zeven nieuwe raadsleden, er is een nieuwe gemeentesecretaris aangenomen en er wordt (binnenkort) een nieuwe burgemeester aangesteld. Dit tezamen met de bereidheid van [werknemer] om externe begeleiding te accepteren om de verhoudingen vlot te trekken, maakt dat naar het oordeel van de kantonrechter nog een mogelijkheid bestaat tot een vruchtbare samenwerking. Dat betekent dat geen sprake is van een voldragen g-grond en dat de arbeidsovereenkomst niet op die grond kan worden ontbonden. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ten aanzien van de h-grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16.</nr>
+      <parablock>
+        <para>De door de gemeente aangedragen h-grond is evenmin voldragen. De gemeente motiveert deze in essentie door te wijzen op een fundamenteel, niet te overbruggen verschil van inzicht. Zij beroept zich daarbij echter op dezelfde omstandigheden als die zij heeft aangevoerd voor een ontbinding op de hiervoor besproken g-grond. Daarmee heeft de gemeente geen feitelijke grondslag aangevoerd voor een ontbinding op de h-grond, zodat het door haar beoogde rechtsgevolg niet kan intreden. De verzochte ontbinding op de </para>
+        <para>h-grond wordt afgewezen.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ten aanzien van de i-grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17.</nr>
+      <para>De gemeente verzoekt tot slot om de arbeidsovereenkomst te ontbinden wegens een combinatie van omstandigheden genoemd in bovenstaande gronden. Aan dit verzoek legt de gemeente ten grondslag dat door de fundamenteel verstoorde arbeidsverhouding en het onoverbrugbaar verschil van inzicht over de wijze van invulling van haar functie, [werknemer] het vertrouwen van de gemeenteraad heeft verloren.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18.</nr>
+      <para>Voor wat betreft de i-grond overweegt de kantonrechter dat de cumulatiegrond bedoeld is voor die gevallen waarin voortzetting van het dienstverband in redelijkheid niet meer van de werkgever gevergd kan worden, waarbij de werkgever dat niet kan baseren op omstandigheden uit één enkele ontslaggrond, maar dit wel kan motiveren en onderbouwen met omstandigheden uit meerdere ontslaggronden samen. De enkele stelling van de gemeente dat sprake is van een combinatie van een verstoorde arbeidsverhouding en een verschil van inzicht, zonder verdere onderbouwing, is daartoe onvoldoende, terwijl bovendien uit het voorgaande blijkt dat geen van de afzonderlijke ontslaggronden (bijna) voldragen zijn. Ook het verzoek tot ontbinding op de i-grond wordt daarom afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Conclusie </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19.</nr>
+      <para>De conclusie is dat de arbeidsovereenkomst niet zal worden ontbonden en de verzoeken van de gemeente worden afgewezen.</para>
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Het zelfstandig tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Wedertewerkstelling</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20.</nr>
+      <para>
+        [werknemer] verzoekt om tot haar werk te worden toegelaten. Zij heeft recht op en belang bij dit deel van haar verzoek en de gemeente dient haar daartoe in de gelegenheid te stellen. Het verzoek van [werknemer] tot wedertewerkstelling wordt daarom toegewezen, evenals de (onbetwist) verzochte dwangsom. Wel zal de dwangsom worden gemaximeerd.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Rehabilitatie</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21.</nr>
+      <para>Tegen het verzoek tot rehabilitatie heeft de gemeente geen verweer gevoerd, zodat dit voor toewijzing gereed ligt. Gelet op de verhoudingen tussen partijen, zal de rehabilitatie en de daaraan verbonden dwangsom worden toegewezen zoals hierna onder de beslissing vermeld. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Immateriële schadevergoeding</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.22.</nr>
+      <para>
+        [werknemer] verzoekt toekenning van een vergoeding van immateriële schadevergoeding van € 5.000,00 omdat haar positie herhaaldelijk publiekelijk ter discussie is gesteld als gevolg waarvan [werknemer] is geraakt in haar eer, goede naam en professionele reputatie. Ook heeft het hele gebeuren een impact gehad op het psychische welzijn van [werknemer] . De gemeente voert hiertegen aan dat zij het nodige heeft geprobeerd om deze schade te beperken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23.</nr>
+      <para>Op grond van artikel 6:106 BW bestaat naar billijkheid recht op immateriële schadevergoeding indien de benadeelde in zijn eer of goede naam is geschaad of op andere wijze in zijn persoon is aangetast. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.24.</nr>
+      <para>Doordat de gemeente heeft aangevoerd dat zij geprobeerd heeft om de immateriële schade van [werknemer] te beperken, erkent de gemeente dat [werknemer] deze immateriële schade, en dus reputatieschade, heeft geleden. Daarmee staat de reputatieschade vast.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.25.</nr>
+      <para>De kantonrechter sluit voor de begroting van de schade van [werknemer] aan bij de Rotterdamse Schaal. Daaruit volgt dat bij meest ernstige vormen van “smaad, laster, etc.” een schadevergoeding tussen € 3.000,00 en € 13.000,00 passend is. Gelet op het feit dat de functie van [werknemer] binnen de politiek in de gemeente veelvuldig in de (lokale) nieuwsberichten is gesproken<footnote-ref linkend="_0607e067-49a0-4b4f-aa36-a5e4eafadb88" />, maar haar naam daarbij niet is genoemd, acht de kantonrechter een schadevergoeding van € 3.000,00 op zijn plaats. Dit bedrag zal dan ook worden toegewezen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Advocaatkosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.26.</nr>
+      <para>
+        [werknemer] heeft verzocht om een vergoeding van de volledig door haar gemaakte buitengerechtelijke kosten, omdat deze kosten uitsluitend het gevolg zijn van de handelwijze van de gemeente. Het gaat in totaal om een bedrag van € 20.673,57 inclusief kantoorkosten en btw. Daarbij verwijst [werknemer] naar de bij het verweerschrift overgelegde urenspecificatie. [werknemer] doet daarvoor een beroep op de New Hairstyle beschikking<footnote-ref linkend="_251131ff-5384-4c1d-9a94-384b1689957e" /> op grond waarvan de mogelijkheid bestaat de kosten voor de rechtsbijstand te baseren op artikel 7:611 BW in verbinding met artikel 6:96 BW. De gemeente betwist dat deze kosten daarvoor in aanmerking komen. Volgens de gemeente is er geen sprake van misbruik van procesrecht of een onrechtmatige daad waardoor de drempel voor vergoeding van de werkelijke kosten niet is gehaald. Bovendien heeft zij aan [werknemer] reeds een vergoeding voor advocaatkosten verstrekt van € 5.000,00 exclusief 5% kantoorkosten en btw.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.27.</nr>
+      <para>De kantonrechter overweegt dat uit bovenstaande beoordeling van het ontbindingsverzoek niet blijkt dat de gemeente ernstig verwijtbaar heeft gehandeld. De gemeente heeft weliswaar steken laten vallen en geeft ook toe dat zij meer had kunnen doen om aan herstel van de verhoudingen te werken, maar dit is onvoldoende om vast te stellen dat de gemeente zich niet als een goed werkgever heeft gedragen. Dat [werknemer] juridische bijstand heeft moeten inschakelen om zich, voorafgaand aan deze procedure, te verweren tegen de beslissing van de gemeente om haar te schorsen, heeft de gemeente niet betwist, maar daar staat tegenover dat de gemeente daarvoor reeds een bedrag van € 5.000,00 exclusief kantoorkosten en btw heeft vergoed. Dit bedrag heeft [werknemer] niet verdisconteerd in de door haar verzochte vergoeding. De kantonrechter ziet in het bovenstaande geen aanleiding om de gemeente te veroordelen tot (een verdere) vergoeding van de buitengerechtelijke advocaatkosten. Het verzoek van [werknemer] hiertoe zal worden afgewezen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het voorwaardelijk tegenverzoek </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.28.</nr>
+      <para>Omdat de kantonrechter niet overgaat tot ontbinding van de arbeidsovereenkomst, wordt niet toegekomen aan de voorwaardelijke verzoeken van [werknemer] . </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.29.</nr>
+      <para>De proceskosten komen voor rekening van de gemeente, omdat de gemeente overwegend ongelijk krijgt. De proceskosten aan de zijde van [werknemer] worden begroot op € 1.009,00 (€ 865,00 aan salaris gemachtigde en € 144,00 aan nakosten), plus de kosten van betekening zoals vermeld in de beslissing.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">op het verzoek</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>wijst het verzoek tot ontbinding van de arbeidsovereenkomst af,</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">op het (zelfstandig en voorwaardelijk) tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt de gemeente tot betaling van € 3.000,00 aan immateriële schadevergoeding, </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>veroordeelt de gemeente om [werknemer] met onmiddellijke ingang toe te laten tot het werk en haar in staat te stellen haar gebruikelijke werkzaamheden, met alle bevoegdheden en faciliteiten die daarbij horen, weer te hervatten, zulks op straffe van verbeurte van een dwangsom van € 1.000,00 per dag dat de gemeente hiermee in gebreke blijft, tot een maximum van € 50.000,00,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>veroordeelt de gemeente om over te gaan tot rehabilitatie van [werknemer] door het plaatsen van onderstaande tekst op de website van de gemeente en Intranet: </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De gemeenteraad en het college nemen kennis van de uitspraak van de bevoegde rechter inzake de door de raad verzochte ontbinding van de arbeidsovereenkomst van de raadsgriffier en de door de raadsgriffier verzochte toelating tot de werkplek. Op grond van deze uitspraak zal de griffier met onmiddellijke ingang weer worden toegelaten tot de werkplek en in staat worden gesteld haar werkzaamheden als griffier volledig te hervatten. De gemeente zal uitvoering geven aan de uitspraak en de daarvoor noodzakelijke organisatorische maatregelen treffen. Het uitgangspunt daarbij is dat de griffier de functie zonder belemmeringen moet kunnen uitvoeren. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De afgelopen periode is over de schorsing en het vooringenomen ontslag van de griffier uitgebreid bericht in de media en daarmee is zij onderwerp geweest van publieke discussie en berichtgeving. Vandaar dat de wederindiensttreding van de griffier ook publiekelijk wordt gedeeld.  </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Van alle betrokkenen wordt verwacht dat zij bijdragen aan een respectvolle, constructieve en professionele samenwerking in het belang van de gemeenteraad, de organisatie, de griffie en de inwoners.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Uit respect voor de privacy van betrokkenen en met het oog op het herstel van de werkrelaties zullen geen verdere inhoudelijke mededelingen worden gedaan over de achterliggende procedure. </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>zulks op straffe van verbeurte van een dwangsom van € 1.000,00 per dag dat de gemeente hiermee na verloop van een termijn van vijf dagen na deze beschikking in gebreke blijft, tot een maximum van € 50.000,00,</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">op het verzoek en (zelfstandig en voorwaardelijk) tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>veroordeelt de gemeente in de proceskosten van € 1.009,00, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met de kosten van betekening als de gemeente niet tijdig aan de veroordelingen voldoet en de beschikking daarna wordt betekend, </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad<footnote-ref linkend="_5cf8e051-27b9-4602-85fa-f2b322192a4a" />,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>wijst het meer of anders verzochte af.</para>
+      <para />
+      <informaltable>
+        <tgroup cols="3">
+          <colspec colname="colA" />
+          <colspec colname="colB" />
+          <colspec colname="colC" />
+          <tbody>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para>Deze beschikking is gegeven door mr. Kuster en in het openbaar uitgesproken op 10 december 2026.</para>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+      <para />
+    </paragroup>
+  </section>
+  <footnote id="_ecedd078-ca01-45cb-b6b0-68bca8f121d4" label="1">
+    <para> Artikel 7:669 lid 3 van het Burgerlijk Wetboek (hierna: BW).</para>
+  </footnote>
+  <footnote id="_e004f851-896a-4f68-9c38-067823fa9e6f" label="2">
+    <para> Artikel 7:669 lid 1 BW.</para>
+  </footnote>
+  <footnote id="_50949bc2-1d59-443f-a300-16f4a23197d5" label="3">
+    <para> Zie hiervoor onder 2.6.</para>
+  </footnote>
+  <footnote id="_67155128-b758-45b2-baff-c71307f9271e" label="4">
+    <para> Kamerstukken II, 2013/14, 33 818, nr. 3, p. 46.</para>
+  </footnote>
+  <footnote id="_947230e6-e0dc-4328-a49a-a70b08dff9da" label="5">
+    <para> Productie 19 bij het verzoekschrift.</para>
+  </footnote>
+  <footnote id="_d0a563f1-68d6-4e1f-bb6f-e5e15d9acdb3" label="6">
+    <para> Notitie [externe adviseur 1] (productie 6 bij het verzoekschrift), rapport van [externe adviseur 2] / [externe adviseur 3] (productie 12 bij het verzoekschrift), rapport van [externe adviseur 4] (productie 14 bij het verzoekschrift) en de bevindingen van [mediator 2] (productie 12 bij het verweerschrift).</para>
+  </footnote>
+  <footnote id="_c9acc044-8bbe-4f85-98bf-a2a0788e4d49" label="7">
+    <para> Rapport van [externe adviseur 2] / [externe adviseur 3] (productie 12 bij het verzoekschrift), rapport van [externe adviseur 4] (productie 14 bij het verzoekschrift) en de bevindingen van [mediator 2] (productie 12 bij het verweerschrift).</para>
+  </footnote>
+  <footnote id="_0b2df84e-6a8d-4367-81d1-03388c26e56d" label="8">
+    <para> Zie hiervoor onder 2.21.</para>
+  </footnote>
+  <footnote id="_314f7fa4-454e-44de-bcd1-b19b58ee45fb" label="9">
+    <para> Zie hiervoor onder 2.24.</para>
+  </footnote>
+  <footnote id="_bfd09204-f1e7-4e5a-bb5d-15a3711c4402" label="10">
+    <para> Zie hiervoor onder 2.16.</para>
+  </footnote>
+  <footnote id="_9dac5d29-ea67-40cc-840d-e42389836fdc" label="11">
+    <para> Zie hiervoor onder 2.16.</para>
+  </footnote>
+  <footnote id="_0607e067-49a0-4b4f-aa36-a5e4eafadb88" label="12">
+    <para> Productie 39 bij het verweerschrift. </para>
+  </footnote>
+  <footnote id="_251131ff-5384-4c1d-9a94-384b1689957e" label="13">
+    <para> Hoge Raad 30 juni 2017, ECLI:NL:HR:2017:1187.</para>
+  </footnote>
+  <footnote id="_5cf8e051-27b9-4602-85fa-f2b322192a4a" label="14">
+    <para> Uitvoerbaar bij voorraad betekent dat de veroordelingen in de beschikking uitgevoerd kunnen worden, ook als eventueel in hoger beroep wordt gegaan.</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

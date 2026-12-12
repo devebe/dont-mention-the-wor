@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2026:2767</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-05-21T10:23:28</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-03-18</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-03-13</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11354739 CV EXPL 24-25775</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-0588</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2026-0588</rdf:li>
+          <rdf:li>PR-Updates.nl 2026-0133</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2026:2767">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2026:2767</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-04-14T16:18:40</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-04-14</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2026:2767 Rechtbank Rotterdam , 13-03-2026 / 11354739 CV EXPL 24-25775</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2026:2767:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Pensioenzaak. Eenzijdige wijziging eindloonregeling naar beschikbare premieregeling. Werknemer eist vervangende schadevergoeding vanwege niet nakomen eindloonregeling en subsidiair vervangende schadevergoeding vanwege niet nakomen compensatieregeling. De primaire eis wordt afgewezen vanwege  verjaring. De subsidiaire eis wordt afgewezen omdat wg de compensatieregeling correct is nagekomen.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2026:2767:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>locatie Rotterdam</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zaaknummer: 11354739 CV EXPL 24-25775 </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>datum uitspraak: 13 maart 2026</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Vonnis van de kantonrechter</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [eiser] ,  </emphasis>
+      </para>
+      <para>woonplaats: [woonplaats] ,</para>
+      <para>eiser, </para>
+      <para>gemachtigde: mr. O.F. Blom,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Emerson Process Management B.V.</emphasis>
+      </para>
+      <para>vestigingsplaats: Rotterdam,</para>
+      <para>gedaagde,</para>
+      <para>gemachtigde: mr. T. Huijg.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De partijen worden hierna ‘ [eiser] ’ en ‘Emerson’ genoemd.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het dossier bestaat uit de volgende processtukken:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>de dagvaarding van 10 oktober 2024 met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>het antwoord met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>de spreekaantekeningen van de gemachtigden. </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 1 juli 2025 is de zaak tijdens een zitting besproken. Daarbij waren aanwezig: [eiser] met zijn gemachtigde, zijn echtgenote en enkele oud-collega’s, en namens Emerson [naam 1] , HR directeur, met de gemachtigde. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3.</nr>
+      <para>Nadat de zaak geruime tijd is aangehouden voor overleg tussen partijen, heeft Emerson om vonnis verzocht. [eiser] heeft vervolgens verzocht een nieuwe mondelinge behandeling te plannen. Emerson heeft daartegen bezwaar gemaakt. De kantonrechter heeft geen aanleiding gezien voor een nieuwe mondelinge behandeling. De inhoudelijke behandeling van de zaak was ter zitting van 1 juli 2025 al gesloten en het vonnis is alleen aangehouden op verzoek van partijen om te overleggen over een regeling. Een nieuwe mondelinge behandeling ligt daarom niet in de rede. Tot slot ziet de kantonrechter ook gelet op de hiernavolgende beslissing geen aanleiding daartoe. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>2</nr>De beoordeling </title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Waar de zaak over gaat</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [eiser] is in dienst bij Emerson en neemt deel aan de pensioenregeling van Emerson. Aanvankelijk was dat een eindloonregeling. Per 1 januari 2016 heeft Emerson de eindloonregeling beëindigd en vervangen door een beschikbare premieregeling. In verband met die wijziging heeft Emerson compensatie aangeboden. [eiser] eist primair vervangende schadevergoeding vanwege het niet nakomen van de eindloonregeling. Subsidiair eist [eiser] vervangende schadevergoeding vanwege het niet nakomen van de toegezegde compensatie tot 95 procent van het eindloonniveau of een andere schadevergoeding. Emerson is het met de eisen niet eens. Zij beroept zich op verjaring, rechtsverwerking, schending van de klachtplicht en daarnaast voert zij als verweer dat de eindloonregeling rechtsgeldig is gewijzigd en dat de compensatieregeling correct is nagekomen. De kantonrechter wijst de vorderingen van [eiser] af. Hierna wordt uitgelegd wat de redenen zijn voor deze beslissing. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De eis tot (vervangende) schadevergoeding vanwege het niet nakomen van de eindloonregeling is verjaard </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>De eis tot (vervangende) schadevergoeding vanwege het niet nakomen van de eindloonregeling wordt afgewezen. Die vordering is namelijk verjaard. [eiser] heeft de verjaringstermijn niet gestuit en het beroep op verjaring is ook niet naar maatstaven van redelijkheid en billijkheid onaanvaardbaar. Hierna wordt dit uitgelegd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>De verjaringstermijn voor een vordering tot (vervangende) schadevergoeding is 5 jaar<footnote-ref linkend="_e4495b70-5452-4f01-96d7-33ac322806ce" />. Die termijn is in dit geval (uiterlijk) aangevangen op 23 januari 2016. Dat was de dag na die waarop [eiser] daadwerkelijk in staat was een rechtsvordering tot (vervangende) schadevergoeding in te stellen<footnote-ref linkend="_e53075c2-3070-4e67-b393-11386910909b" />.  [eiser] had naar het oordeel van de kantonrechter namelijk op 22 januari 2016 voldoende zekerheid dat hij schade zou lijden doordat Emerson de eindloonregeling had beëindigd en vervangen door een beschikbare premieregeling. Dit is waarom. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Volgens Emerson wist [eiser] op 22 januari 2016 namelijk dat de eindloonregeling per 1 januari 2016 was gestopt en vervangen door een beschikbare premieregeling. Ook wist [eiser] toen dat hij door deze overstap een deel van zijn pensioenaanspraken zou verliezen. Voor [eiser] was duidelijk dat de verwachte aanspraak in de nieuwe regeling (beschikbare premie) 5 procent lager was dan de aanspraak in de oude regeling (eindloon), en dat hij door dit pensioenverlies in aanmerking kwam voor de compensatieregeling van Emerson. Verder was voor [eiser] duidelijk hoe die compensatie werd berekend: Emerson vulde het te verwachten pensioen in de nieuwe regeling aan tot maximaal 95 procent van de verwachte aanspraken in de oude eindloonregeling, gebaseerd op eigen uitgangspunten van Emerson. [eiser] kende deze uitgangspunten, maar was het er niet mee eens. Hij verwachtte dat zijn pensioenverlies groter zou zijn dan de door Emerson berekende 5 procent. Het was [eiser] volgens Emerson ook bekend dat zij haar uitgangspunten ondanks de bezwaren van [eiser] niet zou aanpassen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>
+        [eiser] heeft deze door Emerson gestelde feiten niet / onvoldoende gemotiveerd weersproken. [eiser] heeft alleen aangevoerd dat hij in het gesprek op 22 januari 2016 met Emerson en de aanwezige pensioendeskundigen van Towers Watson geen toetsbare informatie heeft gekregen. Volgens [eiser] probeerde Emerson hem er in dat gesprek juist van te overtuigen dat er geen schade was. Daarom zegt [eiser] dat hij toen nog niet bekend was met de schade. Dit is onvoldoende. Want zoals Emerson terecht zegt, wist [eiser] ook al voor 22 januari 2016 dat hij minstens 5 procent pensioenverlies zou lijden en volgens zijn eigen berekeningen nog meer. Dit volgt uit de volgende passages uit e-mails van Emerson en [eiser] :  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <parablock>
+        <para>In een voor [eiser] opgesteld memo van Towers Watson van 9 december 2015<footnote-ref linkend="_bffd8e80-5026-4f37-9f9a-85d3a0a60b85" /> staat:</para>
+        <para>
+          <emphasis role="italic">"Indien de deelnemer in de nieuwe regeling meer dan 5% achteruit t.o.v. de huidige</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">regeling (ouderdomspensioen nieuwe regeling is lager dan 95% van</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">ouderdomspensioen in huidige regeling) wordt de deelnemer gecompenseerd tot aan</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">95% van het verwachte pensioen in de huidige regeling. Doordat deelnemers in de</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">ex-Fisher regeling geen fiscale ruimte meer hebben is compensatie bij Nationale</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Nederlanden geen optie. Daarom wordt voor deze deelnemers een lagere (fictieve)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">werknemersbijdrage berekend." </emphasis>en<emphasis role="italic"> "Veronderstellingen berekeningen”. </emphasis>Daarin staat de opsomming met gehanteerde aannames in tabel 1. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <parablock>
+        <para>In een e-mail van 11 december 2015<footnote-ref linkend="_8bbdc8cc-9040-4ac7-9e67-68d71a576384" /> schrijft Emerson aan [eiser] : </para>
+        <para>
+          <emphasis role="italic">“Bijgaand ontvang je de memo over de uitgangspunten van de berekening tussen jouw oude regeling vs de nieuwe regeling vanaf 1-1-2016. (…) We hebben Towers Watson gevraagd nogmaals naar jouw berekening te kijken en daarbij is gebleken dat er niet juist naar het partnerpensioen was gekeken en dat jij op 94,1% uitkomt. (…) Jij hebt derhalve recht op compensatie tot aan 95% zoals we met de OR hebben afgesproken.” </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <parablock>
+        <para>In een e-mail van 15 december 2015<footnote-ref linkend="_68698730-788f-440c-b3cd-564d7d18b60d" /> antwoordt [eiser] : </para>
+        <para>
+          <emphasis role="italic">“ (…) I have checked my excel sheet with [naam 2] ( [naam 2] works for Xerox Pension and responsible for calculating the Xerox Dekkingsgraad and for the commercial contact with different fons). We couldn't find anything in my excel sheet or in the way I compared the two situations. I still have a difference between my numbers and T&amp;W numbers. I do have some comments on some of the assumptions T&amp;W did, but for the mean while for the comparison I use their assumptions.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <parablock>
+        <para>In een e-mail van 21 december 2015<footnote-ref linkend="_88a5eb46-ea99-498b-8fc2-131603a00018" /> schrijft [eiser] aan Emerson:</para>
+        <para>
+          <emphasis role="italic">“In the first meeting with [naam 3] and [naam 4] from T&amp;W, I have asked to see the way the</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">comparison is calculated. According to my excel sheet I get less than the 95% agreed</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">with the OR. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">According to [naam 3] and [naam 4] I wasn’t one of the 17 that are entitled to compensation.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Only after a recheck made by T&amp;W, it was decided that I am also in the group that will be affected by the new pension and entitled for compensation. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">The compensation offered I can’t check, Does it cover the gap? What is the gap? Is the compensation based on 4% employee payment or the 2 % as agreed with the OR?</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">The assumption T&amp;W used are also disputable. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">With all that said, I am sure that I am much more affected than the T&amp;W excel sheet shows.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…) </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Kortom: [eiser] wist op 22 januari 2016 in voldoende mate dat hij door het wijzigen van de pensioenregeling schade zou lijden in de vorm van een pensioenverlies van (minstens) 5 procent. [eiser] was daarom op dat moment in staat een rechtsvordering in te stellen tot (vervangende) schadevergoeding vanwege het niet nakomen van de eindloonregeling. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De verjaring is niet gestuit </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <parablock>
+        <para>De verjaring is niet gestuit. [eiser] stelt dat hij in de vijf jaar na 22 januari 2016 </para>
+        <para>repeterende stuitingshandelingen heeft verricht, maar daarvan is naar het oordeel van de kantonrechter geen sprake.  </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Voor het stuiten van de verjaring is nodig dat [eiser] Emerson een schriftelijke aanmaning of mededeling heeft gestuurd waarin [eiser] zich ondubbelzinnig zijn recht op nakoming van de eindloonregeling heeft voorbehouden. Het moet gaan om een voldoende duidelijke waarschuwing aan Emerson dat zij er ook na het verstrijken van de verjaringstermijn rekening mee moet houden dat zij gegevens en bewijsmateriaal bewaart om zich tegen een eventuele rechtsvordering van [eiser] behoorlijk te kunnen verweren. Emerson had hieruit moeten begrijpen dat [eiser] zich ondubbelzinnig zijn recht heeft voorbehouden en het moet voor Emerson ook duidelijk zijn geweest welke vordering [eiser] bedoelde. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>
+        [eiser] heeft niet toegelicht welke concrete stuitingshandeling hij tussen 22 januari 2016 en 23 januari 2021 heeft verricht. [eiser] stelt dat elke e-mail die hij door de jaren heen aan Emerson stuurde de boodschap uitdraagt dat hij een vordering heeft tegenover Emerson en dat hij die wenst te handhaven. De kantonrechter volgt dat standpunt niet, althans niet voor zover het gaat om de vordering die hij nu primair heeft ingesteld. Uit de overgelegde e-mailberichten die [eiser] in die periode aan Emerson zond, kan alleen worden afgeleid dat hij het niet eens is met de uitgangspunten die Emerson hanteert voor het berekenen van de compensatie (de aanvulling tot 95 procent). Maar Emerson had op basis van die e-mails niet hoeven te begrijpen dat [eiser] zich het recht wilde voorbehouden om ook na het verstrijken van de verjaringstermijn aanspraak te maken op (vervangende) schadevergoeding vanwege niet-nakoming van de eindloonregeling. [eiser] schrijft niets over de wijziging van de eindloonregeling naar de beschikbare premieregeling als zodanig en dus ook niet dat hij het hier niet mee eens is. Zijn e-mails gingen alleen over de uitgangspunten die Emerson hanteerde voor de berekening van de compensatie. Pas in de brief van 9 september 2021 heeft [eiser] Emerson gevraagd hem te compenseren voor zijn pensioenverlies als gevolg van het wijzigen van de eindloonregeling naar de beschikbare premieregeling. Toen was de verjaringstermijn al verstreken.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>De verjaring is dus niet gestuit en [eiser] heeft zijn vordering tot (vervangende) schadevergoeding vanwege het niet nakomen van de eindloonregeling niet binnen vijf jaar na 23 januari 2016 ingesteld. Daarom is deze vordering verjaard. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Beroep op verjaring is niet onaanvaardbaar </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>Het beroep op verjaring is naar maatstaven van redelijkheid en billijkheid niet onaanvaardbaar. Dat is alleen zo in uitzonderlijke omstandigheden. Van zulke omstandigheden is hier geen sprake. Dat Emerson zich niet eerder op verjaring heeft beroepen is daarvoor in de gegeven omstandigheden onvoldoende. De rechtszekerheid van de verjaringstermijn weegt zwaarder dan het belang van [eiser] die te lang heeft gewacht met het instellen van zijn vordering. Van [eiser] mag worden verwacht dat hij binnen de wettelijke termijn de juiste actie onderneemt. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Emerson is de toegezegde compensatie correct nagekomen </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>De subsidiaire eis tot (vervangende) schadevergoeding vanwege het niet nakomen van de toegezegde compensatie tot 95% van het eindloonniveau, dan wel tot een schadevergoeding die de rechtbank in goede justitie zal vaststellen, wordt ook afgewezen.  De kantonrechter vindt dat Emerson haar compensatietoezegging correct is nagekomen. Voor een andere schadevergoeding heeft [eiser] onvoldoende gesteld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>Naar het oordeel van de kantonrechter moet de toezegging tot compensatie van Emerson niet zo worden uitgelegd als [eiser] stelt, namelijk dat hij zou worden gecompenseerd tot 95% van de eindloonregeling. De kantonrechter vindt dat de compensatietoezegging zo moet worden uitgelegd dat Emerson de verwachte pensioenaanspraken van [eiser] in de beschikbare premieregeling zal compenseren tot 95% van het eindloonniveau, waarbij de vergelijking tussen de verwachte aanspraken in de oude en de nieuwe regeling wordt gemaakt op basis <emphasis role="italic">v</emphasis>an door haar vastgestelde uitgangspunten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>In de bijlage bij het memo van Emerson aan de Ondernemingsraad<footnote-ref linkend="_467728e7-a873-4f3a-a51f-9a729ebeed67" /> van 27 oktober 2015 is de compensatieregeling als volgt beschreven:  </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“Emerson Process Management kent aan werknemers die in de nieuwe pensioenregeling een aanspraak kunnen bereiken die lager Is dan 95% van de aanspraak in de pensioenregeling tot 31 december 2015, een compensatie tot aan die 95% toe. Hieraan ten grondslag ligt de door Towers Watson uitgevoerde vergelijking van de pensioenregeling die gold tot 31 december 2015 met de pensioenregeling die geldt vanaf 1 januari 2016, op basis van de voor deze berekening vastgestelde uitgangspunten. De uitgangspunten zijn hieronder in tabelvorm' opgenomen.” </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="0770a34c-7108-4a31-af0f-895a5786abff" depth="168" width="373" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Voor de uitleg van deze compensatieregeling zijn in beginsel alle omstandigheden van belang, met het accent op wat objectief kenbaar is. De compensatieregeling is namelijk bedoeld om de rechtspositie te regelen van werknemers die door de wijziging van de pensioenregeling worden geraakt. De kantonrechter vindt dat uit de bewoordingen van de regeling kan worden afgeleid dat voor de berekening van de compensatie tot 95% wordt uitgegaan van een vergelijking op basis van de door Emerson vastgestelde uitgangspunten. Uit de regeling volgt ook welke uitgangspunten dat zijn. Het is niet aannemelijk dat, zoals [eiser] stelt, Emerson heeft beoogd een compensatie te bieden waarmee werknemers de garantie kregen dat zij met het opgebouwde kapitaal onder de beschikbare premieregeling op de pensioendatum een dusdanig pensioen zouden kunnen inkopen dat zij samen met het al opgebouwde eindloonpensioen een inkomensvoorziening zouden hebben van 95% van het eindloonniveau. Dat zou namelijk immers neerkomen op voortzetting van de eindloonregeling maar dan tot 95% (in plaats van 100%). Dat past niet bij het doel van de overgang naar een beschikbare premieregeling en het karakter van die regeling. Een beschikbare premieregeling kent namelijk geen gegarandeerde aanspraken. Bovendien past een dergelijke uitleg niet bij de manier waarop Emerson uitvoering wilde geven aan die compensatieregeling, namelijk door storting vooraf van een extra bedrag in de nieuwe pensioenregeling op basis van uitgangspunten die op dat moment zijn vastgesteld om de verwachte aanspraken te berekenen. Daaraan is inherent dat de werkelijke situatie anders kan zijn dan op basis van die uitgangspunten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20.</nr>
+      <para>De kantonrechter heeft geen aanleiding om te oordelen dat Emerson in de verhouding met [eiser] is afgeweken van de met de OR overeengekomen compensatieregeling. Hiervoor is al uitgelegd dat vaststaat dat [eiser] wist dat hij een compensatie zou krijgen op basis van de regeling die is neergelegd in het memo aan de OR, dus een compensatie gebaseerd op door Emerson vastgestelde aannames. Emerson heeft dat aan [eiser] uitgelegd in een gesprek op 30 november 2015 en in het memo van 9 december 2015<footnote-ref linkend="_501bdb9f-670c-4712-9c91-d8506178e504" />. In de mail van 21 december 2015 schrijft Emerson verder<emphasis role="italic">: “De uitgangspunten waarop de berekening zijn gebaseerd mbt aangenomen salarisstijging en rendement zijn met de OR overeengekomen en voor iedereen hetzelfde.” </emphasis>[eiser] schrijft aan Emerson in zijn e-mail van 15 december 2015: “<emphasis role="italic">I do have some comments on some of the assumptions T&amp;W did”.</emphasis> In een mail van 21 december 2015<footnote-ref linkend="_44579e93-698d-4626-affa-b5fdd9f6a467" /> schrijft [eiser] aan Emerson: "<emphasis role="italic">The assumption T&amp;W used are also disputable". </emphasis>In het gesprek op 22 januari 2016 is hier opnieuw met [eiser] over gesproken. [eiser] heeft de inhoud van de compensatieregeling als zodanig dus begrepen. Hij was het er alleen niet mee eens. Volgens hem zijn de door Emerson vastgestelde uitgangspunten in zijn specifieke situatie onjuist en onrechtvaardig. Hoewel voor dit standpunt van [eiser]  mogelijk wat te zeggen valt, kan dit niet leiden tot toewijzing van zijn vordering. De vordering van [eiser] is namelijk gebaseerd op het niet nakomen van de toegezegde compensatieregeling. Voor de beoordeling daarvan is alleen relevant of Emerson de toegezegde compensatieregeling is nagekomen, dus op basis van de door haar vastgestelde uitgangpunten (zie 2.17). En dat is naar het oordeel van de kantonrechter het geval. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21.</nr>
+      <para>De vordering om een zodanig bedrag aan schadevergoeding toe te wijzen die de rechtbank in goede justitie zal vaststellen, wordt ook afgewezen. [eiser] heeft daartoe onvoldoende gesteld.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [eiser] moet de proceskosten betalen</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22.</nr>
+      <para>De proceskosten komen voor rekening van [eiser] omdat hij voor het grootste deel ongelijk krijgt (artikel 237 Rv). De kantonrechter begroot de kosten die [eiser] aan Emerson moet betalen op € 1.154,- aan salaris voor de gemachtigde (2 punten x € 577,-) en € 144,- aan nakosten. Dat is in totaal € 1.298,-. Hier kan nog een bedrag bij komen als dit vonnis wordt betekend. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Dit vonnis is uitvoerbaar bij voorraad</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23.</nr>
+      <para>Dit vonnis wordt uitvoerbaar bij voorraad verklaard, omdat Emerson dat eist en [eiser] daar geen bezwaar tegen heeft gemaakt (artikel 233 Rv). Dat betekent dat het vonnis meteen mag worden uitgevoerd, ook als één van de partijen aan een hogere rechter vraagt om de zaak opnieuw te beoordelen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para>De kantonrechter:</para>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>veroordeelt [eiser] in de proceskosten, die aan de kant van Emerson worden begroot op € 1.298,-; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>verklaart dit vonnis uitvoerbaar bij voorraad;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>wijst al het andere af. </para>
+      <para />
+      <parablock>
+        <para>Dit vonnis is gewezen door mr. A.M. van Kalmthout en in het openbaar uitgesproken.</para>
+        <para>34650</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <footnote id="_e4495b70-5452-4f01-96d7-33ac322806ce" label="1">
+    <para>Artikel 3:310 lid 1 Burgerlijk Wetboek (‘BW’) </para>
+  </footnote>
+  <footnote id="_e53075c2-3070-4e67-b393-11386910909b" label="2">
+    <para> Hoge Raad 22 april 2022, ECLI:NL:HR:2022:627 (https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:HR:2022:627)</para>
+  </footnote>
+  <footnote id="_bffd8e80-5026-4f37-9f9a-85d3a0a60b85" label="3">
+    <para>Zie productie 8 bij dagvaarding</para>
+  </footnote>
+  <footnote id="_8bbdc8cc-9040-4ac7-9e67-68d71a576384" label="4">
+    <para>Zie productie 10 bij dagvaarding</para>
+  </footnote>
+  <footnote id="_68698730-788f-440c-b3cd-564d7d18b60d" label="5">
+    <para>Zie productie 10 bij dagvaarding</para>
+  </footnote>
+  <footnote id="_88a5eb46-ea99-498b-8fc2-131603a00018" label="6">
+    <para>Zie productie 10 bij dagvaarding</para>
+  </footnote>
+  <footnote id="_467728e7-a873-4f3a-a51f-9a729ebeed67" label="7">
+    <para>Zie productie 5 bij dagvaarding</para>
+  </footnote>
+  <footnote id="_501bdb9f-670c-4712-9c91-d8506178e504" label="8">
+    <para>Zie productie 8 bij dagvaarding</para>
+  </footnote>
+  <footnote id="_44579e93-698d-4626-affa-b5fdd9f6a467" label="9">
+    <para>Zie productie 10 bij dagvaarding</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBMNE:2026:9058</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-02T07:52:56</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-01</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Midden-Nederland" scheme="overheid.RechterlijkeMacht">Rechtbank Midden-Nederland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-11-20</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">12194832 \ UE VERZ  26-162</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Utrecht</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:9058">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:9058</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-02T07:52:43</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-02</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBMNE:2026:9058 Rechtbank Midden-Nederland , 20-11-2026 / 12194832 \ UE VERZ  26-162</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBMNE:2026:9058:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>arbeidsrechtelijk ontslag voormalig statutair bestuurder in strijd met opzegverbod tijdens ziekte</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBMNE:2026:9058:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">MIDDEN-NEDERLAND</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Utrecht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: 12194832 \ UE VERZ  26-162</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 20 november 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verzoekster] B.V.</emphasis>, </para>
+      <para>gevestigd te [vestigingsplaats] ,</para>
+      <para>verzoekende partij,</para>
+      <para>verwerende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: [verzoekster] B.V.,</para>
+      <para>gemachtigden: mr. R.A. Moonen en mr. J.G. Jacobs,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder]
+        </emphasis>, </para>
+      <para>wonend te [woonplaats] ,</para>
+      <para>verwerende partij,</para>
+      <para>verzoekende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: [verweerder] ,</para>
+      <para>gemachtigde: mr. R. van Eldik en mr. A.B. Abeln.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">In het incident</emphasis>
+        </para>
+      </parablock>
+      <para>- het incidentele verzoek tot onbevoegdheid van [verweerder] ,</para>
+      <para>- de antwoordakte incidenteel verzoek tot onbevoegdheid van [verzoekster]</para>
+      <para>- de beschikking van de kantonrechter van 3 juli 2026 waarin het verzoek van [verweerder] tot verwijzing naar de rechtbank Amsterdam, afdeling privaatrecht, team handelszaken, voor verdere behandeling van het verzoekschrift, is afgewezen</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">In de hoofdzaak</emphasis>
+        </para>
+        <para>Aan de zijde van [verzoekster] :</para>
+      </parablock>
+      <para>- het verzoekschrift van 20 april 2026 met 11 producties</para>
+      <para>- de akte overlegging nadere producties van 7 juli 2026 met productie 12 tot en met 16</para>
+      <para>- de akte overlegging aanvullende producties met productie 17 en 18</para>
+      <para>Aan de zijde van [verweerder]</para>
+      <para>- het (herziene) verweerschrift met 10 producties</para>
+      <para>- de e-mail van 16 oktober 2026 met productie 11 en 12</para>
+      <para>- de brief van 19 oktober 2026 met productie 13</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>Op 23 oktober 2026 heeft de mondelinge behandeling plaatsgevonden. Daarbij waren namens [verzoekster] aanwezig de heer [A] , mevrouw [B] als tolk en de gemachtigden, mr. R.A. Moonen en mr. J.G. Jacobs. [verweerder] was aanwezig met zijn gemachtigden, mr. R. van Eldik en mr. A.B. Abeln. Partijen hebben hun standpunten toegelicht aan de hand van pleitnotities, op elkaars standpunten gereageerd en vragen van de kantonrechter beantwoord. De griffier heeft aantekeningen gemaakt van de mondelinge behandeling.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>De beschikking is bepaald op vandaag.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De kern van de zaak</title>
+    <para />
+    <parablock>
+      <para>
+        [verweerder] is in dienst bij [verzoekster] als [functie] . [verzoekster] heeft hem als [functie] ontslagen en verzoekt in deze procedure om ontbinding van de arbeidsovereenkomst. Dit verzoek wordt afgewezen, omdat het opzegverbod tijdens ziekte van toepassing is.</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>De achtergrond van de zaak</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>
+        [verweerder] , geboren [geboortedatum] 1975, is sinds 1 oktober 2022 in dienst getreden bij bij [verzoekster] als [functie] . Per 2 december 2022 is hij daarnaast ook tot [functie]  van deze onderneming benoemd. Met ingang van 1 november 2025 werd [verweerder] [functie] van [verzoekster] . Het salaris bedraagt € 15.909,70 bruto per maand.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>
+        [verzoekster] treedt op als bemiddelaar tussen beleggers en ondernemingen in de clean energy sector. Zij biedt niet-professionele investeerders de gelegenheid om te investeren in duurzame energieprojecten die door middel van obligatieleningen gefinancierd worden. De financieringen worden in de meeste gevallen verstrekt aan bedrijven die aan het einde van hun startup fase verkeren. De investeringsmogelijkheden worden op de website van [verzoekster] geplaatst en zijn niet voorzien van beleggingsadviezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>
+        [verweerder] was ook [functie] van de Stichting Belangenbehartiging Duurzaaminvesteren (SBDI). SBDI is belast met taken die verband houden met de belangenbehartiging van obligatiehouders.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>In het eerste kwartaal van 2024 zijn gesprekken begonnen tussen [verzoekster] en [bedrijf] over een mogelijke overname van de aandelen van [verzoekster] . Vanaf het tweede kwartaal van 2024 zijn er gesprekken gevoerd over de toekomstige structuur van de onderneming en de voorwaarden van deze overname.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>In het derde kwartaal van 2025 hebben zich verschillende tegenvallers voorgedaan in de algehele markt voor duurzame energie. Ook beleggers die via het platform van [verzoekster] hebben geïnvesteerd ondervinden hiervan de gevolgen en kunnen mogelijk (een deel van) hun beleggingen kwijtraken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Een groep beleggers overweegt eind september 2025 juridische stappen te nemen tegen [verzoekster] , en daarover is ook in de media bericht. Namens [verzoekster] heeft [verweerder] hierop destijds gereageerd tegenover onder andere de NOS en het Financiële Dagblad.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>
+        [verweerder] is in het kader van het due dilligence onderzoek door [bedrijf] steeds open geweest over de problemen waar [verzoekster] mee te maken had. Zo heeft hij onder meer zelf de  negatieve media-aandacht bij [bedrijf] gemeld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>In oktober 2025 heeft [bedrijf] de koopovereenkomst getekend, waarna de aandelen in [verzoekster] op 9 december 2025 aan [bedrijf] zijn overgedragen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9</nr>
+      <para>In november 2025 heeft de [functie] van [bedrijf] , de heer [A] , meermaals gesproken met [verweerder] over de plannen van [bedrijf] met [verzoekster] en de mogelijke rol van [verweerder] in de toekomst. [A] heeft tijdens dat gesprek aangegeven dat er na de overname sprake zou zijn van een herstructurering. Door die herstructurering zou binnen [verzoekster] voor [verweerder] geen ruimte meer zijn. Daarom zijn twee mogelijkheden besproken: een andere functie voor [verweerder] binnen [bedrijf] of partijen zouden uit elkaar gaan. Partijen hebben vervolgens gesproken over een vso en hadden daarbij de intentie dat [verweerder] na de aandelenoverdracht tot maart 2026 zou aanblijven om de transitie van [verzoekster] naar [bedrijf] zo soepel mogelijk te laten verlopen. Hierover is geen overeenstemming bereikt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10</nr>
+      <para>Op 29 december 2025 heeft [verweerder] zich per e-mail aan [A] ziek gemeld. [A] heeft op dat bericht niet gereageerd. Op 31 december 2025 heeft [verweerder] de ziekmelding nogmaals gedaan per Whatsapp bericht aan [A] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.11</nr>
+      <para>Op 13 maart 2026 heeft [verweerder] een uitnodiging ontvangen voor een buitengewone aandeelhoudersvergadering, gepland op 25 maart 2026. In de uitnodiging werd het voorgenomen ontslag van [verweerder] als [functie] van [verzoekster] geagendeerd. [verweerder] heeft verzocht om een onderbouwing van de redenen voor het voorgenomen ontslag. Op 24 maart 2026 heeft [verweerder] die onderbouwing ontvangen. [verweerder] heeft geprotesteerd tegen deze (wijze van) berichtgeving, omdat de termijn te kort was om zich adequaat te kunnen verweren. Hij heeft daarom uitstel gevraagd van de AVA. Naar aanleiding van dit verzoek is de AVA verplaatst naar 31 maart 2026. [verweerder] heeft zijn zienswijze op het voornemen hem als [functie] te ontslaan kenbaar gemaakt in een uitgebreid verweerschrift. Tijdens de AVA op 31 maart 2026 is [verweerder] als [functie] ontslagen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.12</nr>
+      <para>Op 10 april 2026 is [verweerder] voor het eerst opgeroepen door de Arbodienst en op 14 april 2026 heeft hij de bedrijfsarts bezocht.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.13</nr>
+      <para>Op 16 april 2026 heeft [verzoekster] het verzoekschrift tot ontbinding ingediend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.14</nr>
+      <para>Ook op 19 mei 2026 is [verweerder] bij de bedrijfsarts geweest. In de probleemanalyse geeft de bedrijfsarts aan <emphasis role="italic">“Gezien de aard van de medische problematiek valt herstel en herstel van de belastbaarheid te verwachten, waardoor betrokkene op enig moment weer belastbaar zal kunnen zijn met de functie van [functie] . Gezien echter, naar ik nu begrijp, de organisatie-/werkgerelateerde knelpunten, zal dit naar alle waarschijnlijkheid niet meer bij deze werkgever zijn. Betrokkene is nog niet belastbaar met reintegratiewerkzaamheden. Hij werkt aan zijn herstel o.a. middels behandeling in de medische sector.”</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.15</nr>
+      <para>In juli 2026 heeft [verweerder] een ernstig verkeersongeval gehad met de fiets.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.16</nr>
+      <para>Op 19 oktober 2026 is [verweerder] opnieuw bij de bedrijfsarts geweest. In de rapportage van de bedrijfsarts staat dat sprake is van een afname van de belastbaarheid en dat [verweerder] nog geen reintegratiewerkzaamheden kan verrichten. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling </title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Het verzoek</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <para>
+        [verzoekster] verzoekt de arbeidsovereenkomst met [verweerder] te ontbinden, primair op ‘een andere grond’ dan die in artikel 7:669 lid 3 van het Burgerlijk Wetboek (BW) worden genoemd (de h-grond), subsidiair vanwege een verstoorde arbeidsverhouding (de g-grond) en meest subsidiair op een combinatie van deze gronden (de i-grond). [verzoekster] stelt zich op het standpunt dat het ontbindingsverzoek geen verband houdt met de arbeidsongeschiktheid van [verweerder] en dat het opzegverbod tijdens ziekte daarom niet van toepassing is.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het verweer en het tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>
+        [verweerder] betwist dat er een grond is voor ontbinding van de arbeidsovereenkomst en doet daarnaast een beroep op het opzegverbod tijdens ziekte. Hij verzoekt daarom de verzochte ontbinding af te wijzen. Indien de arbeidsovereenkomst toch wordt ontbonden, verzoekt [verweerder] onder meer om toekenning van een transitievergoeding en een billijke vergoeding. Daarnaast wil [verweerder] ook een veroordeling van [verzoekster] in de werkelijk gemaakte proceskosten, de wettelijke verhoging over het te laat betaalde salaris en de wettelijke rente.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het toetsingskader</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>De Hoge Raad heeft in de zogenoemde “15 april-arresten” - kort gezegd - geoordeeld dat vanwege de verwevenheid van de vennootschapsrechtelijke en arbeidsrechtelijk betrekking, het vennootschapsrechtelijke ontslag van de [functie] tevens de beëindiging van zijn arbeidsovereenkomst betekent, tenzij sprake is van een opzegverbod of een andersluidende afspraak.<footnote-ref linkend="_6463df5a-9716-40b6-ae77-a248d7e69e94" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>Tussen partijen is niet in geschil dat het opzegverbod tijdens ziekte van artikel 7:670 lid 1 BW van toepassing is. [verweerder] heeft zich immers op 29 december 2026 ziekgemeld en is volgens de bedrijfsarts nog steeds arbeidsongeschikt. Dit betekent dat het vennootschapsrechtelijke ontslag niet heeft geleid tot een beëindiging van de arbeidsovereenkomst van [verweerder] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <para>
+        [verzoekster] wenst de arbeidsovereenkomst met [verweerder] toch te beëindigen en heeft daarom om ontbinding van de arbeidsovereenkomst verzocht. Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is. In artikel 7:669 lid 3 BW is bepaald wat een redelijke grond is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <parablock>
+        <para>Ontbinding van een arbeidsovereenkomst is echter niet mogelijk als een opzegverbod als bedoeld in artikel 7:670 BW of een ander opzegverbod geldt.<footnote-ref linkend="_43fa46a6-0a20-47a5-bf41-ce4fa09d9e96" /></para>
+        <para>In de memorie van toelichting (<emphasis role="italic">Kamerstukken II,</emphasis> 33818, nr. 3, p. 108) staat hierover:</para>
+        <para>
+          <emphasis role="italic">(...) In de wet wordt aangegeven in welke gevallen, bij een redelijke grond voor ontslag, ondanks het bestaan van een opzegverbod de kantonrechter de arbeidsovereenkomst toch kan ontbinden. Dat is het geval als het ontbindingsverzoek geen verband houdt met de omstandigheid waar het opzegverbod op ziet. Indien er bijvoorbeeld sprake is van een verstoorde arbeidsverhouding tussen een werkgever en een werknemer die lid is van de ondernemingsraad, kan de arbeidsovereenkomst toch worden ontbonden, mits die verstoorde arbeidsverhouding geen verband houdt met het feit dat die werknemer ondernemingsraadslid is. Dat spreekt ook voor zich. Als het verzoek daar wel mee verband houdt en de rechter de arbeidsovereenkomst desondanks zou kunnen ontbinden, dan wordt het opzegverbod in feite een loze bepaling. (...)</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <parablock>
+        <para>Uit artikel 7:671b lid 6 onderdeel a BW volgt dat alleen als de omstandigheden die aan het ontbindingsverzoek ten grondslag zijn gelegd zich laten abstraheren van de omstandigheden waarop het opzegverbod tijdens ziekte betrekking heeft en díe omstandigheden op zichzelf voldoende zijn voor een voldragen ontslaggrond, voldaan is aan de wettelijke voorwaarde dat er ‘geen verband’ is. In dat geval kan tot ontbinding worden overgegaan. De kantonrechter vindt hiervoor steun in de conclusie van AG De Bock (Parket HR 20 januari 2023, ECLI:NLPHR:2023:92) en de daaropvolgende uitspraak van de HR (HR 14 april 2023, ECLI:NL:HR:559). De AG- heeft in dat kader geconcludeerd dat die benadering het best aansluit bij de ratio van het opzegverbod bij ziekte, dat beoogt de werknemer te beschermen tegen een ontslag wegens ziekte en tegen verkorting van de termijn voor het vinden van ander werk, en mede ten doel heeft de werknemer te vrijwaren van de psychische druk die een ontslagaanzegging tijdens zijn ziekte kan veroorzaken.</para>
+        <para>Uitgaande van deze maatstaf moet beoordeeld worden of, als geabstraheerd wordt van de ziekte, dus als de ziekte wordt weggedacht, er zodanige omstandigheden zijn die voldoende zijn voor een voldragen ontslaggrond, die tot ontbinding van de arbeidsovereenkomst kan leiden. Het is aan [verzoekster] om te stellen en zo nodig te bewijzen dat hiervan sprake is.<footnote-ref linkend="_fa89d587-67d7-4116-8444-42ae107c2145" /></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <para>De kantonrechter moet toetsen of de ontslaggronden die [verzoekster] aan haar ontbindingsverzoek ten grondslag heeft gelegd inderdaad, zoals [verzoekster] stelt, geen verband houden met omstandigheden waarop het opzegverbod tijdens ziekte betrekking heeft. [verweerder] heeft aangevoerd dat de omstandigheden in deze zaak allemaal op elkaar ingrijpen en ook met elkaar verband houden en niet los kunnen worden gezien van zijn voortdurende arbeidsongeschiktheid. </para>
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>De kantonrechter beoordeelt dat als volgt.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De h-grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9</nr>
+      <para>Een arbeidsovereenkomst kan op grond van artikel 7:669 lid 3 aanhef en onder h BW worden ontbonden als sprake is van andere dan in artikel 7:669 lid 3 BW genoemde omstandigheden die zodanig zijn dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10</nr>
+      <para>
+        [verzoekster] stelt ter onderbouwing van de h-grond dat de positie van [verweerder] onlosmakelijk is verbonden met de functie van [functie] en dat de arbeidsovereenkomst van [verweerder] door zijn ontslag als [functie] inhoudsloos is geworden. [verzoekster] stelt verder dat de onderneming binnen [bedrijf] niet verder gaat als zelfstandige eenheid, maar dat een herstructurering plaatsvindt waarbinnen [verzoekster] binnen [bedrijf] als ‘bijkantoor’ zal gaan fungeren. De aansturende en beleidsbepalende rol van [verweerder] komt daarmee binnen [verzoekster] te vervallen. Deze herstructurering dient volgens [bedrijf] ook plaats te vinden vanwege het feit dat [verweerder] ‘het gezicht’ was van [verzoekster] in een periode waarin de onderneming, maar ook [verweerder] persoonlijk, zwaar onder vuur is komen te liggen. Er is commotie ontstaan over mogelijke belangenconflicten, de vraag of een juiste toetsing heeft plaatsgevonden met betrekking tot de projecten die tot het platform van [verzoekster] zijn toegelaten, of de informatie die over de projecten is verstrekt wel voldoende was en over de grote verliezen die beleggers hebben geleden. [bedrijf] stelt dat zij, om het vertrouwen van de beleggers terug te winnen en daarmee het voortbestaan van de onderneming te waarborgen, niet anders kan dan duidelijk laten merken dat er stevige maatregelen worden getroffen en om dat te bewerkstelligen is nieuwe aansturing vereist. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11</nr>
+      <para>
+        [verweerder] betwist niet dat er sprake is geweest van een roerige periode waarin de [verzoekster] zwaar onder vuur is komen te liggen en dat de onderneming daarvan nog steeds in een herstellende fase verkeert. Hij betwist ook niet dat een herstructurering van de onderneming daardoor wellicht in de lijn der verwachting ligt. Toch meent [verweerder] dat zijn arbeidsovereenkomst niet kan worden ontbonden, omdat sprake is van een opzegverbod bij ziekte en hij onverminderd volledig arbeidsongeschikt is. Hij stelt dat zijn ziekmelding juist verband houdt met de door [verzoekster] geschetste omstandigheden. De roerige periode, de overname van de aandelen door [bedrijf] en de onduidelijkheid die bleef bestaan van de zijde van [verzoekster] (dan wel [bedrijf] namens haar) over welke rol hij daarbinnen of daarbuiten zou gaan invullen hadden volgens [verweerder] eind 2025 hun tol geëist. De gesprekken in november 2025 met [A] en het uitblijven van duidelijkheid over zijn toekomst binnen of buiten [verzoekster] waren daarbij volgens [verweerder] de spreekwoordelijke druppel die de emmer deed overlopen en hebben geleid tot de ziekmelding in december 2025.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12</nr>
+      <para>De kantonrechter overweegt dat [verzoekster] de feitelijke gang van zaken met betrekking tot de moeilijkheden binnen de onderneming in de periode voorafgaand aan de uiteindelijke overname, de openheid van [verweerder] daarover en de strekking van de besprekingen over de toekomst van [verweerder] in november/december 2025, zoals door [verweerder] geschetst, niet heeft betwist. Daar komt bij dat de bedrijfsarts in de probleemanalyse van 19 mei 2026 overweegt dat sprake is van organisatie- en werkgerelateerde knelpunten. De kantonrechter weegt ook mee dat [verzoekster] wel stelt dat het ontbindingsverzoek geen verband houdt met ziekte van [verweerder] , maar dat [verweerder] voor het eerst bij de Arbodienst is opgeroepen op 14 april 2026 en het ontbindingsverzoek is ingediend op 16 april 2026. Nergens blijkt uit dat [verzoekster] dit aspect voorafgaand aan de indiening van het verzoekschrift daadwerkelijk heeft onderzocht. In ieder geval heeft [verzoekster] niet inzichtelijk gemaakt dat zij dit, bijvoorbeeld door vragen daarover aan de bedrijfsarts, heeft gedaan. Het argument van [verzoekster] dat het ontslag eind 2025 ‘in de lucht hing’ en dat daarom sprake is van een strategische ziekmelding door [verweerder] is door hem gemotiveerd betwist. De overgelegde verklaring van een medewerker P&amp;O is onvoldoende om deze betwisting te weerleggen. Daarbij dient betrokken te worden dat pas eind maart 2026 is overgegaan tot het ontslag als [functie] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13</nr>
+      <para>Gelet op het voorgaande kan de arbeidsovereenkomst niet op de h-grond worden ontbonden, omdat niet is komen vast te staan dat de daaraan ten grondslag gelegde omstandigheden geen verband houden met de ziekte van [verweerder] .</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De g-grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14</nr>
+      <para>Een arbeidsovereenkomst kan op grond van artikel 7:669 lid 3 aanhef en onder g BW worden ontbonden als sprake is van een verstoorde arbeidsverhouding, zodanig dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15</nr>
+      <para>
+        [verzoekster] stelt ter onderbouwing van de g-grond dat sprake is van een onherstelbaar en duurzaam verstoorde arbeidsrelatie. [verzoekster] legt ook aan de g-grond ten grondslag dat [verweerder] als [functie] (en later als [functie] ) een bijzonder zichtbare en beleidsbepalende positie had binnen [verzoekster] , en degene was die de strategische koers bepaalde en het vertrouwen van de stakeholders moet borgen. De incidenten die hebben plaatsgevonden hebben de onderneming reputatieschade toegebracht. Met incidenten bedoelt [verzoekster] onder meer de negatieve publiciteit, vragen van toezichthouders, klachten van investeerders en verhoogde risiso’s op aansprakelijkheid. [verzoekster] stelt dat dit heeft geleid tot onrust onder investeerders en druk vanuit toezichthouders. Volgens [verzoekster] is hierdoor het noodzakelijke vertrouwen in het functioneren van [verweerder] als [functie] én als werknemer komen te ontvallen. De verstoring van de arbeidsverhouding is volgens [verzoekster] vervolgens verder verdiept door het verloop van de gesprekken in november 2025. Deze gesprekken zouden niet hebben geleid tot herstel van het vertrouwen maar de verhouding juist verder op scherp hebben gezet. De combinatie van het ontbreken van werkzaamheden, lopende onderhandelingen, dreigende procedures en de ziekmelding maken volgens [verzoekster] dat terugkeer in de organisatie niet reëel is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16</nr>
+      <para>
+        [verweerder] betwist niet dat sprake is geweest van onrust en/of onvrede, omdat beleggers (een deel van) hun inleg kwijt raakten. Hij betwist wel dat hem daarvan verwijten kunnen worden gemaakt, omdat hij zich steeds aan de regels heeft gehouden. Bovendien betwist hij dat sprake was van een verstoorde arbeidsverhouding of een gebrek aan vertrouwen. Hij heeft gesteld dat daar nooit met hem over is gesproken en dat hem in het kader van een mogelijke vso is gevraagd om nog tot maart 2026 aan te blijven om de transitie soepel te laten verlopen. Op dat moment waren de gesprekken over het vertrek van [verweerder] enkel gebaseerd op bedrijfseconomische omstandigheden binnen [verzoekster] . [verweerder] stelt dat hij niet eerder dan in de uitnodiging voor de ava, waarin zijn voorgenomen ontslag als [functie] op de agenda stond, kennis heeft kunnen nemen van de verwijten die hem werden gemaakt en dat zelfs toen geen melding is gemaakt van een vertrouwensbreuk. Dat laatste betekent volgens [verweerder] dat er ook nooit sprake kan zijn van een <emphasis role="italic">duurzaam</emphasis> verstoorde arbeidsrelatie, omdat er geen enkele poging is gedaan om de verhouding te verbeteren. Ook ten aanzien van de g-grond stelt [verweerder] dat het opzegverbod bij ziekte geldt, omdat (in ieder geval een deel van) de hiervoor besproken omstandigheden juist verband houden met zijn arbeidsongeschiktheid.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17</nr>
+      <para>De kantonrechter is van oordeel dat niet is gebleken dat er vóór de ziekmelding al sprake was van een duurzaam verstoorde arbeidsverhouding en dus een voldragen ontslaggrond. [verzoekster] stelt dat wel, maar heeft dat – ondanks de betwisting door [verweerder] - niet onderbouwd met stukken. Integendeel: vast staat dat partijen in ieder geval voor ogen hadden dat [verweerder] nog zou aanblijven tot maart 2026 om de transitie soepel te laten verlopen en dat ook een herplaatsing binnen [bedrijf] een optie was. Dat valt nauwelijks te rijmen met het standpunt dat de arbeidsverhouding ernstig en duurzaam verstoord was. De verstoring, voor zover daarvan sprake is, heeft zich daarom vooral voorgedaan in de periode van arbeidsongeschiktheid van [verweerder] en de wijze waarop afscheid moest worden genomen. [verweerder] heeft er terecht op gewezen dat de bedrijfsarts in zijn advies van 19 mei 2026 heeft geschreven dat er werkgerelateerde factoren zijn die meespelen bij de mogelijke terugkeer van [verweerder] op de werkvloer. Dit betekent dat de arbeidsovereenkomst ook niet op deze grond kan worden wegens ontbonden, omdat de omstandigheden die ten grondslag zijn gelegd aan deze ontbindingsgrond niet los kunnen worden gezien van de, nog immer voortdurende, ziekte van [verweerder] .</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">i-grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18</nr>
+      <para>Een arbeidsovereenkomst kan op grond van artikel 7:669 lid 3 aanhef en onder i BW worden ontbonden als - kort gezegd - sprake is van een combinatie van omstandigheden genoemd in twee of meer andere ontslaggronden, die zodanig is dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19</nr>
+      <para>De kantonrechter merkt op dat [verzoekster] ter onderbouwing van deze combinatiegrond omstandigheden noemt die zij ook aan de g-grond ten grondslag heeft gelegd. Ontbinding op de cumulatiegrond, de i-grond, is niet voldragen. De omstandigheden die aan de h-grond en de g-grond ten grondslag zijn gelegd, kunnen niet worden meegenomen, omdat het opzegverbod daaraan in de weg staat. In de gegeven omstandigheden wel ontbinden op de i-grond zou een ontoelaatbare doorkruising van artikel 7:677b lid 6 sub a BW opleveren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20</nr>
+      <para>Dat de ontbinding moet worden uitgesproken omdat dat in het belang van [verweerder] is, is evenmin gesteld of gebleken (artikel 7:671b lid 6 onder b BW). Integendeel, [verweerder] heeft gemotiveerd gesteld waarom hij belang heeft bij re-integratie. Dat heeft [verzoekster] niet (voldoende) betwist.</para>
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Conclusie: het ontbindingsverzoek wordt afgewezen.</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21</nr>
+      <para>Voor de omstandigheden die ten grondslag zijn gelegd aan de h-grond, de g- en de i-grond geldt naar het oordeel van de kantonrechter dat deze verband houden met de ziekte van [verweerder] zodat die daarvan niet geabstraheerd kunnen worden en het opzegverbod tijdens ziekte daarom aan ontbinding van de arbeidsovereenkomst in de weg staat. Dit betekent dat het ontbindingsverzoek wordt afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Daadwerkelijk gemaakte proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.22</nr>
+      <para>
+        [verweerder] verzoekt de kantonrechter [verzoekster] zowel bij toewijzing als afwijzing van het ontbindingsverzoek te veroordelen in de daadwerkelijk gemaakte advocaatkosten die [verweerder] heeft moeten maken in en buiten rechte, vermeerderd met de wettelijke rente vanaf veertien dagen na de datum van de beschikking. [verzoekster] stelt daartoe dat [verweerder] zich genoodzaakt heeft gezien juridische hulp in te schakelen vanwege de weigerachtige houding van [verzoekster] om tot een regeling te komen, en het feit dat [bedrijf] de redenen voor het voorgenomen afscheid van [verweerder] meermalen heeft gewijzigd. Dat levert volgens [verweerder] schending op van het goed werkgeverschap<footnote-ref linkend="_785da6eb-e97f-4180-a100-197048d8a581" /> en heeft er ook toe geleid dat hij zich steeds op nieuwe punten moest verweren, waardoor de juridische kosten toenamen. [verweerder] wil over dat bedrag ook de wettelijke rente. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23</nr>
+      <para>De kantonrechter stelt voorop dat voor de proceskostenveroordeling in civiele zaken als uitgangspunt het forfaitaire liquidatietarief geldt. Afwijking daarvan en toewijzing van de daadwerkelijk gemaakte proceskosten is slechts aan de orde in uitzonderlijke gevallen, bijvoorbeeld bij misbruik van procesrecht of anderszins onrechtmatig procederen. Daarvoor is vereist dat de betrokken partij haar vordering of verweer heeft ingesteld of voortgezet terwijl zij wist, dan wel redelijkerwijs had moeten begrijpen, dat deze kansloos was. Van een dergelijk uitzonderlijk geval is hier niet gebleken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.24</nr>
+      <para>Onder omstandigheden is vergoeding van de buitengerechtelijke advocaatkosten op grond van de artikelen 7:611 en 6:96 BW mogelijk. In dat geval moet wel duidelijk zijn welke kosten concreet zijn gemaakt in verband met het handelen van [verzoekster] (dan wel [bedrijf] namens haar) voorafgaand aan de procedure en die geen betrekking hebben op werkzaamheden ter voorbereiding van onderhavige procedure of de kosten die betrekking hebben op het ontslag als [functie] . Nu [verweerder] dat niet inzichtelijk heeft gemaakt kan de kantonrechter niet vaststellen of er buitengerechtelijke kosten zijn gemaakt, en zo ja wat de hoogte daarvan is. Dit verzoek zal daarom worden afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De wettelijke verhoging</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.25</nr>
+      <para>Daarnaast verzoekt [verweerder] veroordeling van [verzoekster] tot betaling van de wettelijke verhoging ex artikel 7:625 BW wegens de niet-tijdige betaling van het salaris over augustus 2026, ten bedrage van € 2.209,68 bruto, de wettelijke rente over het salaris van augustus 2026 vanaf 31 augustus 2026 tot en met 7 september 2026, van € 12,92.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.26</nr>
+      <para>Hoewel vast staat dat [verzoekster] in de door [verweerder] genoemde periode te laat is geweest met de betaling van het salaris en daarmee de verschuldigdheid van de wettelijke verhoging in beginsel gegeven is, zal de kantonrechter deze matigen tot nihil. Daarbij wordt meegewogen dat sprake is van een eenmalig incident waarvoor een duidelijke aanleiding bestond, te weten problemen met buitenlandse bankrekeningen, bancaire overdrachten en de administratieve verwerking daarvan. Dit trof niet alleen [verweerder] , maar ook andere werknemers. [verweerder] is bovendien in die periode meerdere malen geïnformeerd over de voortgang in het oplossen van de technische problemen. Ook de wettelijke rente over het te laat betaalde salaris zal om die reden worden gematigd tot nihil.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [verzoekster] betaalt de proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.27</nr>
+      <para>De proceskosten komen voor rekening van [verzoekster] , omdat [verzoekster]  overwegend ongelijk krijgt. De proceskosten aan de zijde van [verweerder] worden begroot op € 1.298,00 (€ 1.154,00 aan salaris gemachtigde en € 144,00 aan nakosten), plus de kosten van betekening zoals vermeld in de beslissing.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.28</nr>
+      <para>De gevorderde wettelijke rente over de proceskosten wordt toegewezen zoals vermeld in de beslissing.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.29</nr>
+      <para>De kantonrechter ziet geen aanleiding voor een afzonderlijke proceskostenveroordeling in verband met het zelfstandig tegenverzoek. Het tegenverzoek hangt zodanig samen met het hoofdverzoek dat de kosten daarvan zijn begrepen in de behandeling van de zaak als geheel. De kantonrechter zal met betrekking tot de kostenveroordeling in het incident bepalen dat deze zullen worden gecompenseerd, zodanig dat iedere partij de eigen kosten draagt.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Uitvoerbaar bij voorraad</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.30</nr>
+      <para>De beschikking zal uitvoerbaar bij voorraad worden verklaard. Dat wil zeggen dat partijen daaraan direct moeten voldoen, ook als één van partijen daartegen in hoger beroep gaat.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Ten aanzien van het verzoek van [verzoekster]</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1</nr>
+      <para>wijst het verzoek tot ontbinding van de arbeidsovereenkomst af,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2</nr>
+      <para>veroordeelt [verzoekster] in de proceskosten van € 1.298,00, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met de kosten van betekening als [verzoekster] niet tijdig aan de veroordelingen voldoet en de beschikking daarna wordt betekend,</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ten aanzien van de verzoeken van [verweerder]</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3</nr>
+      <para>verklaart voor recht dat het opzegverbod tijdens ziekte van kracht is;</para>
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4</nr>
+      <para>matigt de wettelijke verhoging ex artikel 7:625 BW en wettelijke rente over de niet-tijdige betaling van het salaris over de periode vanaf 31 augustus 2026 tot en met 7 september 2026 tot nihil;</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">In het incident</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5</nr>
+      <para>compenseert de proceskosten in het incident zodanig dat iedere partij de eigen kosten draagt;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6</nr>
+      <para>wijst af het meer of anders verzochte.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+      <para />
+      <para />
+      <para />
+      <informaltable>
+        <tgroup cols="3">
+          <colspec colname="colA" />
+          <colspec colname="colB" />
+          <colspec colname="colC" />
+          <tbody>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para>Deze beschikking is gegeven door mr. C.J.M. Hendriks en door mr. I.L. Rijnbout in het openbaar uitgesproken op 20 november 2026.</para>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+      <para />
+      <para />
+      <parablock>
+        <para>184</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <footnote id="_6463df5a-9716-40b6-ae77-a248d7e69e94" label="1">
+    <para> Hoge Raad 15 april 2005, ECLI:NL:HR:AS2713 en Hoge Raad 15 april 2005, ECLI:NL:HR:AS2030.</para>
+  </footnote>
+  <footnote id="_43fa46a6-0a20-47a5-bf41-ce4fa09d9e96" label="2">
+    <para> Artikel 7:671b lid 2 BW</para>
+  </footnote>
+  <footnote id="_fa89d587-67d7-4116-8444-42ae107c2145" label="3">
+    <para> Artikel 7:671b lid 6 onder a BW</para>
+  </footnote>
+  <footnote id="_785da6eb-e97f-4180-a100-197048d8a581" label="4">
+    <para> Artikel 7:611 BW</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

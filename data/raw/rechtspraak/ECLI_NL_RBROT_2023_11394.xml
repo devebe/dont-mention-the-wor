@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2023:11394</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T15:59:16</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-12-05</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2023-10-27</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">10322913 CV EXPL 23-4076</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2023-1493</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2023-1493</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2023:11394">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2023:11394</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-12-08T14:53:38</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-12-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2023:11394 Rechtbank Rotterdam , 27-10-2023 / 10322913 CV EXPL 23-4076</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2023:11394:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Overgang van onderneming.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2023:11394:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+<uitspraak.info>
+<bridgehead role="bold">
+RECHTBANK ROTTERDAM
+</bridgehead>
+<para />
+<parablock>
+<para>
+locatie Rotterdam
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+zaaknummer: 10322913 CV EXPL 23-4076
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+datum uitspraak: 27 oktober 2023
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+<emphasis role="bold">
+Vonnis van de kantonrechter
+</emphasis>
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+in de zaak van
+</para>
+</parablock>
+<para />
+</uitspraak.info>
+<section>
+<title>
+<nr>
+1
+</nr>
+[eiser01] ,
+</title>
+<para>
+woonplaats: [woonplaats01] ,
+</para>
+<para>
+<emphasis role="bold">
+2. [eiser02]
+</emphasis>
+,
+</para>
+<para>
+woonplaats: [woonplaats02] ,
+</para>
+<para>
+<emphasis role="bold">
+3. [eiser03]
+</emphasis>
+,
+</para>
+<para>
+woonplaats: [woonplaats03] ,
+</para>
+<para>
+<emphasis role="bold">
+4. [eiser04]
+</emphasis>
+,
+</para>
+<parablock>
+<para>
+woonplaats: [woonplaats04],
+</para>
+<para>
+eisers in conventie,
+</para>
+<para>
+verweerders in (voorwaardelijke) reconventie,
+</para>
+<para>
+gemachtigde: mr. M.J. Blom, werkzaam bij FNV te Rotterdam,
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+tegen
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+de rechtspersoon naar vreemd recht
+</para>
+<para>
+<emphasis role="bold">
+HDI Global SE
+</emphasis>
+,
+</para>
+<para>
+vestigingsplaats: Hannover (Duitsland), kantooradres: Rotterdam,
+</para>
+<para>
+gedaagde in conventie,
+</para>
+<para>
+eiseres in (voorwaardelijke) reconventie,
+</para>
+<para>
+gemachtigden: mr. M. Middeldorp en mr. S. Vrij te Haarlem.
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+Eisers in conventie worden hierna aangeduid als “ [eiser01] ”, “ [eiser02] ”, “ [eiser03] ” en “ [eiser04] ” en gezamenlijk als “ [eisers01] ” Gedaagde in conventie wordt hierna aangeduid als “HDI”.
+</para>
+</parablock>
+<para />
+</section>
+<section>
+<title>
+<nr>
+1
+</nr>
+De procedure
+</title>
+<paragroup>
+<nr>
+1.1.
+</nr>
+<para>
+Het dossier bestaat uit de volgende processtukken:
+</para>
+<itemizedlist mark="-">
+<listitem>
+<para>
+de dagvaarding van 30 januari 2023, met producties;
+</para>
+</listitem>
+<listitem>
+<para>
+het antwoord met voorwaardelijke eis in reconventie (tegeneis), met producties;
+</para>
+</listitem>
+<listitem>
+<para>
+de spreekaantekeningen van HDI, met producties.
+</para>
+</listitem>
+</itemizedlist>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+1.2.
+</nr>
+<para>
+Op 2 augustus 2023 is de zaak tijdens een mondelinge behandeling met partijen besproken. [eiser01] , [eiser02] , [eiser03] en [eiser04] zijn daarbij in persoon verschenen, bijgestaan door de gemachtigde voornoemd. Aan de zijde van HDI is verschenen [naam01] , hoofd HR, [naam02] , hoofd afdeling claims, [naam03] , senior HR business partner, en [naam04]<?linebreak?>[naam04] , general counsel, bijgestaan door de gemachtigden voornoemd.
+</para>
+<para />
+<para />
+</paragroup>
+</section>
+<section>
+<title>
+<nr>
+2
+</nr>
+De feiten
+</title>
+<paragroup>
+<nr>
+2.1.
+</nr>
+<para>
+HDI is een verzekeraar die onderdeel uitmaakt van de [bedrijf01] .
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.2.
+</nr>
+<para>
+Eén van de verzekeringsportefeuilles van HDI was de portefeuille Motorrijtuigverzekering. Binnen die portefeuille werden verschillende producten aangeboden. Bij deze portefeuille waren de volgende afdelingen en teams betrokken:
+</para>
+<itemizedlist mark="-">
+<listitem>
+<para>
+de afdeling Underwriting: deze afdeling hield zich onder andere bezig met het afsluiten (de acceptatie) van verzekeringen;
+</para>
+</listitem>
+<listitem>
+<para>
+de afdeling Operations: deze afdeling verrichtte ondersteunende werkzaamheden bij de uitvoering van de verzekeringsovereenkomsten (waaronder het aanmaken van nieuwe schadeclaims);
+</para>
+</listitem>
+<listitem>
+<para>
+het team Motor van de afdeling Claims: dit team was gespecialiseerd in de behandeling en afwikkeling van schades voortvloeiende uit de portefeuille Motorrijtuigverzekering.
+</para>
+</listitem>
+</itemizedlist>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.3.
+</nr>
+<para>
+[eiser01] , [eiser02] , [eiser03] en [eiser04] zijn op respectievelijk 1 juli 2001, 1 december 1998, 12 juli 1993 en 2 oktober 2015 in dienst getreden bij HDI. [eiser01] en [eiser02] waren tot 1 juli 2022 werkzaam in de functie van schadebehandelaar binnen het team Motor van de afdeling Claims. [eiser03] en [eiser04] waren tot 1 juli 2022 werkzaam op de afdeling Operations.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.4.
+</nr>
+<para>
+HDI heeft, met goedkeuring van haar ondernemingsraad, de portefeuille Motorrijtuigverzekering per 1 juli 2021 gefaseerd afgebouwd. Op 1 januari 2022 was deze portefeuille volledig in “run off”, in die zin dat vanaf deze datum geen nieuwe motorrijtuigverzekeringen meer werden aangeboden. Als gevolg hiervan konden er geen schadegevallen uit nieuwe polissen ontstaan. De schadebehandelaars van het team Motor van de afdeling Claims en hun ondersteunende medewerkers van de afdeling Operations hebben hun werkzaamheden voortgezet. Binnen de afdeling Underwriting heeft, met goedkeuring van de ondernemingsraad van HDI, in juli 2021 een reorganisatie plaatsgevonden, aangezien de werkzaamheden van het team Motor van de afdeling Underwriting door de run off kwamen te vervallen. De werknemers van het Motorteam van de afdeling Underwriting zijn op basis van het met de vakbonden afgesloten Sociaal Plan boventallig verklaard.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.5.
+</nr>
+<para>
+HDI heeft, met goedkeuring van haar ondernemingsraad, de run off portefeuille per 1 juli 2022 aan [bedrijf02] (hierna: [bedrijf02] ) overgedragen. Voor de feitelijke voortzetting van de schadeafwikkeling van de run off portefeuille heeft [bedrijf03] (hierna: [bedrijf03] ), die net als HDI in Rotterdam is gevestigd, geselecteerd. Op het moment dat de run off portefeuille van HDI overging naar [bedrijf02] , is de schadeafwikkeling van deze portefeuille direct (in een ondeelbaar moment) overgegaan op [bedrijf03] .
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.6.
+</nr>
+<para>
+[eisers01] zijn met ingang van 1 juli 2022 werkzaam bij [bedrijf03] in de functie van (ondersteunend) schadebehandelaar van de run off portefeuille en ontvangen hun salaris van [bedrijf03] .
+</para>
+<para />
+</paragroup>
+</section>
+<section>
+<title>
+<nr>
+3
+</nr>
+Het geschil
+</title>
+<paragroup>
+<nr>
+3.1.
+</nr>
+<para>
+[eisers01] eisen samengevat:
+</para>
+<itemizedlist mark="-">
+<listitem>
+<para>
+te verklaren voor recht dat er bij [eisers01] geen sprake is van een overgang van onderneming van HDI naar [bedrijf04], [bedrijf02] en/of [bedrijf03] ;
+</para>
+</listitem>
+<listitem>
+<para>
+HDI te veroordelen tot vaststelling van boventalligheid van [eisers01] conform artikel 3.2.3 van het toepasselijke Sociaal Plan;
+</para>
+</listitem>
+<listitem>
+<para>
+HDI te veroordelen tot naleving van de bepalingen van het Sociaal Plan, meer in het bijzonder Hoofdstuk 4 (bemiddeling van baan naar baan), Hoofdstuk 5 (financiële gevolgen beëindiging van het dienstverband) en Hoofdstuk 6 (vrijstelling van werk, niet gehouden zijn aan het concurrentiebeding);
+</para>
+</listitem>
+<listitem>
+<para>
+HDI te veroordelen tot beëindiging van de arbeidsovereenkomst met inachtneming van de van toepassing zijnde opzegtermijn;
+</para>
+</listitem>
+<listitem>
+<para>
+alles op straffe van verbeurte van een dwangsom van € 500,- per dag dat HDI in gebreke blijft aan de vorderingen te voldoen;
+</para>
+</listitem>
+<listitem>
+<para>
+HDI te veroordelen in de proceskosten;
+</para>
+</listitem>
+<listitem>
+<para>
+het vonnis uitvoerbaar bij voorraad te verklaren.
+</para>
+</listitem>
+</itemizedlist>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.2.
+</nr>
+<parablock>
+<para>
+[eisers01] baseren de eis op het volgende.
+</para>
+<para>
+Er is geen sprake van een overgang van onderneming van [eisers01] naar [bedrijf02] / [bedrijf03] . Aan de vereisten van een economische eenheid en identiteitsbehoud is niet voldaan. De afdeling Underwriting is komen te vervallen bij HDI en de activiteiten die voor de overdracht naar [bedrijf02] / [bedrijf03] werden verricht zijn niet te vergelijken met de activiteiten van na de overdracht. Voor de overgang had het verzekeringspakket een andere omvang dan daarna. Alleen de werkzaamheden met betrekking tot de schadeafhandeling van de run off portefeuille zijn overgegaan op [bedrijf02] / [bedrijf03] . Dat werk was op 1 juli 2022 opgedroogd. Ook zijn de materiële of immateriële activa niet overgedragen. [eisers01] stellen zich daarom op het standpunt dat zij in dienst zijn gebleven bij HDI. Hun functies zijn echter op basis van het Sociaal Plan komen te vervallen, waardoor [eisers01] boventallig verklaard dienen te worden. [eisers01] komen daarom in aanmerking voor de voorzieningen uit het Sociaal Plan en hun arbeidsovereenkomsten dienen beëindigd te worden.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.3.
+</nr>
+<para>
+HDI is het niet eens met de eis en eist zelf voorwaardelijk samengevat:
+</para>
+<itemizedlist mark="-">
+<listitem>
+<para>
+[eisers01] hoofdelijk te veroordelen tot terugbetaling van de pensioencompensatie die HDI in het kader van de overgang van onderneming aan [eisers01] heeft voldaan en te bepalen dat het verschuldigde bedrag binnen één maand na de datum van het vonnis aan HDI moet worden voldaan, bij gebreke waarvan [eisers01] wettelijke rente zijn verschuldigd;
+</para>
+</listitem>
+<listitem>
+<para>
+voor recht te verklaren dat [eisers01] jegens HDI geen aanspraak hebben op enige (na)betaling over de periode waarin zij van [bedrijf03] loon (hebben) ontvangen;
+</para>
+</listitem>
+<listitem>
+<para>
+[eisers01] hoofdelijk te veroordelen in de proces- en nakosten, met rente;
+</para>
+</listitem>
+<listitem>
+<para>
+het vonnis uitvoerbaar bij voorraad te verklaren.
+</para>
+</listitem>
+</itemizedlist>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.4.
+</nr>
+<parablock>
+<para>
+HDI voert het volgende aan.
+</para>
+<para>
+Er is wel degelijk sprake van een overgang van onderneming van [eisers01] (via [bedrijf02] ) naar [bedrijf03] . [eisers01] zijn per 1 juli 2022 bij [bedrijf03] in dienst getreden. Na het afstoten van het onderdeel Underwriting is een nieuwe economische eenheid binnen HDI ontstaan (“Motor”) die de run off portefeuille van de Motorrijtuigverzekeringen (het afwikkelen van schades) behandelde. Dit onderdeel van de onderneming is op grond van een overeenkomst (via [bedrijf02] ) als geheel overgegaan naar [bedrijf03] . HDI heeft alle werkzaamheden die samenhingen met de run off portefeuille alsmede alle activa behorende tot de economische eenheid (via [bedrijf02] ) aan [bedrijf03] overgedragen. Ook de werknemers die aan dit onderdeel van de onderneming konden worden toegerekend zijn overgegaan. De aard van de onderneming (het afwikkelen van schades behorende tot de run off portefeuille) is onveranderd gebleven. Het werk dat [eisers01] na de overgang van onderneming verrichten is exact hetzelfde als voor de overgang. De betrokken werknemers hebben hun werk bij [bedrijf03] kunnen voortzetten op dezelfde wijze als zij dat bij HDI zouden hebben gedaan als de onderneming niet was overgedragen. Op het moment van de overgang was sprake van een forse werkvoorraad met betrekking tot de run off portefeuille. Van een opgedroogde portefeuille op het moment van de overgang is dan ook geen sprake.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.5.
+</nr>
+<para>
+Ook in geval wordt geoordeeld dat geen sprake is van een overgang van onderneming moeten de vorderingen van [eisers01] worden afgewezen, nu toewijzing van deze vorderingen naar maatstaven van redelijkheid en billijkheid onaanvaardbaar is. [eisers01] hebben hun rechten verwerkt, althans zij hebben te laat geklaagd. [eisers01] hebben ook geen belang bij hun vorderingen.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.6.
+</nr>
+<para>
+Indien wordt geoordeeld dat geen sprake is van een overgang van onderneming, dan leidt dit er niet automatisch toe dat [eisers01] boventallig zijn op basis van het Sociaal Plan. De kantonrechter kan HDI ook niet verplichten tot het vaststellen van de boventalligheid van [eisers01] Deze vordering mist een wettelijke basis. Als geen sprake is van boventalligheid, dan is het Sociaal Plan niet van toepassing. Indien wel sprake is van boventalligheid, dan is het Sociaal Plan van toepassing en dan zal HDI het Sociaal Plan naleven. De door [eisers01] gevorderde beëindiging van de arbeids-overeenkomsten had bij verzoekschrift ingesteld moeten worden. [eisers01] hebben de verkeerde procesingang gekozen. Deze vordering mist ook een wettelijke basis. Er bestaat geen ontslagplicht in geval van boventalligheid, zodat de kantonrechter die plicht ook niet kan opleggen aan HDI.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.7.
+</nr>
+<parablock>
+<para>
+HDI baseert de voorwaardelijke tegeneis op het volgende.
+</para>
+<para>
+Indien wordt geoordeeld dat geen sprake is van een overgang van onderneming en dat [eisers01] nog in dienst zijn bij HDI, zijn [eisers01] gehouden om de door HDI betaalde pensioencompensatie terug te betalen. Deze pensioencompensatie is dan ten onrechte aan [eisers01] voldaan. Ook hebben [eisers01] in dat geval geen aanspraak op enige (na)betaling over de periode waarin zij van [bedrijf03] loon (hebben) ontvangen.
+</para>
+</parablock>
+<para />
+</paragroup>
+</section>
+<section role="overwegingen">
+<title>
+<nr>
+4
+</nr>
+De beoordeling
+</title>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+overgang van onderneming
+</emphasis>
+</para>
+</parablock>
+<para />
+<paragroup>
+<nr>
+4.1.
+</nr>
+<para>
+Ter beoordeling staat de vraag of [eisers01] per 1 juli 2022 op grond van een overgang van onderneming in dienst zijn getreden bij [bedrijf02] / [bedrijf03] . HDI heeft onweersproken gesteld dat [eisers01] niet op grond van een overgang van onderneming in dienst zijn getreden bij [bedrijf04], zodat daarvan wordt uitgegaan.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.2.
+</nr>
+<para>
+Bij de beantwoording van de hiervoor vermelde vraag wordt vooropgesteld dat de wettelijke bepalingen omtrent de overgang van onderneming zijn neergelegd in artikel 7:662 e.v. BW. De artikelen zijn een uitwerking van hetgeen is bepaald in Richtlijn 2001/23/EG (hierna: de Richtlijn) inzake de onderlinge aanpassing van de wetgevingen van de lidstaten betreffende het behoud van de rechten van de werknemers bij overgang van ondernemingen, vestigingen of onderdelen van ondernemingen of vestigingen. De Richtlijn heeft tot doel om ook bij verandering van ondernemer de continuïteit te waarborgen van de in het kader van een onderneming bestaande rechtsverhoudingen. In artikel 7:662 lid 1 sub a BW is bepaald dat onder een overgang van (een deel van de) onderneming wordt verstaan: “de overgang, ten gevolge van een overeenkomst, een fusie of een splitsing, van een economische eenheid die haar identiteit behoudt”. Ingevolge artikel 7:663 BW gaan door de overgang van een onderneming de rechten en verplichtingen die op het tijdstip van die overgang voor de werkgever in die onderneming voortvloeien uit een arbeidsovereenkomst tussen hem en een daar werkzame werknemer, van rechtswege over op de verkrijger.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+krachtens overeenkomst
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.3.
+</nr>
+<para>
+Tussen partijen is niet in geschil dat de overgang van de activiteiten met betrekking tot de run off portefeuille van de motorrijtuigverzekeringen van HDI naar [bedrijf02] op grond van een overeenkomst heeft plaatsgevonden en dat op het moment dat deze portefeuille van HDI overging naar [bedrijf02] op 1 juli 2022, de schadeafwikkeling van deze portefeuille in een ondeelbaar moment is overgegaan op [bedrijf03] . De kantonrechter gaat dan ook van de juistheid hiervan uit. Aan de voorwaarde “overdracht krachtens overeenkomst” is derhalve voldaan.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+economische eenheid
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.4.
+</nr>
+<para>
+Ingevolge artikel 7:662 lid 1 sub b BW wordt onder een economische eenheid verstaan: “een geheel van georganiseerde middelen, bestemd tot het ten uitvoer brengen van een al dan niet hoofdzakelijk economische activiteit”. Van een economische eenheid is sprake als deze eenheid voldoende gestructureerd en autonoom is. Voor toepassing van de Richtlijn is vereist dat sprake is van een georganiseerd geheel van elementen waarmee de activiteiten of bepaalde activiteiten van de overdragende onderneming duurzaam kunnen worden voortgezet (HvJ EG 19 september 1995, ECLI:EU:C:1995:290 (Ole Rygaard)).
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.5.
+</nr>
+<para>
+In de onderhavige situatie staat tussen partijen vast dat de verzekeringsportefeuille Motorrijtuigverzekering van HDI aanvankelijk uit drie onderdelen bestond, namelijk Underwriting, Operations en Claims, dat het onderdeel Underwriting als gevolg van het besluit om geen nieuwe motorrijtuigverzekeringen meer af te sluiten en de daarop volgende reorganisatie reeds per 1 juli 2021 is opgehouden te bestaan (voor wat betreft de “tak” motorrijtuigverzekering) en dat vanaf die datum de verzekeringsportefeuille nog bestond uit de onderdelen Operations en Claims. Verder staat vast dat deze (afgeslankte) afdeling “Motor”, die verantwoordelijk was voor de activiteiten met betrekking tot de schadeafwikkeling van de run off portefeuille, vanaf 1 juli 2021 onafgebroken en zelfstandig is blijven functioneren tot de overdracht van de portefeuille aan [bedrijf02] / [bedrijf03] op 1 juli 2022. Geoordeeld moet dan ook worden dat reeds een jaar voor de overdracht een nieuwe (afgeslankte) economische eenheid (een deel van de onderneming van HDI), waarmee een economische activiteit met een eigen doelstelling kan worden uitgeoefend, is ontstaan. Niet in geschil is dat [eisers01] tot 1 juli 2022 bij HDI onafgebroken werkzaam waren binnen deze eenheid als (ondersteunend) schadebehandelaars van de run off portefeuille. Niet kan dus worden gezegd dat het werk van [eisers01] op het moment van de overgang van deze portefeuille per 1 juli 2022 volledig was “opgedroogd”.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+identiteitsbehoud
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.6.
+</nr>
+<parablock>
+<para>
+Nu de (afgeslankte) afdeling Motor als een economische eenheid moet worden aangemerkt, komt de vraag aan de orde of de identiteit van deze economische eenheid is behouden. Bij de beantwoording van die vraag moet rekening worden gehouden met alle kenmerkende feitelijke omstandigheden, zoals de aard van de betrokken onderneming, het al dan niet overdragen van de materiële activa, de waarde van de immateriële activa op het tijdstip van de overdracht, het al dan niet overnemen van het personeel, het al dan niet overdragen van de klantenkring, de mate waarin de voor en na de overdracht verrichte activiteiten met elkaar overeenkomen en de duur van een eventuele onderbreking van die activiteiten (HvJ EG, 18 maart 1986, ECLI:EU:C:1986:127 (Spijkers)).
+</para>
+<para>
+Naar het oordeel van de kantonrechter is de identiteit van de economische eenheid behouden gebleven. Daartoe wordt als volgt overwogen.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.7.
+</nr>
+<parablock>
+<para>
+De activiteiten met betrekking tot de schadeafhandeling van de run off portefeuille moeten als arbeidsintensief worden aangemerkt. Zonder de gespecialiseerde medewerkers op dit gebied (onder wie [eisers01] ) kunnen de werkzaamheden immers niet uitgevoerd worden. Tussen partijen is niet in geschil dat [bedrijf03] zowel de betrokken activiteiten (de werkzaamheden met betrekking tot de schadeafhandeling van de run off portefeuille) onafgebroken heeft voortgezet als het personeel van HDI dat met deze taak was belast heeft overgenomen. Ook heeft HDI onweersproken gesteld dat zij alle zaken die nodig zijn voor de activiteiten, waaronder klant- en verzekeringsgegevens, schadedossiers, data en vorderingen, heeft overgedragen aan [bedrijf03] . Door [eisers01] is ook niet betwist dat zij op het moment van de overgang van de activiteiten met betrekking tot de run off portefeuille op 1 juli 2022 naar [bedrijf03] zonder onderbreking dezelfde werkzaamheden bleven uitvoeren als de werkzaamheden die zij voorheen verrichtten per 1 juli 2021 bij HDI.
+</para>
+<para>
+[eisers01] hebben tijdens de mondelinge behandeling meegedeeld dat ook hun functiebenaming hetzelfde is gebleven. [eisers01] hebben nog wel gesteld dat zij niet specifiek zijn opgeleid voor de behandeling van letselschades, maar niet in geschil is dat zij dat werk ook niet doen bij [bedrijf03] . [eisers01] hebben zelf verklaard dat [bedrijf03] voor dat werk andere medewerkers heeft aangetrokken.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.8.
+</nr>
+<para>
+Weliswaar ligt het in de lijn der verwachting dat op enig moment geen schademeldingen meer voortvloeien uit de run off portefeuille en dat [eisers01] (ook) andere taken moeten gaan verrichten bij [bedrijf03] , maar dat doet niet af aan het oordeel dat de identiteit van de economische eenheid ten tijde van de overdracht behouden is gebleven. Ook in geval HDI de run off portefeuille niet had verkocht, zouden die werkzaamheden naar verwachting op enig moment eindigen.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+conclusie
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.9.
+</nr>
+<para>
+Het voorgaande leidt tot de conclusie dat sprake is van een economische eenheid die is overgegaan op een verkrijgende partij, [bedrijf02] / [bedrijf03] en dat de economische eenheid haar identiteit heeft behouden. Daaruit vloeit voort dat sprake is van een overgang van (een deel van een) onderneming in de zin van artikel 7:662 BW en dat op de voet van artikel 7:663 BW alle rechten en verplichtingen die op het tijdstip van de overgang voortvloeiden uit de arbeidsovereenkomsten met [eisers01] van rechtswege zijn overgegaan van HDI (via [bedrijf02] ) op [bedrijf03] . Dit betekent dat de door [eisers01] gevorderde verklaring voor recht dat geen sprake is van een overgang van onderneming wordt afgewezen. Dit leidt er reeds hierom toe dat de overige vorderingen evenmin toewijsbaar zijn. Het verweer van HDI dat [eisers01] de verkeerde procesingang hebben gekozen voor wat betreft de gevorderde beëindiging van de arbeidsovereenkomsten behoeft dan ook geen beoordeling en beslissing meer.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.10.
+</nr>
+<para>
+Nu hiervoor is geoordeeld dat sprake is van een overgang van onderneming, komt de kantonrechter niet toe aan de (beoordeling van de) voorwaardelijke vordering van HDI.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.11.
+</nr>
+<para>
+Hetgeen verder nog door partijen is aangevoerd, kan tot geen ander oordeel leiden en behoeft daarom geen (nadere) bespreking.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+proceskosten
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.12.
+</nr>
+<para>
+[eisers01] krijgen ongelijk en moeten daarom de proceskosten betalen (artikel 237 Rv). De kantonrechter stelt deze kosten in conventie aan de kant van HDI tot vandaag vast op € 792,- aan salaris voor de gemachtigden (2 punten x € 396,-). De kosten in voorwaardelijke reconventie worden vastgesteld op nihil, omdat die vordering voortkwam uit het verweer in conventie. Voor kosten die HDI maakt na deze uitspraak moeten [eisers01] een bedrag betalen van € 132,-. Hier kan nog een bedrag bijkomen als de uitspraak wordt betekend. In dit vonnis hoeft hierover niet apart te worden beslist (ECLI:NL:HR:2022:853). De wettelijke rente wordt toegewezen.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+uitvoerbaarheid bij voorraad
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+4.13.
+</nr>
+<para>
+Dit vonnis wordt, voor zover het de veroordeling in de proceskosten betreft, uitvoerbaar bij voorraad verklaard (artikel 233 Rv).
+</para>
+<para />
+</paragroup>
+</section>
+<section role="beslissing">
+<title>
+<nr>
+5
+</nr>
+De beslissing
+</title>
+<para>
+De kantonrechter:
+</para>
+<para />
+<paragroup>
+<nr>
+5.1.
+</nr>
+<para>
+wijst de vordering van [eisers01] af;
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+5.2.
+</nr>
+<para>
+veroordeelt [eisers01] hoofdelijk, des de één betalende de ander zal zijn bevrijd, in de proceskosten in conventie en in voorwaardelijke reconventie, die aan de kant van HDI tot vandaag worden vastgesteld op € 792,-, met de wettelijke rente zoals bedoeld in artikel 6:119 BW over dat bedrag vanaf de vijftiende dag na vandaag tot de dag dat volledig is betaald;
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+5.3.
+</nr>
+<para>
+verklaart dit vonnis voor zover het de veroordeling betreft uitvoerbaar bij voorraad en wijst af het meer of anders gevorderde.
+</para>
+<para />
+<parablock>
+<para>
+Dit vonnis is gewezen door mr. K.J. Bezuijen en in het openbaar uitgesproken.
+</para>
+<para>
+764
+</para>
+</parablock>
+<para />
+</paragroup>
+</section>
+</uitspraak>
+</open-rechtspraak>

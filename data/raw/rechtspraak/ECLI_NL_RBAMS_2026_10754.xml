@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBAMS:2026:10754</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-11-12T08:02:08</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-11-02</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Amsterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-09-29</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11938875 CV EXPL 25-14813</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#bodemzaak">Bodemzaak</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#proceskostenveroordeling">Proceskostenveroordeling</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#opTegenspraak">Op tegenspraak</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>Sdu Nieuws Arbeidsrecht 2026/363</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBAMS:2026:10754">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBAMS:2026:10754</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-11-03T11:21:56</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-11-05</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBAMS:2026:10754 Rechtbank Amsterdam , 29-09-2026 / 11938875 CV EXPL 25-14813</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBAMS:2026:10754:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Geschil over bepalingen in de oude en nieuwe cao. Welke cao is van toepassing en hoe moeten de bepalingen worden toegepast?</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBAMS:2026:10754:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">AMSTERDAM</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer: 11938875 \ CV EXPL  25-14813</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Vonnis van 29 september 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>
+      [eiser 1], </title>
+    <parablock>
+      <para>wonende te [woonplaats 1],<?linebreak?>2. <emphasis role="bold">[eiser 2]</emphasis>, </para>
+      <para>wonende te [woonplaats 2],<?linebreak?>3. <emphasis role="bold">[eiser 3]</emphasis>, </para>
+      <para>wonende te [woonplaats 3],<?linebreak?>4. <emphasis role="bold">[eiser 4]</emphasis>, </para>
+      <para>wonende te [woonplaats 2],<?linebreak?>5. <emphasis role="bold">[eiser 5]</emphasis>, </para>
+      <para>wonende te [woonplaats 4],<?linebreak?>6. <emphasis role="bold">[eiser 6]</emphasis>, </para>
+      <para>te [woonplaats 5],<?linebreak?>7. <emphasis role="bold">[eiser 7]</emphasis>, </para>
+      <para>wonende te [woonplaats 6],<?linebreak?>8. <emphasis role="bold">[eiser 8]</emphasis>, </para>
+      <para>wonende te [woonplaats 7],<?linebreak?>9. <emphasis role="bold">[eiser 9]</emphasis>, </para>
+      <para>wonende te [woonplaats 8],<?linebreak?>10. <emphasis role="bold">[eiser 10]</emphasis>, </para>
+      <para>wonende te [woonplaats 3],<?linebreak?>11. <emphasis role="bold">[eiser 11]</emphasis>, </para>
+      <para>te [woonplaats 9],<?linebreak?>12. <emphasis role="bold">[eiser 12]</emphasis>, </para>
+      <para>wonende te [woonplaats 10],<?linebreak?>13. <emphasis role="bold">[eiser 13]</emphasis>, </para>
+      <para>wonende te [woonplaats 11],<?linebreak?>14. <emphasis role="bold">[eiser 14]</emphasis>, </para>
+      <para>wonende te [woonplaats 12],<?linebreak?>15. <emphasis role="bold">[eiser 15]</emphasis>, </para>
+      <para>wonende te [woonplaats 13],<?linebreak?>16. <emphasis role="bold">[eiser 16]</emphasis>, </para>
+      <para>wonende te [woonplaats 14],<?linebreak?>17. <emphasis role="bold">[eiser 17]</emphasis>, </para>
+      <para>t wonende e [woonplaats 15],<?linebreak?>18. <emphasis role="bold">[eiser 18]</emphasis>, </para>
+      <para>wonende te [woonplaats 4],</para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>19</nr>
+      [eiser 19], </title>
+    <parablock>
+      <para>wonende te [woonplaats 16],<?linebreak?>20. <emphasis role="bold">[eiser 20]</emphasis>, </para>
+      <para>wonende te [woonplaats 17],<?linebreak?>21. <emphasis role="bold">[eiser 21]</emphasis>, </para>
+      <para>wonende te [woonplaats 18],<?linebreak?>22. <emphasis role="bold">[eiser 22]</emphasis>, </para>
+      <para>wonende te [woonplaats 6],<?linebreak?>23. <emphasis role="bold">[eiser 23]</emphasis>, </para>
+      <para>wonende te [woonplaats 19],<?linebreak?>24. <emphasis role="bold">[eiser 24]</emphasis>, </para>
+      <para>wonende te [woonplaats 20],<?linebreak?>25. <emphasis role="bold">[eiser 25]</emphasis>, </para>
+      <para>wonende te [woonplaats 4],</para>
+    </parablock>
+    <para>26. <emphasis role="bold">[eiser 26]</emphasis>, </para>
+    <para>wonende te [woonplaats 21],</para>
+    <para>27. <emphasis role="bold">[eiser 27]</emphasis>, </para>
+    <para>wonende te [woonplaats 21],</para>
+    <para>28. <emphasis role="bold">[eiser 28]</emphasis>, </para>
+    <para>wonende te [woonplaats 22],</para>
+    <para>29. <emphasis role="bold">[eiser 29]</emphasis>, </para>
+    <para>wonende te [woonplaats 4],</para>
+    <para>30. <emphasis role="bold">[eiser 30]</emphasis>, </para>
+    <parablock>
+      <para>wonende te [woonplaats 23],</para>
+      <para>eisende partijen,</para>
+      <para>hierna samen te noemen: eisers,</para>
+      <para>gemachtigde: mr. R. Sauer,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">de besloten vennootschap HEMA B.V.</emphasis>, </para>
+      <para>gevestigd te Amsterdam,</para>
+      <para>gedaagde partij,</para>
+      <para>hierna te noemen: Hema,</para>
+      <para>gemachtigde: mr. J.H. Even.</para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <para>- de dagvaarding van 20 oktober 2025 met producties,</para>
+      <para>- de conclusie van antwoord met producties,</para>
+      <para>- het instructievonnis,</para>
+      <para>- de dagbepaling mondelinge behandeling.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De mondelinge behandeling heeft plaatsgevonden op 7 mei 2026. Van de eisers zijn er 26 in persoon verschenen. De overige eisers zijn niet zelf verschenen, maar zijn vertegenwoordigd door hun gemachtigde, die alle eisers bijstaat. Namens Hema zijn verschenen [naam 1] ([functie 1]), [naam 2] ([functie 2]) en [naam 3] ([functie 3]), bijgestaan door de gemachtigde. Partijen hebben ter zitting hun standpunten nader toegelicht, de gemachtigden mede aan de hand van spreekaantekeningen, en vragen van de kantonrechter beantwoord. Vervolgens is een datum voor vonnis bepaald.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>Eisers zijn in dienst (geweest) van Hema. Hun werk is onderverdeeld in de functies hulpverkoopmedewerker, verkoopmedewerker, teamleider en chauffeur.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Hema valt onder de werkingssfeer van de cao Retail Non-Food (hierna: RNF cao), maar paste tot 1 juli 2023 op al haar medewerkers de Hema cao toe. Hema kreeg tot 1 juli 2023 dispensatie van de regelmatig algemeen verbindend verklaarde (hierna: avv) RNF cao. De laatste Hema cao had een looptijd van 1 juni 2019 tot en met 31 december 2020. Deze cao is twee keer voor een periode van steeds een jaar stilzwijgend verlengd, totdat de cao door Hema rechtsgeldig is opgezegd tegen 31 december 2022.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>De Hema cao is geïncorporeerd in de arbeidsovereenkomsten van eisers.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Voor sommige functiegroepen, waaronder de chauffeurs,  was het Hema cao salaris niet markconform en daarom heeft Hema op 2 oktober 2019 de ondernemingsraad van de Hema (hierna: HOR) instemming gevraagd om voor deze functiegroepenaanvullende salarisschalen (hierna: doelgroepschalen) vast te stellen. Dit zijn salarisschalen boven het niveau van de Hema cao. In de bijlage van de instemmingsaanvraag van de Hema aan de HOR staat onder meer het volgende:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“Om een marktconform arbeidsvoorwaardenpakket voor chauffeurs te kunnen bieden, adviseren wij de salarisschaal E aan te passen naar de TLN CAO met een kleine opslag ter compensatie voor de zaterdagtoeslag die HEMA niet kent. Daarnaast stellen we voor medewerkers fulltime (38 uur) aan te stellen De systematiek zal verder conform de HEMA CAO plaatsvinden waarbij eens per 2 jaar zal worden beoordeeld of de salarisschalen nog in lijn zijn met de TLN CAO en waar nodig weer in lijn worden gebracht.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op 21 oktober 2019 heeft de HOR hiervoor instemming verleend.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Per 2020 heeft Hema de doelgroepschalen vastgesteld, waarbij de salarisschalen van de chauffeurs in lijn werden gebracht met die uit de cao Beroepsgoederenvervoer (hierna: TLN cao).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Hema heeft haar medewerkers eind 2022/begin 2023 op de hoogte gesteld van de overstap van de Hema cao naar de RNF cao, onder meer omdat de Hema cao en de RNF cao de afgelopen jaren steeds meer bij elkaar zijn gekomen en de partijen bij de RNF cao daarom niet meer bereid waren Hema van toepassing van de RNF cao te dispenseren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <parablock>
+        <para>Bij brief van 10 mei 2023 heeft Hema haar werknemers gevraagd om door middel van het ondertekenen van de hen toegezonden brief in te stemmen met de exclusieve toepassing van de RNF cao, onder gelijktijdige toepassing van de overgangsregeling en bedrijfseigen regelingen. In deze brief staat verder onder meer:</para>
+        <para>
+          <emphasis role="italic">“(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Teken je liever niet?</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Iedereen die bij Hema werkt, gaat over naar de RNF cao, ook als je deze brief niet tekent. Als je niet tekent blijft naast de RNF cao ook de voormalige Hema cao voor jou gelden, maar alléén op de onderdelen waar deze positief afwijkt van de RNF cao. De aanvullende bedrijfseigen regelingen en de overgangsregeling gelden dan niet voor jou. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Geen van de eisers heeft de brief voor akkoord ondertekend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Per 1 juli 2023 is Hema de RNF cao gaan toepassen. De van toepassing zijnde RNF cao loopt van 1 januari 2024 tot en met 31 december 2025 en is niet avv. De RNF cao heeft een minimum karakter. Eisers zijn geen lid van een werknemersorganisatie die bij de RNF cao betrokken is als onderhandelingspartij.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Partijen hebben meermaals met elkaar gecorrespondeerd over bepalingen in de cao’s met betrekking tot de opbouw van verlofuren over meeruren, de afrekening van meer- en minuren en het loongebouw van de vrachtwagenchauffeurs. Tussen partijen is in geschil hoe en of Hema de bepalingen uit de Hema cao of de RNF cao moet toepassen.   </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het geschil</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Eisers vorderen, bij vonnis uitvoerbaar bij voorraad, met terugwerkende kracht per 1 juli 2023:</para>
+      <orderedlist numeration="loweralpha">
+        <listitem>
+          <para>ten aanzien van alle eisers Hema te veroordelen tot nakoming van artikel 8.1 vierde kopje onder “<emphasis role="italic">Opbouw vakantie-uren</emphasis>”, tweede zin RNF cao, zodanig dat de vakantie-uren die eisers opbouwen over uitbetaalde meeruren ook zijn gebaseerd op hun vakantie-urenopbouw uit de Hema cao;</para>
+        </listitem>
+        <listitem>
+          <para>ten aanzien van eisers [eiser 1], [eiser 2], [eiser 3], [eiser 7], [eiser 8] en [eiser 11], in aanvulling op het gevorderde onder a., Hema te veroordelen tot nakoming van artikel 8.1 lid 3 Hema cao, in die zin dat zij recht hebben op één extra vakantie-uur per 10 uitbetaalde meeruren, voor zo lang deze arbeidsvoorwaarde gunstiger is voor de individuele eiser dan de voorwaarde uit de RNF cao;</para>
+        </listitem>
+        <listitem>
+          <para>ten aanzien van alle eisers Hema te veroordelen tot nakoming van artikel 6.1 lid 1 van de Hema cao, zodanig dat Hema tweemaal per jaar per individuele eiser de balans opmaakt van meer- en minuren, voor zo lang deze arbeidsvoorwaarde gunstiger is voor de individuele eiser dan de voorwaarde uit de RNF cao;</para>
+        </listitem>
+        <listitem>
+          <para>ten aanzien van eisers [eiser 2], [eiser 4], [eiser 7], [eiser 9], [eiser 11], [eiser 12], [eiser 17], [eiser 19], [eiser 20], [eiser 22], [eiser 24], [eiser 28] en [eiser 30] Hema te veroordelen tot nakoming van artikel 6.2 4e kopje onder “<emphasis role="italic">loonaanpassing</emphasis>” RNF cao, zodanig dat hun loongebouw geïndexeerd wordt, en dat Hema daarbovenop wordt veroordeeld tot toepassing van artikel 5.5 Hema cao ten aanzien van de halfjaarlijkse indexeringen van het loongebouw, voor zo lang deze arbeidsvoorwaarde gunstiger is voor de individuele eiser dan de voorwaarde uit de RNF cao;</para>
+        </listitem>
+        <listitem>
+          <para>ten aanzien van [eiser 2], [eiser 4], [eiser 7], [eiser 9], [eiser 11], [eiser 20], [eiser 24], [eiser 28] en [eiser 30], in aanvulling op het gevorderde onder d., Hema te veroordelen tot nabetaling van achterstallig loon;</para>
+        </listitem>
+      </orderedlist>
+      <para />
+      <parablock>
+        <para>en om Hema te veroordelen uitvoering te geven aan de vorderingen genoemd onder a. tot en met e. door:</para>
+      </parablock>
+      <parablock>
+        <para> binnen veertien dagen na betekening van het vonnis aan elke individuele eiser een schriftelijk bericht te sturen dat die eiser met terugwerkende kracht vanaf 1 juli 2023 recht heeft op – voor zover op die eiser van toepassing – de hiervoor onder a. tot en met e. genoemde arbeidsvoorwaarden, en dat eiser recht heeft op een correctie van de opgebouwde meeruren en/of een correctie van de verlofopbouw over de reeds uitbetaalde meeruren en/of een correctie van het salaris;</para>
+        <para> binnen dertig dagen na betekening van het vonnis aan eisers een berekening te verstrekken van de hiervoor onder f. genoemde te corrigeren arbeidsvoorwaarden en van de na te betalen bedragen aan loon, vermeerderd met de daarover verschuldigde toeslagen, vermeerderd met de wettelijke verhoging en de wettelijke rente;</para>
+        <para> binnen twee maanden na betekening van dit vonnis uitvoering te geven aan de berekeningen hiervoor genoemd onder g., onder gelijktijdige verstrekking van een deugdelijke bruto-netto specificatie;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>en om daarbij:</para>
+      </parablock>
+      <orderedlist numeration="lowerroman">
+        <listitem>
+          <para>Hema te veroordelen tot betaling aan eisers van € 2.775,00 aan buitengerechtelijke incassokosten, vermeerderd met de wettelijke rente;</para>
+        </listitem>
+        <listitem>
+          <para>Hema te veroordelen in de proceskosten, vermeerderd met de wettelijke rente.</para>
+        </listitem>
+      </orderedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Hema voert verweer. Hema concludeert tot niet-ontvankelijkheid van eisers, dan wel tot afwijzing van de vorderingen van eisers, met hoofdelijke veroordeling van eisers in de kosten van deze procedure.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Bij de beoordeling wordt op de inhoudelijke standpunten van partijen ingegaan.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Allereerst zal worden beoordeeld of eisers naleving van de RNF cao door Hema kunnen vorderen. Hema voert namelijk aan dat eisers de RNF cao niet (ten volle) hebben aanvaard en als zogenoemde artikel 14 WCAO-werknemers geen naleving van de RNF cao kunnen vorderen. De kantonrechter volgt Hema hierin niet. Hema heeft in de brief van 10 mei 2023 meegedeeld dat iedereen die bij Hema werkt overgaat naar de RNF cao, ook als deze brief niet wordt ondertekend. Het niet tekenen leidt er slechts toe dat naast de RNF cao ook de voormalige Hema cao geldt, maar uitsluitend voor zover deze positief afwijkt van de RNF cao. Niet gebleken is dat eisers geen toepassing van de RNF cao wensen noch dat zij bezwaar hebben gemaakt tegen de mededeling in de brief van 10 mei 2023. Gelet op de inhoud en strekking van de brief en het ontbreken van enig bezwaar tegen de toepassing van de RNF cao, moeten eisers worden geacht toepassing van deze cao stilzwijgend te hebben aanvaard waardoor zij daaraan gebonden zijn en naleving daarvan kunnen vorderen. De arbeidsvoorwaardebepalingen van de RNF cao zijn namelijk onderdeel gaan uitmaken van hun individuele arbeidsovereenkomst.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Verder staat tussen partijen vast dat sprake is van nawerking met betrekking tot de gunstigere arbeidsvoorwaarden uit de Hema cao, aangezien deze door middel van het incorporatiebeding onderdeel zijn geworden van de individuele arbeidsovereenkomsten van eisers.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Opbouw vakantie-uren over meeruren</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Partijen zijn het erover eens dat de bepalingen met betrekking tot (A) het aantal op grond van de arbeidsduur toegekende vakantie-uren per jaar en (B) de opbouw van vakantie-uren over meeruren twee losstaande bedingen zijn, zodat de kantonrechter daar ook van uitgaat. Hema kan daarom voor het aantal vakantie-uren per jaar aansluiten bij de Hema cao en voor de opbouw van vakantie-uren over meeruren de RNF cao toepassen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>Ad (A). Tussen partijen is niet in geschil dat de bepaling met betrekking tot het aantal op grond van de arbeidsduur toegekende vakantie-uren per jaar in de Hema cao gunstiger is dan in de RNF cao. Deze komt voor vrijwel alle eisers uit op 190 vakantie-uren per jaar met daarbovenop nog leeftijdsgebonden uren. De RNF cao voorziet in 182,4 vakantie-uren en kent geen leeftijdsafhankelijk verlof. Hema kent aan eisers daarom het aantal vakantie-uren op grond van de Hema cao toe. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>Ad (B). Eisers maken met betrekking tot de opbouw van vakantie-uren over meeruren een onderscheid tussen (B.1) eisers voor wie toepassing van artikel 8.1 van RNF cao gunstiger is en (B.2) eisers voor wie toepassing van artikel 8.1 lid 3 van de Hema cao gunstiger is, voor zolang de toepassing daarvan voor de individuele eiser gunstiger is dan artikel 8.1 van de RNF cao. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>Ad (B.1). Ten aanzien van de opbouw van vakantie-uren over meeruren stellen eisers zich daarbij op het standpunt dat, voor zover artikel 8.1 van de RNF cao op eisers van toepassing is, Hema deze bepaling verkeerd uitlegt en dus verkeerd toepast.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <parablock>
+        <para>Artikel 8.1 van de RNF cao luidt, voor zover relevant, als volgt:</para>
+        <para>
+          <emphasis role="italic">“(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Vakantie-uren met behoud van loon:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De medewerker heeft conform art. 7:610 BW en art. 7:639 BW per vakantiejaar recht op vakantie met behoud van loon gedurende 182,4 uur per jaar (gebaseerd op een werkweek van gemiddeld 38 uur ofwel een werkdag van gemiddeld 7,6 uur). (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Opbouw vakantie-uren:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Voor de opbouw van de vakantie-uren wordt in beginsel uitgegaan van het aantal overeengekomen contracturen (ofwel de basisuren). Als de medewerker op basis van een vakantiejaar meer werkt dan zijn basisuren, dan worden over het meerdere ook vakantie-uren opgebouwd, tenzij de plusuren conform artikel 4 in tijd worden opgenomen. (…)”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Uitgaande van artikel 8.1. van de RNF cao wordt over elk meeruur (182,4 / (52 x 38 =) 1976 x 100% =) 9,23% aan vakantie-uren opgebouwd. Volgens Hema moet voor de opbouw van vakantie-uren over meeruren hiervan uitgegaan worden. Volgens eisers dient Hema het op basis van de Hema cao gunstigere aantal toegekende vakantie-uren per jaar (190 of meer vakantie-uren) te gebruiken als grondslag voor de berekening van de verlofopbouw over meeruren zoals bepaald in artikel 8.1 van de RNF cao, wat leidt tot een hoger percentage aan opbouw vakantie-uren (bijvoorbeeld: 190 / (52 x 38 =) 1976 x 100% = 9,61%). Hema voert daartegen aan dat er geen grondslag is voor deze vermenging van cao bepalingen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Volgens vaste rechtspraak geldt voor de uitleg van een bepaling van een cao de zogeheten cao-norm. Deze houdt in dat aan een bepaling van een cao een uitleg naar objectieve maatstaven moet worden gegeven, waarbij in beginsel de bewoordingen van die bepaling, gelezen in het licht van de gehele tekst van de cao, van doorslaggevende betekenis zijn, zodat het niet aankomt op de bedoelingen van de partijen die de cao tot stand hebben gebracht, voor zover deze niet uit de daarin opgenomen bepalingen kenbaar zijn, maar op de betekenis die naar objectieve maatstaven volgt uit de bewoordingen waarin de cao is gesteld. Bij deze uitleg kan onder meer acht worden geslagen op de elders in de cao gebruikte formuleringen en op de aannemelijkheid van de rechtsgevolgen waartoe de onderscheiden, op zichzelf mogelijke tekstinterpretaties zouden leiden (HR 24 februari 2012, ECLI:NL:HR:2012:BU9889).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>Naar het oordeel van de kantonrechter moet voor de uitleg van de term ‘vakantie-uren’ in de bepaling over de opbouw van vakantie-uren over meeruren in de vierde alinea van artikel 8.1 van de RNF cao worden aangesloten bij het aantal vakantie-uren zoals genoemd in de tweede alinea van artikel 8.1 van de RNF cao. Dit is de enige duidelijke verwijzing waarnaar de term ‘vakantie-uren’ in die bepaling kan worden begrepen. De uitleg van eisers zou er bovendien toe leiden dat zij een hogere aanspraak op vakantie-uren opbouwen dan op grond van de Hema cao dan wel de RNF cao überhaupt mogelijk zou zijn. Dit onaannemelijke rechtsgevolg vormt een sterke aanwijzing dat hun uitleg niet juist is. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>De conclusie is dan ook dat Hema artikel 8.1 van de RNF cao juist uitlegt en toepast. De vordering onder 3.1.a. wordt daarom afgewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>Ad (B.2). Verder stellen zes eisers zich op het standpunt dat de bepaling met betrekking tot de opbouw van vakantie-uren over meeruren van de Hema cao (artikel 8.1 lid 3) voor hen thans gunstiger is dan de bepaling van de RNF cao (artikel 8.1), omdat zij in de leeftijdscategorie 18-49 vallen en zij op grond van de Hema cao geen aanspraak hebben op extra leeftijdgebonden vakantie-uren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <parablock>
+        <para>Artikel 8.1 lid 3 van de Hema cao luidt als volgt:</para>
+        <para>
+          <emphasis role="italic">“Als je op contractbasis meer werkt dan je contracturen, wordt per 10 uur uitbetaald meerwerk 1 extra vakantie-uur opgebouwd. Deze extra vakantie-uren worden naar beneden afgerond op hele uren. De extra vakantie-uren worden toegevoegd aan je vakantierechten van het nieuwe vakantiejaar, als reeds opgebouwd vakantietegoed.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>Deze eisers stellen dat artikel 8.1 lid 3 van de Hema cao hen 10% vakantie-urenopbouw per uitbetaald meeruur biedt, tegenover 9,23% op basis van de bepaling in de RNF cao. Hema voert daartegen aan dat dit uitsluitend het geval is als eisers per contractjaar precies op veelvouden van 10 uitbetaalde meeruren uitkomen. Zodra dat niet het geval is, is de RNF cao gunstiger en komt de bepaling uit de Hema cao als nietige bepaling te vervallen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <para>Anders dan door eisers is betoogd volgt uit de letterlijke tekst van artikel 8.1 lid 3 van de Hema cao dat de vakantierechten op jaarbasis worden vastgesteld. Immers, bepaald is dat de opbouw van extra vakantie-uren gekoppeld is aan het op contractbasis meer werken dan de contracturen, en de vakantierechten per vakantiejaar worden vastgesteld. Daaruit volgt dat een restant aan meeruren niet overgaat naar het opvolgende vakantiejaar. De kantonrechter zal daarom voor wat betreft het opbouwen van de vakantie-uren op grond van de Hema cao daarvan uitgaan. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16.</nr>
+      <para>In de praktijk gebeurde het per abuis dat, in strijd met het bepaalde in de Hema cao, een restant van minder dan 10 meeruren het volgende vakantiejaar werd volgemaakt tot 10 door toevoeging van nieuwe meeruren, om dan alsnog een extra vakantie-uur te kunnen claimen. Eisers hebben niet gesteld dat zij aan deze praktijk rechten kunnen ontlenen, zodat dit geen nadere bespreking behoeft.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17.</nr>
+      <para>De kantonrechter stelt vast dat de vraag welke bepaling, die uit de Hema cao of die uit de RNF cao, voor de opbouw van vakantie-uren over meeruren gunstiger is, afhangt van het aantal meeruren dat een werknemer per jaar maakt. Eisers staat een individuele benadering voor, die tevens per jaar per individu kan verschillen. Jaarlijks zou dan per werknemer aan de hand van het aantal gemaakte meeruren moeten worden vastgesteld welke cao bepaling voor dat jaar gunstiger is. Hema heeft aangevoerd dat hiervoor geen grondslag is en dit voor haar een onwerkbare situatie zou opleveren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18.</nr>
+      <parablock>
+        <para>In het arrest van 24 april 2009 (ECLI:HR:2009:BH2623) heeft de Hoge Raad het volgende overwogen: </para>
+        <para>
+          <emphasis role="italic">“3.4.3 (…) Het omstreden beding - dat in de uitleg die het hof daaraan in rov. 4.7 heeft gegeven, neerkomt op een forfaitaire maandelijkse vergoeding voor overwerk - moet als ongeldig worden aangemerkt in zoverre het niet voorziet in een bijkomende vergoeding over maanden waarin [eiser] c.s. een zodanige hoeveelheid overuren hebben gewerkt dat zij beter uit zouden zijn geweest met het salaris en de vergoeding van dat overwerk die hun ingevolge de CAO minimaal zou toekomen. (…)”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19.</nr>
+      <para>Uit hetgeen de Hoge Raad in het hiervoor opgenomen citaat heeft overwogen, volgt naar het oordeel van de kantonrechter dat de bepaling uit de Hema cao als ongeldig moet worden aangemerkt wanneer de mogelijkheid bestaat dat er bij een bepaald aantal gemaakte meeruren op grond van de RNF cao méér vakantie-uren kunnen worden opgebouwd dan wanneer de Hema cao zou worden toegepast. Bij partiële nietigheid, waarbij de bepaling uit de Hema cao afhankelijk van het aantal gemaakte meeruren afwisselend wel of niet ongeldig is, komt immers de rechtszekerheid in het geding. Daarmee wordt bovendien voorkomen dat per beding sprake is van partiële en temporele cherry picking. Alleen als een werknemer met de gemaakte meeruren per jaar altijd meer vakantie-uren zou opbouwen op grond van de Hema cao, is deze als gunstiger aan te merken. Uit de voorwaardelijkheid van vordering van eisers, geformuleerd als ‘voor zo lang deze arbeidsvoorwaarde gunstiger is voor de individuele eiser’ volgt al dat dit niet steeds het geval zal zijn. Eisers hebben voorts onvoldoende onderbouwd dat zij sinds de toepassing van RNF cao voortdurend beter af zijn (geweest) met de bepaling uit de Hema cao. Daarom kan niet worden vastgesteld dat de bepaling uit de Hema cao voor hen gunstiger is dan die uit de RNF cao. De bepaling uit de Hema cao is dan in strijd met de bepaling uit de RNF cao.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20.</nr>
+      <para>Gelet op het voorgaande wordt de vordering onder 3.1.b afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Meer- en minuren</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21.</nr>
+      <para>Eisers stellen dat de bepalingen met betrekking tot de afrekening van meer- en minuren, artikel 6.1 en artikel 6.2, van de Hema cao gunstiger zijn dan artikel 4.2 van de RNF cao en daarom van toepassing zijn op eisers. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.22.</nr>
+      <parablock>
+        <para>Artikelen 6.1 en 6.2 van de Hema cao luiden, voor zover relevant, als volgt:</para>
+        <para>
+          <emphasis role="italic">“</emphasis>
+          <emphasis role="bold italic">artikel 6.1 à la carte tegoed</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">1. Tweemaal per jaar, op 31 maart en 30 september, kan je een aantal bronnen in tijd in een à la carte tegoed zetten. Je totale à la carte tegoed mag maximaal de helft van het aantal contracturen op contractjaarbasis bedragen, waarbij dit saldo tezamen met het vakantiegeld maximaal 250 dagen mag bedragen.</emphasis>
+      </para>
+      <para />
+      <para>
+        <emphasis role="italic">2. Je kan vanuit dit tegoed op ieder willekeurig moment geld of tijd opnemen. Geld kan uit het tegoed onbeperkt worden opgenomen ten behoeve van zelf te bepalen doelen. Tijd kan je in overleg met de leidinggevende voor een aantal benoemde doelen worden opnemen.</emphasis>
+      </para>
+      <para />
+      <para>
+        <emphasis role="italic">3. Bij beëindiging van je dienstverband, wordt het nog uitstaande tegoed, na verrekening met eventueel te veel genoten vakantie-uren of te weinig gewerkte uren, uitbetaald op basis van het salaris dat je hebt op het moment van beëindiging van het dienstverband.</emphasis>
+      </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">artikel 6.2 bronnen en doelen</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De onder bronnen aangegeven saldi kan je, met uitzondering van het toeslagensaldo, aan het einde van het contractjaar en op 31 maart geheel of gedeeltelijk naar je à la carte tegoed overzetten. Dit saldo kan je gebruiken voor de onder doelen aangegeven bestemmingen. De bron toeslagensaldo kan je gedurende het contractjaar al in je à la carte tegoed zetten.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Bronnen</emphasis>
+        </para>
+      </parablock>
+      <parablock>
+        <para> <emphasis role="italic">meeruren; </emphasis></para>
+        <para> <emphasis role="italic">(…)”</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23.</nr>
+      <parablock>
+        <para>Artikel 4.2 van de RNF cao luidt, voor zover relevant, als volgt:</para>
+        <para>
+          <emphasis role="italic">“(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Meer gewerkt dan de basisuren:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Als aan het einde van een referteperiode meer is gewerkt dan het aantal voor de referteperiode berekende basisuren, dan betaalt de werkgever de meer gewerkte uren aan de medewerker uit.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">In de referteperiode gewerkte plusuren leiden niet automatisch tot een aanpassing van het in de individuele arbeidsovereenkomst overeengekomen aantal contracturen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Minder gewerkt dan de basisuren:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Als aan het einde van een referteperiode minder is gewerkt dan het aantal voor de referteperiode berekende basisuren, dan komen deze minuren te vervallen en hoeft de medewerker deze niet in te halen door in de periode erna meer te werken. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Afwijkende afspraken:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Tussen werkgever en de individuele medewerker kunnen afspraken gemaakt worden die afwijken van de bepalingen uit </emphasis>
+          <emphasis role="underline italic">artikel 4.2 van deze cao</emphasis>
+          <emphasis role="italic">. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Zie verder </emphasis>
+          <emphasis role="underline italic">artikel 2 (Definities – basisuren)</emphasis>
+          <emphasis role="italic">”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.24.</nr>
+      <para>Hema voert allereerst aan dat de bepalingen ter zake van meer- en minuren geen normatieve bepalingen zijn, maar bepalingen die ordenend van aard zijn en daarom niet hebben doorgewerkt in de individuele arbeidsovereenkomsten. Dit verweer wordt verworpen. Normatieve bepalingen zijn regels die de individuele arbeidsovereenkomsten van degenen, die onder de cao vallen, ‘normeren’. De bovengenoemde bepalingen van de Hema cao en de RNF cao zijn naar het oordeel van de kantonrechter niet enkel ordenend van aard. De bepalingen over meer- en minuren in artikelen 6.1 en 6.2 van de Hema cao en artikel 4.2 van de RNF cao zijn normatief omdat zij concrete regels bevatten over de wijze waarop meeruren worden opgenomen, uitbetaald of omgezet in tegoeden, en hoe met minuren wordt omgegaan. Ze bepalen bijvoorbeeld wanneer meeruren kunnen worden opgenomen of uitbetaald. Ook bepalen zij onder welke voorwaarden minuren worden kwijtgescholden. Deze regels beïnvloeden direct de rechten en plichten van werknemers en werkgevers en begrenzen daarmee de individuele arbeidsovereenkomst. Daardoor hebben deze bepalingen directe doorwerking in de individuele arbeidsovereenkomsten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.25.</nr>
+      <para>Verder voert Hema aan dat artikel 4.2 van de RNF cao geen ruimte voor een afwijkende bepalingen kent en als standaardbepaling moet worden opgevat. Een bepaling in strijd met artikel 4.2 van de RNF cao is volgens Hema daarom nietig. Ook hier gaat de kantonrechter aan voorbij, nu in artikel 4.2 van de RNF cao juist expliciet staat vermeld dat tussen de werkgever en de individuele medewerker afspraken kunnen worden gemaakt die afwijken van de bepalingen uit artikel 4.2 van de RNF cao.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.26.</nr>
+      <para>Ten derde voert Hema aan dat artikel 4.2 van de RNF cao gunstiger is dan de bepalingen uit de Hema cao. Net als bij de opbouw van vakantie-uren over meeruren, hangt de beoordeling welke bepaling gunstiger is af van het aantal meer- en minuren dat een werknemer jaarlijks maakt. Gelet op hetgeen de Hoge Raad in haar arrest van 24 april 2009 heeft overwogen geldt ook hier dat de bepalingen uit de Hema cao als ongeldig moeten worden aangemerkt wanneer de mogelijkheid bestaat dat eisers beter af zijn bij toepassing van de bepaling uit de RNF cao. Niet is gebleken dat voor eisers de bepalingen uit de Hema cao altijd gunstiger zijn dan de bepaling uit de RNF cao. Omdat niet vaststaat dat de bepalingen uit de Hema cao voor alle eisers altijd gunstiger zijn dan die uit de RNF cao en omdat de Hema cao bij bepaalde aantallen meer- en minuren zelfs ongunstiger kunnen uitpakken, kan niet worden geconcludeerd dat de Hema cao op dit punt zonder meer van toepassing is. De vordering die op die grond is gebaseerd, wordt dan ook afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Loongebouw chauffeurs</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.27.</nr>
+      <para>Onweersproken is door Hema aangevoerd dat in 2019 met de aanvullende salarisschalen (de doelgroepschalen) een eigen loongebouw voor chauffeurs is ingevoerd om de loonontwikkelingen in de transportmarkt te kunnen volgen. Deze doelgroepschalen zijn hoger dan de daarmee corresponderende salarisschalen uit de Hema cao en RNF cao. Niet in geschil is dat de Hema cao voor de dertien eisers die chauffeur zijn gunstiger is. De RNF cao kent geen aanvullende doelgroepschalen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.28.</nr>
+      <para>Volgens eisers heeft Hema tot 1 juli 2023 de salarisschalen van de chauffeurs en hun salarissen steeds geïndexeerd op grond van artikel 5.5 van de Hema cao, zoals toegezegd aan de HOR in haar instemmingsaanvraag (zie 2.4). Bij de overgang naar de RNF cao is deze afspraak niet gewijzigd, waardoor op grond van artikel 6.2 van de RNF cao de salarisschalen volgens eisers verhoogd moeten worden met het indexatiepercentage van de Wet Minimumloon. Eisers stellen dat Hema derhalve in strijd handelt met de RNF cao, die een minimum cao is. Het gevolg hiervan is dat negen van de dertien eisers eerder bovenschalig zijn geworden. Verder stellen eisers dat in het geval van bovenschaligheid artikel 5.5 van de Hema cao gunstiger is voor de chauffeurs dan artikel 6.2 van de RNF cao, en derhalve de Hema cao hier de betere arbeidsvoorwaarde biedt en toegepast moet worden. De Hema cao kent bij bovenschaligheid nog 50% van het indexatiepercentage toe, terwijl onder de RNF cao geen aanspraak op verhoging van het loon bestaat in geval van bovenschaligheid. Hema past deze arbeidsvoorwaarde toe, maar doordat de salarisschalen niet zijn geïndexeerd terwijl de lonen van eisers wel zijn aangepast, lopen de eisers loon mis. Immers, als de salarisschalen waren geïndexeerd waren eisers niet of later bovenschalig geworden en hadden zij een loonverhoging van 100% van het indexatiepercentage ontvangen. Het verschil wordt als achterstallig loon gevorderd.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.29.</nr>
+      <parablock>
+        <para>Artikel 5.5 van de Hema cao luidt als volgt:</para>
+        <para>
+          <emphasis role="italic">“Jaarlijks zullen de salarisschalen per 1 januari en 1 juli worden verhoogd met de procentuele stijging van de Wet minimumloon. Ook zal op dat moment jouw salaris met datzelfde percentage worden verhoogd, mits jouw salaris na deze verhoging niet boven het bijzonder maximum komt. Per 1 juli 2019 betreft dit een verhoging van 1,23%. Voor medewerkers die reeds bovenschalig waren voor de overgang naar de nieuwe salarisschalen, of op enig moment boven het bijzonder eindsalaris komen van de oude salarisschaal, geldt telkens dat 50% van de WML-verhoging zal worden toegekend.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.30.</nr>
+      <parablock>
+        <para>Artikel 6.2 van de RNF cao luidt, voor zover relevant, als volgt:</para>
+        <para>
+          <emphasis role="italic">“(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Loonaanpassing</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Op 1 januari 2024 worden de schaallonen en de lonen van de medewerkers die niet meer verdienen dan het oude maximum van hun schaal, verhoogd. Er is geen sprake van één percentage waarmee de lonen worden verhoogd. Per 1 januari 2024 gelden voor alle branches nieuwe loontabellen, waarin de lonen per uur worden vermeld. De schalen en treden kennen verschillende loonsverhogingspercentages, vergeleken met de loontabellen per 1 juli 2023. Bij de loontabellen per 1 januari 2024 staan de verschillende loonsverhogingspercentages.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De minimale loonsverhoging voor de medewerkers in de loontabellen is 3,75%, het percentage waarmee het Wettelijk Minimumloon per 1 januari 2024 wordt verhoogd.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Op 1 juli 2024, 1 januari 2025 en 1 juli 2025 worden de schaallonen en de lonen van de medewerkers die niet meer verdienen dan het oude maximum van hun schaal, verhoogd met het indexatiepercentage waarmee het Wettelijk Minimumloon per die data wordt verhoogd. Op dezelfde data worden de lonen van de medewerkers die op dat moment meer verdienen dan het oude maximum van hun schaal, maar minder dan het nieuwe, verhoogd met dat indexatiepercentage, tenzij het nieuwe maximum van de schaal wordt overschreden. In dat geval wordt het nieuwe maximum van de schaal het nieuwe loon.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.31.</nr>
+      <para>Hema erkent dat het loongebouw voor de chauffeurs bij overgang naar de RNF cao niet is gewijzigd en de salarissen van de eisers overeenkomstig artikel 5.5 van de Hema cao zijn verhoogd, maar voert aan dat de salaris<emphasis role="italic">schalen</emphasis> van de chauffeurs worden verhoogd aan de hand van een benchmarkonderzoek en niet aan de hand van cao-bepalingen. De (bijzondere) doelgroepschalen onttrekken zich aan de (reguliere) schaalverhogingen van de RNF cao dan wel de Hema cao omdat zij niet gekoppeld zijn aan de (reguliere) loontabellen zoals opgenomen in de RNF cao dan wel de Hema cao. Hema voert aan dat de RNF cao uitsluitend op de in de RNF cao opgenomen loontabellen ziet en de doelgroepschalen niet kan indexeren. Voor wat betreft de Hema cao voert Hema aan dat de bepaling over <emphasis role="italic">schaal</emphasis>aanpassing in artikel 5.5 van de Hema cao normatief is zodat deze niet nawerkt, en dus met het einde van de Hema cao geëindigd is. Tevens voert Hema aan dat artikel 5.5 van de Hema cao waar het de verhoging van salarisschalen betreft alleen betrekking heeft op de salarisschalen die in de bijlage bij de Hema cao zijn opgenomen en de doelgroepschalen van latere datum zijn en daarvan dus geen onderdeel zijn.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.32.</nr>
+      <parablock>
+        <para>In de bijlage bij de instemmingsaanvraag aan de HOR met betrekking tot het invoeren van de doelgroepschalen voor chauffeurs staat het volgende voorstel vermeld: </para>
+        <para>“<emphasis role="italic">Om een marktconform arbeidsvoorwaardenpakket voor chauffeurs te kunnen bieden, adviseren wij salarisschaal E aan te passen naar de TLN CAO met een kleine opslag ter compensatie voor de zaterdagtoeslag die HEMA niet kent. Daarnaast stellen we voor medewerkers fulltime (38 uur) aan te stellen  </emphasis></para>
+        <para>
+          <emphasis role="italic">De systematiek zal verder conform de HEMA CAO plaatsvinden waarbij eens per 2 jaar zal worden beoordeeld of de salarisschalen nog in lijn zijn met de TLN CAO en waar nodig weer in lijn worden gebracht</emphasis>.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.33.</nr>
+      <para>Niet in geschil dat door de HOR op basis van dit voorstel is ingestemd de doelgroepschaal voor chauffeurs. Anders dan eisers stellen, is de kantonrechter van oordeel dat uit de instemmingsaanvraag aan de HOR niet kan worden afgeleid dat de salarisschalen van de chauffeurs steeds worden geïndexeerd op grond van artikel 5.5 van de Hema cao. Uit de instemmingsaanvraag en de overgelegde stukken volgt dat de <emphasis role="italic">salaris</emphasis>verhogingen voor chauffeurs plaatsvinden conform de systematiek van de Hema cao, terwijl de hoogte van de salaris<emphasis role="italic">schalen</emphasis> zelf periodiek wordt beoordeeld aan de hand van benchmarkonderzoeken en waar nodig wordt aangepast in lijn met de TLN cao. Voor zover eisers stellen dat Hema gehouden is de loonsverhogingen van de TLN cao te volgen, volgt dat evenmin uit de instemmingsaanvraag. Voor de doelgroepschalen zijn bijzondere afspraken gemaakt en Hema is dan ook niet gehouden om de doelgroepschalen te indexeren op basis van de bepalingen in de Hema cao. De aanvullende doelgroepschalen vallen tevens buiten de RNF cao. Niet gesteld of gebleken is dat de salarisschalen van de chauffeurs niet in lijn met de TLN cao zijn. De vorderingen onder 3.1.d en 3.1.e worden daarom afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Overige vorderingen</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.34.</nr>
+      <para>Gelet op hetgeen hiervoor is overwogen worden de overige vorderingen van eisers eveneens afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.35.</nr>
+      <para>Eisers zijn in het ongelijk gesteld en moeten daarom de proceskosten (inclusief nakosten) betalen. De proceskosten van Hema worden begroot op:</para>
+      <informaltable>
+        <tgroup cols="4">
+          <colspec colname="colA" />
+          <colspec colname="colB" />
+          <colspec colname="colC" />
+          <colspec colname="colD" />
+          <tbody>
+            <row>
+              <entry>
+                <para>- salaris gemachtigde</para>
+              </entry>
+              <entry>
+                <para>€</para>
+              </entry>
+              <entry>
+                <para>434,00</para>
+              </entry>
+              <entry>
+                <para>(2 punten × € 217,00)</para>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para>- nakosten</para>
+              </entry>
+              <entry>
+                <para>€</para>
+              </entry>
+              <entry>
+                <para>72,00</para>
+              </entry>
+              <entry>
+                <para>(plus de kosten van betekening zoals vermeld in de beslissing)</para>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para>Totaal</para>
+              </entry>
+              <entry>
+                <para>€</para>
+              </entry>
+              <entry>
+                <para>506,00</para>
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>wijst de vorderingen van eisers af,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt eisers in de proceskosten van € 506,00, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met de kosten van betekening als eisers niet tijdig aan de veroordelingen voldoen en het vonnis daarna wordt betekend,</para>
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>verklaart dit vonnis uitvoerbaar bij voorraad.</para>
+      <para />
+      <parablock>
+        <para>Dit vonnis is gewezen door mr. A.P. Ploeger, kantonrechter, en in het openbaar uitgesproken op 29 september 2026.</para>
+      </parablock>
+      <para />
+      <para />
+      <parablock>
+        <para>51447</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

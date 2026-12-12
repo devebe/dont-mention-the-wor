@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2023:144</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T15:52:31</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-01-13</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2023-02-03</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">9993459</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2023-0212</rdf:li>
+          <rdf:li>Sdu Nieuws Arbeidsrecht 2023/74</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2023-0212</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2023:144">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2023:144</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-01-16T09:46:45</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-02-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2023:144 Rechtbank Rotterdam , 03-02-2023 / 9993459</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2023:144:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Arbeidsrecht. Recht op jaarlijkse tredeverhoging? Uitleg cao.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2023:144:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">
+RECHTBANK ROTTERDAM
+</bridgehead>
+    <para />
+    <parablock>
+      <para>
+locatie Rotterdam
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+zaaknummer: 9993459 CV EXPL 22-21264
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+datum uitspraak: 3 februari 2023
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+<emphasis role="bold">
+Vonnis van de kantonrechter
+</emphasis>
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+in de zaak van
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+<emphasis role="bold">
+Federatie Nederlandse Vakbeweging
+</emphasis>
+,
+</para>
+      <para>
+vestigingsplaats: Utrecht,
+</para>
+      <para>
+eiseres,
+</para>
+      <para>
+gemachtigde: mr. R.A. Severijn,
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+tegen
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+<emphasis role="bold">
+Verhoef EMC B.V.
+</emphasis>
+,
+</para>
+      <para>
+vestigingsplaats: Sliedrecht,
+</para>
+      <para>
+gedaagde,
+</para>
+      <para>
+gemachtigde: mr. R.G. Verheij.
+</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+De partijen worden hierna ‘FNV’ en ‘Verhoef’ genoemd.
+</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+<nr>
+1.
+</nr>
+De procedure
+</title>
+    <paragroup>
+      <nr>
+1.1.
+</nr>
+      <para>
+Het dossier bestaat uit de volgende processtukken:
+</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>
+de dagvaarding van 28 juni 2022, met bijlagen;
+</para>
+        </listitem>
+        <listitem>
+          <para>
+het antwoord van 13 september 2022, met bijlagen;
+</para>
+        </listitem>
+        <listitem>
+          <para>
+de brief met aanvullende bijlagen van FNV van 21 oktober 2022;
+</para>
+        </listitem>
+        <listitem>
+          <para>
+de brief van Verhoef van 31 oktober 2022 met één bijlage;
+</para>
+        </listitem>
+        <listitem>
+          <para>
+het proces-verbaal van de mondelinge behandeling op 2 november 2022;
+</para>
+        </listitem>
+        <listitem>
+          <para>
+de akte van Verhoef van 6 december 2022, met bijlagen;
+</para>
+        </listitem>
+        <listitem>
+          <para>
+de antwoordakte van FNV van 3 januari 2023.
+</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+<nr>
+2.
+</nr>
+Het geschil
+</title>
+    <paragroup>
+      <nr>
+2.1.
+</nr>
+      <para>
+Verhoef is een elektrotechnisch installatiebedrijf. Zij is gehouden aan de collectieve arbeidsovereenkomst Metaal &amp; Techniek Technisch Installatiebedrijf. Die cao kent een loonsystematiek met salaristabellen, waarbij de werknemers, volgens FNV, ieder jaar in beginsel recht hebben op een tredeverhoging. Verhoef kent echter een eigen loontabel met treden waarin de werknemers niet ieder jaar automatisch een tredeverhoging krijgen. Het gaat in deze zaak om de vraag of dat mag.
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+2.2.
+</nr>
+      <para>
+FNV vordert:
+</para>
+      <para />
+      <para>
+1. voor recht te verklaren dat Verhoef in beginsel gehouden is om de lonen van haar werknemers jaarlijks te verhogen met de in de loonschalen genoemde functiejaren;
+</para>
+      <para />
+      <para>
+2. Verhoef te veroordelen tot naleving van de cao door vanaf 1 januari 2017 de tredeverhogingen/functiejaren alsnog toe te kennen, met rente, de wettelijke verhoging op grond van artikel 7:625 Burgerlijk Wetboek en met een dwangsom;
+</para>
+      <para />
+      <para>
+3. Verhoef te veroordelen tot betaling van een schadevergoeding van € 25.000,00 (op grond van de artikelen 15 en 16 Wet CAO).
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+2.3.
+</nr>
+      <para>
+Verhoef voert verweer. Zij zegt wat de hoofdvordering betreft primair van de cao af te mogen wijken, als zij haar werknemers maar minimaal het cao-loon betaalt. Verhoef zegt subsidiair: als we alleen van de jaarlijkse cao-verhoging mogen afwijken met een alternatief beloningssysteem, dan hebben we dat.
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+2.4.
+</nr>
+      <para>
+Als dit voor de beoordeling van de zaak van belang is, wordt hierna ingegaan op de (overige) stellingen waarmee FNV haar vordering en Verhoef haar verweer onderbouwt.
+</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+<nr>
+3.
+</nr>
+De beoordeling
+</title>
+    <para />
+    <parablock>
+      <para>
+<emphasis role="italic">
+relevante cao-bepalingen
+</emphasis>
+</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>
+3.1.
+</nr>
+      <para>
+Het gaat in deze zaak om uitleg van deze bepalingen uit de cao Metaal &amp; Techniek Technisch Installatiebedrijf:
+<footnote-ref linkend="_6d0932a3-c2ab-49e3-b8a4-f82d0b056396" />
+</para>
+      <para />
+      <parablock>
+        <para>
+<emphasis role="bold">
+HOOFDSTUK 5 SALARISSEN EN TOESLAGEN
+</emphasis>
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+(…)
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+<emphasis role="bold">
+Artikel 32. Salaristabellen
+</emphasis>
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+In artikel 33a tot en met 33d van deze cao staan de salaristabellen. Deze zijn gebaseerd op een dienstrooster van gemiddeld 38 uur werktijd per week, berekend over maximaal één jaar. Ze gelden alleen voor werknemers die nog niet de AOW-gerechtigde leeftijd hebben. Werkt een werknemer volgens zijn dienstrooster gemiddeld minder dan 38 uur per week? Dan heeft hij recht op salaris naar evenredigheid. In artikel 33c en 33d van deze cao staan de salaristabellen die gelden voor de werknemers tot 21 jaar die een BBL-opleiding volgen.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+(…)
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+<emphasis role="bold">
+Artikel 33. Salaristabellen voor werknemers van 21 jaar en ouder
+</emphasis>
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+1. De werkgever deelt de werknemer van 21 jaar of ouder in één van de salarisgroepen A tot en met J in. Dit gebeurt op basis van de functie van de werknemer.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+2. Hoeveel functiejaren heeft een werknemer?
+</para>
+        <para>
+Het aantal functiejaren is het aantal jaar dat een werknemer zijn functie doet in het bedrijf van de werkgever. Dit aantal begint te tellen vanaf dat de werknemer 21 jaar is. Werknemers die op 1 juli 2019 reeds functiejaren hebben opgebouwd, zetten de opbouw voort op basis van het aantal functiejaren dat zij op die datum hadden. Werknemers kunnen ook fictieve functiejaren toegekend krijgen van de werkgever. Ook deze fictieve functiejaren tellen mee in het aantal functiejaren van de werknemer.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+3. De werkgever betaalt aan de werknemer minimaal het salaris van de salarisgroep waarbij hij de werknemer heeft ingedeeld en dat hoort bij het aantal functiejaren van de werknemer. Voor werknemers in salarisgroep A gelden ook de afspraken uit artikel 41.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+4. Is een nieuwe werknemer van 21 jaar of ouder minimaal één jaar werkloos geweest voordat hij bij de werkgever komt werken? En haalt hij niet het functieniveau dat hoort bij salarisgroep A? Dan krijgt hij maximaal één jaar het wettelijk minimumloon voor 21 jaar en ouder. De periode waarin hij dit krijgt noemen we inloopperiode. Tot 1 juli 2019 was deze leeftijd 22 jaar of ouder.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+5. Gebruikt een bedrijf een loontabel die is afgesproken met vakverenigingen, ondernemingsraad of personeelsvertegenwoordiging? Dan zijn veranderingen in de tabellen in artikel 33a en artikel 33b voor de salarisschalen B tot en met F niet van toepassing.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+(…)
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+<emphasis role="bold">
+Artikel 35. Salarisverhoging bij een nieuw functiejaar
+</emphasis>
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+Als een werknemer recht heeft op een salarisverhoging bij een nieuw functiejaar, dan krijgt hij deze verhoging een keer per jaar uiterlijk in de maand of vierwekenperiode waarin het nieuwe functiejaar begint. Dit gaat door totdat de werknemer het maximum aantal functiejaren van zijn salarisgroep heeft gehaald. In sommige situaties kan in de onderneming de afspraak gelden dat alle werknemers de verhoging van de functiejaren pas later voor het eerst krijgen: maximaal 6 maanden nadat het nieuwe functiejaar begint. Over de betalingsperioden die zijn voorbijgegaan sinds het begin van het nieuwe functiejaar krijgen ze de verhoging alsnog uitbetaald. Het kan een afspraak zijn die al bestond. En als het een nieuwe afspraak is, moet de onderneming deze maken in overleg met het medezeggenschapsorgaan of de werknemersdelegatie.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+(…)
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+<emphasis role="bold">
+Artikel 37. Beloningssystemen
+</emphasis>
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+1. Is de werkgever van plan om een beloningssysteem in te voeren, te wijzigen of af te schaffen? Bijvoorbeeld het tariefsysteem of een systeem voor merit-rating. Dan overlegt hij hierover met het medezeggenschapsorgaan of de werknemersdelegatie. Ook als het nieuwe beloningssysteem geldt voor een onderdeel van de onderneming.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+2. In deze situatie mogen de werkgever en of meer werknemers of hun in het vorige lid genoemde vertegenwoordiging, de werkgeversverenigingen en de vakverenigingen uitnodigen om advies te geven bij het overleg.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+3. Worden werkgever en het medezeggenschapsorgaan of de werknemersdelegatie het in het overleg niet met elkaar eens over het beloningssysteem? En wenst de werkgever het beloningssysteem toch in te voeren, wijzigen of afschaffen? Dan vraagt hij advies aan de bedrijfsraad.
+<footnote-ref linkend="_fefecf29-4b04-42ee-ab2c-31b99555ac3e" />
+</para>
+      </parablock>
+      <para />
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+<emphasis role="italic">
+uitleg cao-bepalingen
+</emphasis>
+</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.3.
+</nr>
+      <para>
+De cao moet worden uitgelegd aan de hand van de zogenoemde cao-norm. Dit houdt in dat aan een bepaling van een cao een uitleg naar objectieve maatstaven moet worden gegeven, waarbij in beginsel de bewoordingen van die bepaling, gelezen in het licht van de gehele tekst van de cao, van doorslaggevende betekenis zijn.
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.4.
+</nr>
+      <para>
+De kern van de loonbepalingen is dat de werkgever zijn werknemer mimimaal het loon betaalt dat hoort bij zijn functiegroep en bij het aantal jaar dat hij in dienst is (artikel 33 lid 3). De werkgever kan er bij de vaststelling van dit loon voor kiezen de treden uit de cao te volgen. De werkgever betaalt dan het in de cao genoemde loon. De werknemer heeft in dat geval bij ieder nieuw functiejaar recht op een loonsverhoging. Artikel 35 bepaalt slechts wanneer (‘uiterlijk in de maand of vierwekenperiode waarin het nieuwe functiejaar begint’) de werknemer dan precies recht heeft op de loonsverhoging.
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.5.
+</nr>
+      <para>
+De werkgever kan echter ook voor een eigen systeem kiezen (artikel 33 lid 5). Als hij dit doet, dan moet hij dit in overleg met een medezeggenschapsorgaan doen (artikel 37). Het uitgangspunt van een eigen loonsysteem moet echter wel zijn dat de werkgever aan zijn werknemer minimaal het loon betaalt dat volgens de cao hoort bij zijn functiegroep en bij het aantal jaar dat hij in dienst is (artikel 33 lid 3). De cao bepaalt niet dat een eigen systeem móet inhouden dat een werknemer ieder jaar recht heeft op een trede erbij volgens de cao. Dat, zoals FNV stelt, artikel 37 ziet op een prestatie/resultaatafhankelijk bonussysteem als aanvulling op de vaste beloning, staat niet in dat artikel. Lid 1 geeft als voorbeelden immers ‘het tariefsysteem of een systeem van merit-rating’. Hieruit valt af te leiden dat het gaat om beloningssystemen in het algemeen.
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.6.
+</nr>
+      <para>
+Verhoef hanteert een eigen systeem en ter discussie staat niet dat Verhoef haar werknemers minimaal het loon betaalt dat volgens de cao hoort bij de functiegroep van de betreffende werknemer en bij het aantal jaar dat hij in dienst is. FNV werpt nog op dat Verhoef haar systeem niet heeft besproken met een medezeggenschapsorgaan, maar of dit wel of niet zo is, is geen onderdeel van deze zaak. Het gaat FNV immers om de vraag of de werknemers van Verhoef ieder jaar recht hebben op de tredeverhoging volgens de cao. Het antwoord op die vraag is nee. Verhoef heeft een eigen systeem dat voldoet aan artikel 33 lid 3 en de cao staat dat toe.
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.7.
+</nr>
+      <para>
+FNV betoogt nog dat, als volgens de bewoordingen van de cao een werkgever met een eigen loonsysteem een jaarlijkse tredeverhoging achterwege zou kunnen laten, een werkgever nieuwe werknemers zou kunnen binnenhalen met hoge lonen (boven cao) om hen vervolgens geen jaarlijkse verhogingen meer toe te kennen. Een dergelijke consequentie is inderdaad denkbaar, maar het is praktisch gesproken de vraag of in een concurrerende bedrijfstak met personeelstekorten een werkgever zich zo’n opstelling kan permitteren. Een dergelijke consequentie betekent in elk geval niet, voor zover FNV dat heeft bedoeld te stellen, dat de hierboven gegeven uitleg van de cao onaannemelijk of onjuist zou zijn.
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.8.
+</nr>
+      <para>
+De kantonrechter merkt ten overvloede nog op dat de hierboven gegeven uitleg van de cao correspondeert met een (kennelijke) uitspraak van de Commissie Uitleg van de Vakraad Metaal en Techniek van 24 november 2005/21b. Daarin is volgens Techniek Nederland (de ondernemersvereniging waarbij Verhoef is aangesloten) onder meer opgenomen:
+</para>
+      <para />
+      <parablock>
+        <para>
+Indien het salaris dat wordt betaald ligt boven het niveau dat is aangegeven in de salaristabellen (artikel 33A CAO), worden wel functiejaren toegekend, maar is er geen recht op verhoging van het salaris conform artikel 35 CAO.
+</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+Deze uitspraak is weliswaar vertrouwelijk, en kon daarom niet worden overgelegd, maar FNV heeft zelf ook zitting in de Commissie Uitleg en heeft in die rol toegang tot de uitspraken van de Commissie.
+</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.9.
+</nr>
+      <para>
+De conclusie is dat de vorderingen van FNV worden afgewezen.
+</para>
+      <para />
+      <parablock>
+        <para>
+<emphasis role="italic">
+proceskosten
+</emphasis>
+</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.10.
+</nr>
+      <para>
+FNV krijgt ongelijk en moet daarom de proceskosten betalen. De kantonrechter stelt deze kosten aan de kant van Verhoef tot vandaag vast op € 932,50 aan salaris voor haar gemachtigde (2 punten van € 373,00 per punt voor de conclusie van antwoord en voor het bijwonen van de zitting en een half punt van € 373,00 voor de akte van 6 december 2022). Voor kosten die Verhoef maakt na deze uitspraak moet FNV € 124,00 betalen. Hier kan nog een bedrag bijkomen als dit vonnis betekend moet worden. Over deze zogeheten nakosten hoeft in dit vonnis echter geen aparte beslissing te worden genomen.
+</para>
+      <para />
+      <parablock>
+        <para>
+<emphasis role="italic">
+uitvoerbaarheid bij voorraad
+</emphasis>
+</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+3.11.
+</nr>
+      <para>
+Dit vonnis wordt wat de proceskostenveroordeling betreft, zoals Verhoef vordert, uitvoerbaar bij voorraad verklaard. Dit betekent dat als deze zaak aan een hogere rechter wordt voorgelegd, Verhoef in afwachting van de uitspraak van die hogere rechter alvast kan verlangen dat FNV de proceskosten betaalt (een eventueel hoger beroep schort het vonnis niet op).
+</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+<nr>
+4.
+</nr>
+De beslissing
+</title>
+    <para>
+De kantonrechter:
+</para>
+    <para />
+    <paragroup>
+      <nr>
+4.1.
+</nr>
+      <para>
+wijst de vorderingen van FNV af;
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+4.2.
+</nr>
+      <para>
+veroordeelt FNV in de proceskosten, aan de kant van Verhoef tot vandaag vastgesteld op € 932,50;
+</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>
+4.3.
+</nr>
+      <para>
+verklaart dit vonnis wat de proceskostenveroordeling betreft uitvoerbaar bij voorraad.
+</para>
+      <para />
+      <parablock>
+        <para>
+Dit vonnis is gewezen door mr. J.W. Langeler en in het openbaar uitgesproken.
+</para>
+        <para>
+686
+</para>
+      </parablock>
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <footnote id="_6d0932a3-c2ab-49e3-b8a4-f82d0b056396" label="1">
+    <para>
+De kantonrechter gaat uit van de tekst van deze cao zoals gepubliceerd in Staatscourant nr. 66384 (30 december 2019).
+</para>
+  </footnote>
+  <footnote id="_fefecf29-4b04-42ee-ab2c-31b99555ac3e" label="2">
+    <para>
+FNV citeert in de dagvaarding ook de relevante cao-bepalingen maar voegt aan artikel 37 lid 3 een aantekening toe die niet in de cao staat.
+</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

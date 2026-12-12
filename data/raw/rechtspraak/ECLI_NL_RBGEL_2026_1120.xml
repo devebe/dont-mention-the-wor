@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBGEL:2026:1120</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-03-19T09:26:31</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-02-16</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Gelderland" scheme="overheid.RechterlijkeMacht">Rechtbank Gelderland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-02-05</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11986329</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Nijmegen</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-0379</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2026-0379</rdf:li>
+          <rdf:li>Sdu Nieuws Arbeidsrecht 2026/96</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBGEL:2026:1120">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBGEL:2026:1120</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-03-10T11:00:24</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-03-11</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBGEL:2026:1120 Rechtbank Gelderland , 05-02-2026 / 11986329</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBGEL:2026:1120:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ontbindingsverzoek houdt verband met het lidmaatschap OR. De verdeling tussen de werkzaamheden voor de OR en de normale werkzaamheden van werknemer is een constante bron van discussies en kan niet los gezien worden van de gestelde ontbindingsgronden.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBGEL:2026:1120:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">GELDERLAND</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Nijmegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: 11986329 \ HA VERZ  25-84</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 5 februari 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">NXP SEMICONDUCTORS NETHERLANDS B.V.</emphasis>, </para>
+      <para>te Eindhoven,</para>
+      <para>verzoekende partij,</para>
+      <para>hierna te noemen: NXP ,</para>
+      <para>gemachtigde: mr. P.A.L. de Jong,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [naam verweerder]
+        </emphasis>, </para>
+      <para>te [woonplaats] ,</para>
+      <para>verwerende partij,</para>
+      <para>hierna te noemen: [verweerder] ,</para>
+      <para>gemachtigde: mr. E.H.J. van Gerven.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <para>- het verzoekschrift met producties</para>
+      <para>- het verweerschrift met producties</para>
+      <para>- de brief van 9 januari 2026 van de zijde van NXP met producties</para>
+      <para>- de brief  van 9 januari 2026 van de zijde van [verweerder] met wijziging subsidiaire verzoek</para>
+      <para>- de brief van 12 januari 2026 van de zijde van [verweerder] met producties</para>
+      <para>- de mondelinge behandeling van 5 februari 2026, waarvan door de griffier aantekeningen zijn gemaakt en door de gemachtigden van partijen spreekaantekeningen zijn overgelegd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De beschikking is bepaald op vandaag.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Algemeen</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [verweerder] , geboren [geboortedatum] , is sinds 1 juni 2007 in dienst bij NXP . De functie van [verweerder] is system application engineer met een loon van € 6.815,49 bruto per maand.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [verweerder] is vanaf 13 juni 2019 lid van de OR. In 2021 heeft NXP een nota (OFM-nota: hierna te noemen: OFM)) opgesteld over ‘ondersteuning voor en faciliteiten ten behoeve van de medezeggenschap bij NXP in Nederland’. Daarin is een indicatieve tijdsbesteding aan OR- werkzaamheden opgenomen. Op 8 maart 2022 is een tijdsbesteding van 20% overeengekomen en met ingang van de nieuwe zittingstermijn van de OR in december 2024 30%.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>De leidinggevende van [verweerder] is tot mei 2021 [medewerker 1] en vanaf mei 2021 [medewerker 2] (hierna te noemen: [medewerker 2] ).</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Functioneren</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De beoordeling van het functioneren van [verweerder] is ieder jaar vastgelegd in een ‘annual performance review’, die over de jaren 2015 tot 2023 afgesloten is met de volgende ‘rating’ van de ‘manager overall evaluation’:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>2015:	Strong Performer</para>
+        </listitem>
+        <listitem>
+          <para>2016:	Top Achiever</para>
+        </listitem>
+        <listitem>
+          <para>2017: 	Valued Contributor</para>
+        </listitem>
+        <listitem>
+          <para>2018: 	Valued Contributor</para>
+        </listitem>
+        <listitem>
+          <para>2019: 	Valued Contributor</para>
+        </listitem>
+        <listitem>
+          <para>2020: 	Valued Contributor, met daarbij het volgende door [verweerder] gegeven commentaar:<?linebreak?><emphasis role="italic">During the discussion with my manager it was stated that I barely made it to “Valued Contributor” and that the Works Council activities saved me. Here I tend to disagree. The works council activities may have awarded me points, but at the same time these activities are the reason that some other planned activities (goals) were not done. </emphasis></para>
+        </listitem>
+        <listitem>
+          <para>2021: 	Expect More, met daarbij de volgende evaluaties van:</para>
+        </listitem>
+      </itemizedlist>
+      <parablock>
+        <para>o [medewerker 2] :<?linebreak?><emphasis role="italic">You took on more working the workers council which the workers council appreciates. However, this was not communicated to the project team who needed your contribution. </emphasis></para>
+        <para>o <emphasis role="italic">[verweerder] : </emphasis><?linebreak?><emphasis role="italic">Works Council has taken much more time than anticipated. The start of the new works council will also be used to distribute responsibilities in order to better balance job and OR responsibilities. </emphasis></para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">I can’t help feeling that my work for the works council had a considerable influence on the “Expect More” rating. I have put a lot of time and effort in works council activities, being the chair of SoBe, and a.o. also a member of the EWC (European Workers Council) and MFC (Monitor Focus Committee). </emphasis>
+          <?linebreak?>
+          <emphasis role="italic">(…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">There has been a more busy time in the works council (OR) but this can’t have been unknown to the team as we had a daily ‘scrum meeting’ where we told each other what we had been doing that morning and were going to do the rest of the day. I think that the main problem is that my manager in the Barracuda project expected to get a FTE employee and then it turned out t be much less than 100%. This should have been communicated on manager level beforehand in order to manage expectations. </emphasis>
+        </para>
+      </parablock>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>2022:	Valued Contributor, met het volgende commentaar van [verweerder] :<?linebreak?><emphasis role="italic">Furthermore there is not enough recognition for the works council work. There is within the works council but not outside. For the final verdict ultimately only the non-works council work counts which is not fair.</emphasis></para>
+        </listitem>
+        <listitem>
+          <para>2023: 	Expect more, met daarbij de volgende evaluaties van:</para>
+        </listitem>
+      </itemizedlist>
+      <parablock>
+        <para>o [medewerker 2] :<?linebreak?><emphasis role="italic">Unfortunately. I need to give you an ‘Expect More’. This is based om the escalations coming from the project (not visible, not available, not delivering on time). We have discussed the last 2 years that you need to balance the activities between the WC and your project assignment, knowing we agreed to 20% WC and 80% project allocation. This balancing did not go well, you did not report timely to your peers or PM’s that you cannot handle your deliveries. This means we need to go through an improvement plan in the coming period to get your performance back to the level that is expected from you.</emphasis></para>
+        <para>o [verweerder] :<?linebreak?><emphasis role="italic">The works council takes up more time than just 20%. But what I hear is that I signed for 20% in the OFM (Work Agreement Form) and therefore should accept this. But, that was before the OFM document was shared, written by HR. In this document it reads that “If Works Council members are also members of at least one working group at a time when the Works Council is fully staffed, the lower limit of the number of hours to be spent appears to be 20% in practice.” I happen to be in several work groups and am the chairman of SoBe, the most busy work group of the works council.</emphasis><?linebreak?><emphasis role="italic">Looking at the table at page 4 of this document, and based on my own experiences 40% seems a more realistic. Not every week, but regularly.</emphasis><?linebreak?></para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Bij e-mail van 29 maart 2024 is aan [verweerder] een verbeterplan uitgereikt dat aanvangt op 27 maart 2024 en een looptijd van 6 maanden heeft. </para>
+      <para />
+      <paragroup>
+        <nr>2.5.1.</nr>
+        <para>In het plan staat vermeld dat in het OFM, dat op 22 maart 2022 is getekend, afgesproken is dat [verweerder] 20% voor OR werkt en 80% voor project activiteiten, maar dat hij zich daar niet aan gehouden heeft omdat de activiteiten die hij verricht voor de OR beduidend meer tijd nodig hebben. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>2.5.2.</nr>
+        <para>Over de tijdsverdeling OR en het project werk is verder het volgende opgemerkt:<?linebreak?><emphasis role="italic">Als we kijken naar de feedback van de OR, dan komt daar goede feedback op de bijdrage van [naam] . Als we echter kijken naar het project werk, dan zijn er problemen. Deze komen veelal voor uit het niet beschikbaar zijn van [naam] tgv de OR. De werkelijke tijd die [naam] spendeert aan de OR is hoger dan afgesproken, daardoor wordt de tijd niet in het project geïnvesteerd. Het project verwacht 80% allocatie maar krijgt werkelijk veel minder.</emphasis><?linebreak?><emphasis role="italic">De keuze is geheel door [naam] gemaakt, maar is niet gecommuniceerd met zijn stakeholders binnen het project. Hierdoor ontstaat een situatie dat [naam] niet beschikbaar is voor het project, zijn leveringen niet nakomt, taken weer teruggenomen worden door collega’s die ontlast moesten worden.</emphasis></para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>2.5.3.</nr>
+        <para>Als verbeterdoelstellingen zijn <emphasis role="italic">ownership</emphasis> en <emphasis role="italic">collaboration</emphasis> genoemd met bijbehorende actiepunten, waaronder wekelijkse voortgangsrapportages, 2-wekelijkse 1-1 coaching, verdieping in theorie/ trainingen en feedback vragen aan stakeholders. </para>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>In reactie op het verbeterplan heeft [verweerder] laten weten dat hij het er niet mee eens is maar dat hij er wel aan zal gaan werken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Bij email van 18 november 2024 heeft [medewerker 2] aan [verweerder] vastgelegd dat hij onvoldoende verbetering heeft gezien en dat daarom het improvement plan verlengd wordt met 6 maanden vanaf 14 november 2024. Verder staat er het volgende in:<?linebreak?><emphasis role="italic">Ik heb tevens gezien dat je je verkiesbaar hebt gesteld. Dat lijkt me gezien jouw resultaten tot nu toe niet verstandig. </emphasis><?linebreak?><emphasis role="italic">Ik kan dit niet blokkeren en zie daarnaast ook dat je hier energie van krijgt en dat gun ik jou. Maar, jouw primaire taak is de functie in dit team en daarmee zou jij je het merendeel van de tijd moeten bezighouden.</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Het functioneren van [verweerder] over 2024 is beoordeeld met de rating: Expect More.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Bij email van 21 mei 2025 heeft [medewerker 2] de eindconclusie van het verbeterplan aan [verweerder] gestuurd, die luidt dat hij er onvoldoende in is geslaagd zijn functioneren te verbeteren en dat er gezocht moet worden naar andere oplossingen, waaronder ook beëindiging van het dienstverband. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Op 27 mei 2025 is door HR aan [verweerder] gecommuniceerd dat er geen passende functie voorhanden was. Een bericht van gelijke strekking is op 25 juni 2025 naar [verweerder] gestuurd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Bij brief van 7 juli 2025 is aan [verweerder] een officiële waarschuwing verzonden vanwege door NXP beoordeelde ondermaatse ESD-activiteiten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>NXP heeft [verweerder] op 9 oktober 2025 vrijgesteld van werkzaamheden vanwege een door haar beschreven incident en in het licht van de ontbindingsprocedure.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek en het verweer</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>NXP  verzoekt de arbeidsovereenkomst met [verweerder] te ontbinden, primair vanwege disfunctioneren, subsidiair vanwege een verstoorde arbeidsverhouding. NXP legt aan het verzoek ten grondslag, dat [verweerder] vanaf 2017 tekortschiet op kerncompetenties, zijnde pro activiteit, timemanagement, samenwerken en communicatie. Een verbetertraject van <?linebreak?>6 maanden met verlenging van nog eens 6 maanden heeft geen verbeterd functioneren opgeleverd. Dat moet onder meer toegeschreven worden aan het feit dat [verweerder] niet met kritiek om kan gaan en geen zelfkritisch vermogen heeft. Het opzegverbod wegens lidmaatschap OR staat niet aan ontbinding in de weg. De omstandigheden die ten grondslag liggen aan het verzoek laten zich namelijk abstraheren van de omstandigheden waarop het opzegverbod betrekking heeft en die omstandigheden zijn op zichzelf voldoende voor een voldragen ontslaggrond. Ook zonder de OR werkzaamheden die [verweerder] verricht is er sprake van disfunctioneren. Het gaat niet om het OR-werk, maar om het gebrek aan proactieve communicatie, timemanagement en een goede samenwerking met teamleden. Daarbij komt dat deze kritiekpunten ook al speelden voordat [verweerder] lid werd van de OR. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <parablock>
+        <para>
+          [verweerder] verweert zich tegen het verzoek en stelt dat de verzochte ontbinding moet worden afgewezen. Hij voert aan dat de kern van de zaak terug te voeren is op een tijdsconflict tussen OR-werkzaamheden en zijn reguliere werkzaamheden. <?linebreak?>Anders dan NXP suggereert heeft [verweerder] de hoeveelheid OR werk niet in eigen hand. Hij is voorzitter van commissie SoBe (Sociaal Beleid). Deze commissie behandelt instemmingsaanvragen die NXP aan de OR voorlegt en die binnen een bepaalde termijn afgehandeld moeten worden. <?linebreak?>De problemen die NXP voorspiegelt, komen voort uit de stelling van NXP dat [verweerder] niet voldoende beschikbaar zou zijn. Er is dus sprake van een rechtstreeks verband met zijn OR-werkzaamheden. Het opzegverbod is dan ook van toepassing. Zonder OR-lidmaatschap, zouden er geen klachten zijn geweest over disfunctioneren en/of een ernstig en duurzaam verstoorde arbeidsverhouding. </para>
+        <para>Daarbij komt dat [verweerder] altijd prima gefunctioneerd heeft op de afdeling Infotainment waar hij het erg naar zijn zin had en dat hij daarna een paar keer overgeplaatst is naar andere afdelingen met nieuwe taakinvullingen. NXP heeft mogelijkheden die zich hebben voorgedaan om hem terug te plaatsen op de afdeling Infotainment niet benut.  <?linebreak?>Voor het geval de arbeidsovereenkomst toch wordt ontbonden, verzoekt [verweerder] bij wijze van zelfstandig tegenverzoek om toekenning van de (wettelijke) transitievergoeding en een billijke vergoeding ten bedrage van € 458.463,01 bruto.</para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Het gaat in deze zaak om de vraag of de arbeidsovereenkomst tussen partijen moet worden ontbonden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is. In de wet is bepaald wat een redelijke grond is.<footnote-ref linkend="_305da1d8-5606-427e-bed2-f5c5e41188e5" /> Ook is voor ontbinding vereist dat herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt.<footnote-ref linkend="_9af2f36c-fc57-47b8-aabe-28eb8976858e" /> De arbeidsovereenkomst kan niet ontbonden worden indien het verzoek daartoe verband houdt met het lidmaatschap van de werknemer van de OR. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Opzegverbod wegens lidmaatschap OR</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>
+        [verweerder] is vanaf 13 juni 2019 lid van de OR. Dat betekent dat het opzegverbod tijdens lidmaatschap van een ondernemingsraad (artikel 7:670 lid 4 sub 1° BW) van toepassing is. De kantonrechter kan niettemin de arbeidsovereenkomst ontbinden als het verzoek geen verband houdt met omstandigheden waarop het opzegverbod betrekking heeft (artikel 7:671b lid 6 onder a BW) of als er sprake is van omstandigheden die van dien aard zijn dat de arbeidsovereenkomst in het belang van de werknemer behoort te eindigen <?linebreak?>(artikel 7:671 lid 6 onder b BW). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>Partijen twisten over de vraag of de omstandigheden die aan het verzoek ten grondslag zijn gelegd verband houden met het lidmaatschap van [verweerder] van de OR. <?linebreak?>NXP stelt daarover dat zij geen moeite heeft met de werkzaamheden die [verweerder] voor de OR verricht. Integendeel zelfs, want - zo stelt zij - de OR-werkzaamheden hebben positief meegewogen in de beoordelingen. Het gaat haar erom dat [verweerder] niet goed functioneert in zijn projectwerk en dat hij met betrekking tot dit werk tekortschiet in de kerncompetenties waar hij over dient te beschikken. [verweerder] stelt daar tegenover dat zijn OR lidmaatschap en de tijd die hij daaraan moet besteden, hetgeen hij - anders dan NXP voorhoudt - niet in eigen hand heeft wel degelijk de kern vormt van de onenigheid die uiteindelijk heeft geresulteerd in deze procedure.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>De kantonrechter gaat niet mee in de stelling van NXP dat het OR werk van [verweerder] los gezien moet worden van het projectwerk en dat ook als het OR-lidmaatschap wordt weggedacht er sprake zou zijn van disfunctioneren en een verstoorde arbeidsverhouding. Uit wat partijen over en weer naar voren hebben gebracht, blijkt dat de tijdsverdeling tussen het OR- en projectwerk onderdeel is van de steeds terugkerende discussies. Zo staat er in het verbeterverslag dat de problemen met betrekking tot het reguliere werk veelal voortkomen uit het feit dat [verweerder] zonder overleg met zijn stakeholders meer tijd spendeert aan de OR dan is afgesproken. Ook de e-mail van [medewerker 2] van 14 november 2024 waarin staat dat het niet verstandig wordt geacht dat [verweerder] zich weer verkiesbaar voor de OR heeft gesteld, is daarvan een voorbeeld. Onderdeel van de discussies is voorts dat [verweerder] , zoals hij aangeeft een deel van de tijdsbesteding niet in eigen hand heeft, omdat de OR afhankelijk is van het aantal instemmings- en adviesaanvragen dat NXP doet, welke aanvragen bovendien binnen een bepaalde termijn afgehandeld moeten worden. Het pijnpunt van de tijdsbesteding kan niet los gezien worden van de kritiekpunten die NXP op het functioneren van [verweerder] heeft. Dat [verweerder] ook al voordat hij lid was van de OR tekortschoot op de kerncompetenties is niet, dan wel onvoldoende gebleken en vinden geen steun in de annual performance reviews uit die tijd. Een en ander leidt ertoe dat het opzegverbod aan ontbinding in de weg staat. Dat geldt zowel voor ontbinding op de d-grond (disfunctioneren) als op de e-grond (verstoorde arbeidsverhouding). De verstoring van de arbeidsverhouding is volgens NXP te wijten aan de wijze waarop [verweerder] zich in het kader van het disfunctioneren, gedurende het verbetertraject en daarna heeft gedragen en uitgelaten. Daaruit volgt dat deze grondslag in het verlengde van het gestelde disfunctioneren ligt. Voorts is niet gesteld of gebleken dat ontbinding van de arbeidsovereenkomst in het belang van [verweerder] zou zijn. Vorenstaande leidt tot het oordeel dat nu het verzoek van NXP verband houdt met de werkzaamheden van [verweerder] als lid van de OR het verzoek tot ontbinding niet kan worden toegewezen. Het voorwaardelijke tegenverzoek hoeft om deze reden niet te worden behandeld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>De proceskosten komen voor rekening van NXP, omdat NXP ongelijk krijgt. <?linebreak?>De proceskosten aan de zijde van [verweerder] worden begroot op € 1000,00 (€ 865,00 aan salaris gemachtigde en € 135,00 aan nakosten), plus de kosten van betekening zoals vermeld in de beslissing.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>De gevorderde wettelijke rente over de proceskosten wordt toegewezen zoals vermeld in de beslissing.</para>
+      <para />
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>wijst het verzoek tot ontbinding van de arbeidsovereenkomst af,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt NXP  in de proceskosten van € 1000,00, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met de kosten van betekening als NXP  niet tijdig aan de veroordelingen voldoet en de beschikking daarna wordt betekend,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>veroordeelt NXP  tot betaling van de wettelijke rente als bedoeld in artikel 6:119 BW over de proceskosten als deze niet binnen veertien dagen na aanschrijving zijn betaald,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad<footnote-ref linkend="_86d7cbc3-7b53-45f1-a441-f5008722d307" />.</para>
+      <para />
+      <informaltable>
+        <tgroup cols="3">
+          <colspec colname="colA" />
+          <colspec colname="colB" />
+          <colspec colname="colC" />
+          <tbody>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para>Deze beschikking is gegeven door mr. A.J.M. van Breevoort en in het openbaar uitgesproken op 5 februari 2026.</para>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <footnote id="_305da1d8-5606-427e-bed2-f5c5e41188e5" label="1">
+    <para> Artikel 7:669 lid 3 van het Burgerlijk Wetboek (hierna: BW).</para>
+  </footnote>
+  <footnote id="_9af2f36c-fc57-47b8-aabe-28eb8976858e" label="2">
+    <para> Artikel 7:669 lid 1 BW.</para>
+  </footnote>
+  <footnote id="_86d7cbc3-7b53-45f1-a441-f5008722d307" label="3">
+    <para> Uitvoerbaar bij voorraad betekent dat de veroordelingen in de beschikking uitgevoerd moeten worden, ook als eventueel in hoger beroep wordt gegaan.</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

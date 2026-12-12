@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2021:3754</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T08:37:35</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2021-04-28</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2021-04-15</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">8721568 CV EXPL 20-4083</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Dordrecht</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:GHDHA:2023:930" psi:type="http://psi.rechtspraak.nl/hogerBeroep" psi:aanleg="http://psi.rechtspraak.nl/latereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#bekrachtiging/bevestiging">Hoger beroep: ECLI:NL:GHDHA:2023:930, Bekrachtiging/bevestiging</dcterms:relation>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2021-0547</rdf:li>
+          <rdf:li>JAR 2021/136</rdf:li>
+          <rdf:li>RAR 2021/107</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2021-0547</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2021:3754">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2021:3754</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2021-04-30T10:44:17</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2021-04-29</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2021:3754 Rechtbank Rotterdam , 15-04-2021 / 8721568 CV EXPL 20-4083</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2021:3754:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Werkgever neemt maatregelen om gevolgen coronapandemie op te vangen. Geen dynamisch incorporatiebeding. Toetsing aan 7:613 BW. Voor uitstellen loonsverhoging wordt zwaarwegend belang aanwezig geacht, voor vakantiedagen geldt dat niet. Tussenvonnis.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2021:3754:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>zaaknummer: 8721568 \ CV EXPL 20-4083</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>uitspraak: 15 april 2021</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">vonnis van de kantonrechter, zitting houdende te Dordrecht,</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1. </nr>
+      [eiser 1] ,</title>
+    <para>woonplaats: [woonplaats eiser 1] ,</para>
+    <bridgehead role="bold">2. [eiser 2] ,</bridgehead>
+    <para>woonplaats: [woonplaats eiser 2] ,</para>
+    <bridgehead role="bold">3. [eiser 3] ,</bridgehead>
+    <para>woonplaats: [woonplaats eiser 3] ,</para>
+    <bridgehead role="bold">4. [eiser 4] ,</bridgehead>
+    <para>woonplaats: [woonplaats eiser 4] ,</para>
+    <bridgehead role="bold">5. [eiser 5] ,</bridgehead>
+    <para>woonplaats: [woonplaats eiser 5] ,</para>
+    <bridgehead role="bold">6. [eiser 6] ,</bridgehead>
+    <parablock>
+      <para>woonplaats: [woonplaats eiser 6] ,</para>
+      <para>eisers bij exploot van dagvaarding van 4 augustus 2020, </para>
+      <para>gemachtigde: mr. R.A. Severijn te Utrecht,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">de besloten vennootschap met beperkte aansprakelijkheid</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">
+          [gedaagde],</emphasis>
+      </para>
+      <para>gevestigd: [vestigingsplaats gedaagde],</para>
+      <para>gedaagde,</para>
+      <para>gemachtigde: mr. H.B. de Hek te Den Haag.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen worden hierna mede aangeduid als eisers en [gedaagde].</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>1. </nr>Het verloop van de procedure</title>
+    <para>Het verloop van de procedure volgt uit de volgende processtukken, waarvan de kantonrechter heeft kennis genomen:</para>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>het exploot van dagvaarding van 4 augustus 2020;</para>
+      </listitem>
+      <listitem>
+        <para>de conclusie van antwoord;</para>
+      </listitem>
+      <listitem>
+        <para>het tussenvonnis van 22 oktober 2020, waarin een mondelinge behandeling is bepaald;</para>
+      </listitem>
+      <listitem>
+        <para>de aantekening dat de mondelinge behandeling is gehouden op 10 december 2020;</para>
+      </listitem>
+      <listitem>
+        <para>de spreekaantekeningen van mr. Severijn;</para>
+      </listitem>
+      <listitem>
+        <para>de pleitnota van mr. De Hek;</para>
+      </listitem>
+      <listitem>
+        <para>de overgelegde producties.</para>
+      </listitem>
+    </itemizedlist>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2. </nr>De vaststaande feiten </title>
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Eisers zijn op basis van arbeidsovereenkomsten in dienst bij [gedaagde]. In de arbeidsovereenkomsten is bepaald dat voor arbeidsvoorwaarden het Arbeidsvoorwaardenstelstel [gedaagde] Netherlands (hierna: AVSN) van toepassing is. Het AVSN bevat een eenzijdig wijzigingsbeding. Voorts is in het AVSN bepaald dat de collectieve structurele salarisverhogingen die in de cao Werkgevers Technische Groothandel worden afgesproken van toepassing zijn op de vaste bruto maandsalarissen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <parablock>
+        <para>Op 3 april 2020 heeft [gedaagde] aan haar Ondernemingsraad (hierna: OR) instemming gevraagd voor voorgenomen besluiten ten aanzien van het laten vervallen van een deel van het vakantiesaldo van de medewerkers en het doorschuiven van de salarisverhogingen van 1 april 2020 en 1 oktober 2020 naar januari 2021.</para>
+        <para>De OR heeft op 10 april 2020 ingestemd met de maatregelen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <parablock>
+        <para>
+          [gedaagde] heeft haar werknemers op 14 april 2020 onder meer het volgende bericht:</para>
+        <para>“<emphasis role="italic">De maatregelen die de rijksoverheid heeft getroffen om verdere verspreiding van het Corona-virus te voorkomen, hebben grote invloed op [gedaagde] en onze klanten.</emphasis></para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Dit betekent dat er nog extra maatregelen nodig zijn. We hebben daarom maatregelen uitgewerkt en inmiddels doorgevoerd om allerlei bedrijfskosten zoveel mogelijk omlaag te brengen. Daarnaast willen we dat wij als medewerkers van [gedaagde] allemaal een extra bijdrage gaan leveren om ons bedrijf door de crisis heen te helpen. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">Het gaat daarbij om de volgende maatregelen.</emphasis>
+        </para>
+      </parablock>
+      <para>1. <emphasis role="italic">Iedere medewerker van [gedaagde] die valt onder het AVSN, OAR of AVR levert eenmalig een deel van zijn/haar vakantiesaldo in:</emphasis></para>
+      <parablock>
+        <para> <emphasis role="italic">10% van de vakantie-uren welke worden opgebouwd in 2020 (dat is 20u bij een fulltime-contract)</emphasis></para>
+        <para> <emphasis role="italic">20% van nog niet opgenomen vakantie-uren die zijn opgebouwd in 2019</emphasis></para>
+        <para> <emphasis role="italic">30% van nog niet opgenomen vakantie-uren die zijn opgebouwd in 2018 of eerder.</emphasis></para>
+        <para>
+          <emphasis role="italic">De peildatum is 14 april 2020. Het totaal van de in te houden uren wordt in april 2020 in mindering gebracht op het vakantie urensaldo.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <para>2. <emphasis role="italic">De algemene salarisverhogingen conform de cao WTG van 1 april en 1 oktober 2020 worden door geschoven naar januari 2021.</emphasis></para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Door deze maatregelen stijgen de salariskosten in 2020 niet en hoeft er in de financiële administratie minder geld gereserveerd te worden voor vakantie uren waardoor geldt dat hiermee beschikbaar komt, gebruikt kan worden om kosten te betalen. In totaliteit creëren we met deze maatregelen ruim € 900.000 extra financiële ruimte.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Daarnaast zullen over 2020 geen management- en salesbonussen worden uitgekeerd en hebben wij als directieleden naast extra vakantiedagen, een groot deel van onze vakantietoeslag van 2020 ingeleverd.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <parablock>
+        <para>Op 17 juli 2020 heeft [gedaagde] onder meer het volgende bericht aan alle medewerkers:</para>
+        <para>“<emphasis role="italic">(…)</emphasis></para>
+        <para>
+          <emphasis role="italic">Er zijn echter ook collega’s die dit niet willen en koste wat kost vasthouden aan hun vermeende rechten. Wij zijn van mening dat de maatregelen die we hebben genomen juridisch voldoende grond hebben in de wet en het AVSN. Maar om te voorkomen dat we juridisch in lange procedures verzeild raken hebben we besloten om de maatregelen op een tweetal punten aan te passen zodat we nog sterker staan. (..)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De eerste wijziging betreft de inhouding op de verlofrechten van 2020.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">In plaats van 10% in te houden op de verlofrechten van 2020 is besloten dat er voor de 2e helft van 2020 géén bovenwettelijk verlof wordt opgebouwd. Het AVSN geeft ons de mogelijkheid deze eenzijdige wijziging te doen. Dit betekent voor een fulltime dienstverband 40 uur x ½ jaar = 20 uur. Het effect van deze maatregel is dus hetzelfde.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De tweede wijziging betreft de inhouding over de saldi van de periode van 2015 tot en met 2019. We gaan er vanuit dat een ieder deze uren ziet als een vrijwillige bijdrage in moeilijke tijden aan [gedaagde] en hier geen verder beroep meer op doet. Wanneer je alsnog vrij wilt voor de afgeschreven uren dan kun je dat </emphasis>
+          <emphasis role="underline italic">per mail</emphasis>
+          <emphasis role="italic"> aangeven bij jouw leidinggevende voor 1 augustus 2020.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>” </para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3. </nr>De vordering </title>
+    <paragroup>
+      <nr>3.1</nr>
+      <para>Eisers vorderen bij vonnis, uitvoerbaar bij voorraad:</para>
+      <para>1. te verklaren voor recht dat de door [gedaagde] doorgevoerde eenzijdige wijziging van de arbeidsvoorwaarden onrechtmatig is; </para>
+      <para>2. [gedaagde] te veroordelen tot het bijschrijven van de vakantie-uren die [gedaagde] op basis van de eenzijdige wijziging van de arbeidsvoorwaarden vervallen heeft verklaard, dan wel heeft afgeschreven, dan wel heeft ingehouden op het vakantiedagensaldo, een en ander onder verbeurte van een dwangsom van € 1.000,- per dag voor iedere</para>
+      <para>dag dat [gedaagde] nalaat om aan deze veroordeling gevolg te geven;</para>
+      <para>3. [gedaagde] ten aanzien van eisers sub 2 tot en met 5 te veroordelen tot toekenning en uitbetaling van de op grond van de toepasselijke arbeidsvoorwaarden (nog) verschuldigde loonsverhogingen per 1 april 2020 ter hoogte van 1% en per 1 oktober 2020 ter hoogte van 2%, in die zin zodat aan eisers de navolgende bedragen toekomen:</para>
+      <parablock>
+        <para>-		ten aanzien van [eiser 2] een bedrag van € 2.205,28 bruto per maand ingaande 1 april 2020 en een bedrag van € 2.249,39 bruto per maand ingaande 1 oktober 2020;</para>
+        <para>- 		ten aanzien van [eiser 3] een bedrag van € 2.604,95 bruto per maand ingaande 1 april 2020 en een bedrag van € 2.657,05 bruto per maand ingaande 1 oktober 2020;</para>
+        <para>- 		ten aanzien van [eiser 4] een bedrag van € 2.606,35 bruto per maand ingaande 1 april 2020 tot en met 30 juni 2020;</para>
+        <para>- 		ten aanzien van [eiser 5] een bedrag van € 2.656,53 bruto per maand ingaande 1 april 2020 en een bedrag van € 2.709,66 bruto per maand ingaande 1 oktober 2020;</para>
+      </parablock>
+      <para>4. [gedaagde] te veroordelen tot nabetaling van de op grond van de sub 3 verschuldigde loonbedragen, te vermeerderen met de wettelijke verhoging ex artikel 7:625 BW van 50%, te vermeerderen met de wettelijke rente over de verschuldigde bedragen vanaf de vervaldata tot aan de datum van voldoening;</para>
+      <para>5. [gedaagde] te veroordelen in de kosten van het geding. </para>
+      <para>Eisers voeren ter onderbouwing van hun vorderingen – samengevat – het volgende aan. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>
+        [gedaagde] heeft de arbeidsvoorwaarden van eisers eenzijdig gewijzigd, zonder dat zij daar een zwaarwegend belang, als bedoeld in artikel 7:613 BW, bij heeft. De coronacrisis is weliswaar een bijzondere omstandigheid, maar geen omstandigheid waarvan de gevolgen voor rekening van de werknemers moeten komen. [gedaagde] heeft niet aangetoond dat deze maatregelen nodig zijn. De eenzijdige wijziging is dus niet rechtmatig en eiseres vorderen daarom nakoming van de arbeidsvoorwaarden die uit hun arbeidsovereenkomsten voortvloeien. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>Op grond van de cao zouden de lonen per 1 april 2020 worden verhoogd met 3% en per 1 oktober 2020 met 2%. Deze loonsverhogingen moeten worden toegepast op het salaris van eisers sub 2 tot en met 5. Doordat [gedaagde] een deel van de loonsverhoging al in december 2019 heeft toegekend, resteert van de loonsverhoging die per 1 april 2020 had moeten worden toegekend thans nog 1%.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Het afschrijven van vakantiedagen is in strijd met het bepaalde in artikel 7:645 BW en daarom vernietigbaar op grond van het bepaalde in artikel 3:40 BW.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4. </nr>Het verweer</title>
+    <paragroup>
+      <nr>4.1</nr>
+      <parablock>
+        <para>
+          [gedaagde] verzoekt bij vonnis, uitvoerbaar bij voorraad, eisers niet ontvankelijk te verklaren in hun vorderingen, althans deze af te wijzen en eisers te veroordelen in de kosten van de procedure. </para>
+        <para>
+          [gedaagde] motiveert haar verweer – samengevat – als volgt. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>
+        [gedaagde] heeft geen eenzijdige wijziging doorgevoerd. Het AVSN maakt door middel van incorporatie deel uit van de individuele arbeidsovereenkomsten. Het AVSN is een regeling die met de OR is overeengekomen. Nu de OR heeft ingestemd, is sprake van een tweezijdige wijziging. Die wijziging is vanwege de incorporatie bindend voor alle werknemers. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>Wanneer wordt geoordeeld dat de wijziging van het AVSN de werknemers niet bindt geldt dat de belangen van partijen, op grond van het bepaalde in artikel 7:613 BW, moeten worden afgewogen. Bij de afweging is van belang dat de omzet van [gedaagde] tijdens de lockdown fors is gedaald. [gedaagde] heeft verlies geleden. Dit was niet te voorzien. Doordat omzet wegviel was het betalen van de loonsverhogingen niet mogelijk. Daarnaast was onder meer sprake van forse reserveringen voor openstaande vakantiedagen, hetgeen leidde tot liquiditeitsproblemen. Deze omstandigheden hebben ertoe geleid dat [gedaagde] in overleg met de OR maatregelen heeft afgesproken. De OR heeft ingestemd en ook het merendeel van de werknemers heeft de genomen maatregelen geaccepteerd. Bovendien betreft het slechts tijdelijke maatregelen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>
+        [eiser 1] en [eiser 6] hebben de toepassing van het AVSN geweigerd. Daardoor is op hun arbeidsovereenkomsten de AVR-PR van toepassing. Deze bevat geen recht op loonsverhogingen conform de cao.  </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5. </nr>De beoordeling van de vordering</title>
+    <paragroup>
+      <nr>5.1</nr>
+      <para>In deze zaak verschillen partijen van mening over de vraag of [gedaagde] vanwege financiële omstandigheden, veroorzaakt door de coronapandemie, maatregelen mocht treffen die de arbeidsvoorwaarden van haar personeel raken. Het gaat om de volgende drie maatregelen: het op een later moment invoeren van procentuele loonsverhogingen, geen opbouw van bovenwettelijke vakantiedagen over de tweede helft van 2020 en het verplicht opnemen c.q. afschrijven van een deel van het zogenoemde stuwmeer aan vakantieuren. Eisers menen dat [gedaagde] die maatregelen niet mocht treffen, [gedaagde] ziet dat anders.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2</nr>
+      <parablock>
+        <para>De maatregelen die [gedaagde] heeft getroffen betreffen arbeidsvoorwaarden die zijn opgenomen in het AVSN. [gedaagde] heeft aangevoerd dat de werknemers van [gedaagde] door middel van het incorporatiebeding in hun arbeidsovereenkomsten gebonden zijn aan wijzigingen in het AVSN. Aangezien de wijzigingen in het AVSN met de OR zijn overeengekomen is geen sprake van een eenzijdige wijziging, maar van een tweezijdige, aldus [gedaagde]. </para>
+        <para>Door eisers is echter tijdens de mondelinge behandeling opgemerkt dat de individuele arbeidsovereenkomsten weliswaar een incorporatiebeding bevatten, maar dat dit geen dynamisch beding is. Dat wil zeggen: de werknemers hebben niet op voorhand ingestemd met toekomstige wijzigingen van het AVSN, noch moeten zij geacht worden de OR daarvoor toestemming te hebben verleend. [gedaagde] heeft die stelling niet nader betwist. Dat betekent dat in deze zaak ervan uit moet worden gegaan dat [gedaagde] de arbeidsvoorwaarden eenzijdig heeft gewijzigd. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3</nr>
+      <parablock>
+        <para>Vast staat dat het AVSN een eenzijdig wijzigingsbeding bevat. Artikel 7:613 BW bepaalt dat een werkgever slechts een beroep kan doen op een dergelijk beding, indien hij bij wijziging een zodanig zwaarwichtig belang heeft dat het belang van de werknemer(s) dat door die wijziging wordt geschaad daarvoor naar maatstaven van redelijkheid en billijkheid moet wijken. Over de vraag hoe deze afweging van belangen van werkgever en werknemer(s) moet plaatsvinden is het arrest van de Hoge Raad van 29 november 2019 (ECLI:NL:HR:2019:1864, Fair Play), waar beide partijen ook naar hebben verwezen, richtinggevend. In dit arrest is onder 3.1.3 door de Hoge Raad onder meer overwogen:</para>
+        <para>“<emphasis role="italic">Het gaat bij de toepassing van artikel 7:613 BW dus om een belangenafweging, waarbij geldt dat een arbeidsovereenkomst alleen ten nadele van de werknemer kan worden gewijzigd indien voldoende zwaarwegende belangen aan de zijde van de werkgever dat rechtvaardigen. Bij deze belangenafweging wordt in het gegeven geval voor het doorvoeren van de wijziging vereiste gewicht van de belangen van de werkgever mede bepaald door het gewicht van de belangen van de werknemer die daar tegenover staan."</emphasis></para>
+        <para>Eerst zal dus duidelijk moeten worden wat het belang van eisers is bij handhaving van de hiervoor genoemde arbeidsvoorwaarden en wat voor [gedaagde] het belang is bij de wijziging daarvan. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4</nr>
+      <parablock>
+        <para>Eisers hebben – ieder afzonderlijk – hun belang tijdens de mondelinge behandeling desgevraagd toegelicht. Zij hebben aangevoerd dat zij al gedurende een langere periode geen loonsverhogingen meer hadden ontvangen en daardoor in hun koopkracht werden benadeeld. Omdat in het AVSN wel een loonsverhoging was toegezegd, hadden zij daarop geanticipeerd. Zij moeten dus een loonoffer leveren, aldus eisers.</para>
+        <para>Voor wat betreft de vakantiedagen hebben zij gesteld dat zij niet alleen worden belemmerd in hun recuperatie, maar ook in bijvoorbeeld de zorg voor ouders of de mogelijkheid om opgespaarde dagen te kunnen gebruiken om eerder met pensioen kunnen gaan. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5</nr>
+      <parablock>
+        <para>Het belang van [gedaagde] is van bedrijfseconomische aard. [gedaagde] heeft in haar conclusie uiteengezet dat zij zich door de coronapandemie geconfronteerd zag met (forse) liquiditeitsproblemen. De door haar gestelde omzetdaling en de gevolgen daarvan zijn op zich door eisers niet betwist. </para>
+        <para>Door de loonsverhoging uit te stellen en een deel van de vakantiedagen af te schrijven, dan wel de opbouw ervan te beperken, kon [gedaagde] op korte termijn haar liquiditeitspositie verbeteren. Tijdens de mondelinge behandeling heeft [gedaagde] nog onderbouwd welke overige maatregelen zij heeft getroffen om haar positie te kunnen handhaven, zoals onderhandelen met haar verhuurder, het uitstellen van investeringen, het aanvragen van een NOW-voorschot en het vragen van een loonoffer van de directie. [gedaagde] heeft daarbij benadrukt dat de OR heeft ingestemd met de eenzijdige wijziging en dat de OR daartoe een deskundige heeft kunnen raadplegen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6</nr>
+      <para>Voor wat betreft de uitgestelde procentuele loonsverhogingen leidt een afweging van de hiervoor omschreven belangen tot de conclusie dat de acute financiële problemen die [gedaagde] ondervindt door de coronapandemie een zodanig zwaarwichtig belang vormen dat de belangen van eisers daarvoor naar maatstaven van redelijkheid moeten wijken. Eisers worden door het uitstellen van de loonsverhoging weliswaar in hun (toekomstige) financiële positie aangetast, maar van een ‘loonoffer’ zoals bijvoorbeeld in de Fair Play zaak aan de orde was, is geen sprake. Daarbij speelt mee dat eisers een deel van de loonsverhoging die per april 2020 zou worden ingevoerd reeds per december 2019 hebben ontvangen en dat het geen permanente wijziging betreft, maar een eenmalige, tijdelijke maatregel. Tot slot weegt mee dat de OR, na raadpleging van een deskundige, heeft ingestemd met de maatregelen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7</nr>
+      <parablock>
+        <para>Met betrekking tot de opbouw van vakantiedagen en het verplicht opnemen daarvan ligt dit anders. Eisers wijzen terecht op het belang van recuperatie. Uit Richtlijn 2003/88/EG en daarop gebaseerde rechtspraak van het Europese Hof van Justitie blijkt dat vakantie als een belangrijke arbeidsvoorwaarde moet worden beschouwd en dat werknemers recht hebben op recuperatie, teneinde hun werk optimaal te kunnen blijven vervullen. Het belang van [gedaagde] om verplichte vakantiedagen aan te wijzen bestaat hierin dat zij haar reserveringen terug kan dringen en daarmee haar liquiditeit kan verbeteren. Het belang van eisers om deze dagen op te nemen op het moment dat zij daar behoefte aan hebben en niet op aanwijzen van [gedaagde] moet zwaarder wegen dan dit financiële belang van [gedaagde]. Bij deze afweging speelt mee dat door eisers tijdens de mondelinge behandeling is verklaard dat zij ook tijdens de lockdown gewoon hebben doorgewerkt en sommige werknemers het extra druk hadden, door het beëindigen van (tijdelijke) arbeidsovereenkomsten van collega’s. </para>
+        <para>Aan de zijde van [gedaagde] is dus geen sprake van een zodanig zwaarwichtig belang dat deze wijziging van de arbeidsovereenkomst rechtvaardigt. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8</nr>
+      <parablock>
+        <para>Met [gedaagde] moet echter worden geoordeeld dat de vordering van eisers op dit punt te algemeen is geformuleerd en daarmee mogelijk tot executiegeschillen kan leiden. Uit de overgelegde stukken blijkt niet wat het aantal uren is dat door [gedaagde] is aangewezen c.q. afgeschreven. In de dagvaarding en conclusie van antwoord worden per eiser verschillende aantallen genoemd en deze zijn niet te herleiden tot de ingebrachte verlofkaarten. </para>
+        <para>Gelet hierop wordt [gedaagde] verzocht bij akte een overzicht in het geding te brengen waaruit per eiser blijkt welke vakantiedagen of -uren verplicht zijn opgenomen. Als werkgever is [gedaagde] immers verplicht een administratie bij te houden van de opgenomen vakantiedagen. Eisers zullen vervolgens nog in de gelegenheid worden gesteld om een antwoordakte te nemen. </para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6. </nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>stelt [gedaagde] in de gelegenheid om zich bij akte uit te laten over hetgeen hiervoor onder 5.8 is omschreven;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verwijst de zaak naar de rolzitting van <emphasis role="underline">donderdag 13 mei 2021 om 10.00 uur</emphasis> voor akte uitlaten aan de zijde van [gedaagde];</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zal eisers daarna nog in de gelegenheid stellen tot het nemen van een antwoordakte;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>houdt iedere verdere beslissing aan.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Dit vonnis is gewezen door mr. R.R. Roukema en uitgesproken ter openbare terechtzitting.</para>
+      <para>783</para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

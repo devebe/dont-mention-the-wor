@@ -1,0 +1,695 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:PHR:2022:1136</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-04-22T00:09:47</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-12-02</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Parket_bij_de_Hoge_Raad" scheme="overheid.RechterlijkeMacht">Parket bij de Hoge Raad</dcterms:creator>
+      <dcterms:date rdfs:label="Datum genomen">2022-12-02</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">22/00221</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/conclusie">Conclusie</dcterms:type>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:HR:2023:635" psi:type="http://psi.rechtspraak.nl/conclusie" psi:aanleg="http://psi.rechtspraak.nl/latereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#gevolgd">Arrest Hoge Raad: ECLI:NL:HR:2023:635, Gevolgd</dcterms:relation>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:PHR:2022:1136">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:PHR:2022:1136</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-04-21T14:42:43</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-12-20</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:PHR:2022:1136 Parket bij de Hoge Raad , 02-12-2022 / 22/00221</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:PHR:2022:1136:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ondernemingsrecht. Bestuurdersaansprakelijkheid. Art. 2:248 BW. Gronden matiging op voet art. 2:248 lid 4 BW.</para>
+    </inhoudsindicatie>
+  <conclusie id="ECLI:NL:PHR:2022:1136:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <conclusie.info>
+    <para />
+    <parablock>
+      <para>PROCUREUR-GENERAAL</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>BIJ DE</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>HOGE RAAD DER NEDERLANDEN</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Nummer	</emphasis>22/00221</para>
+      <para>
+        <emphasis role="bold">Zitting </emphasis>2 december 2022</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>CONCLUSIE </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>B.J. Drijber</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para> In de zaak van</para>
+    </parablock>
+    <para />
+    <para>
+      <emphasis role="bold">Mr. R.J.R.M. de Bok q.q.</emphasis>,<?linebreak?>in zijn hoedanigheid van curator in de faillissementen van:<?linebreak?>1. [A] B.V.<?linebreak?>2. [B] N.V.<?linebreak?>3. [C] B.V.<?linebreak?>4. [D] B.V.<?linebreak?>5. [E] B.V.<?linebreak?>6. [F] B.V.<?linebreak?>7. Delta Rental Services B.V.<?linebreak?>8. [G] B.V.<?linebreak?>9. [H] C.V.<?linebreak?>10. [I] B.V.,<?linebreak?>eiser tot cassatie,<?linebreak?>advocaten: mrs. M.W. Scheltema en J.W. de Jong</para>
+    <para />
+    <para>tegen</para>
+    <para />
+    <para>1. <emphasis role="bold">[bestuurder 1]</emphasis>,<?linebreak?>verweerder in cassatie,<?linebreak?>advocaat: mr. J. van der Beek</para>
+    <para>2. <emphasis role="bold">De gezamenlijke erfgenamen van [bestuurder 2]</emphasis>,<?linebreak?>verweerders in cassatie,<?linebreak?>niet verschenen</para>
+    <para />
+    <para />
+    <parablock>
+      <para>Hierna duid ik eiser tot cassatie aan als <emphasis role="bold">de curator </emphasis>en verweerders als <emphasis role="bold">[bestuurders]</emphasis><footnote-ref linkend="_ceba1e6b-947c-4e9c-8ee5-c07205bc9c71" /> Ik duid [bestuurder 1] en (wijlen) [bestuurder 2]<footnote-ref linkend="_335bd449-e7ff-472f-af04-e3fcac24d656" /> aan als <emphasis role="bold">de bestuurders</emphasis>.</para>
+    </parablock>
+    <para />
+  </conclusie.info>
+  <section>
+    <title>
+      <nr>1</nr>Inleiding </title>
+    <para />
+    <parablock>
+      <para>In deze zaak heeft de curator de bestuurders op grond van art. 2:248 BW aansprakelijk gesteld voor het boedeltekort. Het hof stelt onbehoorlijke taakvervulling vast en oordeelt aannemelijk dat dit een belangrijke oorzaak is van het faillissement. Volgens het hof bestaat er aanleiding om de aansprakelijkheid van de bestuurders te beperken tot 10% van het boedeltekort. Dit matigingsoordeel staat in cassatie centraal. Volgens de curator heeft het hof miskend dat art. 2:248 lid 4 BW een limitatieve opsomming geeft van de matigingsgronden<footnote-ref linkend="_5aa8b732-b8d5-4e7e-8fd0-5e12e4109c8d" />en heeft het zijn matigingsoordeel ontoereikend gemotiveerd. Ik meen dat het beroep slaagt.</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>Feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>In cassatie kan van de volgende feiten worden uitgegaan.<footnote-ref linkend="_c877e786-7c1c-475d-9d16-b5e1ee5495d9" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>Bij vonnissen van de rechtbank Rotterdam zijn achtereenvolgens de volgende vennootschappen in staat van faillissement verklaard, waarbij de curator steeds in zijn hoedanigheid is benoemd:</para>
+      <para />
+      <parablock>
+        <para>- 17 augustus 2004	Delta Rental Services B.V.</para>
+        <para>
+          [G] B.V.</para>
+        <para>- 24 augustus 2004	[C] B.V.</para>
+        <para>
+          [D] B.V.</para>
+        <para>
+          [E] B.V.</para>
+        <para>
+          [F] B.V.</para>
+        <para>- 27 augustus 2004	[H] C.V.</para>
+        <para>
+          [I] B.V.</para>
+        <para>- 26 oktober 2004	[A] B.V.</para>
+        <para>
+          [B] N.V.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Deze vennootschappen waren in een groep verbonden (hierna: <emphasis role="bold">[concern]</emphasis>). [bestuurder 1] had daarover de centrale leiding. De kantoren waren in [plaats 1] en  [plaats 2] . [concern] bankierde bij Fortis Bank Nederland N.V. (hierna: <emphasis role="bold">Fortis Bank</emphasis>). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>De verschillende vennootschappen hadden op de datum van hun faillietverklaring en/of daaraan voorafgaand de volgende bestuurders:</para>
+      <para />
+      <parablock>
+        <para>- [A] B.V.		[bestuurder 1] , vanaf 23-12-1993</para>
+        <para>
+          [bestuurder 2] , vanaf 23-12-1993</para>
+        <para>- [B] N.V.		[bestuurder 1] , vanaf 28-11-1986</para>
+        <para>
+          [bestuurder 2] , vanaf 20-04-1993</para>
+        <para>- [C] B.V.		[A] B.V., </para>
+        <para>sinds 23-12-1993</para>
+        <para>- [D] B.V.			[C] B.V.,</para>
+        <para>sinds 16-06-2004<?linebreak?>[bestuurder 1] , vanaf 26-10-1976 tot 16-06-2004<?linebreak?>[bestuurder 2] , vanaf 01-09-1993 tot 29-06-2004</para>
+        <para>- [E] B.V.			[C] B.V., </para>
+        <para>sinds 16-06-2004<?linebreak?>[bestuurder 1] , vanaf 05-01-1990 tot 16-06-2004</para>
+        <para>- [F] B.V.	[C] B.V., </para>
+        <para>sinds 16-06-2004<?linebreak?>[bestuurder 1] , vanaf 01-10-1980 tot 16-06-2004</para>
+        <para>- Delta Rental Services B.V.			[C] B.V., </para>
+        <para>sinds 16-06-2004<?linebreak?>[betrokkene 1] , vanaf 1-09-2003 tot 16-06-2004<?linebreak?>[bestuurder 1] , vanaf 09-09-1999 tot 02-09-2003</para>
+        <para>- [G] B.V.		[C] B.V., </para>
+        <para>sinds 16-06-2004</para>
+        <para>
+          [bestuurder 1] , vanaf 01-05-1983 tot 16-06-2004</para>
+        <para>- [H] C.V.		beherend venn. [I] </para>
+        <para> B.V., sinds 31-07-1996</para>
+        <para>- [I] B.V.	[betrokkene 2] , sinds 01-05-2004</para>
+        <para>
+          [bestuurder 1] , vanaf 26-10-1989 tot 01-05-2004</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>De kernactiviteiten van het [concern] bestonden uit de verkoop, service en reparatie van grondverzetmachines en hijskranen, almede de verhuur daarvan. De meeste omzet werd gegenereerd met de verkoop van grondverzetmachines door [H] C.V. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>Bij overeenkomst van 20 mei 1998 zijn [I] B.V. en [H] C.V. betrokken geraakt bij een kredietovereenkomst met (de rechtsvoorganger van) Fortis Bank, waarbij onder andere aan [C] B.V. een krediet werd verstrekt. In deze overeenkomst hebben [I] B.V. en [H] C.V. hoofdelijke aansprakelijkheid op zich genomen voor de terugbetaling van het krediet. Tot meerdere zekerheid voor de terugbetaling van het krediet hebben [I] B.V. en [H] C.V. de bedrijfsinventaris, voorraden en vorderingen verpand aan Fortis Bank. Bij overeenkomst van 20 juni 2003 zijn ook [B] N.V. en [A] B.V. toegetreden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>
+        [B] N.V. had een samenwerkingsverband met Sumitomo Benelux SA/NV (hierna: <emphasis role="bold">Sumitomo</emphasis>), waarmee tevens een financieringsovereenkomst van 1 januari 2002 was afgesloten. De overeenkomsten hadden betrekking op de eigendomsoverdracht aan Sumitomo van de door [H] C.V. van Komatsu Europe International N.V. (hierna: <emphasis role="bold">Komatsu</emphasis>) afgenomen grondverzetmachines. Sumitomo nam daarbij de betalingsverplichtingen jegens Komatsu over van [B] N.V. Voorts stond Sumitomo op basis van die overeenkomsten kredieten toe aan [H] C.V., tot een maximum van € 8.000.000,-, tegen een vergoeding aan Sumitomo van 2% over de factuurprijs. Verder was voor Sumitomo een eigendomsvoorbehoud overeengekomen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Op 8 maart 2004 is [betrokkene 2] (hierna: <emphasis role="bold">[betrokkene 2]</emphasis>) als financieel adviseur bij [concern] in functie getreden, met onder meer als opdracht het opstellen van een plan ter verbetering van de rentabiliteit van de onder [A] B.V. vallende vennootschappen. In een memo van 14 mei 2004 schrijft [betrokkene 2] het volgende:</para>
+      <parablock>
+        <para> “Twee scenario’s besproken. </para>
+        <para> Scenario 1:</para>
+        <para> Doorgaan op de ingeslagen weg (eruit komen in overleg met de Ondernemingsraad). Dit houdt in dat per 1 juni het voorgenomen besluit [tot het sluiten van de vestiging in [plaats 2] ; toevoeging A-G conform vonnis 7 oktober 2009] kan worden uitgevoerd. Daarna kan de Ondernemingsraad wel in beroep bij de Ondernemingskamer. Maar dat beroep heeft geen opschortende werking. Toetsing op het “in redelijkheid kunnen komen tot het bedoelde besluit”.</para>
+        <para> Problemen:</para>
+        <para> 1: verliessituatie loopt door en wordt erger. In de zomer wordt een liquiditeitsprobleem verwacht. Procedure loopt al gauw enkele maanden.</para>
+        <para> 2: individuele personeelsleden kunnen individueel hun situatie aan de kantonrechter voorleggen en mogelijk voor een ontslagvergoeding in aanmerking komen. Gaat ook al gauw een paar maanden duren en de kosten lopen door. </para>
+        <para> Scenario 2:</para>
+        <para> Faillissementsscenario.</para>
+        <para> Dit scenario houdt in dat de activiteiten worden voortgezet in een andere vennootschap en dat [bestuurder 1] [I] failliet gaat. In beginsel is voor dit scenario de medewerking van de curator niet nodig omdat [bestuurder 1] [I] slechts beperkt activa bevat en alleen personeel. Met een deel van het personeel kan verder worden gegaan. Wel is overleg nodig over de onderhoudscontracten.</para>
+        <para> <?linebreak?>Problemen:<?linebreak?>Imagoschade. Vooral naar klanten en Komatsu.</para>
+        <para> Reactie handelspartners niet geheel op voorhand bekend.</para>
+        <para> Hoewel de curator niet heel belangrijk is, is de persoon wel van belang en niet op voorhand bekend.</para>
+        <para> (...).”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Op 9 juni 2004 heeft [betrokkene 2] voor [concern] een zogenoemd Doorstartplan gepresenteerd, met onder meer als onderdelen afslanking van de activiteiten, concentratie van activiteiten, afbouw van de kredietfaciliteit bij Sumitomo en herfinanciering bij Fortis Bank. Alleen de werkzaamheden die dienstig waren aan het grondverzet – binnen [B] N.V. – zouden worden gehandhaafd. Onderdeel van het Doorstart plan was de werkplaatsen te concentreren in [plaats 1] , zodat de werkplaats van [H] C.V. te [plaats 2] zou moeten worden gesloten. Tegen de voorgenomen sluiting van de vestiging in [plaats 2] bestond verzet van de ondernemingsraad van [H] C.V. Er is een procedure is gestart bij de Ondernemingskamer van het gerechtshof te Amsterdam op grond van art. 26 Wet op de Ondernemingsraden. Bij beschikking van 1 juli 2004 heeft de Ondernemingskamer voorlopig, en bij beschikking van 16 juli 2004 definitief, [H] C.V. verboden uitvoering te geven aan haar plan.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>Daarna zijn de verschillende vennootschappen in staat van faillissement verklaard (zie 2.2).</para>
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">3. <emphasis role="bold" /></emphasis>
+          <emphasis role="bold">Procesverloop</emphasis>
+          <footnote-ref linkend="_98abbfc9-e286-48fc-9bd8-fbc9b7248c43" />
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Eerste aanleg</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.1</nr>
+      <para>Bij inleidende dagvaarding van 5 januari 2006 heeft de curator [bestuurder 1] , [bestuurder 2] en [betrokkene 1] (hierna: <emphasis role="bold">[bestuurders]</emphasis>) gedagvaard voor de rechtbank Rotterdam (hierna: <emphasis role="bold">de rechtbank</emphasis>). De curator heeft gevorderd, kort samengevat:</para>
+      <para />
+      <parablock>
+        <para>a. [bestuurder 1] en [bestuurder 2] te veroordelen tot betaling van het tekort in de boedels van [A] B.V., [B] N.V., [C] B.V., [D] B.V., [E] B.V., [F] B.V. en [G] B.V., voorzover deze niet door vereffening van de overige baten kunnen worden voldaan;</para>
+        <para>b. [bestuurder 1] en [betrokkene 1] te veroordelen tot betaling van het tekort in de boedel van Delta Rental Services B.V.;   </para>
+        <para>c. [bestuurder 1] te veroordelen tot betaling van het tekort in de boedel van [I] B.V.</para>
+        <para>d. [bestuurders] hoofdelijk te veroordelen in de kosten van de procedure.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>De curator heeft aan zijn vorderingen ten grondslag gelegd dat, kort gezegd, [bestuurders] hun taak als bestuurders kennelijk onbehoorlijk hebben vervuld en dat aannemelijk is dat dit een belangrijke oorzaak is van de faillissementen. [bestuurders] hebben verweer gevoerd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>Bij eindvonnis van 7 oktober 2009 heeft de rechtbank de vorderingen grotendeels toegewezen, en [bestuurders] hoofdelijk veroordeeld in de kosten van de procedure.<footnote-ref linkend="_5e52dff6-f0d8-4d68-ac4c-79c024f29ce7" /></para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Hoger beroep</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>
+        [bestuurders] zijn van dit vonnis in hoger beroep gekomen bij het gerechtshof Den Haag (hierna: <emphasis role="bold">het hof</emphasis>). Zij hebben, onder aanvoering van vijf grieven, gevorderd dat het vonnis wordt vernietigd en de vorderingen van de curator alsnog worden afgewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>De curator heeft de grieven bestreden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Bij tussenarrest van 4 februari 2014 heeft het hof overwogen dat behoefte bestaat aan een voorlichting door een deskundige en de zaak naar de rol verwezen voor uitlating door partijen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>Het hof heeft in dit tussenarrest vooropgesteld dat geen grief is gericht tegen het oordeel van de rechtbank dat vanwege het niet voldoen aan de verplichting ex art. 2:394 BW tot tijdige publicatie van de jaarrekeningen vast staat dat zowel [bestuurders] hun taak als bestuurder onbehoorlijk hebben vervuld. Het hof stelt verder vast dat evenmin een grief is gericht tegen de overwegingen dat de onbehoorlijke taakvervulling wordt vermoed een belangrijke oorzaak te zijn van de faillissementen. Grief I richt zich tegen het oordeel van de rechtbank dat [bestuurders] er niet in zijn geslaagd dit vermoeden te weerleggen (rov. 3). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>Vervolgens heeft het hof overwogen:</para>
+      <para>“5.	[bestuurders] stellen dat de vennootschappen zijn gefailleerd als gevolg van het inzakken van de vraag naar grondverzetmachines in combinatie met hun kwetsbare uitgangspositie en de kostbare financieringsstructuur via Sumitomo.<?linebreak?>In dat verband hebben zij onder meer aangevoerd dat de import van Komatsu-grondverzetmachines – wat winstgevendheid betreft – op zijn best een marginale activiteit was, dat ook de voorgaande importeur is gefailleerd en dat het marktaandeel van Komatsu inmiddels is teruggelopen tot een fractie van wat het aan het begin van deze eeuw was.”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9</nr>
+      <para>Naar het oordeel van het hof hebben [bestuurders] hiermee het in art. 2:248 lid 2 BW bedoelde vermoeden vooralsnog niet ontzenuwd (rov. 6). [bestuurders] hebben te bewijzen aangeboden dat het onbehoorlijk bestuur dat gelegen is in het te laat deponeren van de jaarrekening geen belangrijke oorzaak van het faillissement van [concern] geweest is. Het hof heeft aangenomen dat met dit bewijsaanbod (mede) het aannemelijk maken van een andere faillissementsoorzaak is bedoeld. Bij die stand van zaken bestond behoefte aan voorlichting door een deskundige, aldus het hof (rov. 7). Het hof formuleerde daartoe in het tussenarrest de volgende onderzoeksvragen (rov. 8):</para>
+      <para>“a) Wat is / zijn de oorzaak / oorzaken van de faillissementen? Kan bij meerdere oorzaken worden gespecificeerd in welke mate deze hebben bijgedragen tot de faillissementen?<?linebreak?>b) Kan, voor zover dit niet besloten ligt in de beantwoording van de vorige vraag, iets worden gezegd over de mate waarin te voorzien was dat bedoelde oorzaak/oorzaken tot de faillissementen zouden leiden en over hetgeen door [bestuurders] gedaan had kunnen worden om de faillissementen te voorkomen?<?linebreak?>c) Zijn er op grond van het ingestelde onderzoek nog andere opmerkingen die voor de door het hof te nemen beslissing van belang kunnen zijn?”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10</nr>
+      <para>Bij tussenarrest van 9 december 2014 heeft het hof een deskundige benoemd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.11</nr>
+      <para>De deskundige heeft uiteindelijk op 21 april 2020 zijn rapport uitgebracht,<footnote-ref linkend="_70e5dd84-7815-4691-b2f8-34f0f14b4b08" /> waarna partijen een memorie na deskundigenbericht hebben ingediend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.12</nr>
+      <para>Bij eindarrest van 26 oktober 2021 heeft het hof<footnote-ref linkend="_0ea77a77-42ad-4003-83f4-640b325657cb" /> het bestreden vonnis vernietigd voor zover [bestuurder 1] en [bestuurder 2] daarin hoofdelijk zijn veroordeeld tot betaling van het – niet door vereffening van de overige baten tenietgaande – gehele tekort in de boedels van de in het dictum van het vonnis met name genoemde vennootschappen, en, opnieuw rechtdoende, die veroordeling beperkt tot betaling tot telkens 10% van het niet te vereffenen tekort in de boedels. Het hof heeft het bestreden vonnis voor het overige bekrachtigd, [bestuurders] veroordeeld in de kosten van de procedure in hoger beroep en zijn arrest ten aanzien van de veroordelingen uitvoerbaar bij voorraad verklaard. Het hof heeft daartoe onder meer het volgende overwogen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.13</nr>
+      <para>Allereerst geeft het hof kort de bevindingen van de deskundige weer (rov. 2.3-2.5). Die bevindingen komen hierna terug in de gegeven beoordeling. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.14</nr>
+      <para>Aansluitend gaat het hof nader in op het onbehoorlijk bestuur als belangrijke faillissementsoorzaak. In rov. 5 overweegt het hof dat uitgaande van de bevindingen van de deskundige dat de belangrijkste oorzaak van het faillissement ligt in slecht management, niet kan worden gezegd dat het bestuur zich voor het overige wel behoorlijk van zijn taak heeft gekweten. Dit wordt door het hof in rov. 6-8 nog nader gemotiveerd aan de hand van de bevindingen van de deskundige, uitmondend in de volgende overweging:</para>
+      <para>“9.	Het beeld dat hieruit naar voren komt is dat van een al geruime tijd voortdurende verwijtbare verwaarlozing van essentiële onderdelen van de bestuurstaak in een periode waarin de verslechterende situatie nu juist om alertheid en ingrijpen vroeg. [bestuurders] hebben hier onvoldoende tegenover gesteld. Daardoor is dit beeld niet in hun voordeel gecorrigeerd/genuanceerd. Verderop wordt hier nog op teruggekomen. Hier wordt opgemerkt dat het niet ‘<emphasis role="italic">in control</emphasis>’ zijn van de onderneming, het niet op orde zijn van de administratieve organisatie en een beperkte (fysieke) betrokkenheid bij de (dagelijkse) bedrijfsvoering, in combinatie met een gebrek aan gestructureerd overleg met degenen die daarvoor op operationeel [niveau, toevoeging A-G] verantwoordelijk waren, waardoor geen (goed) zicht bestond op de ernst van de verslechterende situatie die tot ingrijpen noopte, niet, zoals [bestuurders] doen, vergoelijkend kan worden afgedaan als een ‘niet steeds optimale keuze’/’inschattingsfout’ van en/of ‘misrekening’ door het bestuur, in het onderhavige geval te minder, nu er ondertussen wel gewerkt werd aan een financiële/juridische reorganisatie/herschikking, waardoor, aldus de deskundige, op een kritisch moment de liquiditeit en solvabiliteit van de onderling verbonden vennootschappen van [concern] verslechterden.”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.15</nr>
+      <para>In rov. 10 e.v. gaat het hof nader in op de genoemde reorganisatie, waarbij het onder meer het volgende overweegt:</para>
+      <para />
+      <parablock>
+        <para> “10.	Die financiële/juridische reorganisatie/herschikking vond plaats door het verplaatsen, middels cessies, van (achtergestelde) geldleningen, het onderling verrekenen van vorderingen en schulden en het doen van dividenduitkeringen. In de loop van 2002 zou hiermee een aanvang zijn gemaakt (…). De rechtbank heeft ten aanzien van de in dit kader gesloten transacties geoordeeld/geconstateerd – door [bestuurders] onvoldoende gemotiveerd weersproken – dat die telkens op enigerlei wijze tot resultaat hadden dat tegoeden of voordelen terecht kwamen bij andere aan [bestuurders] gelieerde vennootschappen dan bij de (jegens de schuldeisers) onderling verbonden vennootschappen van [concern] . (…) De onderling verbonden vennootschappen van [concern] ondervonden in die zin nadeel van deze transacties dat daardoor de liquiditeit, de solvabiliteit en de financiële weerbaarheid van die groep op een kritiek moment zijn verslechterd. Deze transacties zijn om die reden ernstig verwijtbaar aan [bestuurders] (…).”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.16</nr>
+      <para>In het vervolg van rov. 10 en in rov. 11 gaat het hof in op de transacties en de dividendbesluiten waar het meer specifiek in dit verband om gaat en vervolgt dan in rov. 12:</para>
+      <para>“12.	Als gezegd heeft de deskundige kritische kanttekeningen geplaatst bij de transacties. (…) Het samenstel van transacties heeft volgens hem geleid tot incidenteel en structureel hogere lasten en een slechtere solvabiliteit en liquiditeit. De herschikking was daarom geen bruikbaar middel (…) bij een streven naar continuïteit. <?linebreak?>[bestuurders] hebben getracht de kritiek op de transacties te weerleggen, maar zijn daar niet in geslaagd. Uit wat zij hebben aangevoerd blijkt bijvoorbeeld niet dat en waarom deze onverplichte transacties, behalve goed voor henzelf/de niet gebonden vennootschappen, wel degelijk ook een probaat middel waren om – in samenspraak met de financiers – de naderende faillissementen af te wenden en de financiers te bewegen tot een bijdrage in de financiering van de reorganisatie van de ondernemingsactiviteiten. (…)”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.17</nr>
+      <para>In rov. 13 komt het hof tot de slotsom dat kennelijk onbehoorlijke taakvervulling een belangrijke oorzaak van de faillissementen is:</para>
+      <para />
+      <parablock>
+        <para> “13.	Het geheel overziende moet de slotsom zijn dat de curator met recht kennelijk onbehoorlijk bestuur aan [bestuurders] verwijt. De combinatie van, aan de ene kant, het niet ‘<emphasis role="italic">in control</emphasis>’ zijn van de organisatie, waardoor tijdig en adequaat ingrijpen in een verslechterende situatie die daarom vroeg achterwege bleef, en, aan de andere kant, het juist in die penibele situatie doorvoeren van een complexe, althans via vele schakels lopende, financiële herschikking, waarvan het resultaat was dat tegoeden of voordelen terecht kwamen bij andere aan [bestuurders] gelieerde vennootschappen dan bij de (jegens de schuldeisers) onderling verbonden vennootschappen van [concern] , maakt het doen en laten van [bestuurders] als bestuurders ernstig verwijtbaar. (…) Het gaat er om dat, toen de situatie erom vroeg en het nog niet te laat was, [bestuurders] niets hebben gedaan om te voorkomen dat een voorzienbaar faillissement zich verwezenlijkte, terwijl zij ondertussen wel druk doende waren met een financiële reorganisatie die niet dienstig was aan een streven naar continuïteit. (…)<?linebreak?>Voldoende aangetoond is dat deze kennelijk onbehoorlijke taakvervulling een belangrijke oorzaak is van de faillissementen. Ook in hoger beroep is derhalve het kennelijk onbehoorlijk bestuur aangetoond en het oorzakelijk verband met de faillissementen aannemelijk geworden. De betwisting hiervan is onvoldoende gemotiveerd. Een consequentie hiervan is dat [bestuurders] er niet in zijn geslaagd om te ontzenuwen dat de faillissementen aan hun onbehoorlijk bestuur zijn te wijten. Dit betekent dat grief I faalt. Hetzelfde lot treffen de grief II tot en met IV, waarmee [bestuurders] tevergeefs de (mate van) verwijtbaarheid van de hiervoor bedoelde transacties en het verband met de faillissementen bestrijden. Die verwijtbaarheid is er en zo ook bedoeld verband, voor zover al niet ten aanzien van alle verweten gedragingen/transacties afzonderlijk, dan toch zeker indien deze in onderlinge samenhang worden bezien.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.18</nr>
+      <para>In rov. 14 besteedt het hof nog aandacht aan verschillende door de bestuurders naar voren gebrachte omstandigheden, waaronder dat [bestuurder 1] en [bestuurder 2] (in 2002 en 2003) een relatief geringe beloning ontvingen (rov. 14.1), dat ‘de familie [bestuurders] ’ tot en met 2003 leningen zou hebben verstrekt (rov. 14.2), alsmede dat de winstmarge klein was en de kostenstijging deels autonoom (rov. 14.3). Deze omstandigheden doen volgens het hof aan het oordeel met betrekking tot de onbehoorlijke taakvervulling niet af, temeer daar de bekendheid met de zwakke concurrentiepositie van (machines van het merk) Komatsu reden had moeten zijn om tijdig adequate maatregelen te treffen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.19</nr>
+      <para>In rov. 15 komt het hof tot slot toe aan de grief van [bestuurder 1] en [bestuurder 2] tegen de verwerping door de rechtbank van hun beroep op matiging van het bedrag waarvoor zij aansprakelijk zijn (art. 2:248 lid 4 BW). Die grief slaagt:</para>
+      <para>“15. 	Grief V is gericht tegen de verwerping van het beroep op matiging door [bestuurder 1] en [bestuurder 2] . (…) In de toelichting op de grief wordt, wat de mate van matiging betreft, geen onderscheiden benadering ten opzichte [bestuurder 1] en [bestuurder 2] bepleit. Evenmin wordt opgekomen tegen de ten opzichte van [betrokkene 1] (wel) toegepaste matiging. De aldus begrepen grief slaagt.<?linebreak?>Alle omstandigheden in aanmerking nemende - waaronder de op zichzelf genomen geringe beloning van [bestuurder 1] en [bestuurder 2] (gedurende enkele jaren), het ontbreken van concrete aanwijzingen dat zij zich daadwerkelijk persoonlijk op grove/ontoelaatbare wijze hebben verrijkt en de beperkte winstgevendheid van de activiteit - bestaat aanleiding om de aansprakelijkheid te beperken tot 10% van het boedeldeficit.”</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Cassatie</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.20</nr>
+      <para>De curator heeft tegen dit oordeel in het eindarrest – tijdig – beroep in cassatie ingesteld. Tegen de erven van [bestuurder 2] is verstek verleend.<footnote-ref linkend="_5a9de090-8e65-492d-8cf6-ba724b5cfc69" /> [bestuurder 1] heeft geconcludeerd tot verwerping. Hij heeft geen incidenteel cassatieberoep ingesteld. De curator en [bestuurder 1] hebben elk hun standpunten schriftelijk doen toelichten, de curator mede door mr. M.W. Bakker. De curator heeft afgezien van repliek en [bestuurder 1] heeft gedupliceerd.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Bespreking van het cassatiemiddel</title>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <parablock>
+        <para>Het cassatiemiddel is gericht tegen het matigingsoordeel in rov. 15. Het middel klaagt:</para>
+        <para>-   dat het hof heeft miskend dat de opsomming van de matigingsfactoren in art. 2:248 lid 4 BW limitatief is, dan wel dat het oordeel van het hof zonder nadere motivering niet begrijpelijk is gelet op dit limitatieve karakter (<emphasis role="underline">onder 2.1</emphasis>);</para>
+        <para>-   dat het hof heeft blijk gegeven van een onjuiste rechtsopvatting over de gevallen waarin matiging kan worden toegepast, en tevens zijn oordeel dienaangaande onvoldoende heeft gemotiveerd (<emphasis role="underline">onder 2.2</emphasis>); </para>
+        <para>-   dat het matigingsoordeel onvoldoende is gemotiveerd in het licht van wat het hof eerder in zijn arrest vaststelt en van enkele genoemde stellingen van de curator (<emphasis role="underline">onder 2.3)</emphasis>; en </para>
+        <para>- 	  dat het matigingsoordeel wat betreft specifiek de overweging dat concrete aanwijzingen ontbreken dat de bestuurders zich daadwerkelijk persoonlijk op grove/ontoelaatbare wijze hebben verrijkt, onjuist dan wel onbegrijpelijk is (<emphasis role="underline">onder 2.4 en 2.5</emphasis>).</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Inleidende opmerkingen: art. 2:248 BW en de matigingsbevoegdheid van lid 4</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>Op grond van art. 2:248 lid 1 BW kan de curator iedere bestuurder van een gefailleerde vennootschap jegens de boedel hoofdelijk aansprakelijk houden voor het boedeltekort indien het bestuur zijn taak kennelijk niet behoorlijk heeft vervuld én aannemelijk is dat dit een belangrijke oorzaak is van het faillissement.  Art. 2:248 lid 2 bepaalt dat indien het bestuur niet heeft voldaan aan zijn verplichting uit art. 2:10 BW (boekhoudplicht) of art. 2:394 BW (tijdige publicatie van de jaarrekening), het zijn taak onbehoorlijk heeft vervuld en tevens wordt vermoed dat onbehoorlijke taakvervulling een belangrijke oorzaak is van het faillissement.<footnote-ref linkend="_9fdfc0c6-4121-4eb9-8ca9-137263e48ef7" /> Het niet voldoen aan deze verplichtingen wijst erop dat het bestuur zijn taak ook voor het overige niet behoorlijk vervult.<footnote-ref linkend="_bd817a9e-5a93-4d49-8837-62b5eaf474b4" /> Het doel van deze regeling is de bewijslast van de curator te verlichten: hij hoeft niet langer aan te tonen wat voor de boedel de schade is die het gevolg is van onbehoorlijk bestuur, maar kan daarbij uitgaan van het boedeltekort. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>Als tegenwicht op de leden 1 en 2 kent lid 4 van art. 2:248 BW aan de rechter een matigingsbevoegdheid toe. Lid 4 luidt:</para>
+      <para>“De rechter kan het bedrag waarvoor de bestuurders aansprakelijk zijn verminderen indien hem dit bovenmatig voorkomt, gelet op de aard en de ernst van de onbehoorlijke taakvervulling door het bestuur, de andere oorzaken van het faillissement, alsmede de wijze waarop dit is afgewikkeld. (…).”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>In de memorie van toelichting is over deze matigingsbevoegdheid onder meer het volgende vermeld:<footnote-ref linkend="_ba7ca01b-0039-4277-9c7c-17b10cb6b228" /></para>
+      <para>“In het vijfde lid [thans het vierde lid; toevoeging A-G] wordt de rechter een matigingsrecht toegekend. In de opzet van het ontwerp is de verplichting tot schadevergoeding vervangen door een verplichting tot vergoeding van het tekort. Dit tekort kan de schade die door het onbehoorlijk bestuur is veroorzaakt overtreffen. Het is niet redelijk de bestuurder aansprakelijk te stellen voor een hoger bedrag dan de schade die door het onbehoorlijke bestuur kan zijn ontstaan. Men zou kunnen denken aan een wettelijke regeling, die de bestuurder opdraagt te bewijzen dat die schade geringer is dan het bedrag van het tekort. Dit leidt tot een gecompliceerde procedure. Deze bewijslast zal niet steeds gemakkelijk kunnen worden vervuld. Het verdient daarom de voorkeur dat de rechter het bedrag dat de bestuurders moeten betalen, indien dit bovenmatig is, kan verminderen, waardoor het in een redelijke verhouding komt tot de aard en ernst van de tekortkomingen van het bestuur. Daarbij moet ook worden gelet op het aandeel van het onbehoorlijk bestuur in het totaal van de oorzaken die tot het faillissement hebben geleid. Hierdoor wordt uiteraard niet afgedaan aan de eis dat het onbehoorlijk bestuur een belangrijke oorzaak is van het faillissement, doch er kan aanleiding zijn tot matiging indien er nog belangrijke oorzaken van het faillissement zijn die niet voor rekening van het bestuur komen.<?linebreak?>Voorts kan de rechter rekening houden met de wijze waarop het faillissement is afgewikkeld. (…)”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <para>Recent heeft uw Raad bevestigd dat de drie in lid 4 genoemde matigingsgronden een <emphasis role="italic">limitatief karakter</emphasis> hebben.<footnote-ref linkend="_aa724f3e-3c34-4b86-9b01-b7933e962b47" /> Uw Raad volgde (en verwees naar) de conclusie van A-G Assinkin die zaak. In die conclusie wordt aan de hand van onder meer de wetsgeschiedenis toegelicht waarom de matigingsgronden in lid 4 uitputtend zijn.<footnote-ref linkend="_4a91762c-1c32-43e0-898c-6b76488da8b5" /> Dit limitatieve karakter betekent volgens A-G Assink echter niet dat die gronden ook restrictief moeten worden uitgelegd of ingevuld.<footnote-ref linkend="_73dcd02a-d86e-4601-afbb-bf627927d6e5" /> Ik sluit mij daarbij aan. Een bepaling die <emphasis role="italic">fraude</emphasis>bestrijding nastreeft en daarom voor een bestuurder kan leiden tot een verdergaande betalingsverplichting (het gehele boedeltekort) dan waarvoor hij aansprakelijk kan worden gehouden o.g.v. art. 2:9 BW of art. 6:162 BW (schade), dient een correctiemogelijkheid te bevatten om te voorkomen dat de omvang van die betalingsverplichting disproportioneel uitvalt.<footnote-ref linkend="_851de504-4a58-4105-94e8-cb090a6cde72" /> Mij lijkt een dergelijke bescherming tegen onredelijke consequenties vooral van belang als bestuurders aansprakelijk worden gehouden op grond van het vermoeden genoemd in lid 2 van art. 2:248 BW.<footnote-ref linkend="_af077a03-d491-4ced-9cdb-a06e16203a49" /> Zoals blijkt uit de hiervoor weergegeven vaststellingen van het hof (in cassatie niet bestreden), is er in deze zaak duidelijk meer aan de hand dan het niet tijdig voldoen aan de boekhoudplicht of de publicatieplicht (zie rov. 13). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <para>Ook in dat geval kan er plaats zijn voor matiging op grond van de factor ‘<emphasis role="italic">aard en ernst van de onbehoorlijke taakvervulling</emphasis>’. Hekman heeft daarover opgemerkt:<footnote-ref linkend="_e0206912-44c0-4f8d-a7fe-388b0344af88" /></para>
+      <para>“De matigingsbevoegdheid is juist in het leven geroepen om die gevallen waarin wel sprake is van onbehoorlijk bestuur als belangrijke oorzaak van het faillissement, de rechter toch de mogelijkheid te geven om het bedrag waarvoor de bestuurder aansprakelijk is te matigen. Met andere woorden: de toets van lid 1 is een andere dan de toets van lid 4. Het is dus zeer wel mogelijk dat bestuurlijk gedrag of nalaten ernstig genoeg is om te kwalificeren als onbehoorlijk bestuur in de zin van lid 1, terwijl datzelfde bestuurlijk gedrag of nalaten ruimte laat voor matiging op grond van lid 4.”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <para>Uit een matigingsoordeel dient te blijken op welke grond(en) de rechter de matiging baseert en in hoeverre het laten opdraaien van de bestuurder(s) voor het boedeltekort hem bovenmatig voorkomt. De rechter heeft een discretionaire beoordelingsbevoegdheid.<footnote-ref linkend="_15acead4-cd5a-48fb-830a-35e9b9fba0a1" /> Dit brengt mee dat de beslissing van de feitenrechter in cassatie slechts beperkt kan worden getoetst.<footnote-ref linkend="_334337a0-a17c-4743-b231-d2bee05e7cee" /> Ik verwijs naar A-G Timmerman: </para>
+      <para>“3.15 Bij de beoordeling van dit middelonderdeel heb ik mij gerealiseerd dat de aan de rechter toegekende "discretionaire" bevoegdheid tot matiging aan de rechter beoordelingsvrijheid geeft, zodat voor toetsing in cassatie op dit punt slechts in beperkte mate plaats is. De rechter zal zijn beslissing waarbij hij gebruik maakt van zijn discretionaire bevoegdheid moeten motiveren, al gelden er minder strenge motiveringseisen. Het bijzondere van het matigingsrecht van art. 2:248, lid 4 BW is dat de wetgever het enigszins strakkere contouren heeft gegeven dan bij voorbeeld in art. 6:109 BW het geval is. Dat verkleint m.i. de beoordelingsvrijheid van de rechter en verzwaart zijn motiveringsplicht enigszins.”<footnote-ref linkend="_241813c6-e3e0-4e53-96d8-87bdc335f576" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <para>Daarmee kom ik toe aan de verschillende onderdelen van het middel.<?linebreak?><emphasis role="italic">A.  Het limitatieve karakter van de matigingsgronden van art. 2:248 BW</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9</nr>
+      <para>
+        <emphasis role="underline">Onder 2.1</emphasis> klaagt het middel in de eerste plaats dat indien de beslissing van het hof zo moet worden begrepen dat alle omstandigheden, waaronder die welke het hof tussen gedachtestreepjes noemt, rechtens relevant zijn voor de beoordeling van de vraag of matiging als bedoeld in art. 2:248 lid 4 BW aangewezen is, het hof blijk heeft gegeven van een onjuiste rechtsopvatting omtrent de factoren die een grond kunnen bieden voor deze matiging. In dat geval heeft het hof miskend dat de matigingsgronden van art. 2:248 lid 4 BW limitatief zijn. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10</nr>
+      <para>Als het hof dat niet heeft miskend, is zijn oordeel zonder nadere motivering niet begrijpelijk. Niet (zonder meer) valt in te zien dat ‘alle omstandigheden’, waarop het hof zijn oordeel baseert, zouden kunnen worden aangemerkt als (voldoende verband houdende met) de aard en de ernst van de onbehoorlijke taakvervulling, de andere oorzaken van het faillissement en/of de wijze van afwikkeling. Dit geldt ook voor de omstandigheden die het hof wél concreet noemt, in het bijzonder de omstandigheid dat de bestuurders slechts een geringe beloning zouden hebben ontvangen, alsmede de beperkte winstgevendheid. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11</nr>
+      <para>Het hof heeft bij zijn matigingsoordeel naar eigen zeggen “<emphasis role="italic">alle omstandigheden</emphasis>” in aanmerking genomen, en een aantal omstandigheden met name genoemd (“<emphasis role="italic">waaronder</emphasis>”). Het middel klaagt terecht dat het hof aldus het limitatieve karakter van de in art. 2:248 lid 4 BW genoemde matigingsgronden heeft miskend. Nu niet blijkt uit rov. 15 welke tot “alle omstandigheden” behorende factoren eventueel in aanmerking zijn genomen – naast de drie met name genoemde omstandigheden – heeft het hof bovendien onvoldoende inzicht geboden in zijn gedachtegang en zijn oordeel daaromtrent niet toereikend gemotiveerd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12</nr>
+      <para>Indien echter het oordeel in rov. 15 zo zou moeten worden gelezen dat het alleen ziet op de drie met name genoemde omstandigheden (en de woorden ‘Alle omstandigheden in aanmerking genomen’ niet bedoeld zijn te verwijzen naar andere omstandigheden van het geval dan die drie omstandigheden), stelt het middel dat de eerste en de derde omstandigheid niet te scharen zijn de in art. 2:248 lid 4 BW genoemde matigingsgronden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13</nr>
+      <para>Die klacht is gegrond voor de <emphasis role="underline">eerste omstandigheid</emphasis> (‘de op zichzelf genomen geringe beloning van de bestuurders’). Deze omstandigheid valt sowieso niet onder de gronden ‘<emphasis role="italic">andere oorzaken van het faillissement</emphasis>’ en ‘<emphasis role="italic">de wijze waarop het faillissement is afgewikkeld</emphasis>’. Maar hetzelfde dient mijns inziens te gelden voor de matigingsgrond ‘<emphasis role="italic">de aard en de ernst van de onbehoorlijke taakvervulling’</emphasis>. Ook van een bestuurder met een beloning die duidelijk achter blijft bij een marktconforme beloning, mag worden verwacht dat hij zijn taken behoorlijk vervult. Bovendien moet een naar verhouding gering vast salaris (waar het hier kennelijk over gaat) in zijn context worden gezien. Zo kan het totale beloningspakket van een bestuurder, afhankelijk van de omstandigheden, ook variabele componenten bevatten zoals bonussen. En een bestuurder die tevens (groot)aandeelhouder is, heeft hij in de periode vóór faillissement mogelijk – rechtstreeks of onrechtstreeks – dividenduitkeringen ontvangen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14</nr>
+      <para>De <emphasis role="underline">derde omstandigheid</emphasis> waarop het hof zijn matigingsoordeel baseert (‘de beperkte winstgevendheid van de activiteit’), is naar mijn mening te brengen onder de matigingsgrond ‘<emphasis role="italic">andere oorzaken van het faillissement’</emphasis>. In het systeem van art. 2:248 BW ligt besloten dat een (mogelijke) andere oorzaak van het faillissement, die niet aan het vaststellen van onbehoorlijke taakuitoefening in de weg staat, bij het matigingsoordeel toch in aanmerking kan worden genomen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15</nr>
+      <para>Voor de volledigheid sta ik ook stil bij de <emphasis role="underline">tweede omstandigheid </emphasis>waarop het hof zijn matigingsoordeel baseert (‘concrete aanwijzingen ontbreken dat de bestuurders zich daadwerkelijk persoonlijk op grove/ontoelaatbare wijze hebben verrijkt’). In een geval als hier aan de orde – waarbij de onbehoorlijke taakvervulling er mede in bestaat dat de bestuurders andere aan hen gelieerde vennootschappen hebben bevoordeeld ten detrimente van de (schuldeisers van de) later gefailleerde vennootschappen (zie rov. 10, 12 en 13) – zou de omstandigheid dat er geen aanwijzingen zijn van ernstige persoonlijke verrijking mijns inziens onder de matigingsgrond ‘<emphasis role="italic">aard en ernst van de onbehoorlijke taakvervulling’</emphasis> kunnen worden meegewogen. Voor het geval het middel zo moet worden gelezen dat ook de tweede omstandigheid bij de klachten onder 2.1 worden betrokken, dan dient een dergelijke klacht om de zojuist genoemde reden te falen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16</nr>
+      <para>Ik concludeer dat onderdeel 2.1 slaagt om de zojuist in 4.11 en 4.13 genoemde redenen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">B. Matiging alleen mogelijk als tekort niet in verband staat met onbehoorlijk bestuur</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17</nr>
+      <para>
+        <emphasis role="underline">Onder 2.2</emphasis> klaagt het middel in de eerste plaats dat het hof in ieder geval – ook als in cassatie uitgangspunt moet zijn dat art. 2:248 lid 4 BW geen limitatieve opsomming bevat – blijk heeft gegeven van een onjuiste rechtsopvatting omtrent de gevallen waarin matiging kan worden toegepast. Matiging kan in beginsel slechts worden toegepast in gevallen waarin, kort gezegd, het boedeltekort de schade die door onbehoorlijk bestuur is veroorzaakt overtreft. Art. 2:248 lid 4 BW komt aldus derhalve (primair) voor toepassing in aanmerking in gevallen waarin het tekort (deels) niet in (rechtens relevant) verband staat met het onbehoorlijk bestuur, en dat wordt alleen anders indien zodanige bijzondere omstandigheden zijn vastgesteld dat aanleiding bestaat van deze hoofdregel af te wijken. Het onderdeel klaagt dat het hof dit heeft miskend, door de aansprakelijkheid te verminderen vanwege omstandigheden die geen (rechtens relevant) verband houden met het aandeel van het onbehoorlijk bestuur in het tekort en evenmin met de belangen van de schuldeisers, maar met name op grond van een oordeel omtrent het voordeel dat de bestuurders hebben genoten van hun betrokkenheid bij de gefailleerde vennootschappen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18</nr>
+      <para>Als aan deze klacht wordt toegekomen (strikt genomen is dat bij het slagen van de klacht onder 2.1 niet nodig), stel ik voor haar niet te volgen. Ik licht dat toe.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19</nr>
+      <para>Aan de klacht ligt klaarblijkelijk de aanname ten grondslag dat er pas reden kan zijn een matiging toe te passen op het bedrag van het boedeltekort, indien en voor zover dat bedrag het bedrag aan schade overtreft dat verband houdt met onbehoorlijk bestuur. Naar mijn mening getuigt de klacht daarmee van een rigide rechtsopvatting, nu per geval zou moeten worden vastgesteld (althans zo goed mogelijk moet worden geschat) wat het aandeel is van het onbehoorlijk bestuur in het bedrag van het boedeltekort, alvorens de rechter tot matiging mag overgaan. Steeds zou moeten worden vastgesteld hoe groot de schade is die door de onbehoorlijke taakvervulling is veroorzaakt. Dit zou een complicerende factor vormen die de wetgever met de keuze voor de matigingsbevoegdheid juist heeft willen vermijden.<footnote-ref linkend="_d44d521c-e4fd-4944-968a-ecc46cb70ed9" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20</nr>
+      <para>
+        <emphasis role="underline">Onder 2.2</emphasis> bevat het middel een motiveringsklacht: niet is in te zien dat ‘alle omstandigheden’ (rechtens relevant) verband houden met het aandeel van het onbehoorlijk bestuur in het tekort, althans met de belangen van de schuldeisers. Dat geldt volgens het onderdeel ook voor de drie omstandigheden die het hof concreet noemt. Dat de bestuurders slechts in geringe mate een voordeel zouden hebben genoten en dat de activiteit slechts beperkt winstgevend was, zegt niet (kenbaar) iets over de vraag of het deel waarmee het hof de aansprakelijkheid vermindert, wel of niet in verband staat met het onbehoorlijk bestuur. Deze omstandigheden raken evenmin kenbaar aan de belangen van de schuldeisers. Dat deze omstandigheden tot matiging moeten leiden, is daarom niet begrijpelijk en zeker niet in de vérgaande mate die het hof heeft bepaald. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21</nr>
+      <para>Wat betreft de verwijzing naar ‘alle omstandigheden’ in rov. 15 klaagt het middel in zoverre terecht dat, nu niet duidelijk is welke omstandigheden het hof hier voor ogen heeft – buiten de drie met name genoemde omstandigheden –, niet inzichtelijk is waarom daarin een grond is gelegen om de aansprakelijkheid van de bestuurders (vergaand) te matigen. Ik meen daarom dat de eerste motiveringsklacht onder 2.2 (die betrekking heeft op het matigingsoordeel voor zover dat is gebaseerd op ‘alle omstandigheden’) slaagt in het verlengde van de klacht onder 2.1. Aan de overige klachten onder 2.2 kom ik niet toe. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">C. Matigingsoordeel onvoldoende gemotiveerd in het licht van de stellingen van de curator  </emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.22</nr>
+      <para>
+        <emphasis role="underline">Onder 2.3</emphasis> bevat het middel motiveringsklachten waarbij ervan wordt uitgegaan dat het hof alle omstandigheden van het geval in zijn matigingsoordeel op de voet van art. 2:248 lid 4 BW heeft kunnen betrekken. Gelet op hetgeen ik hiervoor bij de behandeling van de klacht onder 2.1 heb geconcludeerd, kan bespreking van deze klacht achterwege blijven. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">D. Het ontbreken van concrete aanwijzingen dat de bestuurders zich grovelijk hebben verrijkt</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23</nr>
+      <para>De klachten <emphasis role="underline">onder 2.4 en 2.5</emphasis> richten zich tegen een van de omstandigheden die het hof in rov. 15 aan zijn matigingsoordeel ten grondslag heeft gelegd, te weten dat concrete aanwijzingen ontbreken dat “<emphasis role="italic">de bestuurders zich daadwerkelijk persoonlijk op grove/ontoelaatbare wijze hebben verrijkt</emphasis>”. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.24</nr>
+      <para>
+        <emphasis role="underline">Onder 2.4</emphasis> klaagt het middel dat het matigingsoordeel rechtens onjuist, althans onbegrijpelijk is. Het stelt voorop dat in rov. 10-12 van het arrest besloten ligt dat de bestuurders zich niet <emphasis role="italic">rechtstreeks</emphasis> persoonlijk op grove/ontoelaatbare wijze hebben verrijkt door op die wijze tegoeden of voordelen van de gefailleerde vennootschappen direct te doen overgaan naar hun privévermogens. Volgens het middel valt niet (zonder meer) in te zien dat het ontbreken van concrete aanwijzingen van een dergelijke <emphasis role="italic">rechtstreekse</emphasis> verrijking van de bestuurders in privé voor de beoordeling van het beroep op matiging een relevant verschil zou maken ten opzichte van een indirecte verrijking door middel van het bevoordelen van aan hen gelieerde vennootschappen, waardoor zij in privé een vermogensvoordeel (verrijking) genieten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.25</nr>
+      <para>
+        <emphasis role="underline">Onder 2.5</emphasis>, eerste alinea, gaat het middel ervan uit dat het hof heeft bedoeld dat (ook) concrete aanwijzingen ontbreken dat de bestuurders zich op ontoelaatbare wijze <emphasis role="italic">indirect</emphasis> hebben verrijkt. Het onderdeel klaagt in de eerste plaats dat dit oordeel niet begrijpelijk is, althans onvoldoende is gemotiveerd, omdat uit de gedingstukken niet anders kan worden afgeleid dan dat (wel degelijk) concrete aanwijzingen bestaan dat de bestuurders de uiteindelijk belanghebbenden zijn van/bij de andere aan hen gelieerde, bevoordeelde vennootschappen. Het middel citeert daarvan voorbeelden uit de gedingstukken. Het onderdeel acht niet begrijpelijk het oordeel dat concrete aanwijzingen ontbreken dat de bestuurders met de transacties in het kader van de reorganisatie hebben bewerkstelligd dat de aan hen gelieerde vennootschappen werden bevoordeeld en hun belang in/bij die vennootschappen in waarde toenam. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.26</nr>
+      <para>De klachten lenen zich voor gezamenlijke bespreking. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.27</nr>
+      <para>Ik begin met de parlementaire geschiedenis. In de schriftelijke toelichting van de curator wordt betoogd dat daaruit zou blijken dat voor de beslissing over matiging <emphasis role="italic">niet relevant</emphasis> is of bestuurders wel of niet zelf voordeel hebben genoten.<footnote-ref linkend="_fa65f36a-8e5f-42b9-92d4-e6765a2f958a" /> Ik wijs erop dat de door de curator aangehaalde passage uit de memorie van antwoord volgt op een passage waar een vergelijking wordt gemaakt met het Franse stelsel, waarin bestuurders in geval van faillissement <emphasis role="italic">kunnen worden aangesproken</emphasis> voor het tekort in bepaalde gevallen van misbruik, ongeacht of hun gedragingen het faillissement hebben veroorzaakt. Daarover wordt door de regering in de memorie van antwoord onder meer opgemerkt:<footnote-ref linkend="_4acb2eaa-4e59-4404-a343-46d3cf5ea759" /></para>
+      <para>“(…). In het Franse voorbeeld wordt steeds het persoonlijke voordeel van de bestuurder(s) als element van misbruik genoemd. Naar mijn mening is dit een niet gerechtvaardigde en vaak moeilijk aan te tonen beperking. Het accent moet meer gelegd worden op de benadeling van de schuldeisers als gevolg van onbehoorlijke taakvervulling (…).”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.28</nr>
+      <para>De wetgever heeft er aldus niet voor gevoeld om de <emphasis role="italic">aansprakelijkheid</emphasis> van de bestuurders te beperken tot gevallen waarin sprake is van (een oogmerk van) persoonlijk voordeel. Het gaat om de benadeling van de schuldeisers, zoals onderstaande passage uit de memorie van antwoord bevestigt:<footnote-ref linkend="_643e0ff7-dcc8-4977-9c25-0719deddf74b" /></para>
+      <para>“Zoals ik hiervoor reeds heb betoogd in mijn antwoord op de opmerkingen van de fractie van D'66, zie ik geen reden om het genoten voordeel van de bestuurders met zoveel woorden in de wetsbepaling als element van onbehoorlijk bestuur op te nemen. De vraag of de bestuurders of anderen voordeel hebben genoten is van minder belang; het gaat om de belangen van de schuldeisers die zijn geschaad. Om die reden zie ik ook geen aanleiding om dit element te introduceren in de bepaling over het matigingsrecht. Overigens lijkt het voor de hand te liggen, dat de rechter minder reden tot matiging ziet indien blijkt dat het bestuur van zijn onverantwoordelijk gedrag in hoge mate heeft geprofiteerd.”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.29</nr>
+      <para>Het behalen van persoonlijk voordeel is dus niet een vereiste om bestuurders succesvol te kunnen aanspreken om het boedeltekort aan te zuiveren en de wetgever heeft die omstandigheid evenmin als (zelfstandig) element willen introduceren in het kader van het matigingsrecht. Maar betekent dat nu dat het <emphasis role="italic">ontbreken</emphasis> van persoonlijk voordeel in geen geval van betekenis kan zijn voor de vraag of de rechter tot matiging kan overgaan? Ik meen van niet. Er kan immers een verband bestaan tussen het behalen van een persoonlijk voordeel en de tweede matigingsfactor genoemd in art. 2:248 lid 4 BW: “<emphasis role="italic">de aard en de ernst van de onbehoorlijke taakvervulling door het bestuur</emphasis>”. Dat neemt niet weg dat indien de aan bestuurders te maken verwijten ernstig zijn, het ontbreken van concrete aanwijzingen van persoonlijke verrijking ten algemene geen reden zou moeten vormen om tot matiging over te gaan. Althans vergt het een omstandige motivering indien de rechter wel in die zin beslist, zeker als de toegepaste matiging aanzienlijk is. Een dergelijke motivering ontbreekt in rov. 15.  <?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.30</nr>
+      <para>Tot slot ga ik nog kort in op het verschil tussen indirecte en directe verrijking, waar de klacht onder 2.4 de nadruk op legt. Ik wijs op de volgende passage in de memorie van antwoord:<footnote-ref linkend="_a04577e9-cab4-4b90-9e4a-67a809275ff7" /></para>
+      <para />
+      <parablock>
+        <para> “Daarnaast is van betekenis dat veelal niet van een rechtstreeks en aanwijsbaar persoonlijk voordeel sprake is, maar dat op indirecte wijze persoonlijk voordeel wordt genoten via een constructie waarbij diverse rechtspersonen betrokken zijn.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.31</nr>
+      <para>
+        <emphasis role="underline">Onder 2.5</emphasis> klaagt het middel tot slot dat indien het hof heeft beslist dat de hier bedoelde indirecte verrijking niet op grove/ontoelaatbare wijze heeft plaatsgevonden, dit onbegrijpelijk althans onvoldoende gemotiveerd is. Reeds uit wat het hof in rov. 10 heeft vastgesteld, blijkt dat met de transacties aanzienlijke bedragen waren gemoeid, en bovendien heeft de curator een en andermaal toegelicht dat die transacties paulianeus en onrechtmatig waren, welke stellingen het hof niet heeft verworpen, aldus het onderdeel.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.32</nr>
+      <para>De beantwoording van de vraag of de verrijking wel/niet <emphasis role="italic">op grove/ontoelaatbare wijze</emphasis> heeft plaatsgevonden betreft een kwalificatie die aan de feitenrechter is voorbehouden. Het hof heeft niet geoordeeld dat geen persoonlijke verrijking <emphasis role="italic">heeft plaatsgevonden</emphasis>. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.33</nr>
+      <para>Gelet op het voorgaande zijn de klachten onder 2.4 en 2.5, eerste alinea, terecht voorgesteld. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">E. Slotsom</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.34</nr>
+      <para>De slotsom is als volgt. De klachten onder 2.1 slagen en in het kielzog daarvan slagen ook de klachten onder 2.2, tweede alinea, De klachten onder 2.4 en 2.5, eerste alinea, zijn eveneens terecht voorgesteld. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>5</nr>Conclusie</title>
+    <para />
+    <parablock>
+      <para>De conclusie strekt tot vernietiging en tot verwijzing ter verdere behandeling en beslissing. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De Procureur-Generaal bij de</para>
+      <para>Hoge Raad der Nederlanden</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>A-G</para>
+    </parablock>
+    <para />
+  </section>
+  <footnote id="_ceba1e6b-947c-4e9c-8ee5-c07205bc9c71" label="1">
+    <para> 	Daartoe behoorde in feitelijke instanties ook [betrokkene 1] , die enige tijd bestuurder is geweest van één van de gefailleerde vennootschappen. Zij is in cassatie niet opgeroepen. </para>
+  </footnote>
+  <footnote id="_335bd449-e7ff-472f-af04-e3fcac24d656" label="2">
+    <para> 	Door het overlijden van [bestuurder 2] zijn diens erfgenamen partij geworden bij het geding, dat op zijn naam is voortgezet.</para>
+  </footnote>
+  <footnote id="_5aa8b732-b8d5-4e7e-8fd0-5e12e4109c8d" label="3">
+    <para> 	Vgl. HR 13 mei 2022, ECLI:NL:HR:2022:691, <emphasis role="italic">NJ </emphasis>2022/184, <emphasis role="italic">JOR</emphasis> 2022/197, m.nt. C.J. Scholten, <emphasis role="italic">JIN</emphasis> 2022/127, m.nt. T. Hekman.</para>
+  </footnote>
+  <footnote id="_c877e786-7c1c-475d-9d16-b5e1ee5495d9" label="4">
+    <para> 	Ontleend aan het vonnis van de rechtbank van 7 oktober 2009, rov. 2.1-2.11. Het hof heeft in het tussenarrest van 4 februari 2014 voor de vaststaande feiten naar deze – in appel niet bestreden – weergave verwezen.</para>
+  </footnote>
+  <footnote id="_98abbfc9-e286-48fc-9bd8-fbc9b7248c43" label="5">
+    <para> 	Zie voor het volledige procesverloop de vonnissen van de rechtbank van 16 augustus 2006 en van 7 oktober 2009, rov. 1.1-1.3, de tussenarresten van het gerechtshof Den Haag van 4 februari 2014 en 9 december 2014, de tussenbeschikkingen van dat hof van 27 december 2016 en 9 juni 2020 en het eindarrest van 26 oktober 2021.</para>
+  </footnote>
+  <footnote id="_5e52dff6-f0d8-4d68-ac4c-79c024f29ce7" label="6">
+    <para> 	ECLI:NL:RBROT:2009:BK3256.</para>
+  </footnote>
+  <footnote id="_70e5dd84-7815-4691-b2f8-34f0f14b4b08" label="7">
+    <para> 	In de tussentijd heeft het hof moeten beslissen over de verschuldigdheid van voorschotten voor het loon van de deskundige. Zie o.a. de beschikking van 27 december 2016. In het eindarrest overweegt het hof dat [bestuurders] na eind 2018 niet meer hebben gereageerd op verzoeken (en concepten) van de deskundige (rov. 3).</para>
+  </footnote>
+  <footnote id="_0ea77a77-42ad-4003-83f4-640b325657cb" label="8">
+    <para> 	ECLI:NL:GHDHA:2021:2897. De samenstelling van het hof is sinds het eerste tussenarrest van 4 februari 2014 niet gewijzigd.</para>
+  </footnote>
+  <footnote id="_5a9de090-8e65-492d-8cf6-ba724b5cfc69" label="9">
+    <para> 	[betrokkene 1] is als gezegd niet in het cassatieberoep betrokken. Overigens was de curator in hoger beroep niet opgekomen tegen de ten opzichte van haar door de rechtbank toegepaste matiging. </para>
+  </footnote>
+  <footnote id="_9fdfc0c6-4121-4eb9-8ca9-137263e48ef7" label="10">
+    <para> 	Waarbij een onbelangrijk verzuim niet in aanmerking wordt genomen.</para>
+  </footnote>
+  <footnote id="_bd817a9e-5a93-4d49-8837-62b5eaf474b4" label="11">
+    <para> 	HR 9 juli 2021, ECLI:NL:HR:2021:1099, <emphasis role="italic">NJ</emphasis> 2021/375 m.nt. F.M.J. Verstijlen (<emphasis role="italic">Eisers/Lonis q.q.</emphasis>), rov. 3.2, met verwijzing naar HR 12 juli 2013, ECLI:NL:HR:2013:BZ7189, <emphasis role="italic">NJ</emphasis> 2013/401, rov. 3.5.2.</para>
+  </footnote>
+  <footnote id="_ba7ca01b-0039-4277-9c7c-17b10cb6b228" label="12">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 1980-1981, 16 631, nr. 3, p. 5. Zie ook de citaten uit de memorie van antwoord bij het wetsvoorstel, die zijn geciteerd in de conclusie van A-G Assink, ECLI:NL:PHR:2022:47, voor HR 13 mei 2022, ECLI:NL:HR:2022:691, onder 3.7.</para>
+  </footnote>
+  <footnote id="_aa724f3e-3c34-4b86-9b01-b7933e962b47" label="13">
+    <para> 	HR 13 mei 2022, ECLI:NL:HR:2022:691, <emphasis role="italic">NJ </emphasis>2022/184, rov. 3.1.3.</para>
+  </footnote>
+  <footnote id="_4a91762c-1c32-43e0-898c-6b76488da8b5" label="14">
+    <para> 	Conclusie A-G Assink, ECLI:NL:PHR:2022:47, onder 3.6-3.8.</para>
+  </footnote>
+  <footnote id="_73dcd02a-d86e-4601-afbb-bf627927d6e5" label="15">
+    <para> 	Conclusie A-G Assink, ECLI:NL:PHR:2022:47, waar onder 3.9 wordt opgemerkt dat het, “<emphasis role="italic">gezien ook de functie van art. 2:248 lid 4 BW (als een “waarborg tegen onredelijke consequenties” van het stelsel van art. 2:248 BW), niet in de rede ligt het toepassingsbereik van ieder van deze matigingsgronden in onevenredig vergaande mate te beperken via een in algemene zin geldende, zo restrictief mogelijke invulling daarvan (…)</emphasis>”.</para>
+  </footnote>
+  <footnote id="_851de504-4a58-4105-94e8-cb090a6cde72" label="16">
+    <para> 	In HR 7 september 1990, ECLI:NL:HR:1990:AB9949, <emphasis role="italic">NJ</emphasis> 1991/52, m.nt. J.M.M. Maeijer (<emphasis role="italic">Den Toom/De Kreek</emphasis>), rov. 3.2 is de matigingsbevoegdheid van lid 4 gekenschetst als “<emphasis role="italic">een waarborg tegen onredelijke consequenties</emphasis>” van aansprakelijkheid die aanmerkelijk verder gaat dan die voor door eigen gedragingen veroorzaakte schade en waarbij het instellen van de desbetreffende vordering door de curator bovendien wordt vergemakkelijkt door het bewijsvermoeden van lid 2.</para>
+  </footnote>
+  <footnote id="_af077a03-d491-4ced-9cdb-a06e16203a49" label="17">
+    <para> 	In zijn noot bij HR 9 juli 2021, ECLI:NL:HR:2021:1099, <emphasis role="italic">NJ </emphasis>2021/375 (<emphasis role="italic">Eisers/Lonis q.q.</emphasis>) merkt Verstijlen op: “<emphasis role="italic">Een relatief geringe misslag kan zo een bestuurder tot de bedelstaf brengen.</emphasis>”</para>
+  </footnote>
+  <footnote id="_e0206912-44c0-4f8d-a7fe-388b0344af88" label="18">
+    <para> 	T. Hekman, noot bij HR 13 mei 2022, ECLI:NL:HR:2022:691, <emphasis role="italic">JIN</emphasis> 2022/127, p. 1195 (rechter kolom).</para>
+  </footnote>
+  <footnote id="_15acead4-cd5a-48fb-830a-35e9b9fba0a1" label="19">
+    <para> 	Zie onder meer <emphasis role="italic">Kamerstukken II</emphasis> 1983-1984, 16 631, nr. 6, p. 42. De rechter kan zijn matigingsbevoegdheid ook ambtshalve toepassen: Zie onder meer <emphasis role="italic">Kamerstukken II</emphasis> 1983-1984, 16 631, nr. 6, p. 29 en <emphasis role="italic">Kamerstukken I</emphasis> 1985-1986, 16 631, nr. 27b, p. 39.</para>
+  </footnote>
+  <footnote id="_334337a0-a17c-4743-b231-d2bee05e7cee" label="20">
+    <para> 	Zie o.m. A-G Assink (onder 3.5) voor HR 13 mei 2022, ECLI:NL:HR:2022:691, <emphasis role="italic">NJ</emphasis> 2022/184; A-G Timmerman (onder 3.11) voor HR 21 december 2018, ECLI:NL:HR:2018:2370, <emphasis role="italic">NJ</emphasis> 2019/31; A-G De Bock (onder 3.45) voor HR 11 november 2016, ECLI:NL:HR:2016:2575, <emphasis role="italic">RvdW</emphasis> 2016/1155. Zie ook Asser Procesrecht/Korthals Altes &amp; Groen 7 2015/158, 159 en 194; Van der Wiel (red.), Cassatie (BPP nr. 20) 2019/46 en 2019/82-83.</para>
+  </footnote>
+  <footnote id="_241813c6-e3e0-4e53-96d8-87bdc335f576" label="21">
+    <para> 	Punt 3.15 van zijn conclusie voor HR 30 november 2007, ECLI:NL:HR:2007:BA6773, <emphasis role="italic">NJ</emphasis> 2008/91, m.nt. J.M.M. Maeijer, <emphasis role="italic">Ondernemingsrecht </emphasis>2008/12, m.nt. J.B. Wezeman en <emphasis role="italic">JOR </emphasis>2008/29, m.nt. Y. Borrius (<emphasis role="italic">Blue Tomato</emphasis>). Ik begrijp het zo dat Timmerman met de ‘enigszins strakkere contouren’ van art. 2:248 lid 4 BW (t.o.v. de algemene matigingsregeling van art. 6:109 BW) bedoelt de (limitatieve) gronden waarop matiging is toegestaan.</para>
+  </footnote>
+  <footnote id="_d44d521c-e4fd-4944-968a-ecc46cb70ed9" label="22">
+    <para> 	Zie <emphasis role="italic">Kamerstukken II</emphasis> 1980-1981, 16 631, nr. 3, p. 5, <emphasis role="italic">Kamerstukken II</emphasis> 1983-1984, 16 631, nr. 6, p. 29-30.</para>
+  </footnote>
+  <footnote id="_fa65f36a-8e5f-42b9-92d4-e6765a2f958a" label="23">
+    <para> 	Zie de schriftelijke toelichting, onder 3.12 met verwijzing naar 3.7-3.9 en <emphasis role="italic">Kamerstukken II</emphasis> 1983-1984, 16 631, nr. 6, p. 42.</para>
+  </footnote>
+  <footnote id="_4acb2eaa-4e59-4404-a343-46d3cf5ea759" label="24">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>1983-1984, 16 631, nr. 6, p. 21-22.</para>
+  </footnote>
+  <footnote id="_643e0ff7-dcc8-4977-9c25-0719deddf74b" label="25">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>1983-1984, 16 631, nr. 6, p. 42.</para>
+  </footnote>
+  <footnote id="_a04577e9-cab4-4b90-9e4a-67a809275ff7" label="26">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>1983-1984, 16 631, nr. 6, p. 22.</para>
+  </footnote>
+</conclusie>
+</open-rechtspraak>

@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2021:365</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T19:41:22</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2021-02-15</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2021-01-04</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.201.244/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>ARO 2021/50</rdf:li>
+          <rdf:li>OR-Updates.nl 2021-0150</rdf:li>
+          <rdf:li>JOR 2021/148 met annotatie van Josephus Jitta, M.W.</rdf:li>
+          <rdf:li>Ondernemingsrecht 2021/85 met annotatie van P.H.M. Broere</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2021:365">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2021:365</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2021-03-18T13:45:54</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2021-03-18</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2021:365 Gerechtshof Amsterdam , 04-01-2021 / 200.201.244/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2021:365:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>beëindiging enquête en voorzieningen</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2021:365:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>beschikking</para>
+    <para>___________________________________________________________________ </para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.201.244/01 OK </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 4 januari 2021 </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [A]
+        </emphasis>,</para>
+      <para>gevestigd te [....] ,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">ROYAUMS B.V.</emphasis>,</para>
+      <para>gevestigd te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">VERZOEKSTERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. T. Steffens </emphasis>en <emphasis role="bold">mr. T. Welschen</emphasis>, beiden kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">ROYAUMS B.V.</emphasis>,</para>
+      <para>gevestigd te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. B. Coskun</emphasis>, kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n    t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [B]
+        </emphasis>,</para>
+      <para>gevestigd te [....] ,</para>
+    </parablock>
+    <para>2.	<emphasis role="bold">[C]</emphasis>,</para>
+    <parablock>
+      <para>wonende te [....] ,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. B. Coskun</emphasis>, kantoorhoudende te Amsterdam.  </para>
+    </parablock>
+    <para>1. <emphasis role="bold">Het verloop van het geding</emphasis></para>
+    <para />
+    <parablock>
+      <para>1.1 In het vervolg zullen de hierna te vermelden personen als volgt worden aangeduid:</para>
+    </parablock>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>verzoekster sub 1 als [A] ;</para>
+      </listitem>
+      <listitem>
+        <para>verzoekster sub 2, tevens verweerster, als Royaums;</para>
+      </listitem>
+      <listitem>
+        <para>belanghebbende sub 1 als [B] ;</para>
+      </listitem>
+      <listitem>
+        <para>belanghebbende sub 2 als [C] ;</para>
+      </listitem>
+      <listitem>
+        <para>belanghebbenden sub 1 en 2 als [G]</para>
+      </listitem>
+      <listitem>
+        <para>
+          [D] als [D] .</para>
+      </listitem>
+    </itemizedlist>
+    <para />
+    <parablock>
+      <para>1.2 Voor het verloop van het geding verwijst de Ondernemingskamer naar haar beschikkingen van 11 en 15 november 2016, 14 december 2016 en 12 januari 2017 in deze zaak. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.3 Bij de beschikkingen van 11 en 15 november 2016 heeft de Ondernemingskamer - voor zover thans van belang  een onderzoek gelast naar het beleid en de gang van zaken van Royaums en bij wijze van onmiddellijke voorziening [D] en [C] als bestuurders van Royaums geschorst, mr. J.G. Molenaar tot bestuurder van Royaums benoemd en bepaald dat de aandelen in het kapitaal van Royaums - met uitzondering van één aandeel van ieder van de aandeelhouders - ten titel van beheer zijn overgedragen aan mr. J.H. van Woudenberg (hierna: mr. Van Woudenberg).</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.4 Bij beschikking van 12 januari 2017 heeft de Ondernemingskamer met onmiddellijke ingang de bij de beschikking van 11 november 2016 getroffen onmiddellijke voorzieningen tot benoeming van een tijdelijk bestuurder van Royaums en tot schorsing van [D] als bestuurder van Royaums beëindigd.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.5 Bij verzoekschrift met producties, ingekomen ter griffie van de Ondernemingskamer op 2 december 2020, heeft mr. Welschen namens [A] en Royaums de Ondernemingskamer verzocht om de enquêteprocedure en de getroffen onmiddellijke voorziening te beëindigen.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.6 Bij brief aan de Ondernemingskamer van 3 december 2020 heeft mr. Van Woudenberg de Ondernemingskamer onder meer bericht in te stemmen met het verzoek bedoeld onder 1.5. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.7 Bij e-mail van 7 december 2020 heeft de secretaris van de Ondernemingskamer mr. Coskun in de gelegenheid gesteld uiterlijk op 14 december 2020 te 14:00 uur te reageren op het verzoek bedoeld onder 1.5. De Ondernemingskamer heeft geen reactie van mr. Coskun ontvangen.</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <bridgehead role="bold">2 De feiten</bridgehead>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>De Ondernemingskamer verwijst naar de feiten die staan vermeld in de beschikking van 12 januari 2017. Deze feiten worden in het navolgende aangevuld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>Op 27 december 2016 heeft [E] (verder: [E] ) een verzoek tot faillietverklaring van Royaums ingediend bij de rechtbank Amsterdam. Bij vonnis van  de rechtbank Amsterdam van 12 januari 2017 is Royaums failliet verklaard. Royaums heeft zich bij verzoekschrift  van 25 januari 2017 tegen de faillietverklaring verzet en hoger beroep ingesteld tegen het vonnis. Bij vonnis van de rechtbank Amsterdam van 9 februari 2017 is het verzet gegrond verklaard en is het vonnis van 12 januari 2017 vernietigd. [E] is bij op 16 februari 2017 ter griffie van het gerechtshof Amsterdam ingekomen beroepschrift in hoger beroep gekomen van het vonnis van 9 februari 2017. Bij arrest van 21 maart 2017 is het hoger beroep verworpen. [E] heeft bij beroepschrift van 28 maart 2017 cassatie ingesteld tegen het arrest. [E] heeft het verzoek vervolgens weer ingetrokken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Op 30 april 2020 heeft een aandeelhoudersvergadering van Royaums plaatsgevonden. Bij de vergadering zijn aanwezig [D] , mr. Van Woudenberg en mr. J.D.M. Schoonbrood, notaris te Amsterdam. [B] is niet verschenen. Mr. Schoonbrood heeft de notulen van de vergadering opgemaakt bij notariële akte. De akte vermeldt dat de aandeelhoudersvergadering onder meer heeft gestemd over het besluit tot splitsing in de zin van artikel 2:334a lid 2 juncto artikel 2:334 cc BW waarbij “<emphasis role="italic">(i) de vennootschap als splitsende vennootschap ter gelegenheid van die splitsing - Royaums B.V., een besloten vennootschap met beperkte aansprakelijkheid, en [F] , een besloten vennootschap met beperkte aansprakelijkheid, beiden te vestigen te Amsterdam, hierna respectievelijk aan te duiden als: de verkrijgende vennootschap I en de verkrijgende vennootschap II, welke vennootschappen hierna tezamen zullen worden aangeduid als: de verkrijgende vennootschappen, opricht, (ii) de verkrijgende vennootschappen ieder een deel van het vermogen van de vennootschap welke delen tezamen het gehele vermogen uitmaken onder algemene titel verkrijgen, (iii) [A] als aandeelhouder van de vennootschap enig aandeelhouder wordt van de verkrijgende vennootschap I en [B] als aandeelhouder van de vennootschap enig aandeelhouder wordt van de verkrijgende vennootschap II en (iv) de vennootschap als splitsende vennootschap ophoudt te bestaan”. </emphasis>Mr. Van Woudenberg (98 stemmen) en [A] (één stem) hebben voor het voorstel gestemd. De akte vermeldt dat het besluit tot splitsing is genomen conform het voorstel. </para>
+      <para />
+      <parablock>
+        <para>Dezelfde dag is een splitsingsakte ex artikel 2:334n BW ten overstaan van mr. Schoonbrood verleden en zijn Royaums B.V. (nieuw) en [F] opgericht. Enig aandeelhouder van Royaums B.V. (nieuw) is [A] en enig bestuurder is [D] . Enig aandeelhouder van [F] is [B] en enig bestuurder is [D] . </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Artikel 2 van de akte van splitsing vermeldt:</para>
+        <para>
+          <emphasis role="italic">“Ter voorbereiding van de splitsing is het navolgende verricht: </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.1</nr>
+      <para>
+        <emphasis role="italic">Door het bestuur van de splitsende vennootschap is een voorstel tot splitsing opgesteld als bedoeld in artikel 2:334f lid 1 Burgerlijk Wetboek welk voorstel tot splitsing op vijfentwintig maart tweeduizend twintig door de enige bestuurder van de splitsende vennootschap is ondertekend. </emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>
+        <emphasis role="italic">Het bestuur van de splitsende vennootschap heeft een schriftelijke toelichting als bedoeld     in artikel 2:334g lid 1 juncto artikel 2:334cc Burgerlijk Wetboek opgesteld. </emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>
+        <emphasis role="italic">Het laatste boekjaar van de splitsende vennootschap waarover een jaarrekening is vastgesteld, is geëindigd op eenendertig december tweeduizend achttien. Aangezien het voorstel tot splitsing meer dan zes maanden na het verstrijken van het in de vorige zin bedoelde boekjaar, is neergelegd is met betrekking tot de splitsende vennootschap een tussentijdse vermogensopstelling als bedoeld in artikel 2:334g lid 2  Burgerlijk Wetboek opgesteld.</emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>
+        <emphasis role="italic">Het bestuur van de splitsende vennootschap heeft op dertig april tweeduizend twintig medegedeeld dat, onder andere, aan het bepaalde in artikel 2:334h lid 2 en artikel 2:334aa lid 6 Burgerlijk Wetboek is voldaan. De stukken, welke ingevolge die artikelen  ten kantore van de splitsende vennootschap ter inzage hebben gelegen, zullen gedurende zes maanden na de totstandkoming van deze splitsing ten kantore van de verkrijgende vennootschappen ter inzage liggen voor de aandeelhouders, alsmede voor eventuele overige personen als bedoeld in artikel 2:334h lid 2 Burgerlijk Wetboek. </emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>
+        <emphasis role="italic">Op zesentwintig maart tweeduizend twintig zijn door de splitsende vennootschap het voorstel tot splitsing en de overige in artikel 2:334h lid 1 juncto artikel 2:334aa lid 1 en - artikel 2:334cc lid 1 sub c Burgerlijk Wetboek bedoelde stukken neergelegd ten kantore van het handelsregister. </emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>
+        <emphasis role="italic">Op zevenentwintig maart tweeduizend twintig heeft het bestuur van de splitsende vennootschap in het landelijk verspreide dagblad: Trouw aangekondigd, dat de sub 4 - en 5 bedoelde nederleggingen hebben plaatsgehad, met opgave van het handelsregister en met opgave van het adres van hat kantoor van de splitsende vennootschap. </emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>
+        <emphasis role="italic">Bij de splitsende vennootschap is geen ondernemingsraad ingesteld.</emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>
+        <emphasis role="italic">Op negenentwintig april tweeduizend twintig heeft het handelsregister schriftelijk bericht, dat het voorstel tot splitsing en de overige in artikel 2:334h lid 1 juncto artikel  2:334aa lid 1 en artikel 2:334cc lid 1 sub c Burgerlijk Wetboek Burgerlijk Wetboek bedoelde stukken sinds zesentwintig maart tweeduizend twintig bij het handelsregister  ter inzage hebben gelegen. </emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>
+        <emphasis role="italic">De griffier van de rechtbank Amsterdam heeft op achtentwintig april tweeduizend twintig een verklaring afgegeven, waaruit blijkt dat geen wederpartijen bij een rechtsverhouding van de splitsende vennootschap in verzet zijn gekomen tegen het voorstel tot splitsing.</emphasis>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>
+        <emphasis role="italic">Na de ondertekening van het voorstel tot splitsing zijn het bestuur van de splitsende vennootschap geen belangrijke wijzigingen bekend geworden in de activa en passiva, die van belang zijn voor de mededelingen in het voorstel tot splitsing of in de toelichting daarbij.”</emphasis>
+      </para>
+      <para />
+      <parablock>
+        <para>Pagina 38 van de akte vermeldt onder meer:</para>
+        <para>
+          <emphasis role="italic">“Mr. Johannes Daniël Maria Schoonbrood, notaris te Amsterdam, verklaart dat hem is gebleken dat de vormvoorschriften in acht zijn genomen voor alle besluiten die Afdelingen 4 en 5, Titel 7, Boek 2 van het Burgerlijk Wetboek en de statuten van na te melden vennootschap voor het tot stand komen van de splitsing waarbij Royaums B.V., statutair gevestigd te Amsterdam, met adres: Nassaukade 364 H, 1054AB Amsterdam, nummer handelsregister 56618638 als splitsende vennootschap betrokken is vereisen, en dat voor het overige de daarvoor in Afdelingen 4 en 5, Titel 7, Boek 2 van het Burgerlijk Wetboek, en de in de statuten van gemelde - vennootschap gegeven voorschriften zijn nageleefd.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>Op 8 mei 2020 is Royaums uitgeschreven uit het handelsregister. </para>
+      <para>
+        <?linebreak?>
+      </para>
+    </paragroup>
+  </uitspraak.info>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>In het verzoek bedoeld onder 1.5 heeft mr. Welschen onder meer het volgende naar voren gebracht.</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>In de periode na de beschikking van de Ondernemingskamer van 12 januari 2017 heeft [C] - met behulp van stromannen, advocaten en gemachtigden - talloze procedures tegen Royaums gestart, waaronder de faillissementsprocedure (zie r.o. 2.2);</para>
+        </listitem>
+        <listitem>
+          <para> In de boeken van Royaums is een vordering op [C] / [B] opgenomen vanwege onrechtmatigheden;</para>
+        </listitem>
+        <listitem>
+          <para>In de loop van 2019 is het plan ontstaan om een splitsing ex artikel 2:334 cc BW door te voeren binnen Royaums, waarbij – kort samengevat – de vordering van Royaums op [C] zou worden toebedeeld aan [C] en al het overige aan [D] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [D] heeft een splitsingsvoorstel opgesteld en heeft dit voorstel na het doorlopen van alle vereisten aan de aandeelhoudersvergadering van Royaums voorgelegd ter stemming;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [C] en [B] hebben gedurende het gehele proces niet van zich laten horen;</para>
+        </listitem>
+        <listitem>
+          <para>Met de splitsing zijn - kort gezegd - de vordering van Royaums op [C] en [B] overgegaan op een nieuw opgerichte vennootschap genaamd " [F] " met [B] als enig aandeelhouder. Al het overige van Royaums is overgaan op de andere nieuw opgerichte vennootschap met (vanwege commerciële redenen) opnieuw de naam Royaums B.V., met [A] als enig aandeelhouder.</para>
+        </listitem>
+        <listitem>
+          <para>Op 30 april 2020 is de splitsing doorgevoerd en met de splitsing hield Royaums op te bestaan;</para>
+        </listitem>
+        <listitem>
+          <para>Door middel van de splitsing zijn [D] en [C] van elkaar gescheiden. De splitsing is met  het verstrijken van de termijn ex artikel 2:334u BW onaantastbaar;  </para>
+        </listitem>
+        <listitem>
+          <para>Voorafgaand aan de splitsing heeft Royaums aan mr. Welschen verzocht om na het verstrijken van de termijn bedoeld onder artikel 2:334u BW de Ondernemingskamer te verzoeken de enquêteprocedure te beëindigen;</para>
+        </listitem>
+        <listitem>
+          <para>Eddouane Holding, thans aandeelhouder van Royaums B.V. (nieuw), wil ook graag dat de enquêteprocedure eindigt.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <parablock>
+        <para>Mr. Van Woudenberg heeft in haar brief van 2 december 2020 aan de Ondernemingskamer bericht het verzoek van mr. Welschen bedoeld onder 1.5 te ondersteunen. De brief vermeldt onder meer: </para>
+        <para>
+          <emphasis role="italic">“Van indirect aandeelhouder en (voormalig) bestuurder [C] is gedurende al die tijd dat ik als beheerder van aandelen ben opgetreden nooit iets vernomen, ondanks uitnodigingen voor een gesprek, uitnodigingen voor aandeelhoudersvergaderingen etcetera. Met enige regelmaat werden de uitnodigingen aan het adres van [B] onbesteld retour gezonden. Via de advocaat van [C] , mr. Coskun, die alle uitnodigingen ook kreeg, heb ik naar aanleiding daarvan ook nooit enige reactie ontvangen. Onduidelijk is waar [C] zich bevond en bevindt. Ik heb [C] alleen begin 2017 één keer ontmoet bij een zitting waarbij het erom ging of het faillissement van Royaums al dan niet terecht was uitgesproken. Tijdens die ontmoeting is het mij niet gelukt met [C] tot enig gesprek te komen (ik heb hem de hand proberen te schudden, maar ook daar was hij nauwelijks toe bereid) en dus ook niet om een afspraak te maken. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Het is dus ook onmogelijk gebleken om te komen tot gesprekken tussen de aandeelhouders van Royaums. [C] was op geen enkele manier bereikbaar. Door middel van dergelijke gesprekken had een schikking kunnen worden beproefd waarmee mogelijk ook een oplossing voor Royaums en de governance binnen de onderneming had kunnen worden bereikt. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Om toch tot een oplossing te komen voor de situatie waarin Royaums zich bevond, is in 2019 door het bestuur van Royaums onderzocht of een splitsing van de onderneming tot de mogelijkheden zou behoren. Dit bleek mogelijk door de vordering van Royaums op [B]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic"> vanwege de onrechtmatige onttrekkingen aan [B] (Nieuw) toe te delen (het ging in feite dus om het totaalbedrag van de vorderingen van Royaums op de partijen aan wie door [C] ten onrechte grote bedragen waren overgemaakt) en de overige activa van de onderneming aan [A] . </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De procedure om tot een splitsing te komen is vervolgens in gang gezet. De  (concept)stukken in het kader van de splitsing zijn vanzelfsprekend ook toegestuurd aan [C] ; ook in het vervolg van de procedure zijn alle formaliteiten in acht genomen, waaronder publicatie in dagblad Trouw. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">
+            [C] heeft op geen enkel moment van zich laten horen. De splitsing is op 8 mei 2020 geëffectueerd. Inmiddels is er geen mogelijkheid meer voor [C] om zich alsnog tegen de splitsing te verzetten. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Nu er door de splitsing geen aandelen Royaums meer zijn, zijn daarmee ook mijn taken als tijdelijk beheerder van aandelen tot een einde gekomen. Ter voorkoming van misverstanden: één van de vennootschappen die uit de splitsing van Royaums B.V. is voortgekomen heet ook Royaums B.V., maar dit is een nieuwe onderneming en dus niet het 'oude' Royaums dat in de procedure bij de Ondernemingskamer is betrokken. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ik meen dan ook dat de procedure bij de Ondernemingskamer moet eindigen, nu daarmee geen doel meer kan worden gediend.</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>De Ondernemingskamer overweegt als volgt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Nu mr. Welschen namens [A] en Royaums de Ondernemingskamer heeft verzocht om de enquêteprocedure te beëindigen en mr. Van Woudenberg dit verzoek ondersteunt en hiertegen geen bezwaren zijn ontvangen, de Ondernemingskamer gebleken is dat als gevolg van een splitsing Royaums inmiddels is opgehouden te bestaan en de Ondernemingskamer niet is gebleken van enig belang dat zich verzet tegen beëindiging van de procedure, zal de Ondernemingskamer het bij de beschikking van 11 november 2016  bevolen onderzoek en de bij die beschikking getroffen onmiddellijke voorzieningen beëindigen, een en ander met ingang van heden. </para>
+      <para />
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer: </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beëindigt met ingang van heden het bij haar beschikking van 11 november 2016 bevolen onderzoek naar het beleid en de gang van zaken van Royaums B.V.;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beëindigt met onmiddellijke ingang de bij de beschikking van 11 november 2016 getroffen onmiddellijke voorzieningen, voor zover deze niet beëindigd zijn bij beschikking van 12 januari 2017;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. G.C. Makkink, voorzitter, mr. M.M.M. Tillema en mr. A.J. Wolfs, raadsheren, en prof. dr. mr. F. van der Wel RA en drs. V.G. Molenaar, raden, in tegenwoordigheid van mr. M.A. Sterk, griffier, en uitgesproken ter openbare terechtzitting van de Ondernemingskamer van 4 januari 2021.</para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBGEL:2023:4112</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T17:43:33</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-07-18</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Gelderland" scheme="overheid.RechterlijkeMacht">Rechtbank Gelderland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2023-07-03</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">10329373</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Nijmegen</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2023-0930</rdf:li>
+          <rdf:li>JAR 2023/207</rdf:li>
+          <rdf:li>TRA 2023/112 met annotatie van Y.H. Dissel</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2023-0930</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBGEL:2023:4112">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBGEL:2023:4112</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-07-25T15:13:03</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-07-25</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBGEL:2023:4112 Rechtbank Gelderland , 03-07-2023 / 10329373</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBGEL:2023:4112:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Verklaring voor recht ten behoeve van de ondernemingsraad</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBGEL:2023:4112:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">GELDERLAND</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Nijmegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: 10329373 / AZ VERZ  23-4</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 3 juli 2023</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DE ONDERNEMINGSRAAD VOLWASSENEN VAN STICHTING PLURYN</emphasis>, </para>
+      <para>te Nijmegen,</para>
+      <para>verzoekende partij,</para>
+      <para>hierna te noemen: de OR Volwassenen,</para>
+      <para>gemachtigde: mr. J. de Waard,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">STICHTING PLURYN</emphasis>, </para>
+      <para>te Nijmegen,</para>
+      <para>verwerende partij,</para>
+      <para>hierna te noemen: Pluryn,</para>
+      <para>gemachtigde: mr. T. van Malssen </para>
+    </parablock>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <para>- het verzoekschrift van 25 januari 2023 met producties</para>
+      <para>- het verweerschrift met producties</para>
+      <para>- de mondelinge behandeling waar namens de OR Volwassenen is verschenen [de heer A], bijgestaan door mr. De Waard voornoemd en waar namens Pluryn zijn verschenen [de heer X], [mevrouw Y] en [mevrouw Z], bijgestaan door mr. Van Malssen voornoemd. Mr. de Waard heeft het woord gevoerd aan de hand van spreekaantekeningen die zijn overgelegd. Van hetgeen verder ter zitting is besproken heeft de griffier aantekening bijgehouden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Heden wordt uitspraak gedaan, nadat de uitspraak helaas vanwege beperkte capaciteit twee weken moest worden aangehouden, waarvoor excuses.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>Pluryn is een organisatie die zich landelijk inzet voor jongeren en volwassenen met medische, pedagogische, psychologische en/of psychiatrische hulpvraag. Binnen de stichting werken circa 7400 medewerkers en 1000 vrijwilligers, verdeeld over 400 locaties en voor verschillende doelgroepen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Binnen Pluryn worden voor verschillende ondernemingen in de zin van artikel 1 lid 1 sub c van de Wet op de Ondernemingsraden (WOR), ondernemingsraden in stand gehouden. Naast verzoekster, de OR Volwassenen, is er de OR Ondersteunende diensten en de OR Jeugd. Overkoepelend fungeert de Centrale Ondernemingsraad (COR) als bedoeld in artikel 33 lid 1 WOR.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>De OR Volwassenen is in het leven geroepen ten behoeve van verschillende resultaatverantwoordelijke eenheden (RVE’s) binnen Pluryn, waaronder De Winckelsteegh. Ten behoeve van het functioneren van de OR Volwassenen is het reglement Ondernemingsraad Volwassenen opgesteld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De voorzitter van de Raad van Bestuur (hierna: RvB) van Pluryn fungeert in deze als zogeheten WOR-bestuurder (artikel 23 lid 4 WOR).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Tussen de COR, de verschillende OR’s en de bestuurders van de Stichting zijn ter zake de samenwerking en de verdeling van de taken tussen de COR en verschillende OR’s afspraken gemaakt die schriftelijk zijn vastgelegd op 16 mei 2022. Daarin is voor zover van belang het volgende opgenomen: </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold underline italic">Organisatie </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De bestuurder en (centrale) ondernemingsraad stellen gezamenlijk de agenda voor de overlegvergadering vast en deze vergadering vindt 1 x per 6 weken plaats. (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Voor de formele overlegvergaderingen en de informele overleggen is het volgende afgesproken:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">1.	De raad van bestuur voert overleg met de centrale ondernemingsraad in overlegvergaderingen;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">2.	De ondernemingsraden voeren overlegvergaderingen met de bestuurder die het onderdeel van de onderneming waarvoor de ondernemingsraad is ingesteld in portefeuille heeft;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">3.	De ondernemingsraden krijgen de vrijheid en de mogelijkheid met de directeuren van het onderdeel van de onderneming waarvoor zij zijn ingesteld te praten over alle aangelegenheden de onderneming betreffen, dit voor zover dit redelijkerwijs nodig is voor de vervulling van hun taak. Dit gaat in goed overleg en afstemming met directeuren.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Afhankelijk van de reikwijdte van het onderwerp is de centrale ondernemingsraad of een van de ondernemingsraden bevoegd. Dat betekent concreet:</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">1.	Het streven is om zoveel mogelijk zaken organisatie breed te borgen qua uniformiteit en uitvoering van beleid;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">2.	Voor een adviesaanvraag die uitsluitend één RVE of stafafdeling behelst en de andere RVE’s of afdelingen niet raakt, kan deze door de aandacht bestuurder worden ingediend en worden besproken in de betreffende ondernemingsraad;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">3.	Voor een adviesaanvraag die uitsluitend impact heeft binnen respectievelijk RVE’s voor jeugd, RVE’s voor volwassenen of ondersteunende diensten, kan deze door de aandacht bestuurder worden ingediend en worden besproken in de betreffende ondernemingsraad;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">4.	(…);</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">5.	(…).</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold underline italic">Advies- en instemming verzoeken</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold underline italic">De inhoud</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Adviesaanvragen dienen te voldoen aan de WOR vereisten en bevatten minimaal de volgende onderdelen:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic"> (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold underline italic">Het proces</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Uitgangspunten</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">in de samenwerking tussen bestuurder medezeggenschap is het van belang een aantal uitgangspunten te bepalen. Sommige uitganspunten zijn wellicht evident, maar goed om wel uit te spreken. Denk hierbij aan:</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <para>-	<emphasis role="italic">in de formulering van beleid en regelingen vinden we het belangrijk om toe te werken naar één Pluryn;</emphasis></para>
+      <para>-	<emphasis role="italic">Pluryn stelt zich ten doel om in beleid, adviestrajecten, etc. zich op te stellen als goed werkgever. Gelijkwaardigheid, gelijke behandeling, uniformiteit en integriteit zijn daarbij kernbegrippen;</emphasis></para>
+      <para>-	<emphasis role="italic">in de samenwerking tussen bestuurder en (centrale) ondernemingsraad is een duidelijke rolverdeling van zeggenschap en medezeggenschap;</emphasis></para>
+      <para>-	<emphasis role="italic">werkgevers en werknemers volgende geldende regels (wetgeving, cao, et cetera);</emphasis></para>
+      <para>-	<emphasis role="italic">bestuurder erkent het belang van goede medezeggenschap.</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <parablock>
+        <para>Op 28 november 2022 heeft OR Volwassenen per brief aan de RvB bevestigd dat de OR Volwassenen op 17 november 2022 contact heeft gezocht met de RvB om zijn zorgen kenbaar te maken over verontruste signalen die de OR Volwassenen krijgt van medewerkers van de Winckelsteegh, en waarop de bestuurder heeft geadviseerd contact op te nemen met de directie. Omdat die afspraak is verzet en de verontruste signalen van de werkvloer de OR Volwassenen wederom hebben bereikt en het eerstvolgende moment voor de OR Volwassenen te ver in de toekomst ligt, heeft de OR Volwassenen besloten zijn zorgen per brief met de bestuurder te delen. Verzocht wordt om deze brief als onderlegger te gebruiken voor het overleg dat gepland staat begin december 2022.</para>
+        <para>Signalen die de OR Volwassenen heeft gekregen betreffen de wijze van organiseren en aansturen, als gevolg daarvan medewerkers gedoe ervaren, overvraagd worden, het aantal onveilige situaties zien toenemen, werknemers besluiten op zoek te gaan naar een andere werkgever en de kwaliteit van de zorgverlening aan cliënten door de bodem zakt.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Op 30 november 2022 is er binnen de Winkelsteegh een ‘update ontwikkelingen herstelplan’ rondgestuurd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Op 28 december 2022 heeft een lid van de OR Volwassenen aan de RvB van Pluryn een e-mail gestuurd met onder meer de volgende inhoud:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Zoals we in de laatste overlegvergadering al met je hebben gedeeld, hebben wij via de achterban een update van het herstelplan van de Winckelsteegh ontvangen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Graag willen we via de formele weg en daar waar nodig voorzien van advies-/instemming verzoeken dit herziene herstelplan van jou ontvangen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Graag zo spoedig mogelijk (binnen twee weken), dan hebben we nog de mogelijkheid ons goed voor te bereiden voor het volgende gezamenlijk overleg.</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <parablock>
+        <para>Bij brief van 2 januari 2023 heeft de OR Volwassenen ter voorbereiding van het overleg op 5 januari 2023 11 concrete vragen geformuleerd die hij graag wil bespreken en die betrekking hebben op de update ontwikkelingenherstelplan. Tevens vraagt de OR Volwassenen om de financiële onderbouwing, waar de OR Volwassenen eerder bij de RvB om heeft verzocht, en laat hij weten die te willen bespreken met [mevrouw Q] (directeur bedrijfsvoering RVE Winckelsteegh), <emphasis role="italic">‘eventueel in samenwerking met de business-controller’. </emphasis></para>
+        <para>
+          [mevrouw Q] reageert diezelfde dag daarop met de mededeling dat de OR Volwassenen met deze vragen naar de zijn formele gesprekpartner moet, de bestuurder. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <parablock>
+        <para>Bij brief van 5 januari 2023 heeft de RvB aan de OR Volwassenen het volgende geschreven:</para>
+        <para>
+          <emphasis role="italic">Aan het eind van het jaar heeft er een mailwisseling plaatsgehad tussen de OR en de directie van De Winkelsteegh naar aanleiding van het - binnen de Winkelsteegh- gecommuniceerde ’Update herstelplan’.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">In deze communicatie en de daarmee samenhangende verwachtingen gaan aantal zaken niet goed.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Allereerst waarderen we de enorme betrokkenheid van de OR bij de ontwikkelingen binnen de Winkelsteegh. De vraag is echter wat de formele rol van de OR is in dezen. De Raad van Bestuur is van mening dat zowel de inhoud van de vragen van de OR als de (gewenste) intensiteit van het overleg met de directie zich niet verhouden tot de activiteiten die behoren bij het’ herstelplan’.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De term ‘herstelplan’ vindt de Raad van Bestuur overigens ook niet de juiste keuze voor het beschrijven van de activiteiten die nodig zijn om de kwaliteit en continuïteit van zorg te borgen binnen de Winkelsteegh. Het is inherent aan de taak van de directie om continue maatregelen te nemen om de kwaliteit en continuïteit van zorg aan cliënten te waarborgen. In de Winkelsteegh is sprake geweest van een stapeling van een aantal zaken waardoor de urgentie van handelen groter werd. De Raad van Bestuur staat overigens volledig achter de maatregelen die in voorbereiding zijn en inmiddels ook worden uitgevoerd. We zien ook dat er oog is voor de belangen van verschillende betrokkenen in dit proces (cliënten, familie/netwerk en medewerkers) en dat de maatregelen ook vragen en emoties oproepen. Dat is onontkoombaar en vraagt voortdurend bewust zijn van de impact van gemaakte keuzes. We hebben hierin ook nog wat te leren.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Rol OR</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Het spreekt voor zich dat de OR signalen kenbaar maakt die ze vanuit hun achterban terug horen daarnaast wordt de OR betrokken bij adviesplichtige onderdelen van de (voorgenomen) veranderingen. Natuurlijk kan ook de dialoog gevoerd worden over de criteria of op onderdelen al dan niet sprake is van een adviesrecht. Zoals de directeur bedrijfsvoering van de Winkelsteegh is aangegeven ontvangt de OR een adviesaanvraag voor de voorgenomen verhuizing van de bewoners van de Slottuin.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De vragen die op 2 januari jl. door de OR aan de directie zijn voorgelegd gaan echter totaal voorbij aan de rol van de ondernemingsraad in dezen. Het lijkt erop alsof hier de rol van ‘controller’ of ‘toezichthouder’ door jullie wordt opgepakt, dit vertroebelt de verhoudingen en heersende werkafspraken.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Elke ZVE en Pluryn opereert binnen de vastgestelde kaders van het strategisch beleidsplan ‘samen maken we het verschil’, de kaderbrief en begroting. Daarnaast gelden voor 2023 ook de kaders van’ de ombuiging’. Toetsing van de presentaties van de organisatieonderdelen gebeurt in dialoog tussen de raad van bestuur en ZVE/RVE directie. Informatie over de presentaties van de organisatie worden in de vorm van concern- en kwartaalreportages met de COR gedeeld. Zoals jullie gewend zijn zal de Raad van Bestuur niet terughoudend zijn in het benoemen van pijnpunten en successen en neemt ze de COR en OR-en ook mee en eventuele aanvullende maatregelen die nodig zijn om de kwaliteit van de zorg en continuïteit in de van de organisatie te borgen. De RvB echter aan deze lijn met elkaar consequent vast te houden en te voorkomen dat op verschillende niveaus van de organisatie met elkaar vergelijkbare gesprekken voeren. </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het lijkt ons goed om tijdens de eerstvolgende OV hierover met elkaar in gesprek te gaan.</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <parablock>
+        <para>In reactie hierop laat de OR Volwassenen bij brief van 5 januari 2023 weten de mening van de RvB dat een aantal zaken voor wat betreft de communicatie niet goed gaat te delen. De OR Volwassenen deelt niet de mening van de RvB dat de OR Volwassenen een rol vervult die niet overeenkomstig de WOR is. De OR Volwassenen wijst erop dat hij ingevolge artikel 31 WOR voor het onderdeel van de organisatie waarvoor hij is ingesteld, die informatie mag vragen die redelijkerwijs noodzakelijk is voor het vervullen van zijn taak en de RvB verplicht is die te verstrekken. Volgens de WOR is de RvB verplicht om ongevraagd aan de OR Volwassenen te overhandigen: financieel economische informatie en sociale informatie.</para>
+        <para>Daarnaast wijst de OR Volwassenen er op dat hij ingevolge artikel 23 lid 3 WOR het recht heeft voorstellen te doen en dat hij de hiervoor benodigde informatie op zijn verzoek dient te ontvangen. </para>
+        <para>Concreet vraagt OR Volwassenen ten aanzien van de financiële situatie van de Winkelsteegh nog diezelfde dag de begroting van 2023 te ontvangen en om beantwoording van de vragen die in de brief van 2 januari 2023 zijn gesteld.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Het bestuur heeft bij brief van 6 januari 2023 laten weten dat de gevraagde begroting is doorgestuurd aan de COR en dat de OR Volwassenen via die weg daarvan kan kennisnemen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek en het verweer</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <parablock>
+        <para>De OR Volwassenen verzoekt, voor zoveel als mogelijk uitvoerbaar bij voorraad:</para>
+        <para>I) voor recht te verklaren dat:</para>
+        <para>a. 	De OR Volwassenen een eigenstandige positie heeft binnen Pluryn en op grond daarvan zelf met in acht name van het bepaalde in art. 2 lid 1 en art. 23 lid 2 WOR kan bepalen welke onderwerpen hij belangrijk acht en bijvoorbeeld wil agenderen voor een overlegvergadering;</para>
+        <para>b. 	Pluryn ten aanzien van de informatieverzoeken ex art. 31 WOR in strijd heeft</para>
+        <para>gehandeld met de WOR en</para>
+        <para>Pluryn te gebieden alsnog gevolg te geven aan het recht op informatie als bedoeld in art. 31 WOR. Concreet gaat het dan om de volgende inlichtingen naar aanleiding van de op 2 januari 2023 gestelde vragen, in eerste instantie schriftelijk te verstrekken binnen 14 dagen na de te wijzen beschikking:</para>
+        <para>i.	In de ‘update ontwikkelingen herstelplan’ wordt gesproken over een aantal</para>
+        <para>ontwikkelingen waardoor aanpassing van de plannen doorgevoerd moet worden. Welke ontwikkelingen worden dan precies bedoeld?</para>
+        <para>ii. 	Tevens wordt van een nieuw scenario gesproken. Hoe ziet de financiële</para>
+        <para>onderbouwing van het scenario eruit? Is dit meegenomen in de begroting?</para>
+        <para>iii. Het aantal beschikbare bedden gaat van 268 naar 258. Nu zijn 252 bedden</para>
+        <para>bezet. Hoe reëel Is het om uit te gaan van een bedbezetting van 258 bedden in 2023? Welke actie wordt daarvoor uitgezet?</para>
+        <para>iv. Wat zal het perspectief zijn voor 2024 als het gaat om de bedbezetting. Welke</para>
+        <para>intentie is er en hoe moet dat vorm krijgen?</para>
+        <para>v. 	Is het in 2023 mogelijk om meer dan 258 bedden te vullen en wordt dat</para>
+        <para>scenario overwogen?</para>
+        <para>vi.	Is er een overzicht van alle leefgroepen, capaciteit en bezette bedden?</para>
+        <para>vii. Wat zijn de ervaringen met de interim-managers? Heeft het opgeleverd wat</para>
+        <para>ervan verwacht werd? Hoe/waar zien we dit terug?</para>
+        <para>viii. In de voorwaarde wordt gesproken over het op orde brengen van het</para>
+        <para>huishoudboekje. Is dat reëel gezien de grote inzet van PNIL? Wat is ervoor nodig om dit te bereiken? Welke acties zijn er uitgezet om dit ook te doen slagen?</para>
+        <para>ix. Is er een overzicht met de huidige en gewenste situatie per groep?</para>
+        <para>x. Wat zijn de nadere gevolgen voor de overhead in relatie met de reorganisatie</para>
+        <para>van de centrale overhead? Valt hier financieel voordeel te halen?</para>
+        <para>xi. Zijn de genoemde maatregelen voldoende om naar een positief resultaat te gaan voor 2023 of wordt begroot op of rekening gehouden met een negatief resultaat?</para>
+        <para>II) aan de verstrekking van de hiervoor onder I) verzochte inlichtingen ieder een dwangsom te verbinden voor iedere dag dat verweerder te dier zake in gebreke blijft ter hoogte van € 250,00 per dag, althans een door de kantonrechter te bepalen bedrag.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Voor een proceskostenveroordeling bestaat, aldus de OR Volwassenen, gelet op het bepaalde in de WOR geen aanleiding.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Aan zijn verzoeken legt de OR Volwassenen ten grondslag dat Pluryn op grond van art. 31 WOR verplicht is aan de OR Volwassenen desgevraagd tijdig alle inlichtingen en gegevens te verstrekken die de OR Volwassenen voor de vervulling van zijn taak redelijkerwijze nodig heeft. Pluryn doet dit niet en daarom wordt de kantonrechter op grond van art. 36 lid 2 WOR benaderd. De dwangsom is op zijn plaats omdat Pluryn de WOR niet naleeft en de positie en de rol van de OR Volwassenen sinds november 2022 op ernstige wijze miskent.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Pluryn heeft gemotiveerd verweer gevoerd. Samengevat voert Pluryn aan dat (een deel van) de gevraagde financiële informatie is verstrekt aan de COR en de OR Volwassenen die informatie van de COR kan verkrijgen. Voorts voert Pluryn aan dat zij veel en ruimhartig informatie verstrekt, niet altijd schriftelijk maar mondeling. Voor het geven van de gedetailleerde informatie die de OR Volwassenen nu verzoekt is geen grondslag, althans die heeft zij niet gesteld. De OR Volwassenen lijkt de rol van controller aan de (willen) nemen. Opmerkelijk is dat de OR Volwassenen heeft verzocht de informatie te bespreken in aanwezigheid/in samenwerking met de business-controller. Zonder dat de OR Volwassenen duidelijk aangeeft waarvoor zij deze informatie nodig heeft, gaat dit te ver.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>Op de standpunten van partijen wordt, voor zover van belang, hierna in gegaan.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Op grond van artikel 36 lid 2 van de Wet op de Ondernemingsraden (WOR) is de ondernemingsraad bevoegd de kantonrechter te verzoeken te bepalen dat de ondernemer gevolg moet geven aan zijn verplichtingen jegens de ondernemingsraad, zoals die uit de WOR voortvloeien. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>In de kern zijn partijen verdeeld over de vraag of en in hoeverre Pluryn gehouden is de OR Volwassenen desgevraagd van informatie te voorzien betreffende de RVE’s waarvoor hij is ingesteld (in het bijzonder De Winckelsteegh) als de COR die informatie heeft verkregen of verkrijgt en ter zake medezeggenschap kan uitoefenen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Ingevolge artikel 23 lid 1 WOR kan de ondernemingsraad een verzoek doen aan de ondernemer tot het houden van een overlegvergadering. Ingevolge artikel 23 lid 2 WOR kan de ondernemingsraad daartoe aangelegenheden de onderneming betreffende agenderen, ter zake voorstellen doen en zijn standpunten kenbaar maken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>In artikel 31 lid 1 WOR is bepaald dat de ondernemer verplicht is desgevraagd aan de ondernemingsraad tijdig alle inlichtingen en gegevens te verstrekken die deze voor de vervulling van zijn taak redelijkerwijs nodig heeft. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>Zoals de OR Volwassen, anders dan Pluryn, betoogt, staat de omstandigheid dat bepaalde (financiële of andere) informatie met de COR wordt gedeeld en de COR ter zake in de gelegenheid wordt gesteld de wettelijke medezeggenschap uit te oefenen er niet aan in de weg dat dezelfde informatie ook met een afzonderlijke ondernemingsraad binnen dezelfde (groep van) onderneming(en) wordt gedeeld en die afzonderlijke ondernemingsraad haar medezeggenschapsrecht (te weten het informatie-, advies- en/of instemmingsrecht) kan uitoefenen.<footnote-ref linkend="_0872f389-1991-4c60-b470-bb13ecb691ee" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>In het algemeen betekent dit dat de OR, naast de COR een eigenstandige positie heeft binnen een organisatie ter zake de onderdelen van de organisatie waarvoor hij in het leven is geroepen en kan bepalen ter zake welke onderwerpen hij informatie wenst te verkrijgen en welke hij geagendeerd wil zien ten behoeve van de overlegvergaderingen. Dit recht wordt begrensd in die zin dat het moet gaan om informatie die de OR redelijkerwijs nodig heeft voor de vervulling van zijn taak. Voor zover het gaat om informatie die de OR nodig heeft voor zijn advies- of instemmingsrecht is het in beginsel aan de OR om te bepalen welke informatie hij nodig heeft, niet aan de ondernemer. Waar het gaat om informatie die de OR wenst te ontvangen in verband met het hem toekomende initiatiefrecht zal de OR wel steeds concreet moeten aangeven over welke aangelegenheden hij informatie wil hebben en te motiveren waarom hij deze redelijkerwijs nodig heeft.<footnote-ref linkend="_9899b973-10d5-455b-a93f-84a4ba5bebdf" /></para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Verklaring voor recht ter zake agenderen onderwerpen overlegvergadering</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>Hetgeen hiervoor is overwogen leidt ertoe dat de verzochte verklaring voor recht, inhoudend dat de OR Volwassenen een eigenstandige positie heeft binnen Pluryn voor zover het de RVE’s betreft waartoe de OR Volwassenen in het leven is geroepen, dat dit in beginsel meebrengt dat hij met inachtneming van artikel 2 en 23 WOR kan bepalen welke onderwerpen hij belangrijk acht en wil agenderen voor een overlegvergadering, zal worden gegeven. Pluryn heeft zich daartegen ook niet verzet.<footnote-ref linkend="_507f005b-cc22-4415-9f83-76a5d5c70ae9" /></para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Verklaring voor recht handelen van Pluryn in strijd met WOR ter zake de informatieverzoeken ex art. 31 WOR &amp; het gebod tot het verstrekken van de informatie verzocht onder i tot en met xi.. </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Het verzoek van de OR Volwassenen te verklaren voor recht dat Pluryn in strijd met artikel 31 WOR heeft gehandeld ziet, zo begrijpt de kantonrechter, op de weigering van Pluryn de bij brief van 2 januari 2023 gevraagde informatie te verstrekken. De OR Volwassenen verzoekt thans tevens Pluryn te gebieden dat alsnog te doen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Het verzoek Pluryn te veroordelen tot het verstrekken van de informatie als genoemd onder i tot en met xi baseert de OR Volwassenen op artikel 31 WOR in combinatie met het haar toekomende initiatiefrecht, neergelegd in artikel 23 lid 2 en lid 3 WOR. Hoezeer, zoals hiervoor uiteengezet is, een ondernemingsraad in beginsel zelf bepaalt welke informatie hij redelijkerwijs voor zijn taakvervulling meent nodig te hebben, zal de ondernemingsraad wel op hoofdlijnen duidelijk moeten maken waarom hij bepaalde informatie redelijkerwijs nodig heeft voor zijn taakuitoefening. En hoe gedetailleerder de gevraagde informatie is, des te meer mag ter zake die onderbouwing van de ondernemingsraad verwacht worden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>De in zijn brief van 2 januari 2023 gevraagde informatie, thans verzocht onder i tot en met xi, betreft dermate gedetailleerde financiële informatie, dat van de OR Volwassenen verwacht mag worden dat hij aangeeft waarom hij die informatie voor een redelijke taakuitoefening nodig heeft. Het betreft hier, zo heeft de OR Volwassenen ter zitting toegelicht, informatie die niet samenhangt met een hem toekomend advies- of instemmingsrecht maar het betreft informatie die hij vraagt op grond van het hem toekomende informatierecht en initiatiefrecht. Voor honorering van een dergelijk verzoek is vereist dat het moet gaan om informatie die de OR Volwassenen redelijkerwijs nodig heeft. Waarvoor hij de gevraagde informatie nodig heeft is door de OR Volwassenen niet, althans slechts in algemene bewoordingen, toegelicht. De enkele mededeling <emphasis role="italic">‘Dit geeft de ondernemingsraad de mogelijkheid ten aanzien van de situatie op de Winkelsteegh voorstellen te doen’</emphasis><footnote-ref linkend="_f2ec0862-fb95-44b9-9e0f-b4d2463a8827" />is daartoe onvoldoende gelet op de gedetailleerdheid van de informatie die gevraagd wordt. Weliswaar wordt in de eerste alinea van de brief van 2 januari 2023 opgemerkt dat de vragen vooral betrekking hebben op de ‘update ontwikkelingen herstelplan’ dat op 30 november 2022 is rondgestuurd binnen de Winckelsteegh, maar dat herstelplan is niet in het geding gebracht, zodat niet beoordeeld kan worden dat op basis daarvan de OR Volwassenen de gevraagde informatie redelijkerwijs nodig heeft voor zijn taakuitoefening als hiervoor bedoeld. Overigens heeft Pluryn ter zitting bestreden dat er überhaupt een (fysiek/uitgewerkt) herstelplan bestaat. Derhalve is bij gebreke van een voldoende toelichting door de OR Volwassenen Pluryn niet gehouden de bij brief van 2 juni 2023 gevraagde informatie te verstrekken. Dat betekent dat de verzochte verklaring voor recht inhoudend dat Pluryn in strijd met artikel 31 WOR heeft gehandeld alsook het verzoek inhoudende een gebod de gevraagde informatie onder i tot en met xi te verstrekken, wordt afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>Ingevolge het bepaalde in artikel 22a WOR kan de ondernemingsraad, ondanks dat hij grotendeels in het ongelijk is gesteld, niet in de proceskosten worden veroordeeld. De kosten zullen worden gecompenseerd. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>verklaart voor recht dat de OR Volwassenen een eigenstandige positie heeft binnen Pluryn voor zover het de RVE’s betreft waartoe de OR Volwassenen in het leven is geroepen, dat dit in beginsel meebrengt dat de OR Volwassenen met inachtneming van artikel 2 en 23 WOR kan bepalen welke onderwerpen hij belangrijk acht en wil agenderen voor een overlegvergadering;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>wijst hetgeen meer of anders is verzocht af;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>compenseert de kosten zodanig dat iedere partij haar eigen kosten draagt.</para>
+      <para />
+      <para />
+      <informaltable>
+        <tgroup cols="3">
+          <colspec colname="colA" />
+          <colspec colname="colB" />
+          <colspec colname="colC" />
+          <tbody>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para>Deze beschikking is gegeven door mr. E.W. de Groot en in het openbaar uitgesproken op 3 juli 2023.</para>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry namest="colA" nameend="colC">
+                <para />
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+      <para />
+      <parablock>
+        <para>498 \ 40141</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <footnote id="_0872f389-1991-4c60-b470-bb13ecb691ee" label="1">
+    <para> Vgl. HR 7 oktober 1998, JAR 1998/252.</para>
+  </footnote>
+  <footnote id="_9899b973-10d5-455b-a93f-84a4ba5bebdf" label="2">
+    <para> Zie o.m. Asser-Kroeze, deel II, prof. mr. M.J. Kroeze 2 januari 2021/633.</para>
+  </footnote>
+  <footnote id="_507f005b-cc22-4415-9f83-76a5d5c70ae9" label="3">
+    <para> Randnummer 5.1 verweerschrift.</para>
+  </footnote>
+  <footnote id="_f2ec0862-fb95-44b9-9e0f-b4d2463a8827" label="4">
+    <para> Zoald door de OR Volwassenen onder randnummer 8 van zijn brief van 5 januari 2023 verwoord.</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

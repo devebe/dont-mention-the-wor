@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBNHO:2024:8021</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-10T07:24:31</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-08-06</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Holland" scheme="overheid.RechterlijkeMacht">Rechtbank Noord-Holland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2024-07-24</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11100116 / AO VERZ 24-72</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#opTegenspraak">Op tegenspraak</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Alkmaar</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2024-1001</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2024-1001</rdf:li>
+          <rdf:li>JAR 2024/224</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2024:8021">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2024:8021</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-08-08T10:34:12</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-08-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBNHO:2024:8021 Rechtbank Noord-Holland , 24-07-2024 / 11100116 / AO VERZ 24-72</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBNHO:2024:8021:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>In deze zaak verzoekt een werkgever om ontbinding van de arbeidsovereenkomst met de werknemer. De kantonrechter wijst het verzoek toe, omdat er een redelijke grond is voor ontbinding, te weten een verstoorde arbeidsverhouding. Aan werknemer wordt een transitievergoeding toegekend op basis van de door werkgever gemaakte berekening maar met een andere bonuscomponent en einddatum. Verder wordt aan werknemer de resterende bonus over het jaar 2023 toegekend. Aan werknemer wordt geen billijke vergoeding toegekend, omdat de ontbinding niet het gevolg is van ernstig verwijtbaar handelen van werkgever.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBNHO:2024:8021:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK NOORD-HOLLAND</bridgehead>
+    <para>Handel, Kanton en Insolventie</para>
+    <para>locatie Haarlem</para>
+    <para />
+    <parablock>
+      <para>Zaaknr./repnr.: 11100116 / AO VERZ 24-72 (SJ)</para>
+      <para>Uitspraakdatum: 24 juli 2024 (bij vervroeging)</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter in de zaak van:</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de besloten vennootschap <emphasis role="bold">ING Bank Personeel B.V.</emphasis></para>
+      <para>die gevestigd is in Amsterdam</para>
+      <para>verzoekende partij</para>
+      <para>verder te noemen: werkgever </para>
+      <para>gemachtigde: mr. J.M. van Slooten en mr. S.H.J. Hogendoorn</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder] </emphasis>
+      </para>
+      <para>die woont in [woonplaats] </para>
+      <para>verwerende partij</para>
+      <para>verder te noemen: werknemer </para>
+      <para>gemachtigde: mr. M. de Vries</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">De zaak in het kort</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>In deze zaak verzoekt een werkgever om ontbinding van de arbeidsovereenkomst met de werknemer. De kantonrechter wijst het verzoek toe, omdat er een redelijke grond is voor ontbinding, te weten een verstoorde arbeidsverhouding. Aan werknemer wordt een transitievergoeding toegekend op basis van de door werkgever gemaakte berekening maar met een andere bonuscomponent en einddatum. Verder wordt aan werknemer de resterende bonus over het jaar 2023 toegekend. Aan werknemer wordt geen billijke vergoeding toegekend, omdat de ontbinding niet het gevolg is van ernstig verwijtbaar handelen van werkgever<emphasis role="italic">.</emphasis></para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Werkgever heeft op 10 mei 2024 een verzoek gedaan om de arbeidsovereenkomst tussen partijen te ontbinden. Werknemer heeft een verweerschrift en een tegenverzoek ingediend.</para>
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Werkgever heeft vervolgens een verweerschrift op het tegenverzoek ingediend en een subsidiair zelfstandig tegenverzoek.</para>
+    </paragroup>
+    <paragroup>
+      <nr>1.3.</nr>
+      <para>Op 3 juli 2024 heeft een zitting plaatsgevonden. Partijen en hun gemachtigden hebben daar hun standpunten toegelicht en vragen beantwoord. De griffier heeft daarvan aantekeningen gemaakt. Werkgever en werknemer hebben ook spreekaantekeningen overgelegd. </para>
+    </paragroup>
+    <paragroup>
+      <nr>1.4.</nr>
+      <parablock>
+        <para>Vóór de zitting heeft werknemer met een e-mail van 28 juni 2024 nog stukken toegezonden. </para>
+        <para>2. <emphasis role="bold">Feiten</emphasis></para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>Werknemer, geboren [geboortedatum] 1972, is sinds 1 februari 1999 in dienst bij werkgever. De functie van werknemer van 1 september 2013 tot 1 september 2023 is Global Head of Capital Structuring &amp; Advisory (CS&amp;A). </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Op 10 juli 2023 heeft werkgever aan de Ondernemingsraad Wholesale Banking (hierna: de OR) advies gevraagd over onder meer het creëren van een nieuwe afdeling Debt &amp; Capital Advisory (D&amp;CA) onder Corporate Finance (CF), het beëindigen van CS&amp;A als separaat product en het overhevelen van Advisory naar de sector CF. Op deze reorganisatie is het Sociaal Plan 2018-2022 (dat is verlengd tot 30 juni 2024) van werkgever van toepassing. De functie van werknemer is in deze reorganisatie een vervallen/niet uitwisselbare functie.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Werknemer heeft per 10 juli 2023 de status ‘preventief mobiel’ gekregen. Hij is vanaf dat moment een voorrangskandidaat. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Op 11 juli 2023 heeft werknemer aan werkgever bericht dat hij interesse heeft voor de vacature Head of Capital Markets Advisory (CMA) EMEA. De vacature is voortijdig gesloten omdat er een geschikte kandidaat was.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Op 11 augustus 2023 heeft werknemer hierover drie klachten over zijn leidinggevende ingediend bij de Sollicitatie Klachtencommissie. Twee van deze klachten zijn gegrond verklaard. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Op 11 augustus 2023 heeft het adviesbureau [adviesbureau] op verzoek van werkgever onderzoek gedaan naar de uitwisselbaarheid van de functies Global Head CS&amp;A NL en Local Head D&amp;CA en geconcludeerd dat deze functies niet uitwisselbaar zijn. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Op 22 augustus 2023 heeft werknemer een motivatie gekregen waarom hij niet is geplaatst en afgewezen mocht worden voor de vacature Head of CMA EMEA.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>De OR heeft op 22 augustus 2023 positief geadviseerd, waarna werkgever op 22 augustus 2023 heeft besloten de reorganisatie per 1 september 2023 in te voeren. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Per 1 september 2023 is werknemer boventallig verklaard in het kader van de reorganisatie. Vanaf dat moment loopt een bemiddelingstraject tot 10 april 2024 en heeft werknemer de status van voorrangskandidaat. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Op 14 september 2023 heeft werknemer bezwaar gemaakt bij de Werkzekerheidscommissie tegen zijn boventalligheid. Op 29 november 2023 is zijn bezwaar ongegrond verklaard. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Op 14 december 2023 heeft werkgever een verzoek om toestemming om de arbeidsovereenkomst met werknemer te mogen opzeggen wegens bedrijfseconomische redenen bij de Ontslagcommissie ING ingediend.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Op 11 maart 2024 heeft de Ontslagcommissie geen toestemming tot opzegging van de arbeidsovereenkomst met werknemer verleend. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Op 11 april 2024 heeft [adviesbureau] aan werkgever bericht dat de uitkomst van haar onderzoek niet anders zou zijn geweest als de feitelijke werkzaamheden van werknemer van Global Head CS&amp;A zouden zijn bekeken. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>Vervolgens heeft werkgever een nader intern onderzoek uitgevoerd naar het verval van de arbeidsplaats van werknemer en een (nieuw) uitwisselbaarheidsonderzoek gevraagd, dit keer aan [adviesbureau 2] . Werkgever heeft van dit onderzoek op 8 mei 2024 rapport uitgebracht en daarin geconstateerd dat werknemer alleen de functie van Global Head CS&amp;A heeft vervuld. WTW heeft geoordeeld dat de functies van Global Head CS&amp;A en Head D&amp;CA NL niet uitwisselbaar zijn. </para>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek, het verweer en het (voorwaardelijk) tegenverzoek</title>
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Werkgever verzoekt - na wijziging - de arbeidsovereenkomst met werknemer te ontbinden vanwege bedrijfseconomische redenen<footnote-ref linkend="_82da9a64-a76d-46e9-9a92-3820670e3719" /> of een verstoorde arbeidsverhouding<footnote-ref linkend="_691f8813-effc-47f1-abed-3c042f2301f3" />, daarbij rekening te houden met de duur van de procedure en te bepalen dat werknemer geen recht heeft op een transitievergoeding indien de arbeidsovereenkomst wordt ontbonden op bedrijfseconomische redenen omdat hij aanspraak kan maken op een vervangende voorziening.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Werkgever heeft aan het verzoek ten grondslag gelegd – kort weergegeven – dat zij heeft besloten om haar organisatie op bepaalde gebieden anders organisatorisch in te delen en dat hierdoor de functie van werknemer is komen te vervallen. Werkgever voldoet aan de voorwaarden die het UWV stelt aan de toestemming voor opzegging. Door de reorganisatie is een nieuwe functie ontstaan (Local Head DC&amp;A) en deze functie is niet uitwisselbaar met de functie van werknemer (Global Head CS&amp;A). Werkgever is haar verplichtingen op grond van het Sociaal Plan op juiste wijze nagekomen. Zo is aan de OR, voorzien van de juiste informatie, een adviesaanvraag voorgelegd of sprake is van uitwisselbare, niet-uitwisselbare of vervallen functies en is werknemer op 11 september 2023 een bemiddelingstraject gestart, waarin hij intensief is begeleid. Daarnaast heeft werkgever op correcte wijze voldaan aan haar herplaatsingsplicht. In dat kader heeft werkgever nogmaals gekeken naar mogelijke passende functies voor werknemer. Deze functies zijn er niet (geweest) en werkgever verwacht ook niet dat er binnen een redelijke termijn passende interne functies open komen te staan. Werknemer heeft geen recht op een transitievergoeding omdat hij recht heeft op een financiële vergoeding van € 400.000,00 op grond van het Sociaal Plan.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Werknemer verweert zich tegen het verzoek en stelt primair dat de verzochte ontbinding wegens bedrijfseconomische redenen moet worden afgewezen en subsidiair dat rekening moet worden gehouden met de opzegtermijn van vier maanden, dat werkgever hem de vergoeding op basis van het Sociaal Plan van € 400.000,00, een billijke vergoeding van € 1,7 miljoen bruto, een ten onrechte niet uitbetaalde bonus van € 133.333,00 bruto en 322 uur opgebouwde maar niet genoten vakantiedagen moet betalen, vermeerderd met de wettelijke rente. Daarnaast verzoekt werknemer vergoeding van de werkelijke proceskosten van € 47.500,00 exclusief btw en de kosten van onderhavige procedure. </para>
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>Werknemer voert hiertoe aan – samengevat – dat geen sprake is van verval van een arbeidsplaats omdat de door hem verrichte Head CS&amp;A NL werkzaamheden zijn overgegaan naar de nieuwe functie van Head D&amp;CA NL. Verder is het afspiegelingsbeginsel niet correct toegepast omdat de werkzaamheden van team CS&amp;A NL grotendeels zijn overgegaan naar team D&amp;CA NL en de functie Head CS&amp;A NL uitwisselbaar is met de functie Head D&amp;CA NL. Ook is niet aan de herplaatsingsplicht voldaan omdat werkgever zelf geen enkele herplaatsingsactiviteiten heeft verricht. Daarnaast heeft werkgever onzorgvuldig en niet integer gehandeld in het adviestraject door de vele fouten die werkgever heeft gemaakt en door het presenteren van onwaarheden aan c.q. misleiding van de OR, de werkzekerheidscommissie en de ontslagcommissie over de inhoud van de functie van werknemer en de inhoud van de gemaakte uitwisselbaarheidstoets. Verder heeft werkgever ernstig nalatig en verwijtbaar gehandeld jegens werknemer, waardoor een verstoorde arbeidsverhouding is ontstaan.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>Het (voorwaardelijk) tegenverzoek van werknemer is dat werkgever wordt veroordeeld tot betaling van een billijke vergoeding van € 1,7 miljoen bruto, een transitievergoeding van € 314.248,00 bruto, de ten onrechte niet uitbetaalde bonus van € 133.333,00 bruto en 322 uur opgebouwde maar niet genoten vakantiedagen, vermeerderd met de wettelijke rente, alsmede de reeds gemaakte werkelijke proceskosten van € 47.500,00 exclusief btw en de kosten van onderhavige procedure. Werknemer legt hieraan ten grondslag – samengevat – dat door toedoen van werkgever de arbeidsrelatie inmiddels ernstig en duurzaam verstoord is geraakt. </para>
+    </paragroup>
+    <paragroup>
+      <nr>3.6.</nr>
+      <para>Werkgever voert verweer tegen het (voorwaardelijk) tegenverzoek.</para>
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling </title>
+    <bridgehead role="underline">het primaire verzoek van werkgever</bridgehead>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Het gaat in deze zaak om de vraag of de arbeidsovereenkomst tussen partijen moet worden ontbonden vanwege bedrijfseconomische redenen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">het beoordelingskader </emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is.<footnote-ref linkend="_fe073ae5-065a-49f9-91a1-0bcfa8b27b08" /> Als redelijke grond wordt onder andere aangemerkt het, over een toekomstige periode van ten minste 26 weken bezien, noodzakelijkerwijs vervallen van arbeidsplaatsen als gevolg van het wegens bedrijfseconomische omstandigheden treffen van maatregelen voor een doelmatige bedrijfsvoering.<footnote-ref linkend="_1a85bb4d-0783-4c49-b6dc-41cda1ca6cf5" /> In de Ontslagregeling zijn in dat kader nadere regels gesteld.<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>De kantonrechter moet bij de beoordeling van een bedrijfseconomisch ontslag aan een werkgever ruimte laten om beslissingen te kunnen nemen over een reorganisatie. De werkgever moet zijn onderneming namelijk zo kunnen inrichten dat het voortbestaan daarvan ook op langere termijn verzekerd is, mede in het belang van het behoud van werkgelegenheid in het algemeen. Bij de beoordeling van de beslissingen van de werkgever past dan ook een zekere mate van terughoudendheid. <?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>Werknemer verzoekt de kantonrechter om in dit geval niet te volstaan met een marginale toets omdat het vervallen van zijn functie volledig is gebaseerd op het adviestraject met en het advies van de OR en sprake is van een uitwisseling van onvolledige c.q. onjuiste informatie in het adviestraject met de OR en van in dat kader onzorgvuldig doorlopen stappen. Wat hier ook van zij, de kantonrechter ziet hierin geen reden om af te wijken van de gebruikelijke terughoudende toetsing van de bedrijfseconomische noodzaak. De kantonrechter wijst dit verzoek van werknemer dan ook af. Dit laat onverlet dat werkgever zich wel moet verantwoorden voor haar beslissingen en aannemelijk moet kunnen maken dat het verval van arbeidsplaatsen noodzakelijk is.<footnote-ref linkend="_83c6a140-331e-4df2-beca-3cabc35e4626" /><?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <parablock>
+        <para>Voor de goede orde stelt de kantonrechter vast dat partijen het erover eens zijn dat met Local Head CS&amp;A en Head CS&amp;A NL dezelfde functie wordt bedoeld en dat met Local Head D&amp;CA en Head D&amp;CA NL dezelfde functie wordt bedoeld. </para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">de reorganisatie</emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>De kantonrechter stelt op grond van de stukken en het verhandelde ter zitting vast dat werkgever vier arbeidsplaatsen in haar onderneming heeft laten vervallen, waaronder dus de functie van werknemer als Global Head CS&amp;A. De reden hiervoor is dat werkgever Wholesale Banking verder wil laten groeien en dat de organisatie zich daarvoor technisch meer moet ontwikkelen en meer inkomsten moet gaan genereren in de vorm van ‘fees’. Werkgever heeft daarom ervoor gekozen om, onder meer, de afdeling CS&amp;A onder een gecentraliseerde leiding van CF te plaatsen. De afdeling CF houdt zich bezig met het adviseren van klanten bij fusies en overnames en door deze reorganisatie komen de activa- en de passivazijde onder één dak. Volgens werkgever is dit voor de klanten prettiger omdat zij de voorkeur hebben voor een ‘one shop and stop’ adviesverlener, werkgever haar dienstverlening beter kan afstemmen en de concurrenten deze werkwijze ook al hanteren. Verder kunnen de werkzaamheden van CS&amp;A voortaan bij de klant in rekening worden gebracht. CS&amp;A kon namelijk niet zelf factureren en had geen eigen inkomsten. Hierdoor kwam het werk dat CS&amp;A voor een klant deed niet één op één terug op een factuur van de klant. Het gevolg van deze reorganisatie is dat de nieuw gecreëerde afdeling DC&amp;A zelfvoorzienend wordt en zelf voldoende inkomsten moet genereren. Volgens werkgever moet DC&amp;A daarom veel meer klantgericht worden dan CS&amp;A eerder was en vraagt dit andere vaardigheden. Verder maakt volgens werkgever het plaatsen van verschillende Advisory afdelingen onder een gecentraliseerde leiding van CF met één Global Head een betere coördinatie en efficiëntie mogelijk. De D&amp;CA teams wereldwijd komen onder leiding van een nieuwe functie (Local Head D&amp;CA) te staan, waardoor een extra managementlaag (Global Head CS&amp;A) niet meer nodig is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>De kantonrechter is van oordeel dat werkgever, gelet op het voorgaande, in redelijkheid heeft kunnen komen tot de reorganisatie op de hiervoor door werkgever voorgestane wijze. Werkgever heeft voldoende gemotiveerd en onderbouwd dat de reorganisatie de ‘Advisory’ kant van de onderneming en in het verlengde daarvan de onderneming zelf ten goede komt door een meer doelmatige, klantgerichte en efficiënte werkwijze te hanteren. Het standpunt van werknemer dat de reorganisatie slechts is ingegeven om van hem af te komen, volgt de kantonrechter dan ook niet. Dat standpunt mist overigens feitelijke onderbouwing. Verder stelt de kantonrechter vast dat werknemer de noodzaak van de reorganisatie als zodanig niet (voldoende) heeft betwist.<?linebreak?><emphasis role="italic">de functie van werknemer is komen te vervallen </emphasis><?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Het verweer van werknemer is voornamelijk gericht op het vervallen van zijn functie omdat hij twee rollen - die van Global Head CS&amp;A en die van (Local) Head CS&amp;A NL - vervulde. De kantonrechter is van oordeel dat werkgever voldoende aannemelijk heeft gemaakt dat in het verlengde van de reorganisatie het verval van de arbeidsplaats en de functie van werknemer als Global Head CS&amp;A noodzakelijk is. Daarbij weegt mee dat de kantonrechter, zoals hiervoor is overwogen, aan werkgever ruimte moet laten om beslissingen te nemen over een reorganisatie en terughoudend moet zijn bij de beoordeling daarvan. Dat een groot deel van de functie van werknemer de werkzaamheden in zijn rol van Head CS&amp;A NL betreffen, doet aan dit oordeel niet af. Werknemer was immers aangesteld in de functie van Global Head CS&amp;A en werd daarnaar ook betaald, zodat deze functie het uitgangspunt is voor de onderhavige beoordeling. Daarbij is een arbeidsovereenkomst ondeelbaar en voor de toepassing van de Ontslagregeling heeft te gelden dat als een (inhoudelijk) deel van een functie komt te vervallen, daarmee in beginsel de gehele functie komt te vervallen. Bovendien heeft de OR positief geadviseerd over de reorganisatie en het vervallen van de functie van werknemer. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <parablock>
+        <para>Werknemer voert aan dat de OR onjuist is voorgelicht omdat werkgever de OR niet heeft geïnformeerd over zijn twee rollen. De OR heeft echter geen aanleiding gezien om haar advies in te trekken of te wijzigen nadat haar bekend werd dat werknemer twee rollen had in zijn functie van Global Head CS&amp;A. De kantonrechter gaat daarom aan dit verweer van werknemer voorbij. De conclusie is dan ook dat de functie van werknemer is komen te vervallen. </para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">het afspiegelingsbeginsel is niet geschonden</emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <parablock>
+        <para>De kantonrechter heeft geen reden om te oordelen dat het zogenoemde afspiegelingsbeginsel niet is nageleefd, zoals werknemer aanvoert. De omstandigheid dat de functie van Local Head CS&amp;A en de functie van Local Head DC&amp;A uitwisselbaar zijn en dat werkgever niet (langer) betwist dat het aandeel van de werkzaamheden van werknemer in zijn rol van Head CS&amp;A NL 72% betrof, maakt dit oordeel niet anders. Zoals hiervoor al is overwogen is het uitgangspunt de functie van werknemer als Global Head CS&amp;A. Bij de beoordeling van de uitwisselbaarheid van functies gaat het om een objectieve, niet aan een individuele werknemer gekoppelde vergelijking van functies. Partijen zijn het erover eens dat de functie van Global Head CS&amp;A en de nieuwe functie (Local) Head DC&amp;A NL niet uitwisselbaar zijn, omdat voor beide functies verschillende kennis, ervaring en competenties nodig zijn. Dat betekent dat er voor werkgever geen plicht is om werknemer in de nieuwe functie van (Local) Head DC&amp;A NL te plaatsen.</para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">tussenconclusie</emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <parablock>
+        <para>De kantonrechter concludeert daarom dat er sprake is van een redelijke grond wegens bedrijfseconomische redenen. <?linebreak?></para>
+        <para>
+          <emphasis role="italic">de herplaatsingsplicht is geschonden</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>Voor de ontbinding van de arbeidsovereenkomst is ook vereist dat herplaatsing van de werknemer binnen een redelijke termijn, al dan niet met behulp van scholing in een andere passende functie niet mogelijk is of in de rede ligt. Het gaat bij de invulling van de herplaatsingsplicht om hetgeen in de gegeven omstandigheden in redelijkheid van de werkgever kan worden gevergd, waarbij de werkgever een zekere beoordelingsruimte wordt gelaten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <para>De kantonrechter is van oordeel dat werkgever niet voldoende heeft gedaan om werknemer te herplaatsen. Bij dit oordeel heeft de kantonrechter de gang van zaken met betrekking tot de vacature Head CMA EMEA en de klachten van werknemer hierover in aanmerking genomen. Het was werkgever vanaf het begin duidelijk dat werknemer klachten had bij het vroegtijdig verwijderen van deze vacature van de interne vacaturesite in relatie tot het preventief mobiel verklaren van werknemer één werkdag later door zijn leidinggevende, die bovendien ook de leidinggevende van de Head CMA EMEA is. Werkgever had dit naar het oordeel van de kantonrechter moeten zien als een signaal om alert en actief betrokken te zijn bij de herplaatsing van werknemer als voorrangskandidaat. Maar dat is dus niet voldoende gebeurd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>Werkgever stelt dat werknemer op grond van het Sociaal Plan een externe coach heeft gekregen en dat hij is aangemeld bij de mobility afdeling van werkgever. Werknemer stelt daar tegenover dat deze externe coach alleen als sparringpartner functioneerde, dat zij geen zicht had op voor hem passende vacatures bij werkgever, dat zij hem niet heeft voorbereid op concrete sollicitaties bij werkgever, dat hij niet met de mobility afdeling heeft gesproken over alternatieve interne functies en dat het contact met deze afdeling alleen ging over het doorgeven van praktische zaken, zoals zijn vakantiedagen. Deze stellingen heeft werkgever niet (voldoende) gemotiveerd weersproken, zodat de kantonrechter uitgaat van de juistheid daarvan. Het volgen van het Sociaal Plan op dit punt vindt de kantonrechter daarom in dit geval niet voldoende om te oordelen dat aan de herplaatsingsplicht is voldaan. Verder weegt mee dat niet is gebleken dat werkgever/de leidinggevende met werknemer een herplaatsingsgesprek heeft gehouden of dat werkgever concrete functies heeft aangedragen. Er is geen sprake van een grote reorganisatie waarbij veel functies zijn vervallen. Het had daarom op de weg van werkgever gelegen om met werknemer een herplaatsingsgesprek te voeren en werknemer actief te wijzen op mogelijke herplaatsingsalternatieven. Dat alle vacatures online staan is geen excuus en dat werknemer is uitgenodigd voor een sollicitatiegesprek voor de functie van (Local) Head D&amp;CA NL maakt evenmin dat aan de herplaatsingsplicht is voldaan. Vast staat dat het werknemer zelf is geweest die op deze en andere interne functies heeft gesolliciteerd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <para>Het is werknemer vervolgens niet gelukt om binnen de (grote internationale) organisatie van werkgever een andere functie te krijgen, ondanks zijn in 25 jaar opgedane ervaring en altijd goed functioneren binnen de onderneming. Dit gegeven, de hoge functie van werknemer en de verwachting dat er daarom relatief weinig passende functies zijn, vindt de kantonrechter een reden te meer voor werkgever om een actievere houding aan te nemen dan zij heeft gedaan. Ook weegt mee dat werkgever niet heeft toegelicht dat zij heeft onderzocht welke functie(s) eventueel met scholing geschikt zijn te maken. <?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.16.</nr>
+      <para>De kantonrechter concludeert dan ook dat de inspanningen van werkgever om aan haar herplaatsingsplicht te voldoen te gering zijn geweest. Dat werknemer, die een hoge positie vervulde bij werkgever en eigen netwerk heeft, ook een eigen verantwoordelijkheid heeft, doet hieraan niet af. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17.</nr>
+      <para>Omdat werkgever niet aan de herplaatsingsplicht heeft voldaan, is er niet voldaan aan de voorwaarden voor ontbinding van de arbeidsovereenkomst van werknemer op grond van bedrijfseconomische redenen (de a-grond). De kantonrechter zal het primaire verzoek van werkgever daarom afwijzen.<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.18.</nr>
+      <parablock>
+        <para>Dit betekent dat de kantonrechter toekomt aan de beoordeling van het subsidiaire verzoek van werkgever om de arbeidsovereenkomst van werknemer te ontbinden op grond van een verstoorde arbeidsverhouding (de g-grond) en de door werknemer in dit kader gedane nevenverzoeken.<footnote-ref linkend="_a09fc85f-c5f0-43a0-b9a5-1162ef109863" /></para>
+        <para>
+          <?linebreak?>
+          <emphasis role="underline">het subsidiaire verzoek van werkgever</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">de verstoorde arbeidsverhouding</emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.19.</nr>
+      <para>De kantonrechter stelt vast dat partijen het erover eens zijn dat er sprake is van een verstoorde arbeidsverhouding. Uit de stellingen over en weer blijkt dat zij geen vertrouwen meer hebben in een vruchtbare samenwerking. Werkgever heeft geen vertrouwen meer in werknemer vanwege zijn houding vanaf het moment dat hij preventief mobiel is verklaard. En werknemer heeft geen vertrouwen meer in werkgever omdat werkgever in de optiek van werknemer veel fouten heeft gemaakt en de boel heeft misleid. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20.</nr>
+      <para>Gelet op de verstoring ligt herplaatsing niet in de rede. De kantonrechter zal de arbeidsovereenkomst van werknemer daarom ontbinden en het subsidiaire verzoek van werkgever in zoverre toewijzen.<?linebreak?><emphasis role="italic">geen vergoeding op grond van het Sociaal Plan</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21.</nr>
+      <para>Het nevenverzoek van werknemer om hem een vergoeding van € 400.000,00 op basis van het Sociaal Plan toe te kennen, wijst de kantonrechter af. Terecht stelt werkgever dat het Sociaal Plan niet van toepassing is. Dit ziet immers alleen op een ontbinding op grond van bedrijfseconomische redenen en daarvan is geen sprake. <?linebreak?><emphasis role="italic">de transitievergoeding</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.22.</nr>
+      <para>Door werkgever is niet betwist dat werknemer recht heeft op een transitievergoeding, maar partijen verschillen van mening over de hoogte van de transitievergoeding. Volgens werkgever bedraagt de transitievergoeding € 282.338,00 bruto, waarbij is uitgegaan van een maandinkomen van € 33.108,04 bruto inclusief bonus. Werknemer meent dat de transitievergoeding € 314.248,00 bruto bedraagt, waarbij is uitgegaan van een maandinkomen van € 36.850,00 bruto inclusief bonus. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23.</nr>
+      <para>De kantonrechter is van oordeel dat werknemer in zijn berekening<footnote-ref linkend="_1fb0d7f7-c47a-4a4b-bd82-b332aebff069" /> niet inzichtelijk heeft gemaakt hoe hij tot dit maandinkomen is gekomen. Dat de transitievergoeding € 314.248,00 bruto bedraagt, kan de kantonrechter dan ook niet volgen. Werkgever heeft in haar berekening, die als bijlage bij de pleitnotities is gevoegd, wel voldoende duidelijk gespecificeerd en inzichtelijk gemaakt hoe zij tot het maandinkomen is gekomen. De kantonrechter gaat daarom uit van de juistheid van de berekening van de transitievergoeding door werkgever, met dien verstande dat de daarin meegenomen bonuscomponent niet wordt gevolgd. De kantonrechter verwijst naar wat hierna in alinea 4.37 wordt geoordeeld over de bonus.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.24.</nr>
+      <para>Werkgever zal uitgaande van de juiste bonuscomponent<footnote-ref linkend="_6ba52350-dffd-4c93-9f0c-78225d8dd4d1" /> en datum beëindiging dienstverband van 1 oktober 2024 (zie hierna) worden veroordeeld tot betaling van een transitievergoeding van € 289.229,87 bruto. De kantonrechter zal het subsidiaire verzoek van werkgever in zoverre toewijzen. <?linebreak?><emphasis role="italic">de datum van ontbinding van de arbeidsovereenkomst</emphasis></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.25.</nr>
+      <para>Het einde van de arbeidsovereenkomst zal worden bepaald op 1 oktober 2024. Dat is de datum waarop de arbeidsovereenkomst bij regelmatige opzegging zou zijn geëindigd, verminderd met de duur van deze procedure.<footnote-ref linkend="_7133eb2f-e170-46ea-a7e1-166c97022622" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.26.</nr>
+      <para>Werknemer vraagt als nevenverzoek om rekening te houden met de volledige opzegtermijn van vier maanden zonder vermindering met de duur van deze procedure omdat hij meent dat de omstandigheden in deze zaak dit rechtvaardigen. De kantonrechter wijst dit nevenverzoek af want werknemer laat na deze omstandigheden bij dit onderdeel van zijn verzoek concreet te benoemen. Daarbij komt dat de kantonrechter alleen in geval de ontbinding het gevolg van ernstig verwijtbaar handelen of nalaten van werkgever, het einde van de arbeidsovereenkomst op een ander tijdstip kan bepalen. De kantonrechter is van oordeel dat daarvan geen sprake is en verwijst hiervoor naar hetgeen hierna wordt overwogen. De omstandigheid dat werknemer toegang wenst te houden tot zijn mailbox vindt de kantonrechter geen reden om af te wijken van het bepaalde in artikel 7:671b lid 9, onder a, BW.<?linebreak?><emphasis role="italic">geen billijke vergoeding</emphasis></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.27.</nr>
+      <para>De kantonrechter ziet geen aanleiding om aan werknemer een billijke vergoeding toe te kennen. Een billijke vergoeding kan worden toegekend als de ontbinding van de arbeidsovereenkomst het gevolg is van ernstig verwijtbaar handelen of nalaten van de werkgever.<footnote-ref linkend="_744360c1-dd67-4105-aba6-8f321d5ee6f9" /> Dat zal zich alleen voordoen in uitzonderlijke gevallen en als een werkgever de verplichtingen uit de arbeidsovereenkomst in ernstige mate schendt. Bij de beoordeling of de ontbinding het gevolg is van ernstig verwijtbaar handelen of nalaten van de werkgever, moeten alle omstandigheden van het geval, in onderling verband en samenhang, in aanmerking worden genomen.<footnote-ref linkend="_68b8a899-ce60-464e-9045-b381a5b6014f" /> In dit geval is geen sprake van dergelijk ernstig verwijtbaar handelen of nalaten. Dat wordt als volgt toegelicht.<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.28.</nr>
+      <para>Werknemer voert aan dat werkgever ernstig verwijtbaar heeft gehandeld. Hij maakt werkgever in dat verband een aantal verwijten.<footnote-ref linkend="_4b90c068-5269-421c-922a-626f2b606d13" /> Werkgever betwist dat zij ernstig verwijtbaar heeft gehandeld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.29.</nr>
+      <para>Zoals hiervoor al is overwogen is de kantonrechter van oordeel dat werkgever in redelijkheid heeft kunnen komen tot de reorganisatie, dat werkgever de noodzaak van het verval van de functie voldoende aannemelijk heeft gemaakt en dat het afspiegelingsbeginsel niet is geschonden omdat bij de uitwisselbaarheid de functie van werknemer als Global Head CS&amp;A als uitgangspunt heeft te gelden. In dat oordeel ligt besloten dat de verwijten die werknemer werkgever in dat kader maakt<footnote-ref linkend="_efe44d6f-4e0f-4a97-a2a8-cc2dd1c374f1" />, niet kunnen leiden tot het aannemen van ernstig verwijtbaar handelen of nalaten door werkgever. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.30.</nr>
+      <para>Dat werkgever, zoals hiervoor ook is geoordeeld, de herplaatsingsplicht heeft geschonden, vindt de kantonrechter wel verwijtbaar. De verwijten die werknemer haar in dit verband maakt<footnote-ref linkend="_ad77b367-039b-44f8-98b0-26b799ed95aa" />, zien met name op de gang van zaken met betrekking tot de vacature van Head CMA EMEA. De kantonrechter overweegt dat deze gang van zaken niet de spreekwoordelijke schoonheidsprijs verdient. Ook het feit dat werkgever heeft nagelaten om werknemer uit zichzelf uit te nodigen om te solliciteren op de functie van (Local) Head D&amp;CA NL is niet fraai te noemen. Maar daarmee wordt naar het oordeel van de kantonrechter de ‘hoge lat’ van ernstige verwijtbaarheid niet gehaald. De eigen verantwoordelijkheid van werknemer, die een hoge positie vervulde bij werkgever en van wie een zeer grote mate van eigen initiatief mag worden verwacht, speelt hierbij een rol. Daarbij is door werkgever voldoende onderbouwd op welke gronden zij werknemer heeft afgewezen voor deze twee functies. Dat is een discretionaire bevoegdheid van werkgever die niet - zonder meer - tot ernstige verwijtbaarheid leidt. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.31.</nr>
+      <para>De kantonrechter zal het nevenverzoek van werknemer om toekenning van een billijke vergoeding daarom afwijzen. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.32.</nr>
+      <para>Werkgever hoeft geen gelegenheid te krijgen om het ontbindingsverzoek in te trekken, omdat aan de ontbinding geen billijke vergoeding wordt verbonden. <?linebreak?><emphasis role="italic">de bonus</emphasis><?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.33.</nr>
+      <para>Werknemer verzoekt om werkgever te veroordelen tot betaling van € 133.333,00 bruto aan ten onrechte niet betaalde bonus.<footnote-ref linkend="_452e2529-770b-44c2-9121-c2121b3338a3" /> Bij de berekening van de bonus is werknemer uitgegaan van de hoogte van de bonus over 2022 (€110.000,00 bruto). Volgens werknemer kan hem niet worden tegengeworpen dat hij gedurende zijn boventallige periode niet heeft gewerkt en komt dit voor rekening en risico van werkgever. Werkgever stelt hier tegenover dat het toekennen van een bonus en het bepalen van de hoogte van de bonus tot haar discretionaire bevoegdheid hoort. Werkgever heeft werknemer over 2023 naar rato een bonus van € 50.000,00 (dit komt neer op € 6.250,00 per maand voor de periode van 1 januari 2023 tot en met 31 augustus 2023) toegekend, omdat hij slechts een deel van dat jaar heeft gewerkt.<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.34.</nr>
+      <para>De kantonrechter stelt vast dat niet in geschil is dat de bonus per zogenoemd ‘performance year’ wordt betaald en dus afhankelijk is gesteld van de ‘performance’ van werknemer in een jaar. De bonusregeling of verdere gegevens over de voorwaarden ontbreken. Het staat wel vast dat werknemer altijd goed heeft gefunctioneerd. Werkgever heeft niet betwist dat werknemers laatste beoordelingsscore (‘goed gedaan’) over de eerste helft van 2023 gelijk was aan die van 2022 en voorgaande jaren waarin hij ook een bonus ontving. Het is dan ook te verwachten dat werknemer, indien hij niet boventallig was verklaard, een goede beoordeling zou hebben gehad en dan in aanmerking zou zijn gekomen voor een bonus. Verder is niet in geschil dat werknemer sinds 2001 elk jaar een bonus heeft ontvangen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.35.</nr>
+      <para>In deze omstandigheden had het op de weg van werkgever gelegen om haar standpunt nader te motiveren. Zonder die motivering is het de kantonrechter niet duidelijk wat ten aanzien van de discretionaire bevoegdheid van werkgever en/of de voorwaarden voor en/of de hoogte van de bonus is overeengekomen. De kantonrechter heeft daarmee onvoldoende aanknopingspunten om te beoordelen of het besluit om werknemer geen bonus toe te kennen gedurende de periode van zijn boventalligheid, de toets van het goed werkgeverschap kan doorstaan. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.36.</nr>
+      <para>De kantonrechter is het bij gebrek aan andere (door werkgever gestelde) aanknopingspunten met werknemer eens dat de omstandigheid dat hij door zijn boventalligheid in 2023 en 2024 geen ‘performance’ had, op zichzelf voor rekening en risico van werkgever komt. Hierbij speelt mee dat werkgever de arbeidsplaats van werknemer heeft laten vervallen en zich vervolgens niet voldoende heeft ingespannen om hem te herplaatsen. Dat de boventalligheid op zichzelf terecht is, maakt dit niet anders.<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.37.</nr>
+      <para>Wat betreft de hoogte van de resterende bonus over 2023 geeft werkgever niet aan wat de hoogte van de bonus over 2023 zou zijn geweest indien werknemer niet boventallig was verklaard. In zoverre heeft werkgever de hoogte van het door werknemer gevorderde bedrag aan de bonus niet (voldoende) weersproken. Gelet op het voorgaande zal de kantonrechter het verzoek van werknemer ten aanzien van de bonus over de maanden september tot en met december 2023 naar rato toewijzen. Dit betekent dat werkgever zal worden veroordeeld tot betaling aan werknemer van de resterende bonus over 2023 van € 25.000,00 bruto (€ 6.250,00 x 4 maanden). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.38.</nr>
+      <parablock>
+        <para>Werkgever stelt dat over de hoogte van de bonus over 2024 geen uitspraken kunnen worden gedaan en dat de Wet op het financieel toezicht niet toestaat dat een bonus lopende het jaar wordt uitgekeerd. Wat betreft de bonus over 2024 heeft werknemer geen gemotiveerd verweer gevoerd en het standpunt van werkgever komt de kantonrechter niet onlogisch voor. Het verzoek dat ziet op een bonus over 2024 wijst de kantonrechter om die reden af. De kantonrechter neemt aan dat werkgever de bonus over 2024 aan werknemer zal betalen overeenkomstig het oordeel van de kantonrechter over de bonus over 2023<footnote-ref linkend="_ff360cf2-a1e5-41a3-9a35-02d40116fd1a" />, zodra de bonus over 2024 kan worden uitgekeerd. <?linebreak?></para>
+        <para>
+          <emphasis role="italic">de niet-genoten vakantiedagen</emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.39.</nr>
+      <para>Daarnaast maakt werknemer aanspraak op uitbetaling van 322 uur opgebouwde niet genoten vakantiedagen. Door werkgever is deze aanspraak niet betwist. Dit nevenverzoek van werknemer wijst de kantonrechter dan ook toe.<?linebreak?><emphasis role="italic">de gevorderde rente</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.40.</nr>
+      <para>De door werknemer gevorderde wettelijke rente vanaf het tijdstip van opeisbaarheid van de toegewezen bedragen wijst de kantonrechter eveneens toe, zoals hieronder nader bepaald.<?linebreak?><emphasis role="italic">de proceskosten</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.41.</nr>
+      <para>De kantonrechter ziet geen reden om het verzoek van werknemer om werkgever te veroordelen tot betaling van de tot op heden gemaakte werkelijke kosten van rechtsbijstand, toe te wijzen. Voor een veroordeling in de volledige proceskosten is alleen plaats als werkgever misbruik van recht heeft gemaakt. Daarvan is in deze zaak geen sprake. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.42.</nr>
+      <parablock>
+        <para>De kantonrechter zal bepalen dat partijen ieder hun eigen proceskosten moeten betalen, omdat beide partijen op punten ongelijk krijgen.</para>
+        <para>
+          <?linebreak?>
+          <emphasis role="underline">het (voorwaardelijk) zelfstandig tegenverzoek van werknemer</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.43.</nr>
+      <para>Hiervoor is geoordeeld dat de arbeidsovereenkomst wordt ontbonden. Dat betekent dat de voorwaarde waaronder werknemer zijn verzoek heeft gedaan, is vervuld. Het tegenverzoek moet daarom worden beoordeeld. Verder is het nevenverzoek om een vergoeding op basis van het Sociaal Plan afgewezen, zodat de kantonrechter ook om die reden toekomt aan het tegenverzoek van werknemer.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.44.</nr>
+      <para>De kantonrechter stelt vast dat werknemer in het zelfstandig tegenverzoek zijn nevenverzoeken heeft herhaald. In het kader van het verzoek van werkgever heeft de kantonrechter op deze verzoeken al beslist, zodat hierop geen beslissing meer hoeft te worden genomen. Het tegenverzoek van werknemer zal daarom worden afgewezen.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.45.</nr>
+      <para>De kantonrechter zal bepalen dat partijen ieder hun eigen proceskosten moeten betalen, gelet op de samenhang met het verzoek van werkgever. </para>
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter: </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">het verzoek van werkgever</emphasis>
+      </para>
+    </parablock>
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>ontbindt de arbeidsovereenkomst tussen partijen met ingang van 1 oktober 2024;<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt werkgever om aan werknemer een transitievergoeding te betalen van € 289.229,87 bruto, te vermeerderen met de wettelijke rente vanaf 1 november 2024 tot aan de dag van algehele betaling; </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>veroordeelt werkgever om aan werknemer de resterende bonus over 2023 van € 25.000,00 bruto betalen, te vermeerderen over de wettelijke rente vanaf het tijdstip van opeisbaarheid tot aan de dag van algehele betaling;</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>veroordeelt werkgever om aan werknemer 322 uur opgebouwde niet genoten vakantiedagen uit te betalen, te vermeerderen met de wettelijke rente vanaf het tijdstip van opeisbaarheid tot aan de dag van algehele betaling;</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>bepaalt dat iedere partij de eigen proceskosten betaalt;</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad<footnote-ref linkend="_64c97e59-691b-4748-9cfc-694e6c242396" />;</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <parablock>
+        <para>wijst het meer of andere verzochte af;</para>
+        <para>
+          <emphasis role="underline">het tegenverzoek</emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <para>wijst het tegenverzoek af;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.9.</nr>
+      <para>bepaalt dat iedere partij de eigen proceskosten betaalt;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.10.</nr>
+      <parablock>
+        <para>verklaart deze beschikking uitvoerbaar bij voorraad.<footnote-ref linkend="_b81fe791-8e47-4cac-b2ac-08a1e75046ce" /><?linebreak?></para>
+        <para>Deze beschikking is gegeven door mr. I.H. Lips en op bovengenoemde datum in het openbaar uitgesproken in aanwezigheid van de griffier.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>De griffier																												De kantonrechter</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <footnote id="_82da9a64-a76d-46e9-9a92-3820670e3719" label="1">
+    <para> Zoals bedoeld in artikel 7:671b lid 1, onderdeel b, van het Burgerlijk Wetboek (BW) in verbinding met artikel 7:669 lid 3, onderdeel a BW.</para>
+  </footnote>
+  <footnote id="_691f8813-effc-47f1-abed-3c042f2301f3" label="2">
+    <para> Zoals bedoeld in artikel 7:671b lid 1, onderdeel b, BW in verbinding met artikel 7:669 lid 3, onderdeel g BW.</para>
+  </footnote>
+  <footnote id="_fe073ae5-065a-49f9-91a1-0bcfa8b27b08" label="3">
+    <para> Zie artikel 7:669 lid 1 en lid 3 BW.</para>
+  </footnote>
+  <footnote id="_1a85bb4d-0783-4c49-b6dc-41cda1ca6cf5" label="4">
+    <para> Zie artikel 7:699 lid 3, onderdeel a BW.</para>
+  </footnote>
+  <footnote id="_83c6a140-331e-4df2-beca-3cabc35e4626" label="5">
+    <para> Zie Kamerstukken II, 2013-2014, 33 818, nr. 3, pag. 43.</para>
+  </footnote>
+  <footnote id="_a09fc85f-c5f0-43a0-b9a5-1162ef109863" label="6">
+    <para> Zie pagina 76 en 77 onder II tot en met VIIII van het verweerschrift.</para>
+  </footnote>
+  <footnote id="_1fb0d7f7-c47a-4a4b-bd82-b332aebff069" label="7">
+    <para> Zie annex 6 van productie 22 van werknemer.</para>
+  </footnote>
+  <footnote id="_6ba52350-dffd-4c93-9f0c-78225d8dd4d1" label="8">
+    <para> De gemiddelde bonus per jaar is (bonus 2021 € 120.000,00 + bonus 2022 € 110.000,00 + bonus 2023 € 75.000,00) : 36 maanden = € 8.472,22. Dat leidt tot een bruto maandloon van (€ 33.108,04 – de door werkgever genoemde bonuscomponent € 7.777,78 + de juiste bonuscomponent € 8.472,22 = ) € 33.802,48. </para>
+  </footnote>
+  <footnote id="_7133eb2f-e170-46ea-a7e1-166c97022622" label="9">
+    <para> Artikel 7:671b lid 9, onder a, BW. Hierbij merkt de kantonrechter op dat het feit dat vervroegd uitspraak wordt gedaan niet van invloed is op de ontbindingsdatum, omdat deze bij een uitspraak op de geplande datum van 28 augustus 2024 ook 1 oktober 2024 zou zijn. </para>
+  </footnote>
+  <footnote id="_744360c1-dd67-4105-aba6-8f321d5ee6f9" label="10">
+    <para> Artikel 7:671b lid 9, onder c, BW. </para>
+  </footnote>
+  <footnote id="_68b8a899-ce60-464e-9045-b381a5b6014f" label="11">
+    <para> Zie de uitspraak van de Hoge Raad van 21 januari 2022, te vinden op www.rechtspraak.nl, met nummer ECLI:NL:HR:2022:63 (<emphasis role="italic">Juridisch secretaresse</emphasis>).</para>
+  </footnote>
+  <footnote id="_4b90c068-5269-421c-922a-626f2b606d13" label="12">
+    <para> Onder paragraaf V van het verweerschrift.</para>
+  </footnote>
+  <footnote id="_efe44d6f-4e0f-4a97-a2a8-cc2dd1c374f1" label="13">
+    <para> Zie randnummers 164, 165 en 167 van het verweerschrift.</para>
+  </footnote>
+  <footnote id="_ad77b367-039b-44f8-98b0-26b799ed95aa" label="14">
+    <para> Zie randnummer 166 van het verweerschrift.</para>
+  </footnote>
+  <footnote id="_452e2529-770b-44c2-9121-c2121b3338a3" label="15">
+    <para> € 60.000,00 over 2023 en € 73.333,00 voor de eerste acht maanden van 2024.</para>
+  </footnote>
+  <footnote id="_ff360cf2-a1e5-41a3-9a35-02d40116fd1a" label="16">
+    <para> Zie rechtsoverwegingen 4.36 en 4.37.</para>
+  </footnote>
+  <footnote id="_64c97e59-691b-4748-9cfc-694e6c242396" label="17">
+    <para> Uitvoerbaar bij voorraad betekent dat de veroordelingen in de beschikking uitgevoerd moeten worden, ook als eventueel in hoger beroep wordt gegaan.</para>
+  </footnote>
+  <footnote id="_b81fe791-8e47-4cac-b2ac-08a1e75046ce" label="18">
+    <para> Zie noot 17.</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

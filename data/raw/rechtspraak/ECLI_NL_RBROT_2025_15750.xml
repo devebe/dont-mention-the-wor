@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2025:15750</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-05-20T10:02:09</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-03-27</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2025-11-14</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11697471 VZ VERZ 25-3369</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-0512</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2026-0512</rdf:li>
+          <rdf:li>Sdu Nieuws Arbeidsrecht 2026/121</rdf:li>
+          <rdf:li>TRA 2026/49 met annotatie van Y.H. Dissel</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2025:15750">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2025:15750</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-03-30T10:00:24</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-03-30</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2025:15750 Rechtbank Rotterdam , 14-11-2025 / 11697471 VZ VERZ 25-3369</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2025:15750:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>artikel 27 lid 1 sub c WOR, instemming ondernemingsraad</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2025:15750:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">RECHTBANK ROTTERDAM</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>locatie Rotterdam</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zaaknummer: 11697471 VZ VERZ 25-3369</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>datum uitspraak: 14 november 2025</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verzoeker]
+        </emphasis>,</para>
+      <para>gevestigd te [vestigingsplaats] ,</para>
+      <para>verzoeker,</para>
+      <para>gemachtigde: mr. P.H. Burger, advocaat te Utrecht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerster]
+        </emphasis>, </para>
+      <para>gevestigd te [vestigingsplaats] ,</para>
+      <para>verweerster,</para>
+      <para>gemachtigden: mrs. M. Koster en T.R. Dalmolen, advocaten te Rotterdam.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen worden hierna ‘ [verzoeker] ’ respectievelijk ‘ [verweerster] ’ genoemd.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het dossier bestaat uit de volgende processtukken:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het op 12 mei 2025 ontvangen verzoekschrift, met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>het verweerschrift, met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>de e-mail van 13 oktober 2025, met bijlagen, van de gemachtigde van [verzoeker] ;</para>
+        </listitem>
+        <listitem>
+          <para>de pleitnota van de gemachtigde van [verzoeker] .</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 15 oktober 2025 is de zaak tijdens een mondelinge behandeling besproken. Daarbij waren namens [verzoeker] aanwezig de heer [persoon A] , de heer [persoon B] , de heer [persoon C] , mevrouw [persoon D] en mevrouw [persoon E] , met de gemachtigde mr. P.H. Burger. Namens [verweerster] waren aanwezig de heer [persoon F] , de heer [persoon G] en mevrouw [persoon H] , met de gemachtigden mrs. M. Koster en T.R. Dalmolen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>2 De kern van de zaak</title>
+    <paragroup>
+      <para>De Ondernemingsraad stelt zich op het standpunt dat de door [verweerster] doorgevoerde wijzigingen in het beloningssysteem nietig zijn, omdat de ondernemer hiervoor geen toestemming heeft gevraagd aan [verzoeker] . De kantonrechter is met [verweerster] van oordeel dat de besluiten niet instemmingsplichtig zijn en wijst daarom de verzoeken van [verzoeker] af. Hierna wordt de beslissing van de kantonrechter verder toegelicht.</para>
+      <para />
+    </paragroup>
+  </section>
+  <para />
+  <section>
+    <title>
+      <nr>3</nr>Feitelijke achtergrond</title>
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>
+        [verweerster] is de Nederlandse tak van ‘ [bedrijf X] .’, dat wereldwijd actief is en in de Verenigde Staten is gevestigd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Op de arbeidsovereenkomsten van de werknemers van [verweerster] zijn van toepassing de ‘Terms &amp; Conditions [bedrijf X] .’ Deze arbeidsvoorwaardenregeling kent een regeling voor een jaarlijkse salarisverhoging, afhankelijk van de individuele prestaties van de werknemers (de ‘Merit Pay Policy’). Daarover staat hierin onder meer te lezen:</para>
+      <para />
+      <parablock>
+        <para>“(…)</para>
+        <para>At the end of every fiscal year Human Resources starts up the process of Performance Review. Human Resources will send out the guidelines; set timelines and asks the employees and managers to conduct the online performance review. This process is called the performance and development review process (PADR). </para>
+        <para>(…)</para>
+        <para>As a result of this review, you will receive a performance rating, which can be:</para>
+        <para> Needs improvement</para>
+        <para> Achiever or</para>
+        <para> High achiever</para>
+        <para>Based on this outcome and the guidelines presented by EMEA Senior Management and your salary compared to the midpoint of your salary-scale (MRP), it will be decided what your salary increase will be.</para>
+        <para>(…)”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>
+        [verweerster] kent daarnaast twee variabele beloningsregelingen, te weten het ‘SIP’ (‘Sales Incentive Plan’), bestemd voor werknemers met een functie in de verkoop en ondersteunende commerciële functies, en het ‘AEIP’ (‘Annual Employee Incentive Plan’), bestemd voor werknemers die niet onder het bereik van het SIP vallen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>De (circa 25 à 30) werknemers die onder het SIP vallen, ontvangen ieder jaarlijks persoonlijke verkooptargets, deels betrekking hebbend op de kernactiviteiten van [verweerster] en deels betrekking hebbend op de verkoop van haar groeigerichte en strategische producten. De SIP-plannen per functie en de daaruit voortvloeiende individuele verkooptargets zijn het resultaat van een jaarlijks, in de maanden januari tot en met september, concernbreed uitgevoerde cyclus (de ‘Annual Pay Plan Review’), na afronding waarvan de regeling breed wordt gecommuniceerd richting de werknemers. De individuele doelstellingen worden bepaald in het separate ‘quota setting process’, dat plaatsvindt in de maanden augustus tot november. Dit proces mondt uit in de afgifte aan de werknemers van individuele ‘acknowledgement letters’ met quota-informatie eind november/begin december. De mate waarin de persoonlijke targets worden behaald, bepaalt de bonus die een werknemer kan verdienen. De berekening daarvan vindt plaats aan de hand van een ‘payout-curve’, die per functie wordt vastgesteld en jaarlijks wordt herijkt. Deze curve bevat zowel acceleratoren (bij overschrijding van targets) als decelaratoren (bij onderprestatie), waarmee de uitkering wordt aangepast aan de behaalde resultaten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>Het AEIP voorziet in een mogelijke jaarlijkse bonusuitkering, gebaseerd op het behalen van vooraf vastgestelde targets en onder voorbehoud van het voldoen aan de overige voorwaarden. De uitkering is afhankelijk van de daadwerkelijke prestaties ten opzichte van de vooraf vastgestelde targets. Die targets en de bijbehorende prestaties worden regelmatig aan de werknemers gecommuniceerd, onder meer via kwartaalupdates. De systematiek van het AEIP is aldus dat de uitkering afhankelijk is van het percentage van het basissalaris dat als ‘target incentive’ is vastgesteld (individueel) en de mate van het behalen van drie financiële prestatie-indicatoren (wereldwijd), te weten ‘Adjusted Earning per Share’, ‘Global Organic Sales Growth’ en ‘Organic Annual Recurring Revenu’.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Het geschil</title>
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>
+        [verzoeker] heeft verzocht bij beschikking, uitvoerbaar bij voorraad:</para>
+      <orderedlist numeration="loweralpha">
+        <listitem>
+          <para>voor recht te verklaren dat de besluiten van [verweerster] tot het wijzigen van de regeling betreffende het beloningssysteem ter zake van het niet toekennen van de prestatie-afhankelijke salarisverhoging over het jaar 2024 nietig is, omdat hiervoor geen instemming aan [verzoeker] is gevraagd,</para>
+        </listitem>
+        <listitem>
+          <para>voor recht te verklaren dat de besluiten tot het aanbrengen van wijzigingen in de regelingen SIP en AEIP die in 2024 zijn genomen nietig zijn, omdat daarvoor op grond van het bepaalde in artikel 27 lid 1 sub c WOR respectievelijk artikel 27 lid 1 sub a en/of sub c WOR instemming aan [verzoeker] had moeten worden gevraagd,</para>
+        </listitem>
+        <listitem>
+          <para>voor recht te verklaren dat [verweerster] als gevolg van de uitvoering van het nietige besluit zoals genoemd onder a het prestatieafhankelijke beloningssysteem in 2024 niet correct is nagekomen jegens werknemers die aanspraak maakten op de prestatie-afhankelijke beloning, en</para>
+        </listitem>
+        <listitem>
+          <para>
+            [verweerster] te gebieden zich met onmiddellijke ingang te onthouden van handelingen die strekken tot uitvoering of toepassing van de nietige besluiten tot wijziging van de SIP en de AEIP conform het bepaalde in artikel 27 lid 5 WOR.</para>
+        </listitem>
+      </orderedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Op hetgeen [verzoeker] ter toelichting heeft aangevoerd en op het verweer van [verweerster] daartegen, wordt hierna, voor zover voor de uitkomst van belang, teruggekomen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">inleiding</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>Op grond van artikel 27 lid 1 sub c WOR heeft een ondernemer voor elk door hem voorgenomen besluit tot vaststelling, wijziging of intrekking van een beloningssysteem de instemming van zijn ondernemingsraad nodig, voor zover het besluit betrekking heeft op alle of een groep van in de onderneming werkzame personen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>Van een beloningssysteem is volgens de wetsgeschiedenis sprake bij <emphasis role="italic">‘een systeem volgens hetwelk beloningen worden toegekend; het heeft betrekking op de onderlinge rangorde van de beloningen (bij voorbeeld door indeling in loongroepen of salarisschalen). Provisieregelingen en prestatietoeslagregelingen hebben in het algemeen wèl betrekking op de hoogte van de beloning, en vallen dan onder de primaire arbeidsvoorwaarden en dus niet onder het instemmingsrecht van [verzoeker] ’. </emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>Het moet dus gaan om een besluit van algemene strekking, dat, zo blijkt uit het arrest van de Hoge Raad van 20 december 2012 (ECLI:NL:HR:2002:AF0155), daadwerkelijk tot doel heeft een beloningssysteem te vestigen, te wijzigen of af te schaffen. Daarvan is geen sprake als de wijze waarop de beloning wordt berekend wel verandert, maar dit geen gevolgen heeft voor de onderlinge rangorde van de beloningen (ECLI:NL:GHSGR:2010:BM0767).</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">ten aanzien van de prestatieafhankelijke salarisverhoging</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>Uit de processtukken blijkt dat [verweerster] een besluit over een ‘Merit Increase’ voor haar werknemers in 2024 aanvankelijk heeft uitgesteld en daarna besloten heeft die in het geheel niet toe te kennen. Zij heeft daarop toegelicht dat zij in het fiscaal jaar 2024 werd geconfronteerd met een omzetdaling, waarop zij een aantal kostenbesparende maatregelen heeft genomen, waarbij er ook naar werd gestreefd om strategische ontwikkelingsprojecten, die van essentieel belang zijn voor toekomstig succes, zoveel mogelijk te behouden. In dat kader is op concernniveau, zonder dat [verweerster] daarop invloed kon uitoefenen, besloten om in 2024 wereldwijd, voor zover nationaal recht zich daartegen niet verzette, geen budget voor salarisverhogingen beschikbaar te stellen. Ter compensatie is besloten de salarisverhoging voor 2025 met drie maanden te vervroegen en die te laten ingaan per 1 oktober 2024 in plaats van 1 januari 2025. Aldus [verweerster] .<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>Duidelijk is dat het hier gaat om een besluit van algemene strekking, nu het alle werknemers van [verweerster] raakt. Aangenomen dat het besluit van de moedermaatschappij van [verweerster] geen budget voor salarisverhogingen in 2024 beschikbaar te stellen, aan haar kan worden toegerekend (wat zij betwist), is de kantonrechter echter van oordeel dat, gezien de door [verweerster] geschetste achtergrond, niet duidelijk is geworden dat de hier aangevallen besluiten om een ‘Merit Increase’ uit te stellen en vervolgens daarvan af te zien bedoeld waren om het beloningssysteem (de ‘Merit Pay Policy’) te wijzigen, door, naar [verzoeker] heeft gesteld, daaraan een extra toetsingscriterium toe te voegen, namelijk het, rekening houdend met omzetverwachtingen, daarvoor beschikbaar zijn of stellen van (voldoende) budget (op concernniveau). Het systeem om te beoordelen of een werknemer voor een ‘Merit Increase’ in aanmerking komt, is daarmee als zodanig immers niet gewijzigd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>Naar het oordeel van de kantonrechter is dus, anders dan [verzoeker] heeft betoogd, van een wijziging van het beloningssysteem geen sprake als (de moeder van) de ondernemer, zoals hier, uit bedrijfseconomische overwegingen besluit in enig jaar later of in het geheel geen toepassing te geven aan de onderhavige regeling. Verder wordt geoordeeld dat deze gestelde aanspraak op een jaarlijkse salarisverhoging betrekking heeft op een primaire arbeidsvoorwaarde, die (zie hiervoor) de wetgever niet heeft beoogd onder het instemmingsrecht te laten vallen. [verweerster] had voor het bestreden besluit ten aanzien van de prestatieafhankelijke salarisverhoging dan ook geen instemming van [verzoeker] nodig.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">ten aanzien van het SIP</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>Daarnaast is het zo, aldus [verzoeker] , dat [verweerster] heeft besloten het SIP zo te wijzigen dat de daaronder vallende werknemers een drempel van 80% van de ‘OTE’ (‘On Target Earnings’) moeten halen om (maar) 50% – eerder was dat 75% –  van deze variabele beloning uitgekeerd te krijgen terwijl die andere 50% moet worden verdiend met het halen van de laatste 20% van het target. Zo verlangt [verweerster] nu een betere performance van deze werknemers om tot een gelijke beloning te komen. Als die performance niet wordt behaald, ontvangen zij geen of minder SIP-bonus, wat in een forse vermindering van hun beloning, die voor circa 40% bestaat uit deze bonus, zal resulteren. Verder wijzigt hierdoor de beloning van deze werknemers ten opzichte van de overige werknemers, nu er minder mogelijkheden geboden worden om een bonus te ontvangen. Daarmee wordt de onderlinge rangorde van de beloningen binnen [verweerster] gewijzigd. Voor deze wijziging van het beloningssysteem was volgens [verzoeker] dus instemming nodig.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <para>
+        [verweerster] heeft hiervan, naast enkele formele verweren, onder meer gesteld dat het SIP gelijkgesteld kan worden met een provisie- dan wel prestatietoeslagregeling, waarvoor volgens de wetsgeschiedenis expliciet geen instemmingsrecht geldt. Verder is het zo dat de SIP-targets jaarlijks door het management bepaald worden, individueel vastgesteld worden en via een ‘acknowledgement letter’ aan iedere individuele werknemer gecommuniceerd worden. In dat stuk worden de persoonlijke quota, targets en incentiveparameters vastgelegd. Het gaat dus om een individueel overeengekomen incentiveplan en niet om een collectieve regeling waarvoor een instemmingsrecht van [verzoeker] zou kunnen gelden. Het gaat hier bovendien niet om een wijziging van de systematiek maar om een uitkomst van de jaarlijkse toepassing van het SIP, waardoor de uitkering bij onderprestatie is verlaagd en bij overprestatie verhoogd. Het jaarlijks herijken van de targets vindt plaats binnen de bestaande systematiek en vormt geen systeemwijziging. De wijziging behelst ook geen aantasting van de rangorde maar een stimulans voor de werknemers en valt ook om die reden buiten het instemmingsrecht van [verzoeker] . Aldus [verweerster] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.9.</nr>
+      <para>Ook hier aangenomen dat het aangevallen besluit aan [verweerster] toegerekend kan worden en dat de Ondernemersraad bovendien de nietigheid daarvan tijdig heeft ingeroepen (wat [verweerster] beide heeft bestreden), komt de kantonrechter tot het oordeel dat [verweerster] voor het gewraakte besluit niet de instemming van [verzoeker] nodig had. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.10.</nr>
+      <para>Daartoe wordt allereerst overwogen dat uit hetgeen partijen hebben aangevoerd, is gebleken dat daardoor de groep werknemers die voor een SIP-bonus in aanmerking komen, ongewijzigd gebleven is terwijl [verweerster] onweersproken heeft gesteld dat de aangepaste targets ook haalbaar zijn. Verder is niet gebleken dat [verweerster] met dat besluit iets anders (zoals het aanbrengen van een wijziging van de onderlinge rangorde van de beloningen) heeft beoogd dan om haar werknemers te prikkelen betere verkoopresultaten te realiseren. Duidelijk is wel dat de aanpassingen waartoe [verweerster] heeft besloten, invloed hebben op de wijze waarop de SIP-bonus die een werknemer toekomt, wordt berekend en dat de hoogte daarvan bij gelijkblijvend presteren wijzigt, maar niet dat dit ook gevolgen heeft voor de onderlinge rangorde van de beloningen binnen de betrokken groep werknemers. Gegeven het hiervoor geschetste juridisch kader is dus geen sprake van een besluit waarvoor [verweerster] de instemming van [verzoeker] nodig had.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">ten aanzien van het AEIP</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.11.</nr>
+      <para>
+        [verzoeker] heeft toegelicht dat [verweerster] het AEIP, en dan in het bijzonder de ‘targetsetting’ daarvan, heeft gewijzigd. Bij de mix van de te realiseren doelstellingen is hierdoor niet meer voldoende dat de range tussen de minimale en maximale winstverwachting wordt behaald. De drempel van de target is nu bepaald op de gemiddelde winstverwachting, waarmee de kansen voor het behalen van deze uitkering aanmerking zijn verkleind. Evenals bij het SIP is dit een wijziging van de factoren die worden gebruikt om te bepalen of een werknemer recht heeft op een winstdelingsbeloning en daarmee van een wijziging van een beloningssysteem waarvoor instemming nodig is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.12.</nr>
+      <para>Naast ook hier het verweer dat het een niet aan haar toe te rekenen besluit van de moedermaatschappij betreft, heeft [verweerster] toegelicht dat de AEIP-regeling jaarlijks wordt toegepast binnen een vaste systematiek en dat het systeem (ook) voor het jaar 2025 niet is gewijzigd. Wel is er, net als in andere jaren, sprake van een gewijzigde invulling van de, nog steeds haalbare, targets, die aan de hand van marktomstandigheden, strategische keuzes en concernbudgetten worden vastgesteld. Voor het fiscaal jaar 2025 zijn het type targets en de wegingsfactoren gelijk gebleven en is enkel de hoogte van de targets gewijzigd. Van een aantasting van de onderlinge rangorde van de beloningen is geen sprake. Aldus [verweerster] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.13.</nr>
+      <para>Ook op dit onderdeel aangenomen dat het aangevallen besluit [verweerster] toegerekend kan worden, oordeelt de kantonrechter dat zij geen instemming van [verzoeker] daarvoor nodig had. Duidelijk is ook hier dat het besluit gevolgen zal hebben voor de hoogte van de bonus waarop een werknemer aanspraak heeft, maar niet gebleken is dat daardoor ook de onderlinge rangorde van de beloningen binnen de betrokken groep werknemers wijzigt. Ook is niet gebleken dat het besluit tot doel had de AEIP-regeling als zodanig te wijzigen en meer behelsde dan, gelijk in andere jaren, een aanpassing van de wijze waarop de bonus wordt berekend. Er is dus naar het oordeel van de kantonrechter ook hier geen sprake van een wijziging van een beloningssysteem als bedoeld in artikel 27 lid 1 sub c WOR. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.14.</nr>
+      <para>Wat verder nog is aangevoerd, kan tot geen ander oordeel leiden en behoeft daarom geen (nadere) bespreking.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">slotsom</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.15.</nr>
+      <para>Nu er geen grond is gebleken voor toewijzing van het door [verzoeker] onder a en b verzochte, worden die verzoeken hierna afgewezen. Datzelfde lot treft reeds om die reden het door hem onder c en d verzochte.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.16.</nr>
+      <para>Gezien artikel 22a WOR worden de kosten van de procedure gecompenseerd zodat elk van partijen de eigen kosten draagt.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para>De kantonrechter:</para>
+    <para />
+    <paragroup>
+      <nr>6.1.</nr>
+      <para>wijst de verzoeken van [verzoeker] af;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.2.</nr>
+      <para>compenseert de proceskosten zodat elk van partijen de eigen kosten draagt.</para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. W.J.J. Wetzels en in het openbaar uitgesproken.</para>
+        <para>654</para>
+      </parablock>
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

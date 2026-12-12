@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2019:8649</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T08:08:57</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-11-05</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2019-11-06</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">8028122 VZ VERZ 19-17583</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2019-1201</rdf:li>
+          <rdf:li>JAR 2019/302</rdf:li>
+          <rdf:li>TRA 2020/7 met annotatie van I. Zaal</rdf:li>
+          <rdf:li>JONDR 2019/1499</rdf:li>
+          <rdf:li>JONDR 2020/153</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2019-1201</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2019:8649">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2019:8649</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2019-11-07T12:51:28</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-11-07</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2019:8649 Rechtbank Rotterdam , 06-11-2019 / 8028122 VZ VERZ 19-17583</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2019:8649:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>artikel 36 WOR, uitleg artikel uit reglement OR, CAO-norm</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2019:8649:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>Zaaknummer: 8028122 VZ VERZ 19-17583</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Uitspraak: 6 november 2019</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter, zitting houdende te Rotterdam</emphasis>,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>de vereniging met volledige rechtsbevoegdheid</title>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEDERLANDSE CATEGORIALE VAKVERENIGING FINANCIËN</emphasis>, </para>
+      <para>	gevestigd te Rotterdam , en</para>
+      <para>2.	<emphasis role="bold">[verzoeker]</emphasis>,</para>
+      <para>	wonende te [woonplaats verzoeker] ,</para>
+      <para>verzoekers,</para>
+      <para>gemachtigde: mr. J.L.A. Helmer te ’s-Gravenhage,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen </para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>1</nr> DE ONDERNEMINGSRAAD VAN DE BELASTINGDIENST/DOUANE NEDERLAND ,</title>
+    <parablock>
+      <para>	gevestigd te Rotterdam ,</para>
+      <para>	verweerster,</para>
+      <para>	gemachtigde: mr. G. Stouthart te Utrecht, en</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>2.	de vereniging met volledige rechtsbevoegdheid</para>
+      <para>
+        <emphasis role="bold">CNV CONNECTIEF</emphasis>,</para>
+      <para>	gevestigd te Utrecht ,</para>
+      <para>	verweerster,</para>
+      <para>	gemachtigde: mevrouw [naam gemachtigde] te Utrecht .</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Verzoekers worden hierna afzonderlijk aangeduid als ‘NCF’ en ‘ [verzoeker] ’ terwijl zij gezamenlijk ‘NCF c.s.’ worden genoemd. Verweersters worden hierna aangeduid met ‘de OR’ respectievelijk ‘CNV’.</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van de procedure</title>
+    <paragroup>
+      <nr>1.1</nr>
+      <para>Het procesverloop blijkt uit de volgende processtukken:</para>
+      <para />
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het verzoekschrift, met producties, van NCF c.s.;</para>
+        </listitem>
+        <listitem>
+          <para>het verweerschrift, met producties, van de OR;</para>
+        </listitem>
+        <listitem>
+          <para>het verweerschrift van CNV.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>Het verzoek is mondeling behandeld op de zitting van 4 oktober 2019. Daarbij is de heer [naam 1] namens NCF verschenen en voorts [verzoeker] in persoon, bijgestaan door mr. J.L.A. Helmer voornoemd als gemachtigde. Aan de zijde van de OR zijn verschenen de heer [naam 2] en de heer [naam 3] , bijgestaan door de gemachtigde mr. G. Stouthart. Namens CNV zijn verschenen de heer [naam 4] en de gemachtigde van CNV, mevrouw [naam gemachtigde] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>De gemachtigden van partijen hebben ieder het eigen standpunt mondeling toegelicht, waarbij de gemachtigde van NCF c.s. zich heeft bediend van door hem overgelegde pleitnotities, die aan het procesdossier zijn toegevoegd. Ook partijen zelf zijn in de gelegenheid gesteld het eigen standpunt mondeling toe te lichten. Van hetgeen (overigens) ter zitting is besproken, heeft de griffier aantekeningen gemaakt, die eveneens aan het procesdossier zijn toegevoegd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>De datum van deze uitspraak is door de kantonrechter nader bepaald op heden. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De vaststaande feiten</title>
+    <para>Uitgegaan wordt van de volgende feiten, nu deze enerzijds zijn gesteld danwel blijken uit de overgelegde stukken en anderzijds zijn erkend of niet danwel onvoldoende gemotiveerd zijn bestreden:</para>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Artikel 13 van het Reglement van de OR (versie mei 2019) luidt als volgt:</para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="bold">Artikel 13</emphasis></para>
+      </parablock>
+      <para />
+      <para>1. Ter bepaling van de uitslag van de verkiezing wordt per onderdeel in de eerste plaats de kiesdeler berekend door het aantal geldig uitgebrachte stemmen te delen door het aantal te verdelen zetels in de OR. Vervolgens wordt aan iedere kandidatenlijst zoveel zetels toegewezen als de kiesdeler begrepen is in het aantal op die lijst uitgebrachte geldige stemmen. De daarbij overblijvende stemmen alsmede de stemmen uitgebracht op een lijst die de kiesdeler niet haalt, gelden als overschotstemmen.</para>
+      <para>2. Zetels die op deze wijze niet kunnen worden vervuld, worden als restzetel achtereenvolgens toegekend aan de lijsten met de grootste stemmenoverschotten. Bij een gelijk stemmenoverschot van twee of meer lijsten beslist het lot welke lijst eerst een restzetel krijgt.</para>
+      <para>	Stemmen uitgebracht op een lijst die [de] kiesdeler niet haalde, gelden – indien ten minste 51% van de kiesdeler is gehaald – ook als reststemmen.</para>
+      <para>3.	(…)</para>
+      <para>(…)”.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>In de periode van 4 tot en met 18 juni 2019 hebben de medezeggenschapsverkiezingen voor de OR plaatsgevonden, waarbij twee zetels te verdelen waren. Daarbij zijn 275 geldige stemmen uitgebracht, zodat de kiesdeler 137,5 stemmen bedraagt. Op 26 juni 2019 heeft de OR de uitslag van deze verkiezingen als volgt vastgesteld:</para>
+      <para />
+      <itemizedlist mark="-">
+        <listitem>
+          <para>Lijst 1 NCF		136</para>
+        </listitem>
+        <listitem>
+          <para>Lijst 2 FNV Overheid	  41</para>
+        </listitem>
+        <listitem>
+          <para>Lijst 3 CNV Overheid	  68</para>
+        </listitem>
+        <listitem>
+          <para>Lijst 4 BDPN		  30</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Nadat de verkiezingscommissie van de OR vervolgens had besloten één zetel toe te kennen aan NCF en één aan CNV, heeft [verzoeker] -de nummer twee op de kandidatenlijst van NCF- tegen die (laatste) beslissing bezwaar gemaakt. Bij brief van 3 juli 2019 heeft de verkiezingscommissie van de OR dat bezwaar als volgt verworpen:</para>
+      <para />
+      <parablock>
+        <para>“(…)</para>
+        <para>Uw bezwaar richt zich tegen de toewijzing van de tweede restzetel bij deze verkiezingen.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Bij de uitslag van de verkiezingen heeft geen enkele lijst die heeft deelgenomen de kiesdeler gehaald. De kiesdeler wordt bepaald door het aantal uitgebrachte stemmen te delen door het aantal zetels die verkozen moeten worden. In dit geval voor DSP zijn er 275 stemmen uitgebracht, er zijn 2 zetels dat wil dus zeggen dat de kiesdeler is : 137,50.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Lijst 1 NCF, waar u onder valt, heeft 136 stemmen gehaald, dat wil zeggen minder dan de kiesdeler.</para>
+        <para>Voor de verdeling voorziet het reglement dan niet omdat de kiesdeler niet is gehaald en daar verder in de voorschriften niet in is voorzien.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>De NCF heeft met het aantal stemmen behaald dan recht op één zetel. Hierdoor schieten er verder geen stemmen meer over immers voor een zetel zijn 137,5 stemmen benodigd. De NCF heeft dus 0 stemmen over.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Voor de toewijzing van de tweede restzetel is daarna gekeken naar de lijst die dan de meeste stemmen heeft behaald. Dat is in dit geval de CNV.</para>
+        <para>(…)”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het geschil</title>
+    <paragroup>
+      <nr>3.1</nr>
+      <para>NCF c.s. hebben verzocht bij beschikking, voor zover mogelijk uitvoerbaar bij voorraad:</para>
+      <para />
+      <orderedlist numeration="loweralpha">
+        <listitem>
+          <para>voor recht te verklaren dat de OR een onjuiste toepassing heeft gegeven aan het OR-reglement, in het bijzonder aan artikel 13 OR-reglement, door één zetel toe te kennen aan lijst 1 NCF en één zetel aan lijst 3 CNV,</para>
+        </listitem>
+        <listitem>
+          <para>te bepalen dat de OR binnen zeven kalenderdagen na de datum van de te geven beschikking gevolg dient te geven aan hetgeen in artikel 13 van het OR-reglement is bepaald omtrent de verkiezing van de leden van de OR door beide OR-zetels toe te delen aan lijst 1 NCF en [verzoeker] te benoemen als lid van de OR en dit ook als zodanig bekend te maken aan de ondernemer, en</para>
+        </listitem>
+        <listitem>
+          <para>te bepalen dat CNV heeft te gedogen dat de beide zetels aan lijst 1 NCF worden toebedeeld,</para>
+        </listitem>
+      </orderedlist>
+      <para>met veroordeling van de OR en CNV in de kosten van de procedure.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>Ter toelichting op het door hen verzochte hebben NCF c.s. naast de onder 2 genoemde feiten -samengevat en voor zover thans van belang- het volgende aangevoerd.</para>
+      <para />
+      <parablock>
+        <para>De OR heeft bij de zetelverdeling een onjuiste toepassing gegeven aan de leden 1 en 2 van artikel 13 van het OR-reglement (zie 2.1) door (een zetel aan NCF en) de tweede zetel aan CNV toe te kennen. Nu immers geen van de lijsten de kiesdeler van (275 : 2, derhalve) 137,50 stemmen had gehaald, kon niet op grond van artikel 13 lid 1 van het OR-reglement een zetel toegewezen worden aan een van de lijsten. Dat heeft, volgens de laatste zin van artikel 13 lid 1 van het OR-reglement, tot gevolg dat alle stemmen als overschotstemmen hebben te gelden en dat de zetelverdeling dient plaats te vinden overeenkomstig lid 2 van dat artikel. Daarin is bepaald dat de restzetels achtereenvolgens worden toegekend aan de lijsten met de grootste stemmenoverschotten, met dien verstande dat daarvoor ook een kiesdrempel (van 51%) geldt. Als een lijst niet ten minste 51% van de kiesdeler heeft gehaald -dat is hier 51% van 137,5, derhalve 70,13 stemmen- dan gelden de op die lijst uitgebrachte stemmen niet als reststem en kan die lijst dus geen zetel toebedeeld krijgen. Nu de andere drie lijsten (de lijsten FNV Overheid, CNV en BDPN) niet afzonderlijk ten minste 51% van de kiesdeler hebben behaald, tellen de op die lijsten uitgebrachte stemmen niet mee als reststem. Dat betekent dat de beide zetels aan lijst 1 NCF, die als enige lijst wel ten minste 51% van de kiesdeler heeft gehaald, toekomen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>De OR heeft gemotiveerd verweer gevoerd, waarachter CNV zich heeft geschaard, en dat zich -ook voor zover nu van belang- als volgt laat samenvatten.</para>
+      <para />
+      <parablock>
+        <para>De uitslag van de verkiezingen was zodanig -geen van de lijsten had de kiesdeler gehaald- dat het reglement niet volledig kon worden toegepast. De verkiezingscommissie heeft de OR daarop geadviseerd de zetels zo te verdelen dat de lijst met de meeste stemmen (NCF) in ieder geval een zetel zou krijgen en dat de tweede zetel zou toevallen aan de lijst die daarna, na aftrek van de kiesdeler van het stemmen van de lijst met het hoogste aantal stemmen, de meeste stemmen had gekregen. De OR heeft, ter vaststelling van de uitslag, ingestemd met dit advies, dat betekende dat de tweede zetel aan CNV toeviel.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Hierbij is geen onjuiste toepassing gegeven aan (artikel 13 van) het OR-reglement. Nu dat reglement niet voorziet in de (voorliggende) situatie dat geen van de lijsten de kiesdeler zou halen, heeft de verkiezingscommissie van de OR het zo uitgelegd dat NCF met het aantal door haar behaalde stemmen (136) recht heeft op één zetel maar dan ook nul stemmen over heeft, of eigenlijk -1,5 (137,5 – 136). Vervolgens heeft de verkiezingscommissie van de OR gekeken naar de lijst die dan de meeste stemmen heeft behaald en dat is CNV. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Niet juist is dat, naar NCF c.s. hebben betoogd, alleen stemmen uitgebracht op een lijst die ten minste 51% van de kiesdeler haalde, als reststemmen gelden. De (verkiezingscommissie van de) OR heeft artikel 13 het OR-reglement zo geïnterpreteerd dat uit lid 1 van dat artikel kan worden afgeleid dat stemmen uitgebracht op een lijst die de kiesdeler niet haalt, tellen als overschotstemmen, waarna zetels die op deze wijze niet kunnen worden vervuld op grond van lid 2 <emphasis role="italic">achtereenvolgens</emphasis> aan de lijsten met de grootste stemmenoverschotten toegekend worden. Aldus meende hij dat allereerst een zetel diende te worden toegekend aan de lijst met het grootste stemmenoverschot (NCF) en de tweede zetel aan de partij die daarna de meeste overschotstemmen had (CNV). </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Voorts is het zo dat in de vorige versie (van maart 2018) van het OR-reglement in het betreffende artikellid de passage <emphasis role="italic">“Stemmen uitgebracht op een lijst die [de] kiesdeler niet haalde, gelden – indien ten minste 51% van de kiesdeler is gehaald – ook als reststemmen.”</emphasis> ontbrak. Die toevoeging is in het huidige reglement aangebracht opdat kleinere vakbonden zo ook konden meedingen naar een zetel en zo de samenstelling van de medezeggenschap kon worden verbreed. Door een ongelukkige gang van zaken bij deze wijziging is (dit deel van) het OR-reglement nu niet goed leesbaar, maar de OR heeft in ieder geval niet willen bepalen dat alleen de stemmen uitgebracht op een lijst die de kiesdeler niet haalde, maar wel ten minste 51% daarvan, als reststemmen gelden. Niet juist is dat er door deze bepaling een kiesdrempel geldt. Deze passage is juist toegevoegd met de bedoeling ervoor te zorgen dat er zoveel mogelijk verschillende stemmen opgenomen zijn in de OR.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>De OR concludeert derhalve dat hij op een juiste manier toepassing heeft gegeven aan het OR-reglement, zodat de verzoeken dienen te worden afgewezen. Voor het geval daarover anders wordt geoordeeld, verzoekt de OR te gebieden dat er nieuwe verkiezingen worden georganiseerd, nu toewijzing van beide zetels aan NCF zeer onwenselijk is.</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <paragroup>
+      <nr>4.1</nr>
+      <para>Vooropgesteld wordt dat iedere belanghebbende op grond van artikel 36 lid 1 van de Wet op de ondernemingsraden (hierna: “de WOR”) de kantonrechter kan verzoeken om te bepalen dat de ondernemingsraad gevolg dient te geven aan hetgeen bij of krachtens die wet is bepaald omtrent (onder meer) de verkiezing van de leden van de ondernemingsraad, waaronder ook te verstaan de bepalingen van een reglement als hier aan de orde. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>Inhoudelijk worden partijen verdeeld gehouden door (het antwoord op) de vraag aan welke lijst of lijsten de verkiesbaar gestelde twee zetels dienen te worden toegekend, gelet op de uitslag van de verkiezing en hetgeen in artikel 13 lid 1 en 2 van het OR-reglement is bepaald. Bij de beantwoording van die vraag stelt de kantonrechter voorop dat nu in deze artikelleden niet zonneklaar is bepaald -of volgens de OR: ongelukkig is geformuleerd- hoe de zetelverdeling dient plaats te vinden ingeval geen enkele lijst de in artikel 13 lid 1 van het OR-reglement bedoelde kiesdeler heeft gehaald, het aankomt op uitleg daarvan.</para>
+      <para />
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>Die uitleg dient naar het oordeel van de kantonrechter in dit geval te geschieden aan de hand van de in de jurisprudentie ontwikkelde ‘CAO-norm’, nu het (ook) hier gaat om een geschrift waarin een regeling is vastgelegd die naar haar aard bestemd is de rechtspositie van derden -zoals hier NCF en [verzoeker] - te beïnvloeden, zonder dat die derden -zo is ook niet in geschil- invloed hebben (gehad) op de inhoud of de formulering van die regeling, terwijl ook hier de onderliggende partijbedoeling voor die derden niet kenbaar is: vaststaat immers dat een schriftelijke toelichting op (artikel 13 van) het OR-reglement ontbreekt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>Bij de toepassing van deze CAO-norm gaat het niet om een louter taalkundige uitleg maar om een uitleg naar objectieve maatstaven, waarbij onder meer acht geslagen kan worden op de elders in de regeling gebruikte formuleringen en op de aannemelijkheid van de rechtsgevolgen waartoe de onderscheiden, op zichzelf mogelijke tekstinterpretaties zouden leiden. Aan een bepaling in die regeling moet derhalve een uitleg naar objectieve maatstaven worden gegeven, waarbij in beginsel de bewoordingen ervan, gelezen in het licht van de gehele tekst van de regeling, van doorslaggevende betekenis zijn, zodat het niet aankomt op de bedoeling van de partijen die de regeling tot stand hebben gebracht, voor zover deze niet uit de daarin opgenomen bepalingen kenbaar zijn, maar op de betekenis die naar objectieve maatstaven volgt uit de bewoordingen waarin de regeling is gesteld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <para>Gegeven dat toetsingskader overweegt de kantonrechter dat -zo is ook niet in geschil- artikel 13 lid 1 van het OR-reglement ziet op de situatie dat tenminste één van de aan de verkiezing deelnemende lijsten de kiesdeler heeft gehaald. In dat geval wordt aan die lijst zoveel zetels toegewezen als de kiesdeler past in het aantal op die lijst geldig uitgebrachte stemmen. Vaststaat echter dat hier geen van de deelnemende lijsten de kiesdeler gehaald heeft zodat geen van beide zetels op deze wijze aan een lijst kan worden toegekend. In de laatste volzin van dit lid is voorts bepaald dat stemmen uitgebracht op een lijst die de kiesdeler niet haalt, als overschotstemmen gelden. Nu hier geen van de deelnemende lijsten de kiesdeler heeft gehaald, betekent dit dat alle (op welke lijst dan ook) geldig uitgebrachte stemmen als overschotstemmen gelden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <para>In deze situatie (dat toepassing van lid 1 daarvan niet leidt tot toekenning van zetels omdat de kiesdeler niet is gehaald) voorziet artikel 13 lid 2 van het OR-reglement, dat immers aanvangt met het adresseren van deze uitkomst: “<emphasis role="italic">Zetels die op deze wijze niet kunnen worden vervuld</emphasis>”. Dat betreft in dit geval dus alle(bei de) zetels. Voor dat geval schrijft dit artikellid voor dat de zetels achtereenvolgens als restzetel worden toegekend aan de lijsten met de grootste stemmenoverschotten. Dat zou, op zichzelf beschouwd, gezien de uitslag (zie 2.2) betekenen dat de eerste zetel aan NCF toekomt en de tweede aan CNV.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <para>Nu staat er echter in datzelfde lid 2 als laatste volzin te lezen dat stemmen uitgebracht op een lijst die die kiesdeler niet haalde, ook gelden als reststemmen “<emphasis role="italic">indien ten minste 51% van de kiesdeler is gehaald</emphasis>”, welke passage volgens de OR in de voorgaande versie van het reglement ontbrak. Volgens de OR is deze passage in dit reglement toegevoegd opdat kleine vakbonden ook zouden kunnen meedingen naar een zetel en was deze niet bedoeld om een kiesdrempel te laten gelden. Die (gestelde) bedoeling blijkt echter niet uit deze bepaling of het verdere reglement, terwijl volgens de tekst van deze bepaling nu juist (wel) een drempel wordt opgeworpen, in die zin dat op een lijst die de kiesdeler niet haalde geldig uitgebrachte stemmen slechts als reststemmen gelden indien ten minste 51% van de kiesdeler is gehaald. Met deze bepaling wordt dus juist het tegendeel bereikt van de door OR gestelde bedoeling ervan, in die zin dat slechts lijsten die een substantieel (51% of meer) deel van de kiesdeler hebben gehaald, kunnen meedingen naar een (rest)zetel.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <para>Het moge zo zijn dat door een ongelukkige gang van zaken bij de wijziging van het OR-reglement artikel 13 daarvan niet goed leesbaar is, maar naar objectieve maatstaven volgt uit de bewoordingen waarin dit artikel 13 (en dan met name de leden 1 en 2 ervan) is gesteld dat in een geval als hier, waarin geen van de deelnemende lijsten de kiesdrempel gehaald heeft, dat slechts de deelnemende lijsten die (wel) ten minste 51% van de kiesdeler hebben gehaald, (achtereenvolgens) in aanmerking (kunnen) komen voor een zetel. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9</nr>
+      <para>Nu niet in geschil is dat enkel NCF die drempel van 51% heeft gehaald, betekent het voorgaande dat de beide zetels aan haar dienen toe te vallen. Het mag dan zo zijn, zoals de OR ook heeft betoogd, dat deze uitkomst onwenselijk is en dat de andere lijsten die partij waren bij de verkiezingen (FNV Overheid en BDPN) geen bezwaar hebben aangetekend tegen de zetelverdeling, doch die omstandigheden kunnen niet tot een ander oordeel leiden. Evenmin bieden die omstandigheden grond om, naar de OR subsidiair heeft aangevoerd, te gebieden dat er nieuwe verkiezingen worden georganiseerd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10</nr>
+      <para>Dat betekent dat het door NCF c.s. verzochte, dat anders dan met het hiervoor behandelde niet is bestreden, wordt toegewezen, als hierna gemeld. Daarbij zal de kantonrechter de OR en het CNV een maand de tijd gunnen om uitvoering te geven aan de onderhavige beslissing.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11</nr>
+      <para>Bij die uitkomst past, gezien het bepaalde in artikel 237 Rv, dat de OR en CNV worden verwezen in de kosten van de procedure. Naar het oordeel van de kantonrechter staat het bepaalde in artikel 22a WOR niet in de weg aan de kostenveroordeling van de OR. In het onderhavige geding is immers niet de ondernemer de wederpartij van de OR, maar zijn derden de wederpartij, zodat de OR wel veroordeeld kan worden in de kosten van die derden. Derhalve wordt als volgt beslist.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para>De kantonrechter:</para>
+    <para />
+    <para>- verklaart voor recht dat de OR een onjuiste toepassing heeft gegeven aan het OR-reglement, in het bijzonder aan artikel 13 OR-reglement, door één zetel toe te kennen aan lijst 1 NCF en één zetel aan lijst 3 CNV;</para>
+    <para />
+    <para>- bepaalt dat de OR binnen één maand na de datum van deze beschikking gevolg dient te geven aan hetgeen in artikel 13 van het OR-reglement is bepaald omtrent de verkiezing van de leden van de OR door beide OR-zetels toe te delen aan lijst 1 NCF en [verzoeker] te benoemen als lid van de OR en dit ook als zodanig bekend te maken aan de ondernemer;</para>
+    <para />
+    <para>- bepaalt dat CNV heeft te gedogen dat de beide zetels aan lijst 1 NCF worden toebedeeld;</para>
+    <para />
+    <para>- veroordeelt de OR en CNV in de kosten van de procedure, tot aan deze uitspraak aan de zijde van NCF c.s. vastgesteld op € 121,- aan griffierecht en € 721,- aan salaris voor hun gemachtigde;</para>
+    <para />
+    <para>- verklaart deze beschikking voor zover het veroordelingen betreft, uitvoerbaar bij voorraad en wijst af het méér of anders verzochte.</para>
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. W.J.J. Wetzels en uitgesproken ter openbare terechtzitting. </para>
+      <para>654</para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

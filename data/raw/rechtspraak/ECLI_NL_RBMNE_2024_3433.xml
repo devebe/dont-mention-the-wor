@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBMNE:2024:3433</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T16:04:14</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-05-31</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Midden-Nederland" scheme="overheid.RechterlijkeMacht">Rechtbank Midden-Nederland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2024-05-31</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11042535 MV EXPL 24-49</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#kortGeding">Kort geding</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Almere</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2024-0874</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2024-0874</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2024:3433">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2024:3433</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-07-11T14:24:29</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-07-11</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBMNE:2024:3433 Rechtbank Midden-Nederland , 31-05-2024 / 11042535 MV EXPL 24-49</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBMNE:2024:3433:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Kort geding, non actiefstelling, functiewijziging, wedertewerkstelling met dwangsom.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBMNE:2024:3433:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">MIDDEN-NEDERLAND</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Almere</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer: 11042535 \ MV EXPL  24-49 RD/960</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Vonnis in kort geding van 31 mei 2024</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [eiseres]
+        </emphasis>, </para>
+      <para>wonende in [woonplaats] ,</para>
+      <para>eisende partij,</para>
+      <para>gemachtigde: mr. R.K. Torn,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">
+          [gedaagde] B.V.</emphasis>,</para>
+      <para>gevestigd in [vestigingsplaats] ,</para>
+      <para>gedaagde partij,</para>
+      <para>gemachtigde: mr. M.C.J. Batenburg-van Rijswijk.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen worden hierna [eiseres] en [gedaagde] genoemd. </para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>De rechter heeft de volgende processtukken ontvangen:</para>
+      <para>- de dagvaarding van 1 mei 2024 met 21 producties;</para>
+      <para>- het herstelexploot van 8 mei 2024;</para>
+      <para>- de op voorhand toegezonden spreekaantekingen van [gedaagde] met 7 producties.  <?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De zaak is behandeld in Lelystad op de zitting van 17 mei 2024. [eiseres] is daar verschenen met mr. Torn. Namens [gedaagde] zijn mevrouw [A] (brand director) en mevrouw [B] (chief human recources officer) verschenen met mr. Batenburg-van Rijswijk. Partijen hebben hun standpunten toegelicht. [eiseres] heeft dit gedaan aan de hand van spreekaantekeningen. De griffier heeft aantekeningen gemaakt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3.</nr>
+      <para>Aan partijen is gezegd dat op 31 mei 2024 een vonnis zal worden gewezen. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>2</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Wat is de kern? </emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [gedaagde] heeft [eiseres] op 8 april 2024 naar huis gestuurd. [eiseres] wil haar gewone werk weer oppakken. [gedaagde] vindt dit niet meer verantwoord. Zij stelt dat [eiseres] door ernstig verwijtbaar gedrag gezorgd heeft dat er geen vertrouwen meer in haar loyaliteit en professionaliteit is. De rechter is het met [eiseres] eens dat er geen reden is haar de toegang tot het werk nog langer te ontzeggen. De vordering tot wedertewerkstelling zal daarom worden toegewezen. Dat geldt niet voor de andere vorderingen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Wat is er gebeurd? </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [gedaagde] is een e-commercebedrijf in wijn, koffie en diervoeding. In haar werk als [functienaam 1] houdt [eiseres] zich vooral bezig met de online wijnhandel van [C] en [D] . Daarvoor is zij operationeel en tactisch verantwoordelijk. Zij geeft daarbij leiding aan twee medewerkers. [A] is de leidinggevende van [eiseres] . De heer [E] is Chief Commercial Officer.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <parablock>
+        <para>Door haar functie had [eiseres] intensief contact met [C] (hierna: [C] ), zowel telefonisch als op kantoor waar [C] regelmatig langskwam. Op <?linebreak?>22 januari 2024 is een reorganisatie binnen [gedaagde] aangekondigd. Op 2 februari 2024 ontving [A] een e-mail van [C] . Daarin schreef ze het volgende:</para>
+        <para>”<emphasis role="italic">En wanneer gaan jullie de ontslagen bekend maken? Ik heb begrepen dat iedereen weer in grote onzekerheid en bloedchagrijnig het weekend in is gegaan. Dit kan toch niet veel langer voortduren zo?</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Dat [C] op de hoogte bleek te zijn van de reorganisatie vond [gedaagde] volstrekt ongewenst, omdat de onderhandelingen met haar over de voortzetting van de samenwerking in volle gang waren en [C] door tegenvallende resultaten al eens had gezegd te willen gaan stoppen met [gedaagde] . [gedaagde] was bang dat [C] &amp; [D] de informatie over de reorganisatie strategisch zouden gaan inzetten of dat de informatie voor verstoring van het zakelijk contact zou zorgen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>
+        [A] heeft toen gebeld met [eiseres] en vroeg haar of ze contact had gehad met [C] over de situatie bij [gedaagde] . [eiseres] heeft gezegd dat [C] uit zichzelf over de reorganisatie begon en haar vroeg hoe het met haar ging. [eiseres] heeft daarop toen geantwoord dat ze het een spannende periode vond. In vervolg hierop vonden zes gesprekken plaats tussen [eiseres] en [gedaagde] . Volgens [gedaagde] kon het niet anders dan dat [eiseres] [C] had ingelicht en ze hoopte in de gesprekken met [eiseres] commitment van [eiseres] te krijgen dat ze niet meer uit de school zou klappen tegen externe partijen. Maar [eiseres] bleef bij haar standpunt dat zij [C] niet had ingelicht over de situatie bij [gedaagde] en vond dat wat ze wel had gezegd (dat het een spannende periode was) ze ook mocht zeggen. [C] wist namelijk al van de reorganisatie en ze was enkel open en transparant geweest over de persoonlijke invloed die het had op haar.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Volgens [gedaagde] verslechterde de situatie tussen partijen steeds verder doordat [eiseres] , zoals [gedaagde] zelf zegt, zich ‘de mond richting derden niet laat snoeren’, zich niet houdt aan het geheimhoudingsbeding dat in de arbeidsovereenkomst staat en zich niet opstelt als een loyaal werknemer waarop [gedaagde] kan vertrouwen. Tegelijkertijd speelden de onderhandelingen tussen [gedaagde] en [C] &amp; [D] . Omwille van (a) bescherming van het bedrijfsdebiet, (b) herstel van de broze relatie met [C] en (c) meer betrokkenheid van de directie van [gedaagde] nam [gedaagde] het besluit [eiseres] niet meer toe te laten tot haar gebruikelijke werkzaamheden. Het partnership van [C] &amp; [D] werd daarom op een hoger niveau getild door dit onder te brengen bij [E] . De functie van [eiseres] bestond volgens [gedaagde] daardoor niet langer in de oorspronkelijke vorm. Aan [eiseres] zijn daarom op 8 april 2024 andere werkzaamheden aangeboden tegen een gelijkblijvend loon. Dit betroffen werkzaamheden waarbij zij geen intensief contact meer zou hebben met derden en geen leiding meer zou geven. [eiseres] is niet op dit aanbod ingegaan. [gedaagde] heeft [eiseres] op 8 april 2024 naar huis gestuurd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Contact tussen partijen hierna leidde niet tot een oplossing. Daarbij was er ook een nieuw discussiepunt bijgekomen. [eiseres] wilde graag de RI&amp;E ontvangen. Maar deze werden aan haar niet toegezonden, omdat deze niet aanwezig waren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>
+        [gedaagde] heeft een verzoekschrift tot ontbinding van de arbeidsovereenkomst ingediend bij deze rechtbank, locatie Utrecht. De mondelinge behandeling van dit verzoek is bepaald op 4 juni 2024.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Wat willen partijen? </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>
+        [eiseres] vordert (kort gezegd) om bij wege van voorlopige voorziening en uitvoerbaar bij voorraad:</para>
+      <orderedlist numeration="upperalpha">
+        <listitem>
+          <para>
+            [gedaagde] te veroordelen om de non-actiefstelling op te heffen en haar weer toe te laten om haar werkzaamheden als [functienaam 1] uit te oefenen (waaronder in ieder geval het weer leiding geven aan het partnership team en het weer contact hebben met externe partners, waaronder [C] ), op straffe van een dwangsom van € 2.500,00 per dag dat [gedaagde] , nadat twee dagen na betekening van dit vonnis zijn verstreken, in gebreke blijft aan de veroordeling te voldoen;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [gedaagde] te veroordelen om binnen een maand na dit vonnis te voldoen aan haar verplichtingen uit hoofde van artikel 5 van de Arbeidsomstandighedenwet, op straffe van een dwangsom van € 2.500,00 per dag dat [gedaagde] , nadat twee dagen na betekening van dit vonnis zijn verstreken, in gebreke blijft aan deze veroordeling te voldoen;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [gedaagde] te veroordelen in de proceskosten van de procedure en de nakosten.<?linebreak?></para>
+        </listitem>
+      </orderedlist>
+      <para>
+        <emphasis role="bold">Het spoedeisend belang</emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Het gaat hier om in kort geding gevorderde voorlopige voorzieningen. De rechter moet daarom eerst beoordelen of [eiseres] op dit moment bij die voorziening een spoedeisend belang heeft. Het bestaan van een spoedeisend belang moet per vordering beoordeeld worden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Los van de vraag of zij bevoegd is om op dit punt inhoudelijk te beslissen, is de rechter van oordeel dat een spoedeisend belang met betrekking tot het RI&amp;E traject ontbreekt. [gedaagde] heeft op de zitting gezegd dat zij op dit moment bezig is om tot een RI&amp;E te komen en dat dit traject waarschijnlijk op afzienbare termijn zal zijn afgerond. [eiseres] heeft weliswaar gezegd dat een RI&amp;E belangrijk is voor de veiligheid van haar en haar collega’s, maar heeft niet gesteld dat er op dit moment een concreet gevaar voor haar veiligheid is die kan worden opgelost met een RI&amp;E. De kantonrechter zal de vordering van [eiseres] op dit punt dus afwijzen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Bij de gevorderde wedertewerkstelling heeft [eiseres] wel een spoedeisend belang. Zij heeft er belang bij dat zij op korte termijn duidelijkheid heeft over het al dan niet hervatten van haar werk in de functie van [functienaam 1] , met inbegrip van haar samenwerking met [C] . Dat [gedaagde] een ontbindingsverzoek heeft ingediend dat op korte termijn inhoudelijk op een terechtzitting wordt behandeld, maakt dit niet anders.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Het beoordelingskader</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>De rechter in kort geding moet beoordelen of de vorderingen in de bodemprocedure een zodanige kans van slagen hebben, dat vooruitlopend daarop toewijzing van de voorlopige voorziening gerechtvaardigd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>Tussen partijen is in geschil of [eiseres] (op goede gronden) op non-actief is gesteld en of zij gehouden is om een andere functie te accepteren.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">De non-actief stelling is niet terecht gegeven</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>
+        [gedaagde] betwist dat zij [eiseres] op non-actief heeft gesteld. [gedaagde] stelt dat zij [eiseres] andere werkzaamheden heeft aangeboden op hetzelfde niveau en tegen hetzelfde salaris. Toen [eiseres] weigerde om deze werkzaamheden te verrichten, kon [gedaagde] niets anders dan [eiseres] naar huis sturen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>De rechter volgt [gedaagde] niet in deze stelling. Bij de beoordeling of sprake is van een non-actiefstelling geldt dat de functie van [eiseres] , als [functienaam 1] ,  uitgangspunt is. [gedaagde] laat [eiseres] deze functie niet langer uitoefenen. Het werk dat haar is aangeboden past namelijk niet bij deze functie, maar bij haar vroegere functie van [functienaam 2] . Er is dus sprake van een non-actiefstelling.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>De rechtmatigheid van een non-actiefstelling wordt getoetst aan de beginselen van goed werkgeverschap. Een goed werkgever mag een werknemer slechts de mogelijkheid onthouden om (de overeengekomen) arbeid te verrichten als de werkgever daarvoor een redelijke grond heeft. Daarmee wordt bedoeld dat de werkgever een redelijk belang heeft dat zwaarder weegt dan het zwaarwegende belang van de werknemer om de overeengekomen werkzaamheden te blijven verrichten. Dat is in deze procedure dan ook het toetsingskader.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>De oorsprong van de situatie vindt zich in het verwijt van [gedaagde] dat [eiseres] [C] op de hoogte heeft gesteld van de reorganisatie. Maar [eiseres] heeft dit uitdrukkelijk betwist en in deze procedure is ook niet aannemelijk geworden dat dit anders is. Uit de tekst van de e-mail van [C] blijkt niet dat zij door [eiseres] op de hoogte is gesteld van de reorganisatie. Als dit wel zo geweest zou zijn, dan zou het eerder voor de hand hebben gelegen dat [C] , zeker nu zij op 22 januari 2024 nog een gesprek had gehad met [A] en [E] , in die e-mail om meer informatie over de reorganisatie had gevraagd of daar bijvoorbeeld haar verbazing over had uitgesproken. Steker nog; haar woordkeuzes lijken er juist op te wijzen dat ze al op de hoogte was. Verder zijn partijen het eens dat de reorganisatie tot onrust onder de medewerkers heeft geleid. [gedaagde] heeft niet weersproken dat [C] regelmatig het kantoor van [gedaagde] bezocht. Het is mogelijk zoals [eiseres] zei dat [C] tijdens één van deze bezoeken, gelet op de ontstane onrust, op de hoogte is gekomen van de reorganisatie. Ten slotte heeft [gedaagde] [C] ook niet gevraagd hoe zij wist van de reorganisatie; een verklaring van [C] op dit punt ontbreekt. Dat [gedaagde] [C] mogelijk (om commerciële redenen) niet bij deze kwestie heeft willen betrekken blijft voor haar risico. Er wordt daarom vanuit gegaan dat [eiseres] [C] niet heeft ingelicht over de reorganisatie bij [gedaagde] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Op grond van de tussen partijen gewisselde e-mails in de periode van 12 februari 2024 tot en met 26 maart 2024 is ook niet aannemelijk geworden dat [eiseres] het standpunt heeft ingenomen dat zij zich (ook in de toekomst) vrij zou voelen om vertrouwelijke of gevoelige bedrijfsinformatie extern te delen. Sterker nog; op de zitting heeft ze duidelijk gezegd dat ze zich bewust van het feit dat zijn geen (gevoelige) bedrijfsinformatie met derden mag delen en dat zij dit ook niet zal doen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20.</nr>
+      <para>Dat het onbegrip bij [gedaagde] steeds verder is opgelopen in de gesprekken die partijen hadden in februari en maart 2024 kan [gedaagde] niet wijten aan [eiseres] . Daarbij had [gedaagde] toen ze merkte dat de verhouding steeds verder verslechterde er ook voor kunnen kiezen om mediation in te zetten, zodat de verhoudingen in ieder geval goed bleven. Maar dat heeft ze niet gedaan. Hoewel een RI&amp;E verplicht is en bij een onderneming van de grote van [gedaagde] een ondernemingsraad is geëigend, lijkt het wel alsof de vorderingen van [eiseres] die hierop betrekking hebben alleen zijn ingesteld om tegendruk op [gedaagde] uit te oefenen. Maar dat vormt naar het voorlopig oordeel van de kantonrechter geen redelijke grond om [eiseres] niet in de gelegenheid te stellen om haar functie uit te oefenen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">
+            [eiseres] hoefde de functiewijziging niet te accepteren</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21.</nr>
+      <para>
+        [gedaagde] heeft nog gesteld dat zij [eiseres] niet meer toe kan laten tot haar functie, omdat deze niet meer in de oorspronkelijke omvang bestaat. De functie zou [gedaagde] hebben gewijzigd. [gedaagde] wijst daarbij op het eenzijdige wijzigingsbeding dat in de arbeidsovereenkomst met [eiseres] is opgenomen.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22.</nr>
+      <para>
+        [gedaagde] kan op dit beding alleen een beroep op doen als bij de wijziging een zodanig zwaarwichtig belang bestaat dat het belang van de werknemer dat door de wijziging zou worden geschaad, daarvoor naar maatstaven van redelijkheid en billijkheid moet wijken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23.</nr>
+      <para>
+        [gedaagde] stelt dat haar belangen om haar bedrijfsdebiet te beschermen en haar bedrijf zo doelmatig mogelijk in te richten zwaarder wegen dan het belang van [eiseres] bij het behoud van haar functie. [gedaagde] heeft de strategische taken uit de functie van [eiseres] op een hoger niveau belegd bij [E] . [gedaagde] is van mening dat door het gedrag van [eiseres] en het belang van het behoud van de klant [C] &amp; [D] deze beslissing noodzakelijk was en valt binnen de vrijheid die zij als ondernemer heeft om haar bedrijf naar eigen inzicht in te richten. [gedaagde] heeft [eiseres] werkzaamheden passend bij haar functie van [functienaam 2] aangeboden tegen gelijkblijvende arbeidsvoorwaarden. [gedaagde] vindt dat zij [eiseres] daarmee een redelijk voorstel heeft gedaan. [eiseres] had dit aanbod volgens [gedaagde] niet af mogen wijzen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.24.</nr>
+      <para>De rechter oordeelt dat een zwaarwichtig belang van [gedaagde] bij de functiewijziging niet aannemelijk is gemaakt. [gedaagde] heeft onvoldoende onderbouwd dat zij met een beroep op het wijzigingsbeding in de arbeidsovereenkomst [eiseres] een demotie mocht aanbieden, want dat is wel waar de wijziging op terecht komt. Daarbij is belangrijk dat hiervoor al geoordeeld is dat [gedaagde] onvoldoende aannemelijk heeft dat haar bedrijfsdebiet in gevaar is gebracht door [eiseres] . In dat verband geldt allereerst dat niet aannemelijk geworden is dat [eiseres] gevoelige bedrijfsinformatie met derden deelt of wil gaan delen. Ten tweede is relevant dat [C] en [gedaagde] juist heel tevreden waren over hoe [eiseres] haar functie uitoefende. Zo roemde [gedaagde] [eiseres] in de jaarbeoordeling van 5 juni 2023 met <emphasis role="italic">“Samenwerking is écht waar jij op drijf én waar je heel goed in bent. (…) Deze competentie komt het allersterkst naar boven in je samenwerking &amp; relatie met [C] </emphasis>[ [C] ] <emphasis role="italic">die je hebt weten te bouwen &amp; vast te houden – binnen een professioneel kader.”</emphasis> En in de mid-year evaluatie van enkele maanden geleden staat: <emphasis role="italic">“Hier binnen heb je met het WBNL Partners team een mooi resultaat weten neer te zetten gebaseerd op je wijnkennis, relatie met [C] </emphasis>[ [C] ]<emphasis role="italic">, sterk begrip van de business en het reilen &amp; zeilen in het bedrijf. (…) ben je uitermate dankbaar voor je inzet, harde werk én open persoonlijkheid.”</emphasis> Verder geldt dat niet is gebleken dat de herinrichting van taken op verzoek van [C] &amp; [D] heeft plaatsgehad. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.25.</nr>
+      <para>Kortom: [eiseres] hoefde de functiewijziging niet te accepteren. Dat [eiseres] zelf mogelijk een functie ambieert die beter te combineren valt met haar andere werkzaamheden maakt dit niet anders.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Wedertewerkstelling wordt toegewezen</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.26.</nr>
+      <para>De gevorderde wedertewerkstelling zal dus worden toegewezen. Op de vraag of [gedaagde] [eiseres] vrijwillig toe laat tot het werk als dit wordt opgelegd, liet [gedaagde] op de zitting weten dat ze daar wel problemen mee had. De rechter ziet daarom aanleiding de gevorderde dwangsom toe te wijzen. Deze zal wel worden gematigd en gemaximeerd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.27.</nr>
+      <para>
+        [gedaagde] zal worden veroordeeld in de (na)kosten van de procedure, omdat zij deze heeft verloren. De kosten aan de zijde van [eiseres] worden begroot op:</para>
+      <para />
+      <para>- dagvaarding	€	139,42</para>
+      <para>- griffierecht	€	87,00</para>
+      <para>- nakosten	€	132,00</para>
+      <para>- salaris gemachtigde	€ <emphasis role="underline">	793,00</emphasis></para>
+      <para>totaal	€	1.151,42</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter:</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>veroordeelt [gedaagde] om de non-actiefstelling van [eiseres] op te heffen en [eiseres] weer toe te laten om haar overeengekomen werkzaamheden als [functienaam 1] uit te oefenen, één en ander op straffe van verbeurte van een dwangsom aan [eiseres] van € 500,00 per dag, met een maximum van € 25.000,00 dat [gedaagde] , nadat twee werkdagen na betekening van dit vonnis zijn verstreken, in gebreke blijft aan deze veroordeling te voldoen;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>veroordeelt [gedaagde] in de proceskosten van € 1.151,42, te betalen binnen veertien dagen na aanschrijving daartoe. Als [gedaagde] niet tijdig aan de veroordelingen voldoet en het vonnis daarna wordt betekend, dan moet [gedaagde] ook de kosten van betekening betalen;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>verklaart dit vonnis uitvoerbaar bij voorraad;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>wijst het meer of anders gevorderde af.</para>
+      <para />
+      <parablock>
+        <para>Dit vonnis is gewezen door mr. M.M.J. Schoenaker en in het openbaar uitgesproken op 31 mei 2024.</para>
+      </parablock>
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2026:1872</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-11-14T10:10:34</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-07-09</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-07-09</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.363.017/01OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>ARO 2026/107</rdf:li>
+          <rdf:li>JONDR 2026/822</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:1872">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:1872</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-08-31T12:24:24</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-08-31</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2026:1872 Gerechtshof Amsterdam , 09-07-2026 / 200.363.017/01OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2026:1872:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ondernemingskamer; afwijzing uittredingsverzoek; toepassing van het gedragscriterium en het schadecriterium kunnen niet tot toewijzing van het verzoek leiden</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2026:1872:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <mediaobject>
+      <imageobject>
+        <imagedata align="center" scale="100" fileref="d4897b7a-ec1a-4011-b2da-f1a26b752139" depth="146" width="250" format="image/png" />
+      </imageobject>
+    </mediaobject>
+    <parablock>
+      <para>beschikking</para>
+      <para>___________________________________________________________________ </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.363.017/01OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 9 juli 2026</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">
+          [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] ,</emphasis>
+      </para>
+      <para>gevestigd te [plaats] ,</para>
+      <para>
+        <emphasis role="bold">VERZOEKSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. T.S. Jansen, mr. L.M. Veth en mr. S.C.G.W. Janssen</emphasis>, allen kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">BAZ MANAGEMENT B.V.,</emphasis>
+      </para>
+      <para>gevestigd te Amsterdam,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">LIMBO LAWYER B.V.,</emphasis>
+      </para>
+      <para>gevestigd te Amstelveen, </para>
+    </parablock>
+    <para>3. de vennootschap naar Engels recht</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [aandeelhouder X] ,</emphasis>
+      </para>
+      <para>gevestigd te [plaats] , </para>
+    </parablock>
+    <para>4. <emphasis role="bold">[aandeelhouder A]</emphasis>,</para>
+    <para>wonende te [plaats] ,</para>
+    <para>5. <emphasis role="bold">[aandeelhouder B] ,</emphasis></para>
+    <para>wonende te [plaats] ,</para>
+    <para>6. <emphasis role="bold">[aandeelhouder C]</emphasis>,</para>
+    <para>wonende te [plaats] ,</para>
+    <para>7. <emphasis role="bold">[aandeelhouder D]</emphasis>,</para>
+    <para>wonende te [plaats] ,</para>
+    <para>8. <emphasis role="bold">[aandeelhouder E]</emphasis>,</para>
+    <para>wonende te [plaats] ,</para>
+    <para>9. <emphasis role="bold">[aandeelhouder F]</emphasis>,</para>
+    <para>wonende te [plaats] ,</para>
+    <para>10. <emphasis role="bold">[aandeelhouder G] ,</emphasis></para>
+    <para>wonende te [plaats] ,</para>
+    <para>11. <emphasis role="bold">[aandeelhouder H]</emphasis>,</para>
+    <para>wonende te [plaats] , </para>
+    <para>12. <emphasis role="bold">[aandeelhouder I] ,</emphasis></para>
+    <para>wonende te [plaats] ,</para>
+    <para>13. <emphasis role="bold">[aandeelhouder J] , </emphasis></para>
+    <para>wonende te [plaats] ,</para>
+    <para>14. de stichting</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">STICHTING ADMINISTRATIEKANTOOR MAMA GIRAFFE,</emphasis>
+      </para>
+      <para>gevestigd te Utrecht,</para>
+      <para>
+        <emphasis role="bold">VERWEERDERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. R.G.J. de Haan</emphasis>, <emphasis role="bold">mr. L.M. Kivits</emphasis> en <emphasis role="bold">mr. T.P.F. Brugman</emphasis>, allen kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">MAMA GIRAFFE B.V.,</emphasis>
+      </para>
+      <para>gevestigd te Utrecht, </para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. J.W. de Groot, mr. I.J.F. Wijnberg, mr. M.M.A. Steinebach </emphasis>en <emphasis role="bold">mr. O.T. van Eechoud</emphasis>, allen kantoorhoudende te Amsterdam.</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>Hierna zullen partijen en andere (rechts)personen als volgt worden aangeduid:</para>
+    </parablock>
+    <para />
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="colA" />
+        <colspec colname="colB" />
+        <tbody>
+          <row>
+            <entry>
+              <para>
+                [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] als</para>
+            </entry>
+            <entry>
+              <para>
+                [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Verweersters sub 1 t/m 14 gezamenlijk als</para>
+            </entry>
+            <entry>
+              <para>de Aandeelhouders</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Mama Giraffe B.V. als </para>
+            </entry>
+            <entry>
+              <para>Mama Giraffe </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>BaZ Management B.V. als</para>
+            </entry>
+            <entry>
+              <para>BaZ</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Green Giraffe Capital Partners B.V. als</para>
+            </entry>
+            <entry>
+              <para>GGCP </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Green Giraffe Asset Management B.V. als</para>
+            </entry>
+            <entry>
+              <para>GGAM</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Green Giraffe Advisory B.V. als </para>
+            </entry>
+            <entry>
+              <para>GGA</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Green Tower B.V. als</para>
+            </entry>
+            <entry>
+              <para>GT</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Stichting administratiekantoor Mama Giraffe als</para>
+            </entry>
+            <entry>
+              <para>STAK MG</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Virida Capital Management B.V. als </para>
+            </entry>
+            <entry>
+              <para>Virida </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>
+                [medeoprichter 1] als </para>
+            </entry>
+            <entry>
+              <para>
+                [medeoprichter 1] </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>
+                [medeoprichter 2] als</para>
+            </entry>
+            <entry>
+              <para>
+                [medeoprichter 2]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>
+                [medeoprichter 3] als </para>
+            </entry>
+            <entry>
+              <para>
+                [medeoprichter 3]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>
+                [medeoprichter 4 + stemrechtloos aandeelhouder] als </para>
+            </entry>
+            <entry>
+              <para>
+                [medeoprichter 4 + stemrechtloos aandeelhouder]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>
+                [aandeelhouder A] als</para>
+            </entry>
+            <entry>
+              <para>
+                [aandeelhouder A]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>
+                [aandeelhouder C] als</para>
+            </entry>
+            <entry>
+              <para>
+                [aandeelhouder C] </para>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De zaak in het kort</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Deze uittredingsprocedure betreft het verzoek van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] , één van de oprichters van de Green Giraffe groep, om uit de houdstervennootschap Mama Giraffe te treden. Voorafgaand aan dit uittredingsverzoek hebben bemiddelaars namens Mama Giraffe met [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] onderhandeld over zijn vertrek uit de Green Giraffe groep. Dit heeft geleid tot een door de aandeelhouders goedgekeurde <emphasis role="italic">deal proposal. </emphasis>Het is partijen vervolgens echter niet gelukt om de <emphasis role="italic">deal proposal</emphasis> om te zetten in een vaststellingsovereenkomst. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Inmiddels is de managementovereenkomst van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] met één van de dochtervennootschappen binnen de Green Giraffe groep beëindigd en is [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] ontslagen als bestuurder van Mama Giraffe, waardoor zij nog ‘slechts’ de grootste aandeelhouder is. Op grond van de aandeelhoudersovereenkomst is het, gelet op de huidige positie van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] , mogelijk dat haar aandelen omgezet zullen worden in stemrechtloze aandelen, met behoud van winstrechten. [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] stelt door het handelen van het bestuur en de overige aandeelhouders van Mama Giraffe in een benarde positie te zijn geraakt, omdat zij weigeren opvolging te geven aan de <emphasis role="italic">deal proposal</emphasis>, [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] onder valse voorwendselen afstand hebben laten doen van haar bestuurlijke posities en [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] onder druk hebben gezet haar aandelenbelang om te zetten in stemrechtloze aandelen. Volgens Mama Giraffe en de Aandeelhouders betreft de <emphasis role="italic">deal proposal</emphasis> geen overeenkomst en ligt het aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] dat het niet is gelukt de <emphasis role="italic">deal proposal</emphasis> in een vaststellingsovereenkomst om te zetten. Bovendien is het niet zo dat het voortduren van het aandeelhouderschap in redelijkheid niet meer van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] kan worden gevergd, omdat zij ook als stemrechtloos aandeelhouder haar winstrechten behoudt.   </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <parablock>
+        <para>
+          [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] heeft bij verzoekschrift van 24 december 2025 de Ondernemingskamer verzocht, samengevat, </para>
+        <para>1. verweersters 1 t/m 14 te bevelen de door [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] gehouden aandelen in de vennootschap over te nemen tegen een door de Ondernemingskamer te bepalen koopprijs;</para>
+        <para>2. verweersters 1 t/m 14 te veroordelen om aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] de vastgestelde prijs van € 19.599.241 te betalen, te vermeerderen met de wettelijke rente, dan wel, indien de Ondernemingskamer de benoeming van een deskundige noodzakelijk acht, één of meer deskundigen te benoemen die over de waarde van de aandelen schriftelijk bericht uit dien(t)(en) te brengen en de deskundige(n) daarbij de instructie mee te geven om bij een waardebepaling de eerder door partijen bepaalde waardes van € 129 en € 106,48 per aandeel in aanmerking te nemen;</para>
+        <para>3. op basis van het deskundigenbericht de prijs van de aandelen vast te stellen al dan niet onder toepassing van een billijke verhoging;</para>
+        <para>4. de volgende voorlopige voorzieningen te treffen: </para>
+        <para>a. totdat de aandelen zijn overgedragen een, voor zover nodig in afwijking van de statuten van Mama Giraffe, derde persoon te benoemen tot bestuurder van Mama Giraffe met beslissende stem; </para>
+        <para>b. de door verweerster 1 t/m 14 gehouden aandelen in Mama Giraffe, voor zover nodig in afwijking van de statuten van Mama Giraffe, over te dragen aan een door de Ondernemingskamer te benoemen beheerder;</para>
+        <para>c. of een andere voorziening te treffen die de Ondernemingskamer juist acht;</para>
+        <para>5. Mama Giraffe en verweersters 1 t/m 14 te veroordelen in de kosten van de procedure.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Tevens is het voorwaardelijke verzoek gedaan Mama Giraffe te veroordelen om de door [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in Mama Giraffe gehouden aandelen over te nemen die niet (tijdig) door de Aandeelhouders zijn overgenomen. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>De Aandeelhouders hebben bij verweerschrift van 30 april 2026 de Ondernemingskamer verzocht de verzoeken af te wijzen en [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] te veroordelen in de kosten van het geding. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Mama Giraffe heeft bij verweerschrift van 30 april 2026 de Ondernemingskamer eveneens verzocht de verzoeken af te wijzen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Het verzoek is behandeld op de zitting van de Ondernemingskamer van 28 mei 2026. De advocaten hebben toen de standpunten van de verschillende partijen toegelicht aan de hand van overgelegde aantekeningen. [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] en Mama Giraffe hebben voor de zitting nadere producties toegestuurd. Deze zijn aan het dossier toegevoegd. Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Feiten</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Mama Giraffe is de houdstermaatschappij van de Green Giraffe Group, een internationaal opererende investeringsgroep gespecialiseerd in advies, financiering en ontwikkeling van projecten gericht op de energietransitie. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>In 2009 heeft [medeoprichter 1] gezamenlijk met [medeoprichter 3] , [medeoprichter 2] en vier anderen GGCP opgericht. Een jaar later is GGCP samengegaan met Energy Bankers à Paris, een Franse vennootschap opgericht door [medeoprichter 4 + stemrechtloos aandeelhouder] , welke samenwerking later de naam Green Giraffe heeft gekregen. In 2019 heeft een herstructurering plaatsgevonden waarbij Mama Giraffe is opgericht als moedermaatschappij van Green Giraffe. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Mama Giraffe houdt alle aandelen in GGAM. Daarnaast houdt Mama Giraffe 50% van de aandelen in GGA, dat financieel advies verleent aan klanten in hernieuwbare energie en energie-infrastructuurprojecten; GGA houdt op haar beurt 90,9% van de aandelen in GGCP. Mama Giraffe houdt eveneens 50% van de aandelen in GT, dat zich bezig houdt met het mede ontwikkelen, mede financieren en exploiteren van projecten. De overige 50% van de aandelen in GGA en in GT worden (indirect) gehouden door de Japanse bank Daiwa; een en ander zoals geïllustreerd in onderstaand schema. </para>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="458ce0a7-7e1f-4565-9091-d05a4d428ceb" depth="250" width="559" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>De aandelen in Mama Giraffe bestaan uit gewone en stremrechtloze aandelen. De gewone aandelen worden op dit moment gehouden door de 16 aandeelhouders zoals weergegeven in onderstaand schema. [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] houdt met 23.80% de meeste gewone aandelen. De stemrechtloze aandelen worden gehouden door een achttal aandeelhouders, te weten [medeoprichter 4 + stemrechtloos aandeelhouder] , [stemrechtloze aandeelhouder A] , [stemrechtloze aandeelhouder B] , [stemrechtloze aandeelhouder C] , [stemrechtloze aandeelhouder D] , [stemrechtloze aandeelhouder E] , [stemrechtloze aandeelhouder F] en [stemrechtloze aandeelhouder G] . </para>
+      <para />
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="def492c7-2be4-4976-9ef4-18308cc0faad" depth="288" width="565" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>Het bestuur van Mama Giraffe wordt gevormd door [aandeelhouder A] en BaZ (de persoonlijke houdstermaatschappij van [medeoprichter 2] ). Tot haar ontslag op 29 juli 2025 was [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] gezamenlijk met [aandeelhouder A] en BaZ statutair bestuurder van Mama Giraffe. [medeoprichter 1] heeft in 2023 zijn bestuursfuncties bij dochtervennootschappen GGA en GT vrijwillig neergelegd en hij was tot 6 juni 2025 tevens medebestuurder van STAK MG en GGAM.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6.</nr>
+      <para>Met de herstructurering in 2019 zijn de aandeelhouders van Mama Giraffe op 16 oktober 2019 een aandeelhoudersovereenkomst (hierna: SHA) overeengekomen. De SHA bevat in artikel 4.5. een regeling ten aanzien van een verplichte aanbieding van aandelen met een bijbehorende prijsbepalingsformule die, voor zover van belang, als volgt luidt: </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“4.5. Compulsory Offer of Shares </emphasis>
+        </para>
+      </parablock>
+      <paragroup>
+        <nr>4.5.1.</nr>
+        <parablock>
+          <para>
+            <emphasis role="italic">In respect of an Ordinary Shareholder a “Compulsory Offer Event” shall mean the occurrence of any of the following:</emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">(a) the Employment Agreement of Management Agreement with a holder of Ordinary Shares or its Professional is terminated for whatever reason, and in case such termination was initiated by a Subsidiary Holding or any of its Group Companies the approval of two thirds of the votes cast and attaching to the Ordinay Shares, but disregarding the Ordinary Shares held by the Shareholder concerned. In case a termination was initiated by a Subsidiary Holding or any of its Group Companies and no approval of two thirds of the votes cast and attaching to the Ordinary Shares (and disregarding the Ordinary Shares held by the Shareholder concerned) had been obtained there shall be no Compulsary Offer Event, but the Shareholder concerned shall be obliged to convert the Ordinary Shares into Non-Voting Shares or Depositary Receipts without undue delay; (…)”</emphasis>
+          </para>
+        </parablock>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.7.</nr>
+      <para>Indien als gevolg van de toepassing van artikel 4.5.1 SHA sprake is van een <emphasis role="italic">compulsory offer event </emphasis>is de vertrekkende aandeelhouder gehouden zijn aandelen in Mama Giraffe aan te bieden aan de overige aandeelhouders en de vennootschap. Voor zover niet alle aangeboden aandelen worden overgenomen, bepaalt art. 4.5.4 SHA dat Mama Giraffe gehouden is die resterende aandelen in te kopen tegen een prijs die wordt vastgesteld in overeenstemming met een prijsbepalingsmechanisme dat is vastgelegd in art. 4.5.5 SHA. Levering van de resterende aandelen vindt dan geheel of gedeeltelijk plaats in toekomstige delen, tegen gelijktijdige betaling van het corresponderende deel van de koopprijs. Onderdeel van de regeling van artikel 4.5 is de zogenaamde <emphasis role="italic">cash sweep</emphasis>-regeling van artikel 4.5.8 SHA, die onder meer bepaalt dat 50% van de beschikbare cash boven het bedrag van de afgesproken buffer van € 3 miljoen moet worden aangewend voor de betaling en overdracht van resterende aandelen, voordat uitkeringen van winst of reserves aan de aandeelhouders plaatsvinden.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.8.</nr>
+      <para>Indien de toepassing van artikel 4.5.1 SHA leidt tot de verplichting tot omzetting, worden de aandelen van de aandeelhouder omgezet in stemrechtloze aandelen. De aandeelhouder behoudt alsdan zijn recht op dividend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9.</nr>
+      <para> Tussen GGCP en [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] is op 27 oktober 2019 een managementovereenkomst gesloten. Op basis daarvan bestonden de werkzaamheden van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] voornamelijk uit het leiden van de organisatie, het aantrekken van nieuwe adviesopdrachten en het beheren van investeringen.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10.</nr>
+      <para>In 2021 is besloten tot wijziging van het managementteam van de Green Giraffe groep. In dat kader hebben de aandeelhouders op 23 juni 2021 ingestemd met het vertrek van medeoprichter en medebestuurder [medeoprichter 4 + stemrechtloos aandeelhouder] . Met [medeoprichter 4 + stemrechtloos aandeelhouder] is een vertrekregeling uitonderhandeld die is vastgelegd in een vaststellingsovereenkomst van 19 oktober 2021. Hieruit volgt onder andere dat Mama Giraffe het aandelenbelang van [medeoprichter 4 + stemrechtloos aandeelhouder] (toen 20,68%) zou inkopen tegen een vastgestelde koopprijs van in totaal bijna € 14 miljoen, door directe betaling van ruim € 1 miljoen en vervolgens met jaarlijkse betalingen van € 300.000. Het restant van de aandelen werd omgezet in stemrechtloze aandelen waarop geen dividend werd uitgekeerd en die deels werden ingekocht volgens de <emphasis role="italic">cash sweep</emphasis> -regeling van de SHA, en deels in jaarlijkse delen werden ingekocht tegen een vastgestelde prijs.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.11.</nr>
+      <para>Na het vertrek van [medeoprichter 4 + stemrechtloos aandeelhouder] en de inkoop van zijn aandelenbelang door Mama Giraffe steeg het aandelenbelang van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in Mama Giraffe tot 25,31%. Op 28 december 2023 vond een aandelentransactie plaats waarbij [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in totaal 5100 van zijn aandelen heeft verkocht en geleverd aan enkele andere aandeelhouders van Mama Giraffe. Daarmee daalde het belang van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] tot zijn huidige percentage.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.12.</nr>
+      <para>Op 6 oktober 2022 heeft een algemene vergadering plaatsgevonden waarin is besloten het VC investeringsfonds Virida op te richten. [medeoprichter 1] zou zich gaan richten op de opzet en ontwikkeling van Virida en afstand nemen van de dagelijkse leiding van de Green Giraffe groep. [medeoprichter 1] heeft daarop in 2023 vrijwillig zijn bestuursfuncties bij GGA en GT neergelegd. Hij bleef statutair bestuurder van Mama Giraffe en de managementovereenkomst met GGCP bleef ook in stand. In de notulen van de vergadering staat vermeld “<emphasis role="italic">people who are being transferred to the fund will be given a limited period in which they are guaranteed a position back in Green Giraffe</emphasis>. [ [aandeelhouder C] – OK] <emphasis role="italic">mentions this is two years for GT </emphasis>[Green Towers – OK]”.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.13.</nr>
+      <para>In 2024 kwamen de resultaten van GGA en GT onder druk te staan. Tijdens de algemene vergadering van 10 juni 2024 is vanwege de tegenvallende resultaten besloten dat de financiering door de Green Giraffe groep van Virida zou worden beëindigd indien tegen het einde van 2024 geen externe “<emphasis role="italic">cornerstone</emphasis>” financiering zou zijn verkregen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.14.</nr>
+      <para>Eind 2024 ontstond onenigheid tussen de bestuurders/aandeelhouders van Mama Giraffe. Mediation tussen de bestuurders heeft niet tot een oplossing geleid.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.15.</nr>
+      <para>In de algemene vergadering van 20 januari 2025 is door de aandeelhouders besloten de financiering van Virida te beëindigen, wegens het ontbreken van een concreet pad naar het verkrijgen van externe financiering, de doorlopende kosten, de hoge mate van onzekerheid of überhaupt externe financiering zou worden verkregen en het vertrek van twee teamleden van Virida. Naar aanleiding van de uitkomst van de stemming in de aandeelhoudersvergadering werd besloten dat het management van de Green Giraffe groep in de twee weken daarna de vervolgstappen en de rol van [medeoprichter 1] binnen de groep zou bespreken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.16.</nr>
+      <para>Op 23 januari 2025 heeft [medeoprichter 2] per e-mail aan [medeoprichter 1] onder andere laten weten:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“(…) we currently do not see a role for you as manager anymore in this organization going forward due to your contribution in the organization the past 3 years. For the avoidance of doubt: this has nothing to do with your position as shareholder. The termination of your Management Agreement does of course have consequences for your position as shareholder as laid down in the shareholdersagreement. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">You indicated last week that you want to take two weeks to negotiate in an amicable way a possible way forward on your position within GGG Management and corresponding shareholder position. This would also have our preference (…) Status quo is that we intend to ask for your dismissal as MF of GGG and terminate the management agreement in a way that qualifies as a Compulsory Offer Event as per the SHA. As said, we are open to discussing other solutions with you, but not on the basis of your proposal, but on the basis of the status quo as point of departure (…) .”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.17.</nr>
+      <para>Op 30 januari 2025 zijn de onderhandelingen gestart tussen enerzijds [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] en anderzijds [aandeelhouder C] en [medeoprichter 3] aan de zijde van Mama Giraffe. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.18.</nr>
+      <para>Op 21 maart 2025 heeft [medeoprichter 3] het met [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] uitonderhandelde <emphasis role="italic">deal proposal </emphasis>gedeeld met de overige aandeelhouders van Mama Giraffe. Het <emphasis role="italic">deal proposal </emphasis>voorzag onder meer in de verkoop van 111.650 aandelen aan Mama Giraffe en de omzetting van de resterende 90.000 aandelen van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in stemrechtloze aandelen. Tevens bevatte het betalingsafspraken, waaronder een directe betaling van een bedrag van ongeveer                    € 1.750.000, in verband met de directe inkoop van aandelen en aflossing van een door [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] verstrekte lening. Daarnaast zou een verrekening plaatsvinden voor de overname door [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] van Virida en het project Marcley. Tevens was in het <emphasis role="italic">deal proposal</emphasis> opgenomen dat [medeoprichter 1] al zijn formele functies binnen Green Giraffe zou neerleggen en dat zijn managementovereenkomst per 31 juli 2025 zou worden beëindigd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.19.</nr>
+      <para>Op 26 maart 2025 hebben de aandeelhouders met het <emphasis role="italic">deal proposal</emphasis> ingestemd. Op 17 april 2025 heeft [medeoprichter 3] een concept vaststellingsovereenkomst gedeeld met [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] . In de periode daarop zijn tussen [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] enerzijds en [medeoprichter 3] en [aandeelhouder C] anderzijds diverse concept versies van de vaststellingsovereenkomst uitgewisseld. De aandeelhouders zijn daarbij niet betrokken geweest. Nadat [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] op 28 april 2025 op de concept vaststellingsovereenkomst had gereageerd met inhoudelijke (soms als <emphasis role="italic">deal breaker </emphasis>aangeduide) punten, heeft [medeoprichter 3] [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] per Whattsappbericht van 29 april 2025 laten weten: </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“Ik heb de op- en aanmerkingen meermaals gelezen (…) en eerlijk gezegd weet ik niet zo goed wat ik er mee moet. [aandeelhouder C] en ik hebben ons uiterste best gedaan om het pragmatisch te houden en in lijn met het voorstel. Hoewel ik een paar opmerkingen kan volgen, gaat het merendeel niet vliegen en maak je het op een aantal punten wel heel persoonlijk. Op zijn zachts gezegd: niet behulpzaam. Weet niet zo goed hoe nu verder. Ik ben donderdag de hele dag beschikbaar, wellicht maar even samen zitten dan in Utrecht.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.20.</nr>
+      <para>
+        [medeoprichter 3] en [medeoprichter 1] hebben elkaar op 1 mei 2025 gesproken, waarbij [medeoprichter 3] [medeoprichter 1] liet weten diens opmerkingen niet naar de aandeelhouders te hebben gestuurd en hem heeft aanbevolen deze te heroverwegen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.21.</nr>
+      <para>Bij e-mail van 2 mei 2025 heeft [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] haar commentaar op de concept vaststellingsovereenkomst aangepast en aan [medeoprichter 3] gestuurd met de woorden “dus nog steeds non-binding”. Op 8 mei 2025 reageerde [medeoprichter 3] op deze aanpassingen: </para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="italic">Om maar meteen met de deur in huis te vallen, de eerste reactie is ronduit negatief (beetje zoals die van mij vorige week). Het merendeel van je opmerkingen/ [medeoprichter 3] -up zijn duidelijk een brug te ver en worden gezien als een verder onderhandeling die afwijkt van de deal. (…) </emphasis></para>
+        <para>
+          <emphasis role="italic">Als ik mijn meest positieve bril opzet: als alle punten die je hebt aangegeven in je [medeoprichter 3] -op voor jou harde eisen zijn gaat dit een heel lange discussie worden, een hoop frustratie opleveren bij iedereen met een zeer kleine kans dat het uiteindelijk tot een oplossing gaat leiden. Kortom, wij weten oprecht niet waar dit gaat eindigen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Uiteraard zijn niet alle punten die je opbrengt onacceptabel. Bij sommige (meer technische) punten snappen wij je zorg (…) Maar je punten rondom bijvoorbeeld remuneratie, eventuele LTIP, boeterentes, lock-up zullen naar onze inschatting niet geaccepteerd worden. (…) Mocht je (…) Virida/VCM willen loskoppelen van de rest van de deal, dan zijn [aandeelhouder C] en ik bereid om daar alsnog een poging toe te doen als dat ervoor zorgt dat jij door kunt met Virida. Laat maar weten.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic"> (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">PS: Ik zag jouw opmerking over het non-binding karakter. Voor de goede orde: we hebben alle gesprekken en voorstellen steeds op ‘non-binding’ basis over en weer gevoerd/gedaan dus dat geldt nog steeds (vanuit allebei de kanten).”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.22.</nr>
+      <para>Op 14 mei 2025 heeft een gesprek plaatsgevonden tussen [medeoprichter 1] , [medeoprichter 3] en [aandeelhouder C] . Uit een verklaring van [medeoprichter 3] en [aandeelhouder C] volgt dat zij [medeoprichter 1] toen hebben medegedeeld dat diens laatste [medeoprichter 3] -up nauwelijks afweek van zijn eerdere, dat de feedback van het  bestuur van Mama Giraffe was dat deze voorstellen onacceptabel waren en dat [medeoprichter 3] en [aandeelhouder C] niet bereid waren de [medeoprichter 3] -up naar de aandeelhouders te sturen omdat zij er zelf ook niet achter stonden. Op de vraag “hoe nu verder” hebben zij [medeoprichter 1] gezegd dat zij niet inzagen hoe op basis van deze [medeoprichter 3] -up tot overeenstemming zou kunnen worden gekomen. Nadat [medeoprichter 1] had verzocht het Virida gedeelte los te koppelen van de rest van de deal hebben zij hem erop gewezen dat er geen enkele garantie bestond dat na afronding van de Virida transactie over de rest van de deal overeenstemming zou worden bereikt, zodat het dus een reëel risico was dat het bij de Virida transactie zou kunnen blijven. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.23.</nr>
+      <para>Op 22 mei 2025 deelde [medeoprichter 3] een stappenplan met [medeoprichter 1] om de overdracht van Virida aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] te formaliseren. De mail bevatte tevens de ontslagbrief voor het ontslag van GGAM als bestuurder van Virida en besloot als volgt: </para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="italic">Oprechte vraag: kunnen we tegelijkertijd ook jouw terugtreden als bestuurder van GGAM en STAK MG regelen (ik zal niet dezelfde vraag stellen voor bestuur Mama Giraffe )</emphasis>”. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.24.</nr>
+      <para>Op 4 juni 2025 heeft een informele bijeenkomst met een deel van de aandeelhouders plaatsgevonden in Londen. In deze bijeenkomst is een update gegeven over het verloop en de status van de onderhandelingen met [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] over zijn vertrekregeling. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.25.</nr>
+      <para>Op 6 juni 2025 vond de overdracht van Virida aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] plaats. Als gevolg van deze transactie en de daarmee verband houdende betaling met een deel van de aandelen van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] , daalde het aandelenbelang van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in Mama Giraffe van 25,31% naar 23,63%. Daarnaast is [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] afgetreden als bestuurder van STAK MG.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.26.</nr>
+      <para>Per e-mail van 17 juni 2025 heeft [medeoprichter 1] [medeoprichter 3] een Whatsapp bericht gestuurd met de vraag om even te bellen om “<emphasis role="italic">de rest van de afwikkeling</emphasis>” af te stemmen. [medeoprichter 3] reageerde met “wordt waarschijnlijk morgen”. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.27.</nr>
+      <para>
+        [medeoprichter 1] heeft op 17 juni 2025 ook zijn medebestuurders van Mama Giraffe per mail om een toelichting gevraagd op de bijeenkomst van de aandeelhouders op 4 juni 2025 in Londen. Hierop heeft [medeoprichter 2] per e-mail van 18 juni 2025 aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] laten weten dat de bijeenkomst in Londen geen aandeelhoudersvergadering betrof en tevens medegedeeld “<emphasis role="italic">MG is fully committed to upholding your shareholders’ rights and will remain so</emphasis>”. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.28.</nr>
+      <para>Eveneens op 18 juni 2025 ontving [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] van [aandeelhouder B] vanuit GGCP een e-mail waarin de beëindiging van de managementovereenkomst tussen [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] en GGCP werd aangekondigd. Uit de bijgevoegde opzeggingsbrief volgt dat de managementovereenkomst met een termijn van drie maanden werd opgezegd per 18 september 2025 en dat [medeoprichter 1] per die datum zou worden vrijgesteld van het non-concurrentiebeding in artikel 8 van de managementovereenkomst. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.29.</nr>
+      <para>Op 20 juni 2025 heeft [medeoprichter 2] een e-mail aan [medeoprichter 1] gestuurd met de volgende mededeling:</para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="italic">We understand from [medeoprichter 3] that you have asked whether we would be willing to sign the settlement agreement and requested an answer before the weekend. Like you, we have always reserved our rights and I am afraid that we are not in a position to sign the settlement agreement anymore.”</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.30.</nr>
+      <para>Op 18 juli 2025 is aan de aandeelhouders (waaronder [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] ) een oproepingsbrief gestuurd voor een aandeelhoudersvergadering op 29 juli 2025 met op de agenda i) het besluit tot ontslag van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] als bestuurder van Mama Giraffe op grond van artikel 8.2. SHA en ii) het verlenen van goedkeuring in de zin van artikel 4.5.1. onder a SHA ten aanzien van de beëindiging van de managementovereenkomst tussen [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] en GGCP. Aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] is diezelfde dag ook een brief gestuurd met de redenen voor zijn voorgenomen ontslag. Die luiden – samengevat – dat reeds geruime tijd discussie bestaat over [medeoprichter 1] rol in het bestuur van Mama Giraffe, dat hij onregelmatig aanwezig is op kantoor en te kennen heeft gegeven toe te zijn aan iets nieuws. Dat werd Virida, waarbij de bestuurders [medeoprichter 1] verwijten dat Virida gefinancierd werd vanuit Mama Giraffe maar dat [medeoprichter 1] (Beheer) geen medezeggenschap vanuit Mama Giraffe accepteerde en hen ook niet informeerde. Zij verwijten [medeoprichter 1] ook een “<emphasis role="italic">confrontational style and on occasion inappropriate behaviour</emphasis>”: (…) “<emphasis role="italic">there comes a point where that approach does not work any longer – and that is exactly what happened during the latest settlement negotiations, despite prior warnings from</emphasis> [ [aandeelhouder C] - OK] <emphasis role="italic">and</emphasis> [ [medeoprichter 3] – OK].” Een werkbare relatie met het bestuur van Mama Giraffe acht het bestuur niet langer mogelijk. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.31.</nr>
+      <para>In de algemene vergadering van 29 juli 2025 is met 2/3e meerderheid besloten tot het ontslag van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] als bestuurder van Mama Giraffe. Met betrekking tot het agendapunt voor het verlenen van goedkeuring als bedoeld in 4.5.1. SHA waren voorafgaand aan de aandeelhoudersvergadering door verschillende aandeelhouders vragen gesteld. Tijdens de aandeelhoudersvergadering is uitgelegd dat de opzegging van een managementovereenkomst door een dochtervennootschap van Mama Giraffe (in dit geval GGCP) niet automatisch leidt tot een <emphasis role="italic">compulsary offer event</emphasis> maar dat daarvoor goedkeuring van de algemene vergadering met een 2/3e meerderheid van de stemmen is vereist. Indien geen stemming plaatsvindt, doet zich ingevolge artikel 4.5.1 (a) SHA geen <emphasis role="italic">compulsary offer event</emphasis> voor en zullen de aandelen van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] worden opgenomen in de <emphasis role="italic">Cash Sweep</emphasis>-regeling. Vanwege de onomkeerbaarheid van een dergelijk besluit en om de mogelijkheden open te houden hebben de aandeelhouders van Mama Giraffe besloten de stemming hierover uit te stellen tot een nader te bepalen moment.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.32.</nr>
+      <para>Op 19 augustus 2025 heeft de advocaat van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] het bestuur en de aandeelhouders van Mama Giraffe schriftelijk kenbaar gemaakt voornemens te zijn een uittredings- en enquêteverzoek bij de Ondernemingskamer in te dienen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.33.</nr>
+      <para>In reactie op deze brief zond Mama Giraffe op 27 augustus 2025 ter ondertekening aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] , een bestuursbesluit strekkende tot de conversie van de aandelen van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in Mama Giraffe naar stemrechtloze aandelen per datum dat de managementovereenkomst zou eindigen. Op 1 september 2025 heeft [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] laten weten daarmee niet akkoord te gaan. Op 22 september 2025 verzocht Mama Giraffe [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] opnieuw medewerking te verlenen aan de conversie door ondertekening van het bestuursbesluit, met de mededeling dat bij uitblijven van medewerking een juridische procedure zou volgen. Vervolgens is Mama Giraffe op 23 december 2025 een kort geding gestart teneinde de conversie van de overdracht van de aandelen te bewerkstelligen. Bij vonnis van 5 februari 2026 heeft de voorzieningenrechter geoordeeld dat nog geen aandeelhoudersbesluit was genomen over het bestaan van een <emphasis role="italic">compulsary offer event</emphasis>. Tevens heeft hij het verzoek van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] tot nakoming van de vaststellingsovereenkomst afgewezen, oordelend dat er tussen partijen geen vaststellingsovereenkomst tot stand is gekomen.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De gronden van de beslissing</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Het verzoek tot uittreding</emphasis>
+      </para>
+    </parablock>
+    <paragroup>
+      <nr>4.1.</nr>
+      <parablock>
+        <para>
+          [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] heeft aan haar verzoek ten grondslag gelegd dat zij door gedragingen van het bestuur van Mama Giraffe en haar medeaandeelhouders zodanig in haar rechten of belangen is geschaad dat het voortduren van haar aandeelhouderschap in redelijkheid niet meer van haar kan worden gevergd. Als toelichting heeft [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] – samengevat – het volgende naar voren gebracht.</para>
+        <para>a. Het bestuur en de overige aandeelhouders van Mama Giraffe houden zich niet aan de met [medeoprichter 1] / [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] gemaakte afspraken, namelijk: </para>
+        <para>i) de met het vertrek van [medeoprichter 1] naar Virida toegezegde ‘terugkeergarantie’ dat indien Virida niet van de grond zou komen [medeoprichter 1] terug kon keren op zijn posities binnen de Giraffe Groep;</para>
+        <para>ii) de toezegging dat [medeoprichter 1] bij een eventueel vertrek een soortgelijke regeling als (dan wel geen slechtere regeling dan) [medeoprichter 4 + stemrechtloos aandeelhouder] zou worden aangeboden;</para>
+        <para>iii) dat aan de overeengekomen <emphasis role="italic">deal proposal </emphasis>nooit volledig uitvoering is gegeven, terwijl bij [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] het gerechtvaardigde vertrouwen is gewekt dat dit wel zou gebeuren. </para>
+        <para>b. Het besluit om de onderhandelingen af te breken en slechts gedeeltelijk uitvoering te geven aan de deal kennelijk is genomen in de op 4 juni 2025 in Londen gehouden vergadering, waarvan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] niet op de hoogte was gesteld en waarover zij ook nimmer opheldering heeft verkregen. </para>
+        <para>c. Mama Giraffe en de overige aandeelhouders hebben geprobeerd om [medeoprichter 1] , met een beroep op beëindiging van de managementovereenkomst, te bewegen zijn aandelenbelang om te zetten in stemrechtloze aandelen. </para>
+        <para>d. Er bestaat geen enkele bereidheid meer aan de zijde van Mama Giraffe of haar aandeelhouders om uitvoering te geven aan de deal of de onderhandelingen over de vso voort te zetten. Dit klemt temeer omdat Mama Giraffe en de overige aandeelhouders inmiddels wel uitvoering hebben gegeven aan een deal met andere uittredende aandeelhouders (namelijk Gourvitch en Male). </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Door voornoemd handelen van Mama Giraffe en de aandeelhouders is [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in een benarde positie geraakt. [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] blijft feitelijk achter als kapitaalverschaffer zonder stemrechten en zonder dat hij als bestuurder nog enige invloed op het door Mama Giraffe en haar dochterondernemingen gevoerde beleid kan uitoefen. Tegelijkertijd is de beslissing tot het uitkeren van dividend voorbehouden aan zijn medeaandeelhouders, die wel over stemrechten beschikken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Mama Giraffe en de Aandeelhouders hebben gemotiveerd verweer gevoerd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <parablock>
+        <para>De Ondernemingskamer overweegt als volgt. Voor toewijzing van het uittredingsverzoek is vereist dat [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] door gedragingen van Mama Giraffe en/of de Aandeelhouders zodanig in haar rechten of belangen is geschaad dat het voortduren van haar aandeelhouderschap in redelijkheid niet meer van haar kan worden gevergd (art. 2:343 lid 1 BW). In de uittredingsnorm liggen drie criteria besloten:</para>
+        <para>a. het gedragscriterium. Daarbij kan het gaan om gedragingen ten aanzien waarvan de betrokken aandeelhouder een verwijt treft, maar vereist is dat niet. Ook gedragingen van een aandeelhouder die zich bevinden in zijn risicosfeer kunnen leiden tot of bijdragen aan toewijzing van het verzoek (vgl. ECLI:NL:GHAMS:2019:3222, Gebroeders Maassen);</para>
+        <para>b. het schadecriterium, dat meebrengt dat de verzoekende aandeelhouder in zijn rechten of belangen is geschaad als gevolg van de betrokken gedragingen;</para>
+        <para>c. het redelijkheidscriterium. Dit criterium vergt dat de Ondernemingskamer een belangenafweging maakt tussen enerzijds het belang van de verzoekende aandeelhouder bij het eindigen van haar aandeelhouderschap en anderzijds het belang van, in dit geval, de Aandeelhouders niet gedwongen te worden tot overname. In die belangenafweging wordt ook het belang van de vennootschap meegewogen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>De Ondernemingskamer is van oordeel dat in dit geval geen sprake is van gedragingen van  Mama Giraffe en/of de Aandeelhouders in de zin van art. 2:343 BW waardoor het uittredingsverzoek moet worden afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>De door [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] gestelde “terugkeergarantie” en “vertrekregeling” zijn onvoldoende onderbouwd. Ze blijken niet uit de overgelegde stukken. Voor zover voor het bestaan van de terugkeergarantie wordt verwezen naar de notulen van de aandeelhoudersvergadering van 6 oktober 2022, kan uit deze notulen niet volgen dat de gedane toezegging ook voor [medeoprichter 1] (Beheer) gold ( [medeoprichter 1] was juist degene die de toezegging deed), maar zelfs al ware dat anders, dan is de in de notulen vermelde periode van 2022 ruimschoots verstreken op het moment dat [medeoprichter 1] daar een beroep op deed. Dat [medeoprichter 1] door een toezegging van Mama Giraffe aanspraak heeft op een vergelijkbare vertrekregeling als indertijd aan [medeoprichter 4 + stemrechtloos aandeelhouder] is aangeboden, is onvoldoende aannemelijk gemaakt. [medeoprichter 2] heeft ter zitting overigens medegedeeld dat de oorspronkelijk aan [medeoprichter 1] aangeboden vaststellingsovereenkomst vergelijkbaar is met de aan [medeoprichter 4 + stemrechtloos aandeelhouder] aangeboden regeling, maar met [medeoprichter 1] is, zoals hierna aan de orde zal komen, op die basis geen overeenkomst tot stand gekomen. Nu van  toezeggingen niet blijkt kan het niet-nakomen daarvan ook niet ten grondslag worden gelegd aan gedragingen van Mama Giraffe en/of de Aandeelhouders. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>De Ondernemingskamer volgt [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] niet in haar betoog dat bij haar het gerechtvaardigd vertrouwen is gewekt dat aan de <emphasis role="italic">deal proposal v</emphasis>olledig uitvoering zou worden gegeven. Niet aannemelijk is geworden dat [medeoprichter 3] en [aandeelhouder C] tijdens de onderhandelingen met [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] optraden als gevolmachtigden of vertegenwoordigers van het bestuur of de aandeelhouders van Mama Giraffe en evenmin, dat met de <emphasis role="italic">deal proposal</emphasis> tussen partijen overeenstemming is bereikt. Op basis van de <emphasis role="italic">deal proposal</emphasis> is integendeel aan [medeoprichter 1] (Beheer) de concept vaststellingsovereenkomst van 17 april 2025 gepresenteerd; [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] heeft zich vervolgens vrij geacht daarin diverse (voor haar belangrijke) wijzigingen aan te brengen, soms onder vermelding van “<emphasis role="italic">deal breaker</emphasis>” en daarmee kennelijk de onderhandelingen voort willen zetten. [medeoprichter 1] heeft daarbij zelf benadrukt dat de voorstellen “non-binding” waren, hetgeen door [aandeelhouder C] en [medeoprichter 3] werd bevestigd. De waarschuwingen van [aandeelhouder C] en [medeoprichter 3] dat die voorstellen afweken van de <emphasis role="italic">deal proposal</emphasis> en waarschijnlijk niet acceptabel zouden zijn voor de aandeelhouders heeft [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] niet ertoe gebracht haar voorstellen in te trekken. Waarom bij [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] desondanks het vertrouwen is gewekt dat de <emphasis role="italic">deal proposal</emphasis> zou worden nagekomen, is in het licht van het voorgaande door haar onvoldoende toegelicht.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Met betrekking tot de bijeenkomst op 4 juni 2025 bestaat geen aanleiding te veronderstellen dat dit een formele aandeelhoudersvergadering is geweest waarvan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] is uitgesloten: de verdere strekking en inhoud van die bijeenkomst is daarmee voor de beoordeling van het verzoek niet meer relevant. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Wat betreft het gegeven dat Mama Giraffe na afsplitsing van de Virida-transactie niet meer bereid is gebleken de verdere onderhandelingen voort te zetten overweegt de Ondernemingskamer als volgt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>De onderhandelingen tussen partijen vonden plaats tegen de achtergrond van de regeling in de SHA, die [medeoprichter 1] als grootaandeelhouder en <emphasis role="italic">founder</emphasis> zeer goed kent. De onderhandelingen strekten ertoe hem de kans te geven een verbetering te bewerkstelligen van zijn positie ten opzichte van die overeenkomst. Tussen partijen stond daarmee vast dat, bij gebreke van overeenstemming, op die contractuele regeling zou worden teruggevallen. Partijen hebben in hun onderhandelingen overeenstemming bereikt over de tekst van de <emphasis role="italic">deal proposal, </emphasis>maar dat heeft, als hiervoor overwogen, niet tot overeenstemming over de (voorwaarden van) uittreding van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] als aandeelhouder geleid. Niet kan worden gezegd dat de reden daarvoor primair is gelegen in gedragingen van de andere aandeelhouders van Mama Giraffe, dan wel van omstandigheden die in hun risicosfeer liggen. Wat die gedragingen betreft wijst de Ondernemingskamer erop dat [medeoprichter 2] in haar e-mail van 23 januari 2025 nog heeft benadrukt dat de uitgangspositie was een <emphasis role="italic">Compulsory Offer Event</emphasis> volgens de SHA, maar dat de bereidheid bestond gedurende maximaal twee weken een andere oplossing uit te onderhandelen. Die termijn van twee weken heeft Mama Giraffe prijsgegeven: de onderhandelingen over de <emphasis role="italic">deal proposal</emphasis> hebben geduurd van 23 januari 2025 tot 21 maart 2025. Het voorstel dat daarbij aan [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] is gedaan was, naar [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] onvoldoende heeft weersproken, niet slechter (maar volgens de Aandeelhouders zelfs beter) dan het voorstel dat indertijd aan [medeoprichter 4 + stemrechtloos aandeelhouder] was gedaan. Toen [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] vervolgens naar aanleiding van de concept vaststellingsovereenkomst voorstellen deed die voor de Aandeelhouders, naar [medeoprichter 3] en [aandeelhouder C] vermoedden, niet acceptabel zouden zijn hebben zij [medeoprichter 1] bij herhaling gewaarschuwd dat hij het bereiken van overeenstemming in gevaar bracht. De wens van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] om de Virida-transactie los te koppelen en afzonderlijk uit te onderhandelen is ten slotte ook door de Aandeelhouders gehonoreerd; ook bij die gelegenheid hebben [medeoprichter 3] en [aandeelhouder C] [medeoprichter 1] gewaarschuwd dat het risico bestond dat over de andere onderwerpen geen overeenstemming zou worden bereikt. Dat de overige aandeelhouders of bestuurders [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] onder valse voorwendselen afstand hebben laten doen van haar bestuurlijke posities,  is niet aannemelijk geworden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>Niettemin was na de <emphasis role="italic">closing </emphasis>op 6 juni 2025 van de Virida-transactie, de opzegging van de managementovereenkomst door GGCP op 18 juni 2025 en de ongemotiveerde mededeling aan [medeoprichter 1] op 20 juni 2025 dat de onderhandelingen niet zouden worden voortgezet, onverhoeds. De aandeelhouders hebben de vraag waarom zij direct na de Virida-transactie dit standpunt hebben ingenomen en geen (desnoods laatste) poging hebben ondernomen om de onderhandelingen over de resterende kwesties af te ronden, ter zitting niet bevredigend kunnen beantwoorden. Evenmin hebben zij toegelicht waarom het (onvoldoende weersproken) aanbod van [medeoprichter 1] om de concept VSO te aanvaarden in de vorm waarin deze laatstelijk namens de aandeelhouders was voorgesteld, niet acceptabel was. Dat is opmerkelijk, ook gegeven het feit dat dat het voorstel was van de Aandeelhouders, die bereid waren met [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] een betere overeenkomst te sluiten dan uit toepassing van de SHA zou voortvloeien. Die houding van de Aandeelhouders is, ook gegeven de houding die [medeoprichter 1] in de onderhandelingen heeft aangenomen, echter onvoldoende ernstig om te kunnen spreken van gedragingen waardoor van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] zozeer in haar rechten of belangen is geschaad dat van haar in redelijkheid niet langer kan worden gevergd aandeelhouder te blijven. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>Ook als daarover anders zou zijn geoordeeld, leidt toepassing van het schadecriterium evenmin tot die conclusie. Het resultaat van het feit dat de onderhandelingen niet tot overeenstemming hebben geleid is immers dat [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in dezelfde contractuele positie verkeert als alle andere aandeelhouders van Mama Giraffe, door gebondenheid aan de bepalingen van de SHA. De werking van de SHA leidt ertoe dat, afhankelijk van de stemverhouding in de aandeelhoudersvergadering, hetzij de aandelen van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] via de <emphasis role="italic">cash sweep</emphasis> regeling gefaseerd worden overgenomen, hetzij in stemrechtloze aandelen worden geconverteerd. De SHA kent daarbij geen uitzondering voor een aandeelhouder als [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] . Bij de opzet van deze bepalingen was [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] als <emphasis role="italic">founder</emphasis> betrokken en met de werking daarvan is [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] goed bekend en zij heeft deze als contractspartij aanvaard. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <para>
+        [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] klaagt erover dat met één of meer andere aandeelhouders wel overeenstemming is bereikt over afwijkende voorwaarden voor hun uittreding, maar daarin valt nog geen gedraging van de Aandeelhouders als bedoeld in artikel 2:343 lid 1 BW te lezen. Zij klaagt tevens erover dat het ontslag van een andere aandeelhouder in tegenstelling tot het ontslag van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] als bestuurder wel kwalificeert als <emphasis role="italic">Compulsory Offer Event</emphasis>, hetgeen tot ongelijke behandeling tussen aandeelhouders leidt. Dit verschil in behandeling vloeit echter voort uit de eerder beschreven werking van de SHA, zodat ook dat niet als gedraging als bedoeld in artikel 2:343 lid 1 BW kan gelden. [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] klaagt er tenslotte over dat de Aandeelhouders haar hebben gevraagd eraan mee te werken om haar aandelen te converteren, maar ook dat verzoek vindt uiteindelijk zijn rechtstreekse grondslag in de door [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] als aandeelhoudster aanvaarde SHA. De Aandeelhouders hebben de conversie vooralsnog overigens niet doorgezet, waardoor [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] op dit moment alle aandeelhoudersrechten toekomen, waaronder het recht op dividend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>Nu toepassing van het gedragscriterium en het schadecriterium niet tot toewijzing van het verzoek kunnen leiden behoeft het redelijkheidscriterium geen afzonderlijke beoordeling meer.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <para>Het verzoek tot uittreding wordt afgewezen. Bij die stand van zaken komt de Ondernemingskamer niet toe aan beoordeling van het verzoek om toepassing van een billijke verhoging en tot het treffen van voorlopige voorzieningen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16.</nr>
+      <para>De Ondernemingskamer zal [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] , als de overwegend in het ongelijk gestelde partij, veroordelen in de kosten van de procedure.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>wijst het verzoek van [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] af;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>veroordeelt [persoonlijke vennootschap van medeoprichter 1 + grootaandeelhouder] in de kosten van de procedure, tot op heden aan de kant van Mama Giraffe begroot op € 4.721 en aan de kant van de aandeelhouders begroot op € 4.721. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart deze kostenveroordeling uitvoerbaar bij voorraad.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. C.C. Meijer, voorzitter, mr. E. Loesberg en mr. R.D. Vriesendorp, raadsheren, en drs. A.G. Thomassen RV RT, en mr. drs. F. Marring RA, raden, in tegenwoordigheid van mr. N.E.M. Keereweer, griffier, en in het openbaar uitgesproken op 9 juli 2026. </para>
+    </parablock>
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>

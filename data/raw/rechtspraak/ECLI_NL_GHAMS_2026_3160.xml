@@ -1,0 +1,1265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2026:3160</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-07T14:23:54</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-11-12</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-11-11</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.359.769/02 OK , 200.359.769/03 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>Sdu Nieuws Ondernemingsrechtpraktijk 2026/290</rdf:li>
+          <rdf:li>OR-Updates.nl 2026-0184</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:3160">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:3160</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-11-12T18:34:51</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-11-12</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2026:3160 Gerechtshof Amsterdam , 11-11-2026 / 200.359.769/02 OK , 200.359.769/03 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2026:3160:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ondernemingskamer; enquêteprocedure; toewijzing aanvullende onmiddellijke voorzieningen op verzoek vennootschap en OK-bestuurder.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2026:3160:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>beschikking</para>
+    <para>___________________________________________________________________ </para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Beschikking van de Ondernemingskamer van 11 november 2026</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de zaak met zaaknummer: 200.359.769/02 OK: </para>
+    </parablock>
+    <para />
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA HOLDING B.V.</emphasis>,</para>
+      <para>gevestigd te Nijmegen,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA B.V.</emphasis>,</para>
+      <para>gevestigd te Nijmegen,</para>
+      <para>
+        <emphasis role="bold">VERZOEKSTERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. J.L. van der Schrieck</emphasis> en <emphasis role="bold">M.C. Burggraaf</emphasis>, kantoorhoudend te Amsterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA HOLDING B.V.</emphasis>,</para>
+      <para>gevestigd te Nijmegen,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA B.V.</emphasis>,</para>
+      <para>gevestigd te Nijmegen,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. J.L. van der Schrieck</emphasis> en <emphasis role="bold">M.C. Burggraaf</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para>1. de rechtspersoon naar buitenlands recht</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">YUCHING HOLDING LIMITED </emphasis>(<emphasis role="bold">裕成控股有限公司</emphasis>),</para>
+      <para>gevestigd te Speciale Administratieve Regio Hongkong,</para>
+    </parablock>
+    <para>2. de rechtspersoon naar buitenlands recht </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">WINGTECH TECHNOLOGY CO., LTD </emphasis>(<emphasis role="bold">闻泰科技股份有限公司</emphasis>),</para>
+      <para>gevestigd te Shenzhen, China,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaten: thans <emphasis role="bold">mrs. D.J.F.F.M. Duynstee</emphasis> en <emphasis role="bold">T. Drenth</emphasis>, kantoorhoudend te Amsterdam (voorheen <emphasis role="bold">mrs. B.A. de Ruijter</emphasis> en <emphasis role="bold">A.D. Polkerman</emphasis>, kantoorhoudend te Amsterdam),</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">3 [bestuurder/CEO] ,</bridgehead>
+    <parablock>
+      <para>wonende te Speciale Administratieve Regio Hongkong,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: thans <emphasis role="bold">mrs. J.A. van de Hel</emphasis>, <emphasis role="bold">G.A. Smit</emphasis>, <emphasis role="bold">B.C. Elion</emphasis>, <emphasis role="bold">J. Wind</emphasis> en <emphasis role="bold">M.A. Wielinga Carvajal</emphasis>, kantoorhoudend te Amsterdam (voorheen <emphasis role="bold">mrs. W.A. Vader</emphasis>, <emphasis role="bold">E. Meijer van Gelderen</emphasis>, <emphasis role="bold">P.F.M. Elsenburg</emphasis> en<emphasis role="bold"> T.C. Hieselaar</emphasis>, kantoorhoudend te Amsterdam),</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">4 [bestuurder/CLO] ,</bridgehead>
+    <para>wonende te Nijmegen,</para>
+    <para>5. <emphasis role="bold">[COO]</emphasis>,</para>
+    <para>wonende te Hamburg (Bondsrepubliek Duitsland),</para>
+    <para>6. <emphasis role="bold">[CFO]</emphasis>,</para>
+    <parablock>
+      <para>wonende te Winterberg (Bondsrepubliek Duitsland),</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. R. Le Grand</emphasis>, kantoorhoudend te Rotterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">7 DE ONDERNEMINGSRAAD VAN NEXPERIA B.V.,</bridgehead>
+    <parablock>
+      <para>gevestigd te Nijmegen,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. S.F.H. Jellinghaus, </emphasis>kantoorhoudend te Rotterdam, en <emphasis role="bold">J.M. Blok</emphasis>, kantoorhoudend te Amsterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">8 DE STAAT DER NEDERLANDEN, MINISTERIE VAN ECONOMISCHE ZAKEN EN KLIMAAT,</bridgehead>
+    <parablock>
+      <para>zetelende te Den Haag,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. P.P.M. van Kippersluis</emphasis>, <emphasis role="bold">R. den Boer</emphasis> en <emphasis role="bold">K.A. Groenendijk</emphasis>, kantoorhoudend te Den Haag,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para>9. de door de Ondernemingskamer benoemde niet-uitvoerende bestuurder van Nexperia Holding B.V. en Nexperia B.V., </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">Guido Rolf Clemens DIERICK</emphasis>, </para>
+      <para>wonende te Eindhoven,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. M.W.E. Evers </emphasis>en<emphasis role="bold"> H.F. ten Bruggencate</emphasis>, kantoorhoudend te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para>10. de door de Ondernemingskamer benoemde beheerder van aandelen in het kapitaal van Nexperia Holding B.V.</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">Arnoldus Robert Jan CROISET VAN UCHELEN</emphasis>,</para>
+      <para>wonende te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. P. Wakkie</emphasis>, kantoorhoudend te Amsterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para>11. de rechtspersoon naar buitenlands recht</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA (CHINA) Ltd. </emphasis>(<emphasis role="bold">安世半导体（中国）有限公司</emphasis>),</para>
+      <para>gevestigd te Dongguan City, China,</para>
+    </parablock>
+    <para>12. <emphasis role="bold">[echtgenote bestuurder/CEO] </emphasis> , </para>
+    <para>vaste woon- of verblijfplaats onbekend,</para>
+    <para>13. <emphasis role="bold">[president Wingtech] </emphasis> ,</para>
+    <para>vaste woon- of verblijfplaats onbekend,</para>
+    <para>14. <emphasis role="bold">[chairwoman Wingtech] </emphasis> ,</para>
+    <para>vaste woon- of verblijfplaats onbekend,</para>
+    <para>15. <emphasis role="bold">[bestuurder Wingtech] </emphasis> ,</para>
+    <parablock>
+      <para>vaste woon- of verblijfplaats onbekend,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>niet verschenen,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de zaak met zaaknummer: 200.359.769/03 OK:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de door de Ondernemingskamer benoemde niet-uitvoerende bestuurder van Nexperia Holding B.V. en Nexperia B.V., </para>
+      <para>
+        <emphasis role="bold">Guido Rolf Clemens DIERICK</emphasis>, </para>
+      <para>wonende te Eindhoven,</para>
+      <para>
+        <emphasis role="bold">VERZOEKER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mrs. M.W.E. Evers </emphasis>en<emphasis role="bold"> H.F. ten Bruggencate</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA HOLDING B.V.</emphasis>,</para>
+      <para>gevestigd te Nijmegen,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA B.V.</emphasis>,</para>
+      <para>gevestigd te Nijmegen,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. J.L. van der Schrieck</emphasis> en <emphasis role="bold">M.C. Burggraaf</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para>1. de rechtspersoon naar buitenlands recht</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">YUCHING HOLDING LIMITED </emphasis>(<emphasis role="bold">裕成控股有限公司</emphasis>),</para>
+      <para>gevestigd te Speciale Administratieve Regio Hongkong,</para>
+    </parablock>
+    <para>2. de rechtspersoon naar buitenlands recht </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">WINGTECH TECHNOLOGY CO., LTD</emphasis>,</para>
+      <para>gevestigd te Shenzhen, China,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. D.J.F.F.M. Duynstee</emphasis> en <emphasis role="bold">T. Drenth</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">3 [bestuurder/CEO] ,</bridgehead>
+    <parablock>
+      <para>wonende te Speciale Administratieve Regio Hongkong,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. J.A. van de Hel</emphasis>, <emphasis role="bold">G.A. Smit</emphasis>, <emphasis role="bold">B.C. Elion</emphasis>, <emphasis role="bold">J. Wind</emphasis> en <emphasis role="bold">M.A. Wielinga Carvajal</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">4 [bestuurder/CLO] ,</bridgehead>
+    <para>wonende te Nijmegen,</para>
+    <para>5. <emphasis role="bold">[COO]</emphasis>,</para>
+    <para>wonende te Hamburg (Bondsrepubliek Duitsland),</para>
+    <para>6. <emphasis role="bold">[CFO]</emphasis>,</para>
+    <parablock>
+      <para>wonende te Winterberg (Bondsrepubliek Duitsland),</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. R. Le Grand</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">7 DE ONDERNEMINGSRAAD VAN NEXPERIA B.V.,</bridgehead>
+    <parablock>
+      <para>gevestigd te Nijmegen,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mrs. S.F.H. Jellinghaus </emphasis>en <emphasis role="bold">J.M. Blok</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">8 DE STAAT DER NEDERLANDEN, MINISTERIE VAN ECONOMISCHE ZAKEN EN KLIMAAT,</bridgehead>
+    <parablock>
+      <para>zetelende te Den Haag,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mrs. P.P.M. van Kippersluis</emphasis>, <emphasis role="bold">R. den Boer</emphasis> en <emphasis role="bold">K.A. Groenendijk</emphasis>, voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para>9. de door de Ondernemingskamer benoemde beheerder van aandelen in het kapitaal van Nexperia Holding B.V.</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">Arnoldus Robert Jan CROISET VAN UCHELEN</emphasis>,</para>
+      <para>wonende te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. P. Wakkie</emphasis> voornoemd,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para>10. de rechtspersoon naar buitenlands recht</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">NEXPERIA (CHINA) Ltd.</emphasis>,</para>
+      <para>gevestigd te Dongguan City, China,</para>
+    </parablock>
+    <para>11. <emphasis role="bold">[echtgenote bestuurder/CEO]</emphasis>, </para>
+    <para>zonder bekende woon- of verblijfplaats in of buiten Nederland,</para>
+    <para>12. <emphasis role="bold">[president Wingtech]</emphasis>,</para>
+    <para>zonder bekende woon- of verblijfplaats in of buiten Nederland,</para>
+    <para>13. <emphasis role="bold">[bestuurder Wingtech]</emphasis>,</para>
+    <parablock>
+      <para>zonder bekende woon- of verblijfplaats in of buiten Nederland,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>niet verschenen.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Hierna zullen partijen en andere (rechts)personen als volgt worden aangeduid (volgens het voorblad van deze beschikking in de zaak met zaaknummer 200.359.769/02 OK):</para>
+    </parablock>
+    <para />
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="colA" />
+        <colspec colname="colB" />
+        <tbody>
+          <row>
+            <entry>
+              <para>verzoeksters tevens verweersters:</para>
+            </entry>
+            <entry>
+              <para>Nexperia Holding respectievelijk Nexperia NL en gezamenlijk (in enkelvoud) als Nexperia </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 1:</para>
+            </entry>
+            <entry>
+              <para>Yuching </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 2:</para>
+            </entry>
+            <entry>
+              <para>Wingtech en tezamen met Yuching (in enkelvoud) als Wingtech c.s.</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 3:</para>
+            </entry>
+            <entry>
+              <para>
+                [bestuurder/CEO]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 4:</para>
+            </entry>
+            <entry>
+              <para>
+                [bestuurder/CLO] of de CLO (<emphasis role="italic">Chief Legal Officer</emphasis>)</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 5:</para>
+            </entry>
+            <entry>
+              <para>
+                [COO] of de COO (<emphasis role="italic">Chief Operational Officer</emphasis>)</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 6:</para>
+            </entry>
+            <entry>
+              <para>
+                [CFO] of de CFO (<emphasis role="italic">Chief Financial Officer</emphasis>)</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 7:</para>
+            </entry>
+            <entry>
+              <para>de Ondernemingsraad</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 8:</para>
+            </entry>
+            <entry>
+              <para>de Staat</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 9:</para>
+            </entry>
+            <entry>
+              <para>de OK-bestuurder</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 10:</para>
+            </entry>
+            <entry>
+              <para>de OK-beheerder en tezamen met de OK-bestuurder als de OK-functionarissen</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 11:</para>
+            </entry>
+            <entry>
+              <para>Nexperia China</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 12:</para>
+            </entry>
+            <entry>
+              <para>
+                [echtgenote bestuurder/CEO]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 13:</para>
+            </entry>
+            <entry>
+              <para>
+                [president Wingtech]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 14:</para>
+            </entry>
+            <entry>
+              <para>
+                [chairwoman Wingtech]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 15:</para>
+            </entry>
+            <entry>
+              <para>
+                [bestuurder Wingtech]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbenden sub 3, 12, </para>
+              <para>13, 14 en 15 gezamenlijk:</para>
+            </entry>
+            <entry>
+              <para />
+              <para>de Chinese bestuurders</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Ministerie van Economische Zaken en </para>
+              <para>Klimaat (en vanaf 2 juli 2024: </para>
+              <para>Ministerie van Economische Zaken):</para>
+            </entry>
+            <entry>
+              <para />
+              <para />
+              <para>EZK</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>de minister van Economische Zaken:</para>
+            </entry>
+            <entry>
+              <para>de Minister</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Ministerie van Buitenlandse Zaken:</para>
+            </entry>
+            <entry>
+              <para>BZ</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>Shanghai Jiangzin Technology Co., Ltd: </para>
+            </entry>
+            <entry>
+              <para>WSS</para>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het verdere verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <parablock>
+        <para>De Ondernemingskamer verwijst voor het verloop van het geding in deze zaak naar haar beschikkingen van: </para>
+        <para>- 1 oktober 2025 (ECLI:NL:GHAMS:2025:2738);</para>
+        <para>- 7 oktober 2025 (ECLI:NL:GHAMS:2025:2739);</para>
+        <para>- 8 oktober 2025 (ECLI:NL:GHAMS:2025:2740);</para>
+        <para>- 13 oktober 2025 (ECLI:NL:GHAMS:2025:2742); </para>
+        <para>- 13 oktober 2025 (ECLI:NL:GHAMS:2025:2752);</para>
+        <para>- 11 februari 2026 (ECLI:NL:GHAMS:2026:318, de <emphasis role="bold">Beschikking</emphasis>);</para>
+        <para>- 17 februari 2026 (ECLI:NL:GHAMS:2026:508);</para>
+        <para>- 28 april 2026 (ECLI:NL:GHAMS:2026:1129).</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>Voor zover van belang heeft de Ondernemingskamer bij die beschikkingen een onderzoek bevolen naar het beleid en de gang van zaken van Nexperia over de periode vanaf eind 2023 tot 11 februari 2026 (de datum van de Beschikking). Zij heeft onderzoekers benoemd om het onderzoek te verrichten en het onderzoeksbudget vastgesteld. Verder heeft de Ondernemingskamer bepaalde onmiddellijke voorzieningen getroffen. Voor zover van belang heeft zij [bestuurder/CEO] geschorst als niet-uitvoerende bestuurder van Nexperia Holding en als uitvoerende bestuurder van Nexperia NL, de OK-bestuurder benoemd tot niet-uitvoerende bestuurder van Nexperia Holding en uitvoerende bestuurder van Nexperia NL en de OK-beheerder benoemd tot beheerder van (alle minus één) aandelen in Nexperia Holding.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>Op 9 oktober 2026 heeft Nexperia een verzoek tot het treffen van aanvullende onmiddellijke voorzieningen ingediend. Kort gezegd verzoekt zij Ondernemingskamer te bepalen dat Wingtech c.s., Nexperia China en [bestuurder/CEO] , [echtgenote bestuurder/CEO] , [president Wingtech] , [chairwoman Wingtech] en [bestuurder Wingtech] (i) de taken en bevoegdheden van de OK-functionarissen dienen te gehengen en gedogen, en (ii) zich dienen te onthouden van gedragingen en uitlatingen die deze taken en werkzaamheden of de positie van de OK-functionarissen ondermijnen en van gedragingen en uitlatingen richting (interne) derden waarmee zij de Nexperia-groep belemmeren in haar dagelijkse bedrijfsuitoefening of in de uitbreiding van haar productiecapaciteit of IP-licenties, één en ander op straffe van verbeurte van dwangsommen, kosten rechtens. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>Eveneens op 9 oktober 2026 heeft de OK-bestuurder het verzoek van Nexperia gesteund en een zelfstandig verzoek tot het treffen van dezelfde onmiddellijke voorzieningen ingediend, kosten rechtens. De OK-beheerder heeft bij verweerschrift van dezelfde dag de verzoeken van Nexperia en de OK-bestuurder ondersteund. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.5</nr>
+      <para>Nexperia heeft de Ondernemingskamer bij brief van 9 oktober 2026 (met afschrift aan alle partijen) verzocht te bepalen (i) dat de mondelinge behandeling van haar verzoek zal plaatsvinden met gesloten deuren op grond van artikel 27 lid 1, aanhef en sub c Rv, (ii) het verzoek niet op openbare overzichten zal worden gepubliceerd en (iii) dat de griffie desgevraagd geen mededelingen over het verzoek aan derden zal doen en dat het niet beschikbaar zal worden gesteld aan de pers. Nexperia heeft toegelicht dat zij hiermee een situatie wenst te voorkomen waarbij de – in het verzoekschrift toegelichte – feitelijke situatie die aanleiding is voor het verzoek om aanvullende onmiddellijke voorzieningen publiek bekend wordt voordat de Ondernemingskamer de aanvullende onmiddellijke voorzieningen heeft getroffen. Immers, in dat geval zullen de negatieve consequenties voor de verdere verkenning van een mogelijke langetermijnoplossing zich naar verwachting al doen gevoelen, evenals de negatieve impact op Nexperia's relatie met (potentiële) partners voor samenwerking en de uitbreiding van haar <emphasis role="italic">back-end</emphasis> productiecapaciteit. Dat zou de belangen van Nexperia en haar stakeholders ernstig (kunnen) schaden. Dit, terwijl met een behandeling met gesloten deuren de belangen van de partijen in deze procedure niet worden geschaad. Voorts kunnen er ter zitting zaken aan de orde komen uit het vertrouwelijke overleg tussen de OK-functionarissen en Wingtech, aldus Nexperia. De OK-bestuurder heeft dit alles bij brief van 9 oktober 2026 onderschreven.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.6</nr>
+      <para>Bij e-mail van 9 oktober 2026 heeft de secretaris van de Ondernemingskamer partijen bericht dat de mondelinge behandeling op grond van artikel 27 lid 1, aanhef en onder c, Rv met gesloten deuren zal plaatsvinden, de Ondernemingskamer de verzoeken niet zal publiceren op openbare overzichten en dat er (door de griffie) geen mededelingen over de verzoekschriften zullen worden gedaan en deze niet beschikbaar zullen worden gesteld aan de pers. Verder is partijen meegedeeld dat het – totdat de Ondernemingskamer anders bepaalt – partijen verboden is aan derden mededelingen te doen omtrent de verzoeken, het verhandelde op de zitting met gesloten deuren en andere gegevens die betrekking hebben op de verzoeken en het verweer (art. 28 lid 1, aanhef en onder a en b, Rv).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.7</nr>
+      <para>Ten aanzien van de niet verschenen belanghebbenden heeft de Ondernemingskamer beslist dat deze op de voet van art. 272, tweede volzin, Rv per e-mail worden opgeroepen via de e-mailadressen die Nexperia aan de Ondernemingskamer had verstrekt (vgl. ECLI:NL:HR:1990:ZC0095 en ECLI:NL:HR:1991:ZC0210 en ECLI:NL:PHR:2010:BN7892). Ten aanzien van geen van de per e-mail (Zivver) verzonden oproepingen is een foutmelding ontvangen, terwijl de Ondernemingskamer heeft vastgesteld dat ook Zivver een foutmelding verstuurt bij een bericht aan een onjuist e-mailadres. Wat de niet verschenen natuurlijke personen betreft, komt daar nog bij dat zij allen bestuurder of lid van het hoogste management van Wingtech of Yuching zijn die in deze procedure zijn verschenen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.8</nr>
+      <para>Bij e-mail van 16 oktober 2026 heeft de Ondernemingskamer het op 9 oktober 2026 opgelegde verbod op verzoek van Nexperia, EZK en Wingtech c.s. gedeeltelijk opgeheven voor deze partijen, kort gezegd zover het betreft (i) de door Wingtech c.s. geëntameerde procedure voor de Intermediate People's Court van Dongguan en (ii) diplomatieke contacten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.9</nr>
+      <para>Wingtech c.s. heeft bij verweerschrift van 21 oktober 2026 verzocht de verzoeken af te wijzen, kosten rechtens.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.10</nr>
+      <para>EZ heeft bij verweerschrift van 21 oktober 2026 de verzoeken ondersteund.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.11</nr>
+      <para>De Ondernemingsraad heeft zich bij verweerschrift van 21 oktober 2026 gerefereerd aan het oordeel van de Ondernemingskamer. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.12</nr>
+      <para>De verzoeken zijn behandeld op de zitting van de Ondernemingskamer van 30 oktober 2026. De advocaten hebben toen de standpunten van de verschillende partijen toegelicht aan de hand van overgelegde aantekeningen. Nexperia heeft voor de zitting, binnen de daartoe gestelde termijn, nadere producties toegestuurd. Tijdens de zitting heeft de Ondernemingskamer geoordeeld dat deze worden toegelaten tot het dossier nu het grotendeels gaat om documenten waarover Wingtech c.s. reeds beschikte. Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.13</nr>
+      <para>Zoals op zitting besproken heeft Nexperia op 2 november 2026 het onder 2.47 van deze beschikking bedoelde kortgedingvonnis overgelegd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.14</nr>
+      <parablock>
+        <para>Met toestemming van de advocaten van de overige partijen heeft Nexperia bij e-mail van 5 november 2026 nog overgelegd:</para>
+        <para>- de onder 2.48 bedoelde <emphasis role="italic">injunction</emphasis> van 2 november 2026 van het Dongguan Gerecht (inclusief Engelse vertaling daarvan) en </para>
+        <para>- de onder 2.49 bedoelde sommatiebrief van 5 november 2026 van de Chinese advocaten van Wingtech c.s. aan Tata Electronics.  </para>
+      </parablock>
+      <para>
+        <?linebreak?>
+      </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten </title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>De Ondernemingskamer verwijst naar de feiten die zijn vermeld in de Beschikking. In aanvulling daarop zijn de volgende feiten van belang.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>De Nexperia-groep heeft een vijftal (100%-)dochtervennootschappen in “<emphasis role="italic">mainland China</emphasis>” (de <emphasis role="bold">Chinese dochtervennootschappen</emphasis>), waaronder Nexperia China en Nexperia (Shanghai) Ltd. Nexperia China was tot 1 oktober 2025 verantwoordelijk voor een groot deel van de <emphasis role="italic">back-end</emphasis> productie(capaciteit) van Nexperia, alsmede voor verkoop- en marketingdiensten en algemene ondersteunende diensten. Sinds 1 oktober 2025 hebben vanuit Nexperia China geen leveringen meer plaatsgevonden aan Nexperia. Met ingang van dezelfde datum heeft Wingtech alleen nog vier van de vijf Chinese dochtervennootschappen geconsolideerd in haar cijfers, waaronder Nexperia China en Nexperia (Shanghai) Ltd. De rest van de Nexperia-groep heeft Wingtech met ingang van die datum niet meer geconsolideerd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Nexperia NL is binnen de Nexperia-groep houdster van (nagenoeg) alle geregistreerde intellectuele-eigendomsrechten, waaronder een aantal merken met gelding in de Europese Unie en merken met gelding in de Benelux.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>Op 15 oktober 2025 hebben Nexperia China, Nexperia Hong Kong en ATX, een Chinese onderaannemer van Nexperia, een overeenkomst gesloten op grond waarvan aan Nexperia China de eigendom wordt overgedragen van (i) alle materialen die Nexperia Hong Kong aan ATX ter beschikking had gesteld en (ii) de eindproducten die ATX ten behoeve van Nexperia Hong Kong heeft geproduceerd en nog zal produceren. Deze overeenkomst is gesloten zonder medeweten van Nexperia. Nexperia Hong Kong, ook een 100%-dochtervennootschap van Nexperia, werd daarbij vertegenwoordigd door een zelfstandig bevoegd bestuurder die ook bestuurder van Nexperia China was. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>Bij brief van 6 november 2025 heeft ATX aan Nexperia China gevraagd aan te tonen dat de levering door ATX van “<emphasis role="italic">Nexperia-related products</emphasis>” aan Nexperia China geen inbreuk vormt op de intellectuele-eigendomsrechten van Nexperia NL. Nexperia China heeft op 14 november 2025 geantwoord (in vertaling): </para>
+      <para />
+      <parablock>
+        <para>“Nexperia China heeft het recht om op basis van een eerdere licentie gebruik te maken van de betreffende intellectuele-eigendomsrechten. Het optreden van Nexperia Nederland is in feite een discriminerende maatregel die de Nederlandse overheid onder het mom van een intellectuele-eigendomsgeschil tegen Nexperia China heeft genomen; uw onderneming dient dan ook resoluut te weigeren om hieraan enige vorm van medewerking te verlenen.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>Op 3 december 2025 hebben Wingtech en Nexperia China bij de Hogere Volksrechtbank van de Provincie Jiangsu (het <emphasis role="bold">Jiangsu Gerecht</emphasis>) een verzoek ingediend tot het <emphasis role="italic">ex parte</emphasis> treffen van bepaalde voorlopige maatregelen tegen (onder andere) Nexperia NL met het doel Nexperia China in staat te stellen het intellectueel eigendom van Nexperia NL te blijven gebruiken (de <emphasis role="bold">Jiangsu-procedure</emphasis>). Daarbij hebben zij een beroep gedaan op de <emphasis role="italic">Wet tegen Buitenlandse Sancties van de Volksrepubliek China</emphasis> en de <emphasis role="italic">Regels van de Staatsraad inzake de behandeling van intellectuele-eigendomsgeschillen met buitenlandse partijen</emphasis>. Volgens Wingtech en Nexperia China is het ingrijpen van de Nederlandse overheid door middel van het krachtens de Wet beschikbaarheid goederen (de <emphasis role="bold">Wbg</emphasis>) op 30 september 2026 aan Nexperia opgelegde bevel (het <emphasis role="bold">Bevel</emphasis>) discriminatoir. Wingtech en Nexperia China verwijten aan Nexperia NL deze maatregel te hebben uitgevoerd dan wel ondersteund, onder meer door handelspartners te verzoeken geen verdere diensten voor Nexperia China te verrichten, althans haar geen producten meer te leveren, onder het voorwendsel van “het pleiten van intellectuele eigendom”. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>Op 18 december 2025 heeft een digitale bespreking tussen de OK-functionarissen en vertegenwoordigers van Wingtech plaatsgevonden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Op 7 januari 2026 heeft het IT-team van Nexperia China aan werknemers van Nexperia China bericht dat e-mailadressen eindigend op “@nexperia-semi.com” gebruikt moeten worden voor alle zaken die de Chinese dochtervennootschappen en hun ondernemingen betreffen, terwijl de e-mailadressen eindigend op “@nexperia.com” alleen voor noodzakelijke communicatie met Nexperia zijn bestemd. De werknemers van Nexperia China worden verder geïnstrueerd om met de laatste e-mailadressen geen gevoelige of vertrouwelijke informatie te versturen betreffende de voortgang van de onderneming van Nexperia China. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Op 7 januari en 20 maart 2026 is namens Nexperia China en Nexperia (Shanghai) Ltd. een e-mail aan klanten gestuurd, waarin onder meer staat: </para>
+      <para />
+      <parablock>
+        <para>“As part of this strategy [OK: het versterken en optimaliseren van de toeleveringsketen], we are accelerating the development of an integrated and closed-loop supply chain system that fully covers R&amp;D, front-end manufacturing, back-end manufacturing, and quality management in China.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>Op 5 februari 2026 heeft het Amerikaanse handelsministerie aan BZ geschreven dat het (Amerikaanse) <emphasis role="italic">Bureau of Industry and Security</emphasis> (<emphasis role="bold">BIS</emphasis>) de gepubliceerde zogeheten <emphasis role="italic">50%-rule</emphasis> (ook wel aangeduid als <emphasis role="italic">Affiliates Rule</emphasis>) tot 10 november 2026 heeft opgeschort, als gevolg waarvan het daaruit voortvloeiende vergunningvereiste voor Nexperia tot die datum niet geldt. Mocht de <emphasis role="italic">50%-rule</emphasis> weer van kracht worden, dan zal Nexperia daarvan weer gelijktijdig worden uitgezonderd, zolang Wingtech (of een andere partij op de <emphasis role="italic">Entity List</emphasis>) niet de controle over Nexperia (terug)krijgt, zo staat in het bericht. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <para>Op 11 februari 2026 heeft de Ondernemingskamer de Beschikking gegeven. Op 17 februari 2026 heeft zij de onderzoekers aangewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12</nr>
+      <para>Op 24 maart 2026 heeft op verzoek van Yuching een buitengewone algemene vergadering van Nexperia Holding plaatsgevonden. De OK-bestuurder en [bestuurder/CLO] hebben aan de hand van een presentatie een toelichting gegeven op onder andere de (financiële) stand van zaken. Yuching heeft zich kritisch getoond over de uitbreidingsplannen voor de productiefaciliteiten in Maleisië en de Filipijnen (vgl. Beschikking nr. 2.78) en heeft zich erover beklaagd te weinig informatie te ontvangen. Op hun beurt hebben de OK-bestuurder en [bestuurder/CLO] zich kritisch uitgelaten over het gegeven dat Nexperia China zich heeft onttrokken aan de invloed van Nexperia, haar moedervennootschappen. Uit de notulen blijkt verder dat de OK-bestuurder Moelis heeft aangezocht als <emphasis role="italic">financial debt advisor</emphasis>. De OK-bestuurder heeft in antwoord op vragen van Yuching gesteld dat Nexperia zich met het aanstellen van Moelis niet voorbereidt op een <emphasis role="italic">M&amp;A-scenario</emphasis>. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13</nr>
+      <para>Op 31 maart 2026 heeft het Jiangsu Gerecht de gevraagde voorzieningen tegen Nexperia NL (zie 2.6) getroffen zonder haar te horen (het <emphasis role="bold">Jiangsu-bevel</emphasis>). Het Jiangsu Gerecht heeft gelast dat Nexperia NL (i) intrekt de verklaring op haar website dat Nexperia China en aan haar gelieerde partijen en zakelijke relaties mogelijk inbreuk maken op intellectuele eigendomsrechten, (ii) een schriftelijke rectificatie stuurt aan alle entiteiten die zij over deze mogelijke inbreuken op intellectuele eigendomsrechten had aangeschreven, (iii) alle procedures betreffende inbreuken op rechten van intellectuele eigendom intrekt en geen nieuwe procedures daarover zal starten en (iv) Nexperia China, aan haar gelieerde partijen en zakelijke relaties niet zal betichten van dergelijke inbreuken zolang geen einduitspraak is gedaan, één en ander op straffe van verbeurte van een dwangsom. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14</nr>
+      <para>Op 7 april 2026 is Nexperia NL een procedure begonnen tegen Yuching bij de rechtbank Gelderland. In deze procedure vordert Nexperia NL terugbetaling van een lening die zij in 2019 aan Yuching heeft verstrekt, althans een verklaring voor recht dat zij gerechtigd is deze op te eisen. Volgens de dagvaarding stond op dat moment een bedrag van USD 525 miljoen open aan lening, rente en kosten. Bij vonnis van 2 september 2026, ECLI:NL:RBGEL:2026:6842, heeft de rechtbank Gelderland op verzoek van Yuching een getuigenverhoor gelast, kort gezegd om te onderzoeken waarom terugbetaling is verzocht. Dit getuigenverhoor zal plaatsvinden nadat het onderzoek in deze enquêteprocedure is afgerond. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15</nr>
+      <para>Bij e-mail van 8 april 2026 hebben de OK-functionarissen voorstellen gedaan aan Yuching ten behoeve van een minnelijke langetermijnoplossing. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16</nr>
+      <para>De jaarrekening 2025 van Wingtech vermeldt onder andere dat Wingtech, met steun van Nexperia China, blijft werken aan het opzetten van een binnenlandse (dus Chinese) toeleveringsketen. In de jaarrekening staat onder meer (in een Nederlandse machinevertaling):</para>
+      <para />
+      <parablock>
+        <para>“Tegelijkertijd speelt [Wingtech] proactief in op veranderingen in de externe omgeving en zet het alles op alles om de volledige keten van binnenlandse R&amp;D, productie, verpakking en testen, en toeleveringsketen te integreren, om zo de zelfstandige en controleerbare, gesloten bedrijfsvoering en stabiele leveringen van de Chinese activiteiten van Nexperia te versnellen. De onderneming volgt resoluut het ontwikkelingspad “verankerd in de Chinese toeleveringsketen, ten dienste van de wereldwijde markt”, waarbij prioriteit wordt gegeven aan het versterken van de basis op de binnenlandse markt. </para>
+        <para>(…)</para>
+        <para>De activiteiten van de relevante entiteiten van Nexperia in China zijn in het vierde kwartaal overgegaan op onafhankelijke bedrijfsvoering.”</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>De jaarrekening is voorzien van een verklaring van oordeelonthouding van de accountant. Deze heeft onder het kopje “<emphasis role="italic">Changes in the scope of consolidation</emphasis>” verklaard:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>“As disclosed in the financial statements, and as a result of the judgment and related interim measures issued by the Enterprise Chamber of the Amsterdam Court of Appeal on 7 October 2025, Wingtech concluded that its control over its Dutch subsidiary Nexperia Holding B.V. (“Nexperia Holding”) and all of its subsidiaries incorporated outside mainland China was restricted. Accordingly, from 1 October 2025, Wingtech ceased consolidating Nexperia entities outside mainland China, while continuing to consolidate Nexperia entities incorporated in mainland China.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17</nr>
+      <para>Op 29 april 2026 heeft het management van Nexperia China haar toeleveranciers geschreven (nadruk origineel): </para>
+      <para />
+      <parablock>
+        <para>“[Wingtech] has disclosed its 2025 annual report. The substantial loss reported is primarily due to improper intervention by Dutch authorities (…) It should also be noted that the de-consolidation of overseas entities since October last year is an accounting requirement and <emphasis role="bold">does not mean that Wingtech has relinquished control, ownership, or economic rights</emphasis>. We will continue to defend our rights to protect both the company’s and our partners long-term interests. (…) As the primary contracting and paying entity for your deliveries, <emphasis role="bold">Nexperia China’s production and operations are unaffected </emphasis>by the accounting treatment or the risk warning. We maintain financial independence and full operational control.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18</nr>
+      <para>Begin mei 2026 is Nexperia op de hoogte geraakt van de Jiangsu-procedure, toen zij het Jiangsu-bevel per post ontving. Op 8 mei 2026 heeft zij daartegen beroep aangetekend. Zij heeft formele verweren gevoerd en toegelicht dat het Bevel en de beschikkingen van de Ondernemingskamer geen discriminatoire maatregelen zijn.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19</nr>
+      <para>Op 7 mei 2026 heeft Wingtech c.s. in China een procedure aanhangig gemaakt tegen Nexperia, [bestuurder/CLO] , [COO] , [CFO] en ITEC B.V. (de <emphasis role="bold">Dongguan-procedure</emphasis>; de gedaagde partijen gezamenlijk: de <emphasis role="bold">Dongguan-gedaagden</emphasis>). Wingtech c.s. vordert samengevat een verklaring voor recht dat het Bevel, de beslissingen van de Ondernemingskamer en de uitvoering daarvan “<emphasis role="italic">discriminatory restrictive measures taken by a foreign country</emphasis>” behelzen. Zij vordert dat Nexperia wordt veroordeeld tot het intrekken van de enquêteprocedure en dat alle Dongguan-gedaagden wordt gelast alle nodige stappen te ondernemen om het Bevel te doen eindigen. Indien de Dongguan-gedaagden daaraan niet (kunnen) voldoen, wordt het Dongguan Gerecht verzocht te oordelen dat Nexperia Holding alle aandelen in Nexperia NL onvoorwaardelijk dient over te dragen aan Wingtech; dat Nexperia NL al haar aandelen in haar dochtervennootschappen (waaronder Nexperia China, Nexperia (Wuxi) Ltd., Nexperia (Shanghai) Ltd. en Nexperia Technology (Shanghai) Limited) onvoorwaardelijk dient over te dragen aan Wingtech; en dat ITEC B.V. haar aandelen in haar dochterondernemingen (waaronder ITEC Technology (Wuxi) Ltd.) onvoorwaardelijk dient over te dragen aan Wingtech. Tot slot vordert Wingtech c.s. schadevergoeding, vooralsnog begroot op CNY 8 miljard (ruim € 1 miljard). Volgens Wingtech c.s. heeft de Nederlandse Staat met het Bevel zijn beleid afgestemd met dat van de Verenigde Staten. Het Bevel en de beschikkingen van de Ondernemingskamer houden volgens haar beperkende discriminerende maatregelen in die een gevaar vormen voor de belangen van China; de Dongguan-gedaagden hebben dit beleid actief gefaciliteerd en geassisteerd bij de uitvoering ervan, aldus Wingtech c.s. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20</nr>
+      <para>Op 8 mei 2026 heeft Yuching cassatieberoep ingesteld tegen de Beschikking en de beschikking van 17 februari 2026; in die zaak wordt op 18 december 2026 arrest verwacht. Daarvoor had Yuching al cassatie ingesteld tegen de eerdere beschikkingen van de Ondernemingskamer in deze zaak.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21</nr>
+      <para>Op 21 en 23 mei 2026 heeft Nexperia haar financiële <emphasis role="italic">MEC closing</emphasis> (gedetailleerde maandcijfers) over de maanden februari tot en met april 2026 toegezonden aan (de advocaten van) Wingtech. Vanaf dat moment heeft Nexperia haar <emphasis role="italic">MEC closing</emphasis> telkens binnen een maand gedeeld met Wingtech, evenals haar kwartaalresultaten. De meest recente <emphasis role="italic">MEC closing</emphasis> over september 2026 is op 16 oktober 2026 aan Wingtech verzonden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22</nr>
+      <para>Op 24 mei 2026 is namens Wingtech afwijzend gereageerd op de voorstellen van de OK-functionarissen van 8 april 2026 (2.15). De OK-functionarissen hebben op 30 mei 2026 geantwoord. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23</nr>
+      <para>Op 29 juni 2026 heeft Nexperia bezwaar gemaakt tegen de bevoegdheid van het Dongguan Gerecht in de Dongguan-procedure. Volgens Nexperia hebben alle kernfeiten en gedragingen zich in Nederland afgespeeld en worden zij beheerst door Nederlands recht. De zaak hangt volgens Nexperia nauw samen met de lopende Nederlandse procedures bij de Ondernemingskamer en de Hoge Raad. De Dongguan-procedure zou volgens Nexperia kunnen leiden tot tegenstrijdige uitspraken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.24</nr>
+      <para>Op 30 juni en 1 juli 2026 hebben fysieke besprekingen tussen de OK-functionarissen en vertegenwoordigers van Wingtech plaatsgevonden in Singapore. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.25</nr>
+      <para>Op 9 juli 2026 hebben verschillende Nexperia-vennootschappen (onder andere Nexperia Germany GmbH, ITEC B.V. en Nexperia Philippines Inc.) aansprakelijkstellingen gestuurd aan Chinese dochtervennootschappen (onder andere Nexperia China en ITEC Technology (Wuxi) Ltd.), waarin deze dochtervennootschappen worden gemaand intragroepsovereenkomsten na te komen. Zij worden aansprakelijk gehouden voor eventuele uit niet-nakoming voortvloeiende schade. Aan de aangeschreven Chinese dochtervennootschappen wordt in de brieven verweten dat zij zich van de Nexperia-groep afsplitsen. Het totaalbedrag waarop de verschillende Chinese dochtervennootschappen aanspraak maken is ongeveer USD 100 miljoen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.26</nr>
+      <para>Bij brief van 4 augustus 2026 heeft Nexperia China bepaalde individuen, die volgens Nexperia China deel uitmaken van het senior managementteam van Nexperia NL, gesommeerd om niet in strijd te handelen met het Jiangsu-bevel en hun verzekerd dat, als zij toch in strijd met dat bevel handelen, zij volledig aansprakelijk zullen worden gehouden en zij gevangenisstraf riskeren. Nexperia NL heeft in reactie hierop bij brief van 14 augustus 2026 aan Nexperia China verzocht niet meer met de individuen, die volgens haar oud-werknemers zijn, te corresponderen over het Jiangsu-bevel. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.27</nr>
+      <para>Op 7 augustus 2026 heeft een digitale bespreking tussen de OK-functionarissen en vertegenwoordigers van Wingtech plaatsgevonden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.28</nr>
+      <para>Op 14 augustus 2026 heeft Reiz Law Firm, een Chinees advocatenkantoor, in opdracht van Nexperia en de OK-functionarissen een analyse verstrekt over relevante aangelegenheden ten aanzien van Chinees (financieel toezicht)recht die relevant zijn voor het bereiken van een langetermijnoplossing.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.29</nr>
+      <para>Op 13 augustus 2026 heeft het Dongguan Gerecht op verzoek van Wingtech c.s. in de Dongguan-procedure een (met beslag vergelijkbare) bewarende maatregel getroffen: zij heeft vermogensbestanddelen van Nexperia NL en haar dochteronderneming ITEC B.V. bevroren tot een bedrag van ruim CNY 2 miljard (ruim € 285 miljoen). Wingtech heeft voor een vergelijkbaar bedrag zekerheid gesteld voor het geval Nexperia schade zou lijden door de maatregel. Nexperia NL en ITEC B.V. hebben tegen deze conserverende maatregel bezwaar gemaakt. Op dit bezwaar is nog niet beslist. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.30</nr>
+      <para>Op 15 augustus 2026 heeft Wingtech haar cijfers over het eerste semester van 2026 gepubliceerd. Daarin staat dat Wingtech nog slechts de Chinese entiteiten uit de Nexperia-groep consolideert, omdat zij alleen over die entiteiten nog ‘<emphasis role="italic">effective control</emphasis>’ uitoefent.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.31</nr>
+      <para>Omdat Wingtech behoefte had aan informatie over de positie van de Minister, heeft EZK op verzoek van de OK-functionarissen bij brief van 18 augustus 2026 zijn positie met betrekking tot Nexperia uiteengezet. Uit deze brief, die door EZK ook is gedeeld met het Chinese Ministerie van Handel, blijkt onder meer dat EZK Nexperia, Wingtech en de OK-functionarissen aanmoedigt om tot een langetermijnoplossing te komen. In de brief worden enkele randvoorwaarden voor een oplossing genoemd, waaronder voldoende interne <emphasis role="italic">checks &amp; balances</emphasis>, het niet van toepassing zijn van de <emphasis role="italic">50%-rule</emphasis> en toegang van Nexperia tot Europese en nationale subsidieprogramma’s.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.32</nr>
+      <para>Op 24 augustus 2026 is een rapport verschenen van McKinsey &amp; Company, opgesteld in opdracht van Nexperia, met daarin een onder klanten van Nexperia uitgevoerde <emphasis role="italic">customer survey</emphasis>.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.33</nr>
+      <para>Op 31 augustus 2026 heeft Nexperia een kortgedingprocedure tegen Nexperia China bij de rechtbank Den Haag aangevraagd. De dagvaarding is op 10 september 2026 uitgebracht. Daarin vordert Nexperia dat het Nexperia China wordt verboden (i) zich op het Jiangsu-bevel te beroepen en (ii) inbreuk te maken op haar Benelux-merkrechten en Uniemerkrechten, één en ander op straffe van verbeurte van dwangsommen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.34</nr>
+      <para>Op 7 september 2026 heeft de (Chinese) advocaat van Nexperia China aan een van de rechters in de Jiangsu-procedure geschreven dat de mondelinge behandeling van dit kort geding in Den Haag op 5 oktober 2026 zal plaatsvinden en verzocht (in beëdigde vertaling): </para>
+      <para />
+      <parablock>
+        <para>“that the Court take appropriate measures to facilitate the enforcement of its Civil Ruling and to obstruct the proceedings in the Netherlands.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.35</nr>
+      <para>Bij e-mail van 8 september 2026 heeft leverancier DXC aan Nexperia laten weten dat zij haar contract met Nexperia niet zal verlengen tot na 10 november 2026, als per die datum de <emphasis role="italic">50%-rule</emphasis> weer zou gaan gelden, wat op dat moment de verwachting was. DXC vervolgt haar e-mail aldus:</para>
+      <para />
+      <parablock>
+        <para>“Are you aware of any developments, changes in ownership structure, regulatory guidance, licensing arrangements, or other factors that Nexperia believes could impact the applicability of the BIS 50% Affiliates Rule going forward?</para>
+        <para>Should there be any material changes to the regulatory framework or Nexperia's status, we would of course be prepared to review the situation based on the facts available at that time.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.36</nr>
+      <para>Op 9 en 10 september 2026 hebben in Kuala Lumpur, Maleisië, besprekingen plaatsgevonden tussen de OK-functionarissen en vertegenwoordigers van Wingtech. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.37</nr>
+      <parablock>
+        <para>Op 11 september 2026 heeft Wingtech c.s. in de Dongguan-procedure aan de Chinese rechter verzocht – vooruitlopend op de beoordeling van de vorderingen vermeld in 2.19 – voorlopige voorzieningen (<emphasis role="italic">injunctions</emphasis>) te treffen tegen de Dongguan-gedaagden. Het verzoek van Wingtech c.s., zoals nadien op verzoek van het Dongguan Gerecht verduidelijkt, strekt ertoe dat aan de Dongguan-gedaagden wordt verboden:</para>
+        <para>1. enig belang in Nexperia of enig belang dat Nexperia NL (direct of indirect) in andere vennootschappen houdt, te verkopen, te laten verwateren, over te dragen, te vervreemden of te bezwaren;</para>
+        <para>2. enig recht van intellectuele eigendom waarop Nexperia of ITEC B.V. rechthebbende is of dat Nexperia of ITEC B.V. mag gebruiken, te verkopen, over te dragen, te vervreemden of te bezwaren;</para>
+        <para>3. enig vermogensbestanddeel van Nexperia of ITEC B.V. of waarover zij zeggenschap hebben over te dragen, te vervreemden of te bezwaren;</para>
+        <para>Hieraan is kort gezegd ten grondslag gelegd dat Wingtech c.s. onherstelbare schade zal lijden als niet onmiddellijk wordt ingegrepen, omdat door de Dongguan-gedaagden een onteigeningsproces in gang is gezet dat al vergevorderd is. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Nexperia is van deze procedure op 29 september 2026 op de hoogte geraakt en heeft op 9 oktober 2026 een verweer ingediend.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.38</nr>
+      <para>In een memorandum getiteld “<emphasis role="italic">Why Nexperia Is Currently Not Bankable” </emphasis>gedateerd 14 september 2026 van WALBING, een financieel adviseur van Nexperia, staat onder meer: </para>
+      <para />
+      <parablock>
+        <para>“Nexperia’s credit profile supports the transaction. (…). Every financing party that has withdrawn did so for one reason: Nexperia is majority-owned by Wingtech, which the U.S. Department of Commerce added to the Entity List in December 2024. Under the BIS Affiliates Rule, an entity owned 50 percent or more by a listed party is itself subject to the Entity List restrictions. That rule is suspended, not repealed. It returns to force on November 10, 2026.</para>
+        <para>No lender is pricing Nexperia’s credit risk. Every lender is pricing the risk that U.S. export-control law changes the legal character of its own exposure after it funded.” </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.39</nr>
+      <para>Op 15 september 2026 heeft het Dongguan Gerecht het jurisdictiebezwaar van Nexperia (zie 2.23) verworpen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.40</nr>
+      <para>Op 17 september 2026 hebben Nexperia en het Indiase Tata Electronics een strategisch partnership aangekondigd om samen te werken op het gebied van halfgeleidersfabricage. Nexperia beoogt daarmee haar toeleveringsketen robuuster en (geo-)diverser te maken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.41</nr>
+      <para>Bij e-mail van 21 september 2026 heeft de OK-bestuurder, mede namens de OK-beheerder, een e-mail gestuurd aan Wingtech, waarin hij uiteenzet een marktverkenning te zullen houden met het oog op het bereiken van een langetermijnoplossing. Voor het geval Wingtech zich niet met deze volgende stap kan verenigen, heeft hij Wingtech in overweging gegeven zich hierover tot de Ondernemingskamer te wenden. Wingtech heeft bij e-mail van 26 september 2026 afwijzend gereageerd en haar bezwaren tegen de gang van zaken uiteengezet. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.42</nr>
+      <para>Bij brief van 28 september 2026 heeft de Minister het Bevel nogmaals verlengd en tegelijkertijd grotendeels opgeschort tot 20 september 2027. Als toelichting vermeldt de Minister: </para>
+      <para />
+      <parablock>
+        <para>“Ik stel vast dat een langetermijnoplossing thans nog niet is bereikt, waardoor de voorzienings- en leveringszekerheid van de producten van de Nexperia-groep voor de Nederlandse en Europese markt niet is verzekerd. Bovendien zijn er geen tekenen dat het gedrag dat aanleiding vormde voor het bevel niet zou terugkeren indien de maatregelen van de Ondernemingskamer zouden vervallen. Daarmee vormt de verplaatsing van cruciale bedrijfsprocessen nog steeds een reëel risico. De onderliggende publieke belangen die ik met mijn bevel dien, zijn dan ook nog onverminderd in het geding. (…) Tegelijkertijd wil ik nader diplomatiek overleg de ruimte geven door de eerdere opschorting eveneens te verlengen. Mede door de door de Ondernemingskamer getroffen voorlopige maatregelen, zie ik, zoals gemotiveerd in mijn eerdere besluiten, ruimte om het bevel opgeschort te houden. (…).”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.43</nr>
+      <para>Op 29 september 2026 heeft het Jiangsu Gerecht het beroep van Nexperia tegen het Jiangsu-bevel (zie 2.18) afgewezen. In een machinevertaling van deze uitspraak staat ter motivering van deze afwijzing onder meer: </para>
+      <para />
+      <parablock>
+        <para>“[T]he motive for the administrative order and the series of rulings on the Dutch side was not simply an internal commercial dispute between the two companies. In substance they interfered with the normal business operations of Nexperia Netherlands and its affiliated entities, and are suspected of constituting discriminatory restrictive measures against a Chinese enterprise. Against this background, Nexperia Netherlands' obstruction, on the grounds of an intellectual property dispute, of the supply of services and products by ATX and others to Nexperia China, and its interruption of performance of the existing licence agreement between it and Nexperia China, were not based on normal commercial considerations. They objectively had the effect of advancing and assisting the implementation of discriminatory restrictive measures, and are suspected of implementing or assisting in implementing discriminatory restrictive measures taken by the Netherlands against a Chinese enterprise. Nexperia Netherlands argues that this case does not involve foreign discriminatory restrictive measures and that it has not implemented or assisted in implementing them, on the grounds that the dispute is merely an internal commercial dispute between Nexperia Netherlands and Nexperia China and that its notices were preventive compliance communications. That argument is contrary to the facts and is not accepted.” </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Diezelfde dag heeft het Jiangsu Gerecht Nexperia NL een boete opgelegd van CNY 58 miljoen (omgerekend € 7,8 miljoen) wegens niet naleving van het Jiangsu-bevel in de periode van 4 mei tot en met 30 juni 2026.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.44</nr>
+      <para>Op verzoek van de OK-functionarissen heeft strategisch adviseur Flint Global op 7 oktober 2026 geadviseerd over de vraag naar de regulatoire gevolgen van een Chinees aandeelhouderschap van Nexperia in de VS, de EU, Nederland, Duitsland en het VK.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.45</nr>
+      <para>Op verzoek van Nexperia heeft advocatenkantoor Akin Gump op 8 oktober 2026 geadviseerd over het Amerikaanse wetgevings- en handhavingslandschap met betrekking tot Nexperia. Nexperia heeft Wingtech over de conclusies van die analyse geïnformeerd.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.46</nr>
+      <para>Op 8 oktober 2026 heeft Nexperia een procedure aanhangig gemaakt bij de rechtbank Amsterdam tegen [bestuurder/CEO] , Wingtech, Nexperia China en Nexperia (Shanghai) Ltd. Nexperia vordert, kort gezegd, een verklaring voor recht dat voornoemde (rechts)personen onrechtmatig hebben gehandeld jegens Nexperia door onder andere het Chinese deel van Nexperia naar zich toe te trekken en de door Ondernemingskamer getroffen voorzieningen te ondermijnen, en wanprestatie jegens Nexperia hebben gepleegd door bepaalde intragroepsovereenkomsten niet na te komen. Nexperia verzoekt de betreffende (rechts)personen te veroordelen tot betaling van de als gevolg van hun onrechtmatig handelen en gepleegde wanprestatie geleden schade van USD 2 miljard, althans vergoeding van de door Nexperia geleden schade als op te maken bij staat.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.47</nr>
+      <para>Bij kortgedingvonnis van 2 november 2026 (zoals hersteld bij herstelvonnis van 5 november 2026) heeft de voorzieningenrechter bij de rechtbank Den Haag uitspraak gedaan in het kort geding dat Nexperia NL had aangespannen tegen Nexperia China (ECLI:NL:RBDHA:2026:32607; zie 2.33). De voorzieningenrechter heeft Nexperia China veroordeeld zich per direct binnen de EU te onthouden zich te beroepen op het Jiangsu-bevel, de tenuitvoerlegging daarvan te vorderen, te bewerkstelligen of na te streven of anderszins van het Jiangsu-bevel gebruik te maken, op verbeurte van een onmiddellijk opeisbare dwangsom van € 1 miljoen voor iedere dag waarop Nexperia China (gedeeltelijk) in strijd handelt met deze veroordeling, met een maximum van € 100 miljoen. Naar het voorlopig oordeel van de voorzieningenrechter rust er op Nexperia NL geen contractuele beperking om zich in rechte jegens Nexperia China te beroepen op haar rechten van intellectueel eigendom en is het handhaven van de door het Jiangsu-gerecht afgegeven <emphasis role="italic">anti-suit injunction</emphasis> onrechtmatig jegens Nexperia NL. Toegang tot de rechter is een fundamenteel recht dat wordt gewaarborgd door (onder meer) art. 6 EVRM. Een dergelijke inperking moet een wettelijke basis en een legitiem doel hebben, alsmede voldoen aan de eisen van voorzienbaarheid en proportionaliteit. Het Jiangsu-bevel voldoet niet aan deze vereisten, aldus de voorzieningenrechter.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.48</nr>
+      <para>Het Dongguan Gerecht heeft bij uitspraak van 2 november 2026 de door Wingtech gevraagde voorlopige voorzieningen als vermeld in 2.37 toegewezen op straffe van een boete van CNY 100.000 (ruim € 13.000) per dag vanaf de dag dat het verbod wordt overtreden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.49</nr>
+      <para>De aangekondigde samenwerking tussen Nexperia en Tata Electronics (2.40) is voor Wingtech c.s. reden geweest om Tata Electronics op 5 november 2026 een sommatiebrief te sturen, met Nexperia in kopie. In de brief staat onder meer:</para>
+      <para />
+      <parablock>
+        <para>“[Wingtech c.s.] believe that the Cooperation involves the transfer of Nexperia product technology, manufacturing processes and production know-how to manufacturing operations in India, including the provision or use of core technical materials such as product designs, process parameters, assembly and testing schemes, and test programs. (…) [Wingtech c.s.] maintain that the underlying proprietary interests in the relevant patents and patent applications, trade secrets, integrated circuit layout-designs, software copyrights and other intellectual property centrally registered in or held under Nexperia’s name should belong to [Wingtech c.s.], and that Nexperia has no authority, without [Wingtech’s] consent, to transfer or disclose the relevant intellectual property and technical materials to third parties of license their use.” </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Wingtech c.s. sommeert Tata Electronics tot (onder meer) het staken van (i) het ontvangen, gebruiken en verspreiden van de genoemde rechten van intellectuele eigendom en technische materialen en (ii) gedragingen die (bijdragen aan) de uitvoering van discriminatoire maatregelen tegen Wingtech c.s., en kondigt rechtsmaatregelen aan voor het geval Tata Electronics in strijd met de sommatie handelt.  </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.50</nr>
+      <para>Naar Nexperia, Wingtech c.s. en de Staat ten tijde van de mondelinge behandeling verwachtten, zal de opschorting van de <emphasis role="italic">50%-rule</emphasis> met twee maanden worden verlengd tot 10 januari 2027. EZK verwachtte op dat moment dat de opschorting van de <emphasis role="italic">50%-rule</emphasis> daarna niet meer zal worden verlengd.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>De stellingen van partijen</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <parablock>
+        <para>Nexperia en de OK-bestuurder, daarin gesteund door de OK-beheerder en EZK, verzoeken de Ondernemingskamer om bij wijze van (aanvullende) onmiddellijke voorziening te bepalen dat Wingtech c.s., Nexperia China, [bestuurder/CEO] , [echtgenote bestuurder/CEO] , [president Wingtech] , [chairwoman Wingtech] en [bestuurder Wingtech] : </para>
+        <para>- de uitvoering van de taken en bevoegdheden van de OK-functionarissen, daaronder begrepen het onderzoeken van een mogelijke langetermijnoplossing voor de bij Nexperia ontstane situatie, moeten gehengen en gedogen;</para>
+        <para>- zich dienen te onthouden van (het voorzetten van) gedragingen en uitlatingen die de uitvoering van de taken en werkzaamheden van de OK-functionarissen kunnen frustreren of bemoeilijken of waarmee de positie en bevoegdheden van de OK-functionarissen overeenkomstig Nederlands recht en de beschikkingen van de Ondernemingskamer in twijfel worden getrokken dan wel worden ondermijnd; en</para>
+        <para>- zich dienen te onthouden van (het voorzetten van) gedragingen en uitlatingen die Nexperia, waaronder haar bestuurders en senior management, belemmeren in de normale bedrijfsvoering binnen de Nexperia-groep, alsmede in contacten met bestaande en potentiële (handels)partners van de Nexperia-groep, waaronder begrepen maar niet beperkt tot contacten over commerciële samenwerking, de uitbreiding van productiecapaciteit en IP-licenties, of in het beschikken over vermogensbestanddelen van entiteiten binnen de Nexperia-groep.</para>
+        <para>Nexperia verzoekt de Ondernemingskamer daarbij te bepalen dat Wingtech c.s. en Nexperia China ieder zelfstandig dwangsommen ten gunste van Nexperia zullen verbeuren van <?linebreak?>€ 10 miljoen voor elke dag na de beschikkingsdatum waarop zij het gebod of verbod hebben overtreden, een en ander tot een maximum van € 100 miljoen voor ieder van Yuching, Wingtech en Nexperia China. Ten aanzien van [bestuurder/CEO] , [echtgenote bestuurder/CEO] , [president Wingtech] , [chairwoman Wingtech] en [bestuurder Wingtech] verzoekt Nexperia de Ondernemingskamer de hoogte van de dwangsommen in goede justitie te bepalen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>Als toelichting heeft Nexperia samengevat het volgende naar voren gebracht. In haar Beschikking heeft de Ondernemingskamer overwogen dat de toestand van Nexperia vraagt om rust ten behoeve van herstel van de interne verhoudingen en de productieketen. Dat vereist een bestuur dat niet wordt belemmerd door het geschil tussen de onderdelen van de multinationale onderneming van Nexperia en haar aandeelhouder. De gang van zaken sinds 11 februari 2026 laat echter zien dat (nog steeds) sprake is van een effectieve tweesplitsing tussen haar Chinese dochtervennootschappen enerzijds en de Nexperia-<emphasis role="italic">Rest of World</emphasis> anderzijds. Nexperia heeft al een jaar feitelijk geen zeggenschap over haar Chinese dochtervennootschappen. Gesprekken met Wingtech c.s. leiden niet tot een (gezamenlijke visie op een) oplossing. Integendeel: Wingtech c.s. belemmert met haar feitelijk handelen – het afgescheiden houden van de Chinese bedrijfsactiviteiten, het via die activiteiten en WSS concurreren met Nexperia en het intimideren van klanten en werknemers – en verschillende procedures Nexperia in haar normale bedrijfsuitvoering. Ook belemmert zij daarmee de OK-functionarissen in de uitvoering van hun taak en daarmee de effectiviteit van de door de Ondernemingskamer getroffen onmiddellijke voorzieningen. De handelwijze van Wingtech c.s. staat dan ook in de weg aan de rust die noodzakelijk is om de interne verhoudingen en de wereldwijde productieketen te herstellen. Het had op de weg van Wingtech c.s. gelegen om enig bezwaar tegen het handelen van de OK-functionarissen of het effect van de andere door de Ondernemingskamer getroffen voorzieningen aan de Ondernemingskamer voor te leggen, in plaats van op oneigenlijke gronden procedures in China te entameren. De verzochte onmiddellijke voorziening strekt ertoe om de effectiviteit van de eerder getroffen voorzieningen te waarborgen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>De OK-bestuurder steunt en onderschrijft het verzoekschrift van Nexperia en heeft het volgende toegevoegd. Ook in de gegeven complexe omstandigheden dient de OK-bestuurder zich bij de uitvoering van zijn taak te laten leiden door het belang van (het bevorderen van het bestendige succes van) Nexperia en haar onderneming, waarbij hij rekening moet houden met de belangen van al degenen die bij Nexperia en haar onderneming betrokken zijn. Daartoe behoren vanzelfsprekend ook de belangen van Wingtech c.s. Tot zijn bestuurstaak rekent hij het adresseren van het toekomstperspectief van Nexperia. Vanaf zijn benoeming heeft hij met de OK-beheerder gepoogd een minnelijke langetermijnoplossing te bereiken met Wingtech c.s. Tot op heden is het bereiken van een dergelijke oplossing niet gelukt en geeft [bestuurder/CEO] , die samen met zijn echtgenote het bestuur van Yuching vormt, ook persoonlijk niet thuis. Op basis van onder andere input vanuit Nexperia, klanten, overheden, leveranciers, adviezen van externe adviseurs en gelet op de steeds verdere escalatie vanuit (Nexperia) China, zijn de OK-functionarissen tot de voorlopige conclusie gekomen dat het belang van Nexperia vergt dat de aandeelhoudersstructuur van Nexperia op korte termijn wordt herzien – in het ergste geval onvrijwillig. Tegen deze achtergrond hebben de OK-functionarissen besloten een zorgvuldige marktverkenning in gang te zetten, waarbij vanwege de standpunten van Wingtech c.s. ook aan potentiële investeerders wordt gevraagd onder welke voorwaarden zij geïnteresseerd zijn in een minderheidsbelang in Nexperia. Wingtech c.s. beogen dit proces te frustreren en ook in meer algemene zin belemmeren zij de OK-functionarissen in hun taak en Nexperia in haar reguliere bedrijfsuitvoering, onder meer doordat Wingtech de controle over de Chinese dochtervennootschappen heeft overgenomen. De voorziening is volgens de OK-bestuurder noodzakelijk om de effectiviteit van de onmiddellijke voorzieningen alsmede de (normale) bedrijfsuitoefening van Nexperia te beschermen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>De OK-beheerder steunt de verzoeken. De OK-beheerder heeft erop toegezien dat Wingtech c.s. voldoende is geïnformeerd (in hoedanigheid van aandeelhouder van Nexperia) en ook hebben de accountants van Nexperia tijd vrijgemaakt om Wingtech te assisteren bij het opstellen van haar jaarrekening, terwijl Wingtech c.s. niet bereid is informatie te verstrekken over de Chinese Nexperia-ondernemingen ten behoeve van de jaarstukken van Nexperia. De OK-beheerder rekent het tot zijn taak om de waarde van de door hem beheerde aandelen te behouden, ook in het belang van Wingtech c.s. Daarom hebben de OK-functionarissen besloten tot een vervolgstap, het peilen van interesse in de markt in een meerderheids- of minderheidsbelang in Nexperia buiten China, zonder dat al besloten is of er op een bepaalde transactie zal worden aangestuurd. Wingtech c.s. brengt volgens de OK-beheerder schade toe aan de Nexperia en haar onderneming. Daarbij wijst hij op de rol van Wingtech c.s. bij het schisma tussen de Chinese dochtervennootschappen en de rest van de Nexperia-groep en op de voornemens die blijken uit de in de Dongguan-procedure verzochte <emphasis role="italic">injunction</emphasis>. Dit geldt in het bijzonder omdat Wingtech c.s. de mogelijkheid is geboden om de keuze voor de vervolgstap aan de Ondernemingskamer als het geëigende forum voor te leggen. Daarbij wijst de OK-beheerder op artikel 5 van de op 1 juli 2026 in China van kracht geworden <emphasis role="italic">Regulation on Outbound Investment</emphasis>: </para>
+      <para />
+      <parablock>
+        <para>“Investors engaging in outbound investment and related activities shall comply with laws, regulations and international practices; respect local customs and cultural traditions; observe business ethics; act with integrity and compete fairly; fulfil social responsibilities; and safeguard the national image.” </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>De OK-beheerder meent dat de gevraagde onmiddellijke voorzieningen kunnen bijdragen aan het bereiken van een (liefst vrijwillige) langetermijnoplossing. Hij benadrukt dat van <emphasis role="italic">side picking</emphasis> door de OK-functionarissen geen sprake is: de (geopolitieke) opstelling van China en de VS en de mogelijke gevolgen van regelgeving aldaar zijn voor de OK-functionarissen feitelijke gegevens waarover zij geen waardeoordeel hebben, maar waarmee zij rekening hebben te houden en waarvan zij de risico’s dienen af te wegen bij het behartigen van de belangen van Nexperia. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>De Minister steunt de verzoeken. De Minister heeft Nexperia sinds 2021 op diverse manieren gesteund en is dat sinds het ingrijpen van de Ondernemingskamer blijven doen. De Minister heeft met bezorgdheid kennisgenomen van de ontwikkelingen zoals in het verzoekschrift van Nexperia uiteengezet. De Minister meent dat de opstelling van Wingtech c.s. en haar vertrouwelingen Nexperia schaadt en (het werk van) de OK-functionarissen ondermijnt. Wingtech c.s. en/of andere partijen dienen toegang te blijven houden tot de Chinese rechter voor zover het gaat om kwesties die tot de competentie van de Chinese rechter behoren, zoals, in algemene zin aangelegenheden die zich afspelen op het Chinese territoir. Evenwel geldt voor de thans voorliggende vragen, die de door het Nederlands recht beheerste<emphasis role="italic"> governance</emphasis> van Nexperia betreffen, dat de Ondernemingskamer de bevoegde instantie is om te oordelen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <parablock>
+        <para>Wingtech c.s. heeft gemotiveerd verweer gevoerd en voert samengevat het volgende aan. </para>
+        <para>a. De verzochte onmiddellijke voorzieningen staan op gespannen voet met het internationaal recht en het enquêterecht. Het internationaal aanvaarde uitgangspunt van <emphasis role="italic">judicial comity</emphasis> (<emphasis role="italic">comity of courts</emphasis>) verlangt terughoudendheid bij het opleggen van maatregelen die weliswaar formeel zijn gericht tegen een partij, maar materieel ingrijpen in procedures voor een buitenlandse rechter. Voor zover de verzochte voorziening neerkomt op een <emphasis role="italic">anti-suit injunction</emphasis> staat deze overduidelijk op gespannen voet met dit beginsel. Dat geldt te meer omdat Wingtech c.s. op grond van het Chinese recht verplicht is een procedure te entameren vanwege de tegen Wingtech c.s. getroffen discriminatoire maatregelen. Ook is het enquêterecht territoriaal beperkt, en dus niet op Wingtech c.s. van toepassing, zodat geen voorzieningen tegen haar kunnen worden getroffen. Verder moet worden bedacht dat de gevraagde <emphasis role="italic">anti-suit injunction</emphasis> een vermogensrechtelijke vordering betreft waarvoor in een enquêteprocedure geen plaats is. </para>
+        <para>b. De verzochte voorzieningen kunnen gelet op het verstrekkende karakter ervan niet getroffen worden binnen de kaders van art. 2:349a lid 2 BW, art. 17 lid 2 Grondwet, art. 6 en 10 EVRM en art. 1 Eerste Protocol bij het EVRM.</para>
+        <para>c. De formulering van de (noodzakelijkheid van de) voorzieningen is zo onbepaald en breed, dat onduidelijk is wat van Wingtech c.s. wordt verwacht en dat het onmogelijk zal zijn om vast te stellen of zij aan een gebod voldoen. Nu niet is voldaan aan het bepaalbaarheidsvereiste dat besloten ligt in art. 278 lid 1 Rv zijn de gevraagde voorzieningen niet toewijsbaar; Nexperia heeft de strekking van de voorziening ook niet nader toegelicht of uitgelegd. </para>
+        <para>d. De gevraagde onmiddellijke voorzieningen dienen op grond van een belangenafweging te worden afgewezen. Bij die belangenafweging komt namelijk groot gewicht toe aan het agressieve optreden van Nexperia en de OK-functionarissen. Nexperia en de OK-functionarissen hebben onvoldoende duidelijk gemaakt welk gerechtvaardigd belang zij hebben bij hun verzoek, dat sterk lijkt op een reactie op de Dongguan-procedure, terwijl Wingtech c.s. een groot belang heeft bij afwijzing. Immers zouden de voorzieningen Wingtech c.s. belemmeren in haar mogelijkheden om haar gerechtvaardigde belangen te beschermen, terwijl Nexperia wel vrij zou zijn om op iedere mogelijke wijze aansprakelijkheden te construeren. </para>
+        <para>e. Het verzoek houdt, anders dan artikel 2:349a lid 2 BW vereist, geen verband met de blijkens de Beschikking aanwezig geachte gronden voor twijfel aan een juist beleid en een juiste gang van zaken, te weten het handelen van [bestuurder/CEO] in strijd met een verhoogde zorgplicht bij tegenstrijdig belang. </para>
+        <para>f. De verzochte dwangsommen zijn disproportioneel en dienen een doel – neutralisatie van de economische aanspraken van Wingtech c.s. op Nexperia – dat niet gerespecteerd dient te worden. Bovendien zullen de dwangsommen tot executiegeschillen leiden vanwege onder meer de onbepaaldheid van de voorzieningen. Overigens biedt het enquêterecht voor de (punitieve) dwangsommen geen basis. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>Namens [bestuurder/CEO] is op zitting aangevoerd dat Nexperia onvoldoende concreet heeft uiteengezet welke feiten een tot hem gerichte onmiddellijke voorziening rechtvaardigen. Niet is gebleken dat [bestuurder/CEO] betrokken is geweest bij de hem verweten gedragingen. Volgens zijn advocaten heeft hij afstand genomen en houdt hij zich om gezondheidsredenen niet bezig met de activiteiten van Wingtech, WSS, Nexperia of aan haar gelieerde entiteiten, ook niet met Nexperia China. [bestuurder/CEO] bekleedt geen functie bij Wingtech, is niet betrokken bij haar bedrijfsvoering en was evenmin betrokken bij het benaderen van klanten of medewerkers van Nexperia. Evenmin heeft hij daartoe opdracht gegeven. Ook is hij niet bij de procedure in Dongguan betrokken. Sinds zijn schorsing heeft hij geen publieke uitlatingen gedaan. Daarom bestaat er geen aanleiding of belang om de verzochte geboden en verboden aan hem op te leggen, laat staan om daaraan een dwangsom te verbinden. Voor het overige sluit [bestuurder/CEO] zich aan bij het verweer van Wingtech c.s.</para>
+      <para />
+      <para>
+        <?linebreak?>
+      </para>
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>Beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Uitgangspunten bij de beoordeling</emphasis>
+      </para>
+    </parablock>
+    <paragroup>
+      <nr>4.1</nr>
+      <parablock>
+        <para>Bij de beoordeling dient tot uitgangspunt dat het startpunt van het geschil niet is gelegen in het enquêteverzoek dat namens Nexperia Holding is ingediend, maar in de gedragingen die aanleiding hebben gegeven tot twijfel aan het beleid en de gang van zaken. In de Beschikking heeft de Ondernemingskamer vanaf maart 2025 vier zelfstandig dragende gronden voor twijfel aan een juist beleid geïdentificeerd: </para>
+        <para>a. De eerste grond betreft de handelwijze van [bestuurder/CEO] vanaf maart 2025, in het bijzonder met betrekking tot de vraag of hij de vereiste verhoogde zorgvuldigheid bij tegenstrijdig belang had betracht (rov. 3.12-3.15 van de Beschikking).</para>
+        <para>b. De tweede grond is gelegen in de wijze waarop in de zomer van 2025 bij Nexperia tot een strategiewijziging is besloten. De Ondernemingskamer heeft benadrukt dat de vrijheid van ondernemerschap mede inhoudt de vrijheid van het bestuur om de strategie vast te stellen (rov. 3.17 van de Beschikking). Verder heeft de Ondernemingskamer onderkend dat het vanuit het perspectief van Wingtech c.s. een verdedigbare inschatting kan zijn geweest, kort gezegd, dat Nexperia uiteindelijk niet gevrijwaard zou kunnen blijven van de nadelige gevolgen van de toepassing van de <emphasis role="italic">50%-rule</emphasis>. De grond voor twijfel betreft niet zozeer de inhoud als wel het proces, namelijk dat niet is gebleken dat aan een risicovolle strategische keuze een gedegen besluitvormingsproces met behoorlijke afweging van de voor- en nadelen, belangen en risico’s ten grondslag heeft gelegen (rov. 3.24 van de Beschikking).</para>
+        <para>c. De derde grond gaat over de intrekking van de betalingsbevoegdheden van de CFO en andere financiële sleutelfunctionarissen en het verlenen van financiële bevoegdheden aan personen zonder financiële ervaring op een wijze die grenst aan roekeloosheid (rov. 3.26-3.29 van de Beschikking).</para>
+        <para>d. De vierde grond betreft, kort gezegd, het schisma dat is ontstaan tussen de Chinese dochtervennootschappen en Nexperia <emphasis role="italic">Rest of World</emphasis>. Dit schisma ontstond nadat de Ondernemingskamer op basis van een voorlopig oordeel had ingegrepen, welk voorlopig oordeel in de Beschikking grotendeels is gehandhaafd (rov. 3.30-3.31 van de Beschikking).</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <parablock>
+        <para>De Ondernemingskamer onderkent dat de geopolitieke context waarin het geschil zich afspeelt een bijzondere is. Tegelijk is de zaak in zoverre ook niet bijzonder, dat de Ondernemingskamer in een zuiver Nederlandse context met een Nederlandse enig aandeelhouder op dezelfde wijze zou hebben ingegrepen, alleen al op basis van de eerste of de derde grond. Er zijn ook voorbeelden waarin de Ondernemingskamer heeft ingegrepen bij een vennootschap met een Nederlandse onderneming en een Nederlandse enig aandeelhouder (zie o.a. ECLI:NL:GHAMS:2022:3139 en ECLI:NL:GHAMS:2023:149, Centric en ECLI:NL:GHAMS:2026:1007, Napoleon). De zaak is evenmin bijzonder waar het erom gaat dat onmiddellijke voorzieningen ook buitenlandse aandeelhouders en andere buitenlandse betrokkenen raken (o.a. ECLI:NL:HR:2024:1893, FM1).</para>
+        <para>De Ondernemingskamer memoreert in dit verband nog dat de overdracht van aandelen ten titel van beheer niet meebrengt dat deze aandelen in goederenrechtelijke zin tot het vermogen van de beheerder gaan behoren. Mede in het licht van art. 1 van het Eerste Protocol bij het EVRM heeft de overdracht ten titel van beheer geen verdergaande gevolgen dan noodzakelijk is voor het daarmee beoogde doel, te weten het bevorderen van sanering en herstel van gezonde verhoudingen binnen de vennootschap. Dit betekent dat de overdracht van aandelen ten titel van beheer bewerkstelligt dat de aan de aandelen verbonden vennootschapsrechtelijke bevoegdheden (waaronder het stem- en vergaderrecht) <emphasis role="italic">tijdelijk</emphasis> zijn overgedragen aan de beheerder, maar dat de overige aandeelhoudersrechten (waaronder het recht op dividend) bij de aandeelhouder zijn gebleven (ECLI:NL:GHAMS:2019:1535). </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <parablock>
+        <para>Yuching heeft ervoor gekozen aandelen te verwerven in een vennootschap die door Nederlands recht wordt beheerst. Daarmee heeft Yuching zich vrijwillig gebonden aan art. 2:8 BW op grond waarvan zij zich als aandeelhouder jegens Nexperia en degenen die krachtens wet en statuten bij de organisatie van Nexperia zijn betrokken dient te gedragen overeenkomstig de eisen van redelijkheid en billijkheid. </para>
+        <para>Hetzelfde geldt voor Wingtech als indirect aandeelhouder en als rechtspersoon die organisatorisch met Nexperia Holding is verbonden (vgl. ECLI:NL:HR:2023:1283, Funda). Die gebondenheid van Wingtech aan art. 2:8 BW vloeit ook eruit voort dat Wingtech zich als indirect aandeelhouder actief jegens Nexperia opstelt en daarmee zelf ervoor kiest zich binnen de vennootschapsorde van Nexperia te bewegen. </para>
+        <para>Wat [bestuurder/CEO] betreft, vloeit zijn gebondenheid aan art. 2:8 BW voort uit zijn hoedanigheid van (geschorste) bestuurder van Nexperia en zijn hoedanigheid van bestuurder van Yuching. Voor [echtgenote bestuurder/CEO] vloeit die gebondenheid voort uit de omstandigheid dat zij samen met haar echtgenoot [bestuurder/CEO] het bestuur van Yuching vormt. Waar Yuching als (indirect) enig aandeelhouder van Nexperia is gebonden aan art. 2:8 BW, geldt dat ook voor [echtgenote bestuurder/CEO] voor zover zij als bestuurder van Yuching bewerkstelligt dat deze zich beweegt binnen de vennootschapsorde van Nexperia. Dit geldt eveneens voor [president Wingtech] als huidige <emphasis role="italic">President</emphasis> van Wingtech. Tot de schorsing van [bestuurder/CEO] was [president Wingtech] bovendien hoofd <emphasis role="italic">CEO office</emphasis> bij Nexperia was zij als zodanig, op instructie van [bestuurder/CEO] , nauw betrokken bij de gedragingen die gegronde redenen tot twijfel aan een juist beleid en een juiste gang van zaken hebben opgeleverd (zie bijv. rov. 2.18, 2.24, 2.56-2.57 Beschikking); voor [chairwoman Wingtech] en [bestuurder Wingtech] vloeit die gebondenheid voort uit hun hoedanigheid van <emphasis role="italic">Chairwoman</emphasis>, respectievelijk bestuurder van Wingtech. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>Tot de doeleinden van het enquêterecht behoort het herstel van gezonde verhoudingen door het treffen van maatregelen van reorganisatorische aard. Dat herstel zou worden ondermijnd indien maatregelen van reorganisatorische aard ongedaan worden gemaakt of  worden ondergraven. Die gedachte ligt ook ten grondslag aan art. 2:357 lid 3 BW, op grond waarvan een door de Ondernemingskamer getroffen voorziening door de rechtspersoon niet ongedaan kan worden gemaakt. Indien de verweerder of een belanghebbende bezwaren heeft tegen een door de Ondernemingskamer getroffen voorziening, kan hij cassatieberoep instellen of – binnen de grenzen van een goede procesorde – een (nieuw) verzoek indienen tot wijziging of intrekking van eerder getroffen voorzieningen. De strekking van het enquêterecht brengt echter mee dat al degenen die behoren tot de kring van art. 2:8 BW zich voor het overige hebben te voegen naar de door de Ondernemingskamer getroffen voorzieningen en dat zij zich onthouden van handelingen die deze voorzieningen zouden frustreren of ondermijnen. Dat geldt dus ook voor Wingtech c.s., [bestuurder/CEO] , [echtgenote bestuurder/CEO] , [president Wingtech] , [chairwoman Wingtech] en [bestuurder Wingtech] . </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Wingtech c.s. en Nexperia China ondermijnen de enquêteprocedure</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <para>In haar jaarrekening 2025 en haar halfjaarcijfers 2026 heeft Wingtech de cijfers van de Chinese dochtervennootschappen geconsolideerd, maar die van de andere Nexperia-entiteiten niet meer (2.16 en 2.30). Daarmee heeft Wingtech uitdrukkelijk te kennen gegeven dat zij in haar eigen visie sinds het onder beheer stellen van de door Yuching gehouden aandelen in Nexperia Holding onverminderd de controle uitoefent over de Chinese dochtervennootschappen (maar niet meer over de rest van de Nexperia-groep). In haar jaarverslag 2025 schrijft Wingtech verder te werken aan een eigen toeleveringsketen voor de Chinese dochtervennootschappen. Naar zeggen van Wingtech zijn de activiteiten van de relevante entiteiten van Nexperia in China in het vierde kwartaal van 2025 ‘overgegaan op onafhankelijke bedrijfsvoering’. Nu deze controle van Wingtech niet kan geschieden via de door haar (indirecte) dochter Yuching gehouden aandelen in Nexperia Holding – deze zijn immers onder beheer gesteld – moet de controle door Wingtech over de Chinese Nexperia-dochters verlopen via andere kanalen en in weerwil van de door de Ondernemingskamer getroffen onmiddellijke voorzieningen. Hiermee strookt ook dat, zoals Nexperia onweersproken heeft gesteld, Nexperia China met ingang van 30 september 2025 is gestopt met het leveren van eindproducten aan Nexperia. Dit heeft een medewerker van Nexperia (<emphasis role="italic">Associate Director Global Logistics</emphasis>) bij e-mail van 3 juni 2026 ook nog eens bevestigd. Hij schrijft: “Last FG shipment from ATDG [Nexperia China, zie 2.71 van de Beschikking, OK] (CN12) was on 30 Sept 2025.”. Wingtech c.s. heeft niet weersproken dat Nexperia China direct concurreert met Nexperia, onder meer via <emphasis role="underline">www.nexperiastore.cn</emphasis> en <emphasis role="underline">www.nexperia-semi.com</emphasis>. Ook weerspreekt Wingtech c.s. niet dat Nexperia aan haar Chinese dochtervennootschappen licenties heeft verstrekt voor zover dat nodig is om eindproducten voor Nexperia te produceren, terwijl de door Wingtech c.s. gecontroleerde Chinese Nexperia-vennootschappen intussen intellectuele eigendomsrechten van Nexperia gebruiken buiten de scope van deze licenties. Verder staat vast dat de Jiangsu-procedure erop is gericht te beletten dat Nexperia haar intellectuele eigendomsrechten jegens de Chinese dochtervennootschappen handhaaft. In brieven aan (voormalige) werknemers schrijft Nexperia China dat de geadresseerden zich blootstellen aan het risico van civiele of strafrechtelijke aansprakelijkheid indien zij zich niet gedragen conform het Jiangsu-bevel (dat naar voorlopig oordeel van de voorzieningenrechter als onrechtmatig is aangemerkt; zie 2.47). Verder tracht Wingtech c.s. pogingen van Nexperia om haar eigen toeleveringsketen te herstellen met het oog op haar continuïteit met ontoelaatbare middelen te dwarsbomen. Wingtech doet dat onder meer door (beoogde) nieuwe samenwerkingspartners te dreigen met aansprakelijkheid op grond van feitelijk onjuiste stellingen, zoals de stelling dat de intellectuele eigendomsrechten van Nexperia NL aan Wingtech c.s. toekomen (zie bijvoorbeeld 2.49). Uit dit alles blijkt genoegzaam dat Wingtech c.s. heeft bewerkstelligd dat de Chinese dochtervennootschappen van Nexperia niet alleen zijn onttrokken aan de controle van Nexperia, maar dat zij ook samen met de Chinese dochtervennootschappen de bedrijfsvoering van Nexperia op ontoelaatbare wijze schaadt en bemoeilijkt. Daarmee ondermijnt Wingtech c.s. op onaanvaardbare wijze de in het belang van Nexperia door de Ondernemingskamer getroffen onmiddellijke voorzieningen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <parablock>
+        <para>Wingtech c.s. heeft gebruik gemaakt van haar recht om cassatieberoep in te stellen tegen de beschikkingen van de Ondernemingskamer; een uitspraak door de Hoge Raad wordt eind 2026 verwacht. Zij adieert evenwel daarnaast een buitenlands forum met het doel de enquêteprocedure in Nederland te doen eindigen. In de Dongguan-procedure vordert zij namelijk dat Nexperia Holding en Nexperia de enquêteprocedure intrekken en dat [bestuurder/CLO] , [COO] en [CFO] die intrekking bewerkstelligen. Daarmee is die vordering in de Dongguan-procedure rechtstreeks erop gericht Nexperia de toegang tot de Nederlandse (enquête)rechter te ontzeggen. </para>
+        <para>Verder vorderen zij in de Dongguan-procedure dat gedaagden bewerkstelligen dat het Bevel wordt ingetrokken. Die vordering kan naar Nederlandse maatstaven op zichzelf niet als onrechtmatig en misbruik van recht worden aangemerkt, maar dat geldt wel voor de sanctie waar Wingtech c.s. om vragen in het geval de enquêteprocedure en het Bevel niet beide worden ingetrokken: in dat geval vordert zij in de Dongguan-procedure de overdracht door Nexperia Holding van haar aandelen in Nexperia NL aan Wingtech, alsmede de overdracht door Nexperia NL van de aandelen in haar dochtervennootschappen aan Wingtech, dit alles zonder vergoeding. Aldus beoogt Wingtech c.s. ook met deze vordering de onderhavige enquêteprocedure op onaanvaardbare wijze te frustreren en Nexperia feitelijk de toegang tot de Nederlandse (enquête)rechter te ontzeggen (vgl. ECLI:NL:GHAMS:2023:3509, ECLI:NL:PHR:2024:1139 en ECLI:NL:HR:2024:1893, FM1). </para>
+        <para>Gelet op het voorgaande is het enkele instellen door Wingtech c.s. van de vorderingen in de Dongguan-procedure strekkend tot intrekking van de onderhavige enquêteprocedure en tot overdracht van alle aandelen in Nexperia NL en haar dochtervennootschappen indien niet zowel de onderhavige procedure als het Bevel wordt ingetrokken, naar inhoud en strekking in strijd met het recht op toegang tot de rechter, alsmede zodanig in strijd met art. 2:8 BW dat dit als misbruik van recht en daarmee als onrechtmatig moet worden aangemerkt. De overige hoofdvorderingen die Wingtech c.s. in de Dongguan-procedure heeft ingesteld, halen niet de hoge lat van misbruik van recht; de Chinese rechter zal over de gegrondheid ervan moeten oordelen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <parablock>
+        <para>Wat betreft de voorlopige voorzieningen (<emphasis role="italic">injunctions</emphasis>) die Wingtech c.s. op 11 september 2026 (zoals nadien verduidelijkt) in de Dongguan-procedure heeft gevorderd (en waarop op 2 november 2026 is beslist), heeft zij niet toegelicht dat zij daartoe naar Chinees recht gehouden was. Naar inhoud en strekking zijn de gevraagde voorlopige voorzieningen in de Dongguan-procedure eveneens erop gericht een effectief optreden van de OK-functionarissen onmogelijk te maken en daarmee deze enquêteprocedure te ondermijnen (vgl. ECLI:NL:GHAMS:2023:3509, ECLI:NL:PHR:2024:1139 en ECLI:NL:HR:2024:1893, FM1). Zo vorderde Wingtech c.s. een maatregel die ertoe strekte het zoeken van een langetermijnoplossing onmogelijk te maken: in het verzoek van 11 september 2026 werd gevraagd aan de gedaagden een verbod op te leggen om kopers voor de aandelen in Nexperia te zoeken. De OK-functionarissen hebben echter overtuigend toegelicht dat en waarom zij nu in het belang van Nexperia opportuun achten om contact te leggen met potentiële externe investeerders om mogelijke transactiescenario’s en de haalbaarheid daarvan te onderzoeken: uit contacten met klanten, leveranciers (zie bijvoorbeeld 2.35), overheden alsmede uit de rapporten van McKinsey (2.32), Akin Gump (2.45), Flint Global (2.44) en Reiz Law Firm (2.28), het memorandum van WALBING (2.38) en de voorlopige bevindingen van Moelis mogen Nexperia en de OK-functionarissen redelijkerwijs afleiden dat de huidige eigendomsstructuur op korte termijn een ernstige bedreiging voor de continuïteit van Nexperia kan worden. Zeker nu de OK-functionarissen op voorhand de optie van behoud van een meerderheidsbelang voor Wingtech c.s. niet uitsluiten, is verzet tegen het enkele verkennen van mogelijke transactiescenario’s door de OK-functionarissen in strijd met art. 2:8 BW.</para>
+        <para>Het Dongguan Gerecht heeft op 2 november 2026 op vordering van Wingtech c.s. maatregelen getroffen die de dagelijkse bedrijfsvoering van Nexperia ernstig belemmeren. Nexperia heeft op zitting toegelicht dat zij in het kader van haar normale bedrijfsuitoefening licenties aan partners en toeleveranciers verstrekt; dit wordt haar met de op vordering van Wingtech c.s. opgelegde maatregel onmogelijk gemaakt. Het gevraagde en toegewezen verbod om ‘<emphasis role="italic">any assets under their names or control</emphasis>’ over te dragen strekt zelfs ertoe iedere verkoop van haar producten onmogelijk te maken en daarmee haar hele onderneming lam te leggen. Mede in het licht van de hoofdvordering in de Dongguan-procedure en de wijze waarop Wingtech c.s. Nexperia in het afgelopen jaar heeft ondermijnd, is de Ondernemingskamer van oordeel dat Wingtech c.s. reeds met het vragen van deze maatregel zodanig in strijd handelt met art. 2:8 BW dat het vragen van deze maatregel als onrechtmatig en als misbruik van recht moet worden aangemerkt. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <para>Wat Nexperia China betreft, geldt het voorgaande overeenkomstig. Nexperia China onttrekt zich aan de invloed van haar enig aandeelhouder en laat toe dat zij door Wingtech c.s. wordt gecontroleerd. Zo heeft een bestuurder van Nexperia China een weliswaar ongedateerd maar als zodanig niet weersproken bericht gezonden aan Chinese werknemers, waarin zij onder druk worden gezet om niet over te stappen naar Nexperia. Nexperia China heeft met de Jiangsu-procedure bovendien vorderingen ingesteld die erop zijn gericht de bescherming van rechten van intellectuele eigendom aan Nexperia NL te ontnemen (zie 2.6). De Ondernemingskamer verwijst verder naar het handelen van Nexperia China als vermeld in 2.8, 2.16, 2.17, 2,26, 2.34 en 4.5. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9</nr>
+      <para>Ten aanzien van de Chinese bestuurders geldt dat ook zij (mede) betrokken zijn bij of (mede)verantwoordelijk zijn voor de ondermijning van de enquêteprocedure. [bestuurder/CEO] draagt als bestuurder van Yuching nog altijd een verantwoordelijkheid, terwijl Wingtech door hem wordt gecontroleerd. Nu hij die verantwoordelijkheid en controle nog altijd niet heeft opgegeven, gaat de Ondernemingskamer voorbij aan het verweer dat hij niet meer (dagelijks) betrokken is. Dat geldt ook voor zijn echtgenote [echtgenote bestuurder/CEO] die met [bestuurder/CEO] bestuurder is van Yuching en die de dagvaarding in de Dongguan-procedure namens Yuching heeft ingediend. [president Wingtech] treedt op als <emphasis role="italic">President </emphasis>namens Wingtech en is daarmee ook medeverantwoordelijk voor de dagvaarding in die procedure. Ook [bestuurder Wingtech] is bestuurder van Wingtech en draagt die verantwoordelijkheid. Hetzelfde geldt voor [chairwoman Wingtech] als <emphasis role="italic">Chairwoman</emphasis> van Wingtech.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Nadere onmiddellijke voorzieningen</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.10</nr>
+      <parablock>
+        <para>De onmiddellijke voorzieningen die Nexperia en de OK-bestuurder verzoeken, zijn in de kern erop gericht dat de OK-functionarissen hun taak kunnen vervullen en dat Nexperia haar onderneming normaal kan voeren en de uitbreiding van haar <emphasis role="italic">back-end</emphasis> capaciteit kan afronden – een uitbreiding die noodzakelijk is geworden door het schisma met de Chinese dochtervennootschappen. In de bijzondere omstandigheden waarin Nexperia zich bevindt, zal op korte termijn moeten worden gezocht naar een langetermijnoplossing, zeker nu op verlengde opschorting van de <emphasis role="italic">50%-rule</emphasis> na 10 januari 2027 niet kan worden gerekend. Vanzelfsprekend staat het Wingtech c.s., Nexperia China en de belanghebbenden vrij tegen deze beschikking een rechtsmiddel aan te wenden door cassatieberoep in te stellen of zich kritisch uit te laten over (beschikkingen van) de Ondernemingskamer of over gedragingen van de OK-functionarissen. Waar Wingtech c.s., Nexperia China en de Chinese bestuurders evenwel de bevoegdheid van de OK-functionarissen in twijfel trekken of ondermijnen of derden daartoe aanzetten, handelen zij in strijd met art. 2:8 BW. De verzochte onmiddellijke voorzieningen, die erop zijn gericht die ondermijning tegen te gaan, acht de Ondernemingskamer passend en geboden in het belang van Nexperia (vgl. ECLI:NL:GHAMS:2023:3509, ECLI:NL:PHR:2024:1139 (sub 3.16 en 3.17) en ECLI:NL:HR:2024:1893, FM1). </para>
+        <para>Gelet op het voorgaande kan het verweer van Wingtech c.s. dat de verzoeken geen verband houden met de redenen voor twijfel aan een juist beleid niet slagen. De verzoeken zijn gericht op het waarborgen van de effectiviteit van de enquêteprocedure. Zij liggen in het verlengde van de eerder getroffen onmiddellijke voorzieningen en regelen de gevolgen ervan (vgl. art. 2:357 lid 2 BW). </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11</nr>
+      <parablock>
+        <para>Wingtech c.s. voert op zichzelf terecht aan dat Wingtech en Yuching geen Nederlandse rechtspersonen zijn zodat het enquêterecht niet op hen van toepassing is. Dat laat echter onverlet dat Yuching en Wingtech zich als (indirect) aandeelhouder moeten gedragen overeenkomstig de eisen van redelijkheid en billijkheid (4.3). Door de enquêteprocedure langs verschillende wegen te ondermijnen, handelt Wingtech c.s. in strijd met art. 2:8 BW. Daarmee faalt het verweer dat de grenzen van het enquêterecht zouden worden overschreden met een tot Wingtech c.s. gerichte onmiddellijke voorziening (vgl. ECLI:NL:GHAMS:2023:3509, ECLI:NL:PHR:2024:1139 en ECLI:NL:HR:2024:1893, FM1). Daaruit volgt bovendien dat de handelwijze van Wingtech c.s. niet uitsluitend betrekking heeft op een vermogensrechtelijk geschil. </para>
+        <para>Namens [bestuurder/CEO] is nog aangevoerd dat hij zich geheel afzijdig houdt van Wingtech c.s. zodat geen onmiddellijke voorziening tegen hem kan worden getroffen. De Ondernemingskamer verwerpt dat verweer. [bestuurder/CEO] is nog altijd bestuurder van Yuching, terwijl Wingtech door hem wordt gecontroleerd. Gelet op de wijze waarop Wingtech c.s. heeft geopereerd, zal de Ondernemingskamer de onmiddellijke voorzieningen mede jegens hem treffen. De Ondernemingskamer wijst er nog op dat in het enquêterecht een zodanige elasticiteit ligt besloten dat zij in deze (bijzondere) omstandigheden bevoegd is de onderhavige voorzieningen ook jegens [bestuurder/CEO] te treffen (vgl. ECLI:NL:PHR:2024:1139 sub 3.27.18).</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12</nr>
+      <para>Met Wingtech c.s. is de Ondernemingskamer van oordeel dat het verzoek wel zodanig algemeen is geformuleerd, dat zich aan de gevraagde onmiddellijke voorzieningen lastig een dwangsom laat verbinden. De Ondernemingskamer acht het passend en geboden de gevraagde onmiddellijke voorzieningen nagenoeg geheel toe te wijzen, zij het zonder daaraan een dwangsom te verbinden. Enkele meer specifiek te formuleren onmiddellijke voorzieningen, die besloten liggen in de gevraagde algemene onmiddellijke voorzieningen en waar Nexperia op dit moment in het bijzonder behoefte aan heeft, zal de Ondernemingskamer wel op de voet van art. 611a Rv voorzien van een dwangsom. Het gaat de Ondernemingskamer vooralsnog te ver om de veroordelingen op straffe van verbeurte van een dwangsom mede op te leggen aan de onder 4.9 bedoelde Chinese bestuurders, nu hun handelen in beginsel toegerekend zal kunnen worden aan de rechtspersonen die zij besturen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13</nr>
+      <para>Zo zal Wingtech c.s. op straffe van verbeurte van een dwangsom worden gelast te gehengen en te gedogen dat Nexperia (de OK-functionarissen) de mogelijkheden voor een langetermijnoplossing onderzoekt (onderzoeken), onder meer door het aangaan van gesprekken met potentiële gegadigden voor het verwerven van een belang in de Nexperia-groep. Wel dienen de OK-functionarissen, zoals zij tot nu toe ook hebben gedaan, te streven naar een oplossing die zo veel mogelijk wordt gedragen door Wingtech c.s. De OK-functionarissen hebben daarin een zelfstandige rol te vervullen, met dien verstande dat zij Wingtech c.s. op hoofdlijnen van het proces op de hoogte moeten houden en Wingtech c.s. meer moeten informeren naarmate de door hen voorgestane oplossing meer concrete vormen aanneemt. Indien een langetermijnoplossing wordt gepresenteerd die niet kan rekenen op steun van Wingtech c.s., dienen zij ervoor te zorgen dat deze, mede gelet op het door art. 1 van het Eerste Protocol bij het EVRM gewaarborgde recht op bescherming van eigendom, ter toetsing kan worden voorgelegd aan de Nederlandse rechter (de Ondernemingskamer of de bevoegde voorzieningenrechter). Daartoe kunnen verschillende wegen worden bewandeld. Zo kunnen de OK-functionarissen de Ondernemingskamer zelf verzoeken om een onmiddellijke voorziening die ertoe strekt dat Wingtech c.s. de voorgestelde oplossing gehengt en gedoogt. Ook kunnen zij in het proces voldoende tijd inbouwen opdat Wingtech c.s., nadat zij over de beoogde transactie is geïnformeerd, in de gelegenheid is zelf bij de Ondernemingskamer of bij de Nederlandse voorzieningenrechter een verbod op uitvoering van de transactie te vragen. In beide gevallen dienen de OK-functionarissen daarmee rekening te houden in hun tijdsplanning.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14</nr>
+      <para>Wat de Dongguan-procedure betreft, gaat het te ver om te gelasten dat de hele procedure wordt ingetrokken. De vorderingen van Wingtech c.s. die strekken tot intrekking van de onderhavige enquêteprocedure en tot overdracht van alle aandelen in Nexperia NL en haar dochtervennootschappen indien niet zowel de onderhavige procedure als het Bevel wordt ingetrokken (zoals geformuleerd onder 2 (1) en 2 (3) van de conclusie van eis in de hoofdzaak), behelzen echter in de kern een <emphasis role="italic">anti-suit injunction</emphasis>, zodat een onmiddellijke voorziening die ertoe strekt dat deze wordt ingetrokken, moet worden beschouwd als een <emphasis role="italic">anti-anti-suit injunction</emphasis>. Een <emphasis role="italic">anti-anti-suit injunction </emphasis>wordt in dit specifieke geval erdoor gerechtvaardigd dat ermee wordt beoogd dat Nexperia toegang tot de Nederlandse (enquête)rechter behoudt, dat wordt voorkomen dat manifest in strijd met art. 2:8 BW wordt gehandeld en dat daarmee misbruik van recht wordt gemaakt (zie 4.6). Deze <emphasis role="italic">anti-anti-suit injunction</emphasis> zal worden opgelegd op straffe van verbeurte van dwangsommen als hierna bepaald.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15</nr>
+      <parablock>
+        <para>Op vordering van Wingtech c.s. heeft het Dongguan Gerecht in haar uitspraak (<emphasis role="italic">injunction</emphasis>) van 2 november 2026 (zie 2.48) op straffe van aanzienlijke dwangsommen aan de Dongguan-gedaagden onder meer verboden:</para>
+        <para>- enig recht van intellectuele eigendom waarop Nexperia of ITEC B.V. rechthebbende is of dat Nexperia of ITEC B.V. mag gebruiken, te verkopen, over te dragen, te vervreemden of te bezwaren;</para>
+        <para>- enig vermogensbestanddeel van Nexperia of ITEC B.V. of waarover zij zeggenschap hebben over te dragen, te vervreemden of te bezwaren.</para>
+        <para>Deze voorlopige voorzieningen leggen de bedrijfsvoering van Nexperia lam, bedreigen haar continuïteit en maken daarmee het vinden van een langetermijnoplossing onmogelijk. Dat betekent dat Wingtech c.s. zich met het vorderen van deze maatregelen schuldig heeft gemaakt aan misbruik van recht (zie 4.7) en dat tenuitvoerlegging van deze maatregelen eveneens misbruik van recht zou opleveren. De Ondernemingskamer zal tenuitvoerlegging van deze maatregelen daarom verbieden op straffe van verbeurte van dwangsommen als in het dictum vermeld. Daarbij gaat het niet om een beslissing waarop partijen, gelet op het verloop van het geding en het processuele debat, niet bedacht behoefden te zijn en over de consequenties waarvan zij zich niet hebben kunnen uitlaten. Ter zitting heeft Nexperia toegelicht dat de door haar gevraagde voorzieningen onder meer erop waren gericht de negatieve gevolgen die zouden kunnen uitgaan van de (op dat moment gevraagde, na de zitting toegewezen) <emphasis role="italic">injunction</emphasis> te voorkomen (zie haar pleitnotities, rn. 2, 4, 10-14 en vooral 15-19 tegen de achtergrond van het verzoekschrift, rn. 4, 14, 22, 2e bullet, 52-56 en 62). Waar blijkens 4.7 het enkele vragen van de <emphasis role="italic">injunction</emphasis> als onrechtmatig moet worden aangemerkt, geldt dat ook voor het executeren van de toegewezen <emphasis role="italic">injunction</emphasis>.</para>
+        <para>Voor zover Wingtech c.s. nog betoogt dat de verzochte maatregelen hun grond vinden in de handelwijze van de OK-functionarissen, wordt zij daarin niet gevolgd. Uit Wingtechs eigen jaarverslag 2025 blijkt dat Wingtech c.s. onmiddellijk na het ingrijpen door de Ondernemingskamer – voordat de OK-functionarissen goed en wel aan de slag waren gegaan – stappen heeft ondernomen die waren gericht op ondermijning van het Bevel en de enquêteprocedure, onder meer door het onttrekken van de Chinese dochtervennootschappen aan de controle van Nexperia. De reeks aan procedures zijn uiteindelijk steeds erop terug te voeren dat Wingtech c.s. de uitspraken van de Ondernemingskamer niet heeft willen accepteren.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16</nr>
+      <para>Voor zover Wingtech c.s. betoogt dat het beginsel van <emphasis role="italic">comity of courts</emphasis> in de weg staat aan een gebod tot het intrekken van procedures (dan wel een verbod tot tenuitvoerlegging van Chinese rechterlijke uitspraken), faalt dit. In de eerste plaats zijn de onmiddellijke voorzieningen niet gericht tegen rechterlijke uitspraken maar tegen het instellen door Wingtech c.s. van vorderingen (dan wel het ten uitvoer leggen door Wingtech c.s. van uitspraken van de Chinese rechter). Ten tweede maakt het beginsel van <emphasis role="italic">comity of courts</emphasis> als zodanig geen deel uit van het Nederlandse recht. In Nederland komt aan rechterlijke uitspraken uit vreemde staten rechtskracht toe, indien een uitspraak op grond van een Europese verordening, een verdrag of het commune internationaal privaatrecht voor erkenning in aanmerking komt (vgl. onlangs AG Ibili, ECLI:NL:PHR:2026:988, 3.25).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17</nr>
+      <para>Ook zal het Wingtech c.s. en Nexperia China op straffe van dwangsommen worden verboden (personen werkzaam) bij Nexperia en haar dochtermaatschappijen te belemmeren in een aantal specifieke gedragingen, verricht in de normale bedrijfsvoering en/of met het oog op de uitbreiding van de (productie)capaciteit en/of met het oog op het aangaan van samenwerkingen met derden zoals Tata Electronics en Polar Semiconductor en/of met het oog op de financiering van Nexperia. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18</nr>
+      <para>Om te voorkomen dat Wingtech c.s. in procedures de bevoegdheid van de OK-functionarissen ondermijnt, zal zij verder worden gelast in procedures tegen Nexperia en haar belangrijkste functionarissen deze beschikking en de Beschikking in het geding te brengen. Dit gebod zal eveneens worden versterkt met een dwangsom als in het dictum vermeld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19</nr>
+      <para>De Ondernemingskamer onderkent dat de dwangsommen die worden gesteld op verschillende onmiddellijke voorzieningen hoog zijn. Die hoogte wordt gerechtvaardigd door de belangen die in deze procedure op het spel staan, de kapitaalkrachtigheid van partijen en de wijze waarop Wingtech c.s. tot dusverre heeft geopereerd. In het licht van het petitum zal het totale bedrag aan dwangsommen worden gemaximeerd op € 300 miljoen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20</nr>
+      <para>Voor het treffen van andere onmiddellijke voorzieningen ziet de Ondernemingskamer voorlopig geen aanleiding.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21</nr>
+      <para>Voor een proceskostenveroordeling ziet de Ondernemingskamer onvoldoende aanleiding.</para>
+      <para>5 <emphasis role="bold">De beslissing</emphasis></para>
+      <para />
+      <parablock>
+        <para>De Ondernemingskamer:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>1. bepaalt, bij wijze van onmiddellijke voorziening en voor de duur van het geding, dat Yuching Holding Limited, Wingtech Technology Co., Ltd., Nexperia (China) Ltd., [bestuurder/CEO] , [echtgenote bestuurder/CEO] , [president Wingtech] , [chairwoman Wingtech] en [bestuurder Wingtech] :</para>
+        <para>a. de uitvoering van de taken en bevoegdheden van de OK-functionarissen, daaronder begrepen het onderzoeken van een mogelijke langetermijnoplossing voor de bij Nexperia ontstane situatie, moeten gehengen en gedogen;</para>
+        <para>b. zich dienen te onthouden van gedragingen en uitlatingen die de uitvoering van de taken en werkzaamheden van de OK-functionarissen frustreren of bemoeilijken of waarmee de positie en bevoegdheden van de OK-functionarissen overeenkomstig Nederlands recht en de beschikkingen van de Ondernemingskamer, anders dan door het instellen van cassatieberoep daartegen bij de Hoge Raad, in twijfel worden getrokken dan wel worden ondermijnd;</para>
+        <para>c. zich dienen te onthouden van gedragingen en uitlatingen die Nexperia, waaronder haar bestuurders en senior management, belemmeren in de normale bedrijfsvoering binnen de Nexperia-groep, alsmede in contacten met bestaande en potentiële (handels)partners van de Nexperia-groep;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>2. bepaalt, in het verlengde van het dictum onder 1.a, bij wijze van onmiddellijke voorziening en voor de duur van het geding dat Yuching Holding Limited, Wingtech Technology Co., Ltd. en Nexperia (China) Ltd. dienen te gehengen en gedogen dat Nexperia en de OK-functionarissen een marktverkenning verrichten, marktpartijen aanzoeken en gesprekken en onderhandelingen met potentiële gegadigden voeren met het oog op het bereiken van een langetermijnoplossing en zich dienen te onthouden van besprekingen met en het verstrekken van informatie aan potentiële gegadigden zonder schriftelijke toestemming van de OK-functionarissen, dit op straffe van verbeurte van een dwangsom ten gunste van Nexperia Holding B.V. van € 5 miljoen voor elke overtreding van dit ge- en verbod na de datum van deze beschikking en voor iedere dag dat deze overtreding voortduurt, en tot een maximum van € 100 miljoen;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>3. gebiedt, in het verlengde van het dictum onder 1, bij wijze van onmiddellijke voorziening en voor de duur van het geding, Yuching Holding Limited en Wingtech Technology Co., Ltd. uiterlijk zeven dagen na de datum van deze beschikking in te trekken en ingetrokken te houden de onder 2 (1) en 2 (3) bedoelde vorderingen van de conclusie van eis ingesteld op 7 mei 2026 ten overstaan van de Guangdong High People’s Court in China en thans aanhangig bij de Intermediate People’s Court van Dongguan, in deze procedure overgelegd als productie Nexperia-257 op straffe van verbeurte van een dwangsom ten gunste van Nexperia Holding B.V. van € 5 miljoen voor elke dag dat dit gebod wordt overtreden, tot een maximum van € 100 miljoen;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>4. verbiedt, in het verlengde van het dictum onder 1, bij wijze van onmiddellijke voorziening en voor de duur van het geding, Yuching Holding Limited en Wingtech Technology Co., Ltd. ten uitvoer te leggen de uitspraak van de <emphasis role="italic">Intermediate People’s Court</emphasis> van Dongguan van 2 november 2026, voor zover daarbij op straffe van dwangsommen aan de Dongguan-gedaagden is verboden:</para>
+        <para>- enig recht van intellectuele eigendom waarop Nexperia Holding B.V., Nexperia B.V. of ITEC B.V. rechthebbende is of dat Nexperia Holding B.V., Nexperia B.V. of ITEC B.V. mag gebruiken, te verkopen, over te dragen, te vervreemden of te bezwaren; </para>
+        <para>- enig vermogensbestanddeel van Nexperia Holding B.V., Nexperia B.V. of ITEC B.V. of waarover zij zeggenschap hebben over te dragen, te vervreemden of te bezwaren; en/of </para>
+        <para>- de onder 2 bedoelde (door Yuching Holding Limited en Wingtech Technology Co., Ltd. te gehengen en gedogen) gedragingen te verrichten met het oog op het vinden van een langetermijnoplossing voor Nexperia,</para>
+        <para>een en ander op straffe van verbeurte van een dwangsom ten gunste van Nexperia Holding B.V. van € 5 miljoen voor elke overtreding van dit verbod na de datum van deze beschikking, en tot een maximum van € 100 miljoen;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>5. verbiedt Yuching Holding Limited, Wingtech Technology Co., Ltd. en Nexperia (China) Ltd., in het verlengde van het dictum onder 1.c, bij wijze van onmiddellijke voorziening en voor de duur van het geding, (personen werkzaam bij) Nexperia Holding B.V. en haar dochtermaatschappijen te belemmeren in (i) het onderzoeken, aangaan en onderhouden van commerciële samenwerkingen met derden, waaronder in ieder geval Tata Electronics en Polar Semiconductor, (ii) de uitbreiding van productiecapaciteit, (iii) het verlenen van IP-licenties aan derden waaronder (handels)partners, klanten en leveranciers, (iv) het aantrekken van financiering en het onderhouden van contacten met financiers en (v) het beschikken over vermogensbestanddelen van Nexperia-entiteiten in de normale bedrijfsuitoefening dan wel met het oog op de uitbreiding van de capaciteit, een en ander op straffe van verbeurte van een dwangsom ten gunste van Nexperia Holding B.V. van € 5 miljoen voor elke dag waarop zij dit verbod na de datum van deze beschikking hebben overtreden, en tot een maximum van € 100 miljoen;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>6. gebiedt Yuching Holding Limited, Wingtech Technology Co., Ltd. en Nexperia (China) Ltd. bij wijze van onmiddellijke voorziening en voor de duur van het geding, te bewerkstelligen dat kopieën van deze beschikking en van de beschikking van 11 februari 2026, ECLI:NL:GHAMS:2026:318 (indien de procedure in China wordt gevoerd: voorzien van Chinese vertalingen; indien de procedure wordt gevoerd in enig ander land dan Nederland of China: voorzien van Engelse vertalingen) worden overgelegd in het eerste processtuk dat zij na heden zullen indienen in elke procedure die door (een van) hen (mede) wordt gevoerd tegen Nexperia Holding B.V., Nexperia B.V., G.R.C. Dierick, A.R.J. Croiset van Uchelen, [bestuurder/CLO] , [COO] en/of [CFO] , telkens met als toelichting in de hoofdtekst van het processtuk dat die overlegging geschiedt op last van de Ondernemingskamer, een en ander op straffe van verbeurte van een dwangsom ten gunste van Nexperia Holding B.V. van € 1 miljoen voor elke keer dat zij dit gebod na de datum van deze beschikking hebben overtreden, en tot een maximum van € 10 miljoen;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>7. bepaalt dat Yuching Holding Limited, Wingtech Technology Co., Ltd. en Nexperia (China) Ltd. gezamenlijk een bedrag van niet meer dan € 300 miljoen aan dwangsommen kunnen verbeuren wegens overtredingen van de hiervoor genoemde ge- en verboden;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>8. wijst af wat anders of meer is verzocht;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>9. verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+      </parablock>
+      <para />
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. J.M. de Jongh, voorzitter, mr. C.C. Meijer en A.P. Wessels, raadsheren, en prof. dr. M.J.R. Broekema RV en drs. G. Eikelenboom AG, raden, in tegenwoordigheid van mr. F.C.W. Wijffels en mr. S. IJntema, griffiers en in het openbaar uitgesproken door mr. J.M. de Jongh op 11 november 2026.</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

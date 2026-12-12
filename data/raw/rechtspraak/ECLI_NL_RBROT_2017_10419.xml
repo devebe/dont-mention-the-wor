@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2017:10419</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T13:57:49</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2018-02-16</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2017-12-15</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">6484419 VV EXPL 17-476</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#kortGeding">Kort geding</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2018-0242</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2018-0242</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2017:10419">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2017:10419</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2018-02-23T15:43:20</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2018-02-23</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2017:10419 Rechtbank Rotterdam , 15-12-2017 / 6484419 VV EXPL 17-476</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2017:10419:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>geen recht meer op leaseauto op grond van wijziging Cao</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2017:10419:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>zaaknummer: 6484419 VV EXPL 17-476</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>uitspraak: 15 december 2017</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">vonnis in kort geding ex artikel 254 lid 5 Wetboek van Burgerlijke Rechtsvordering van de kantonrechter, zitting houdende te Rotterdam</emphasis>,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [eiseres]
+        </emphasis>,</para>
+      <para>wonende te [plaatsnaam],</para>
+      <para>eiseres,</para>
+      <para>gemachtigde: mr. D. Djulbic,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">de vereniging </emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">Federatie Nederlandse Vakbeweging</emphasis>,</para>
+      <para>gevestigd te Utrecht,</para>
+      <para>gedaagde,</para>
+      <para>gemachtigde: mr. W.M. Engelsman.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen worden hierna aangeduid als “[eiseres]” respectievelijk “FNV”.</para>
+    </parablock>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van de procedure</title>
+    <para>De kantonrechter heeft kennis genomen van de volgende processtukken:</para>
+    <para />
+    <itemizedlist mark="-">
+      <listitem>
+        <para>de dagvaarding, met producties;</para>
+      </listitem>
+      <listitem>
+        <para>de producties 1 tot en met 9 aan de zijde van FNV;</para>
+      </listitem>
+      <listitem>
+        <para>de productie 9 aan de zijde van [eiseres];</para>
+      </listitem>
+      <listitem>
+        <para>de pleitnota aan de zijde van FNV;</para>
+      </listitem>
+      <listitem>
+        <para>de ter zitting overgelegde “Binnensbonds” van 28 september 2017.</para>
+      </listitem>
+    </itemizedlist>
+    <para />
+    <parablock>
+      <para>De mondelinge behandeling heeft plaatsgevonden op vrijdag 1 december 2017. [eiseres] is verschenen met haar gemachtigde mr. D. Djulbic. Aan de zijde van FNV zijn verschenen [D.] en [E.] (adviseurs arbeidsvoorwaarden) bijgestaan door de gemachtigde mr. W.M. Engelsman. De griffier heeft aantekening gehouden van het verhandelde ter zitting.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De kantonrechter heeft de uitspraak van dit vonnis bepaald op heden.</para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De vaststaande feiten</title>
+    <para>In het kader van de onderhavige procedure kan van de volgende vaststaande feiten worden uitgegaan.</para>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>
+        [eiseres] is sinds 1 november 1990 bij (de rechtsvoorgangers van) FNV in dienst. Per die datum is aan haar een leaseauto ter beschikking gesteld waarvan zij onafgebroken gebruik heeft gemaakt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>Uit de brief van 8 februari 2006 die door FNV Bondgenoten aan [eiseres] is gestuurd in verband met de overgang van haar dienstverband van FNV Ledenservice naar FNV Bondgenoten volgt dat bij vervanging van haar leaseauto (op enig moment) de leaseregeling van FNV Bondgenoten zal gaan gelden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>FNV Bondgenoten is per 1 januari 2015 gefuseerd met FNV Bouw, Abvakabo FNV, FNV Sport en FNV Vakcentrale waarna de huidige Federatie Nederlandse Vakbeweging (gedaagde) tot stand is gekomen. Per 1 mei 2015 is [eiseres] bij FNV geplaatst in de functie van Hoofd IBB Regionaal met standplaats Rotterdam.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>Op 19 september 2016 is het “Onderhandelaarsresultaat Harmonisatie Arbeidsvoorwaarden FNV” (hierna: “het Onderhandelaarsresultaat”) bereikt en getekend door de directie van FNV en FNV Personeel. Doel hiervan is het samenvoegen van de diversiteit in arbeidsvoorwaarden en regelingen zoals deze binnen de onderscheiden organisaties van toepassing zijn geweest.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>In het Onderhandelaarsresultaat is een hardheidsclausule opgenomen die luidt:</para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="italic">Op deze harmonisatieafspraken inclusief de financiële regelingen en de leaseregeling is voor onvoorziene gevallen waarin de toepassing leidt tot een (individueel) onredelijke situatie, een hardheidsclausule van toepassing. In die gevallen zal in overleg met de desbetreffende medewerker een oplossing worden gezocht die past binnen de letter en geest van de afspraken. (…)</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>In de slotbepaling van het Onderhandelaarsresultaat is opgenomen dat de harmonisatieafspraken zullen worden vastgelegd in een afzonderlijke overeenkomst tussen de directie van de FNV en FNV Personeel en als een bijlage worden toegevoegd aan de Cao FNV-Organisaties.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>Op 19 september 2016 is eveneens de definitieve versie van de Autoregeling FNV 2016 (hierna: Autoregeling 2016), die volgens de preambule van het Onderhandelaarsresultaat daarvan deel uitmaakt, tot stand gekomen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>In artikel 6.4 van de Autoregeling 2016 is bepaald:</para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="italic">Indien een medewerker op basis van een bij de fusiebonden bestaande autoregeling een leaseauto toegekend heeft gekregen waarvan het leasecontact nog niet is geëxpireerd, dan heeft de medewerker het recht om in de leaseauto te blijven rijden tot aan het einde van het leasecontract. Daarna zal op basis van de toekenningsvoorwaarden uit deze regeling worden vastgesteld of de medewerker opnieuw in aanmerking komt voor een leaseauto.</emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">In het geval dat de medewerker op basis van de invoering van deze regeling geen recht meer heeft op een leaseauto dan is zijn/haar recht op een leaseauto tot maximaal één jaar na ingangsdatum van deze regeling gegarandeerd. Indien binnen deze termijn het huidige leasecontract expireert, dan zal deze medewerker ter overbrugging een tijdelijke auto toegewezen krijgen. Indien het huidige leasecontract buiten deze termijn expireert dan heeft de medewerker het recht om in de leaseauto te blijven rijden tot aan het einde van het leasecontract.</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Op 9 november 2016 heeft [W.], voorzitter sectorraad FNV Personeel, aan [S.], algemeen directeur van werkgeversorganisatie FNV, het volgende geschreven:</para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="italic">Namens de sectorraad FNV Personeel kan ik jullie mededelen dat de stemming over het onderhandelaarsresultaat cao FNV organisaties 1 juli 2016 tot en met 30 september 2017 heeft geresulteerd in een meerderheid voor het onderhandelaarsresultaat. Hiermee is sprake van een definitief cao-akkoord en kan er uitvoering gegeven worden aan de afspraken. (…)</emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het onderhandelaarsresultaat harmonisatie arbeidsvoorwaarden FNV is door een meerderheid van alle leden positief bevonden, maar in meerderheid door de leden van voormalig Abvakabo afgewezen. (…)</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Op 21 september 2017 heeft FNV [eiseres] bij brief geïnformeerd over de leaseregeling van FNV. Zij heeft onder meer geschreven:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“(…) Ingevolge de leaseregeling kun je in aanmerking komen voor een leaseauto indien dit noodzakelijk is voor de functie die je bekleedt, dan wel indien het aantal zakelijke kilometers dat je jaarlijks aflegt meer bedraagt dan 15.000, waarbij woon-werkverkeer niet als zakelijke kilometers worden beschouwd.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Op basis van jouw functie kom je niet in aanmerking voor een leaseauto. Binnen de FNV is evenwel een overgangsregeling van kracht, die inhoudt dat je tot het einde van het huidige leasecontract gebruik kunt blijven maken van de leaseauto. Jouw huidige leasecontract loopt af na het bereiken van de eindkilometrage, dan wel de maximale looptijd (verder te noemen: de einddatum). De toekenning van een nieuwe leaseauto kan in jouw situatie dan uitsluitend het geval nog zijn op basis van jouw zakelijke kilometrage.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het is echter nog niet bekend of het aantal zakelijke kilometers dat je rijdt, de toekenning van een nieuwe leaseauto rechtvaardigt. (…)</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Mocht blijken dat je onvoldoende zakelijke kilometers rijdt om in aanmerking te komen voor een leaseauto, dan eindigt jouw aanspraak op een leaseauto met het inleveren van jouw huidige auto per de einddatum. Er wordt dan derhalve geen nieuwe overgangstermijn in acht genomen, noch andere voorzieningen getroffen. (…)”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>In een e-mail van 26 september 2017 heeft de heer [G.], bestuurder FNV Personeel, aan [S.] voornoemd de uitslag van de stemming onder de medewerkers van de voormalige Abvakabo FNV meegedeeld. Voor zowel de harmonisatie als de leaseregeling is een meerderheid van stemmen behaald.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <para>In de “Binnensbonds Nieuwsbrief van FNV Personeel” van 28 september 2017 heeft FNV Personeel meegedeeld dat ook de leden van de voormalige Abvakabo FNV akkoord zijn gegaan met het onderhandelaarsresultaat en de leaseregeling. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het geschil</title>
+    <paragroup>
+      <nr>3.1</nr>
+      <para>
+        [eiseres] heeft bij dagvaarding gevorderd bij wege van voorlopige voorziening, voor zover mogelijk uitvoerbaar bij voorraad, te bepalen:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>dat [eiseres] de leaseauto onder gebruikelijke voorwaarden mag blijven gebruiken tot het moment dat de kantonrechter in de bodemprocedure het eindvonnis heeft gewezen, onder verbeurte van een dwangsom aan [eiseres] van € 100,- voor elke dag dat FNV in gebreke is aan het vonnis te voldoen;</para>
+        </listitem>
+        <listitem>
+          <para>en FNV te veroordelen in de kosten van het geding.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <parablock>
+        <para>
+          [eiseres] heeft aan haar vordering het volgende ten grondslag gelegd. In de arbeidsovereenkomst van [eiseres] wordt verwezen naar de Dienstautoregeling FNV Ledenservice en de regeling van FNV Bondgenoten. Deze regelingen zijn tot stand gekomen in overleg met de Ondernemingsraad. Dat geldt ook voor de Financiële regelingen FNV Bondgenoten. Op grond van die laatste regeling komt [eiseres] nog altijd in aanmerking voor een leaseauto. Zolang zij haar huidige functie vervult mag zij de leaseauto behouden.</para>
+        <para>
+          [eiseres] maakt al 27 jaar gebruik van een leaseauto. Bij iedere functiewijziging of wijziging van de rechtspersoon heeft [eiseres] de leaseauto behouden. Na afloop van iedere leaseperiode kwam [eiseres] automatisch in aanmerking voor een nieuwe leaseauto en is er nooit gekeken of ze voldeed aan de geldende criteria. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>
+        [eiseres] betwist dat er sprake is van een collectieve arbeidsvoorwaarde maar ook indien daarvan wel sprake is kan FNV de arbeidsvoorwaarde niet eenzijdig wijzigen zonder wijzigingsbeding in de arbeidsovereenkomst. Het standpunt van FNV dat de leaseregeling met FNV Personeel is overeengekomen kan geen stand houden omdat FNV Personeel geen rechtspersoonlijkheid bezittende vakbond is die afspraken kan maken waaraan [eiseres] gebonden is. Voorts beroept [eiseres] zich op de hardheidsclausule in het Onderhandelaarsakkoord. Zij heeft daartoe aangevoerd dat geen rekening is gehouden met het feit dat zij al 27 jaar een leaseauto heeft. Indien zij de leaseauto kwijtraakt komt zij plotseling voor hoge kosten te staan omdat zij zelf een auto moet aanschaffen. Zij maakt immers ook privé gebruik van de leaseauto, aldus [eiseres]. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>FNV betwist de vordering van [eiseres] en concludeert tot afwijzing van de vordering. Op de afzonderlijke verweren van FNV wordt hierna en voor zover relevant voor de beoordeling ingegaan.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>. De beoordeling</title>
+    <paragroup>
+      <nr>4.1</nr>
+      <para>FNV heeft in de eerste plaats aangevoerd dat [eiseres] niet ontvankelijk moet worden verklaard wegens het ontbreken van spoedeisend belang bij de vordering. FNV is van mening dat geen sprake is van een voorlopige voorziening maar dat [eiseres] feitelijk een verklaring voor recht vordert. Dit standpunt van FNV is onbegrijpelijk. [eiseres] vordert de leaseauto te mogen blijven gebruiken totdat in een bodemprocedure een oordeel is gegeven over de vraag of zij daar nog aanspraak op kan maken. In dit kort geding dient de kantonrechter op basis van hetgeen partijen naar voren hebben gebracht te beoordelen of de in deze zaak aannemelijk te achten omstandigheden een ordemaatregel vereisen dan wel of de vordering van [eiseres] in een bodemprocedure een zodanige kans van slagen heeft dat het gerechtvaardigd is op de toewijzing daarvan vooruit te lopen door het treffen van een voorziening zoals gevorderd. Het navolgende behelst dan ook niet meer dan een voorlopig oordeel over het geschil tussen partijen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>Tussen partijen is niet in geschil dat [eiseres] afgaande op het aantal zakelijke kilometers dat zij jaarlijks rijdt niet in aanmerking komt voor een leaseauto. [eiseres] beroept zich thans op de met de ondernemingsraad tot stand gekomen “Financiële regelingen FNV Bondgenoten versie januari 2014” (hierna Financiële regelingen 2014). FNV beroept zich daarentegen op het Onderhandelaarsakkoord waar de Autoregeling 2016 onderdeel van is. Volgens FNV gaat het om een collectieve regeling die onderdeel uitmaakt van de Cao FNV-Organisaties (hierna “de Cao”) en is [eiseres] daar om die reden aan gebonden. Het geschil spitst zich dan ook toe op de vraag of de Autoregeling 2016 een collectieve regeling is. Door [eiseres] wordt dit uitdrukkelijk betwist. Indien die vraag bevestigend moet worden beantwoord hoeft niet te worden geoordeeld of sprake is van een éénzijdige wijziging van de arbeidsvoorwaarden en of dat de toets van artikel 7:613 Burgerlijk Wetboek (BW) dan wel 7:611 BW kan doorstaan. FNV is in dit geval immers gehouden uitvoering te geven aan de Cao en door [eiseres] is niet weersproken dat zij gebonden is aan de Cao.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>Naar het oordeel van de kantonrechter blijkt uit de slotbepaling van het Onderhandelaarsresultaat genoegzaam dat het onderdeel uitmaakt van de Cao nu daarin wordt vermeld dat het als bijlage bij de Cao wordt gevoegd. Uit de preambule van het Onderhandelaarsresultaat volgt weer dat de Autoregeling 2016 onderdeel is van het Onderhandelaarsresultaat en daarmee ook van de Cao. Verder is voldoende gebleken dat het  Onderhandelaarsresultaat en de Autoregeling 2016 thans van kracht zijn nu uit de e-mail van 26 september 2017 en de Binnensbonds volgt dat een meerderheid van de leden van de voormalige Abvakabo FNV uiteindelijk heeft ingestemd. In beginsel staat hiermee niets in de weg aan uitvoering van de Autoregeling 2016 door FNV. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>Door [eiseres] is echter nog betoogd dat FNV Personeel geen rechtspersoonlijkheid bezittende vakbond is die namens [eiseres] afspraken kan maken waaraan zij gebonden is. FNV Personeel is geen afzonderlijke rechtspersoon maar is onderdeel van FNV, aldus [eiseres]. De vraag of FNV Personeel bevoegd is de werknemers te vertegenwoordigen bij cao-onderhandelingen voert te ver om in deze kort geding procedure te beantwoorden. Dit vraagt om uitvoerige stellingen en onderbouwingen en waar nodig bewijslevering. Een eventuele uitspraak in het nadeel van FNV kan immers vergaande gevolgen hebben. Voor dit kort geding wordt het er dan ook voor gehouden dat FNV Personeel voldoet aan het bepaalde in artikel 1 lid 1 en artikel 2 van de Wet op de collectieve arbeidsovereenkomst. Er bestaat thans onvoldoende aanleiding om voorshands anders te oordelen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <parablock>
+        <para>Ten slotte komt [eiseres] naar het voorlopig oordeel van de kantonrechter geen beroep op de hardheidsclausule toe. Er is geen sprake van een onvoorzien geval waarin de toepassing van de Autoregeling 2016 leidt tot een onredelijke situatie. Voor gevallen zoals die van [eiseres] - werknemers die reeds op basis van een bij de fusiebonden bestaande autoregeling een leaseauto toegekend hebben gekregen - is immers reeds een voorziening getroffen in de vorm van de overgangsregeling als neergelegd in artikel 6.4. </para>
+        <para>Voor [eiseres] pakt de overgangsregeling zo uit dat zij haar auto al op 31 december 2017 moet inleveren omdat haar leasecontract dan expireert. In andere gevallen kan dat gunstiger uitvallen maar dit maakt niet dat toepassing van de regeling in haar geval tot een onredelijke uitkomst leidt. Het is begrijpelijk dat dat vervelend is voor [eiseres] maar het is niet meer dan pech. Verder heeft [eiseres] betoogd dat zij al 27 jaar in een leaseauto rijdt zonder dat zij aan de voorwaarden voldoet. De kantonrechter begrijpt dit aldus dat [eiseres] het onredelijk vindt dat zij thans wel aan voorwaarden wordt gehouden. De kantonrechter volgt [eiseres] hierin niet. [eiseres] heeft juist gedurende 27 jaar een voordeel gehad waarop zij volgens de geldende regels kennelijk geen recht had. [eiseres] had daarom rekening kunnen en moeten houden met de omstandigheid dat dit voordeel op enig moment zou kunnen worden beëindigd, althans dat ook voor haar regels zouden gaan gelden voor het gebruik van een leaseauto.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <para>Het voorgaande leidt naar het oordeel van de kantonrechter tot de conclusie dat onvoldoende aannemelijk is geworden dat de vordering van [eiseres] in een bodemprocedure voldoende kans van slagen heeft. Bij deze stand van zaken zal zij de leaseauto moeten inleveren wanneer haar huidige leasecontract expireert. De gevorderde voorlopige voorziening dient daarom te worden afgewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <para>
+        [eiseres] zal als de in het ongelijk partij worden veroordeeld in de kosten van de procedure alsmede de nakosten. De kosten aan de zijde van FNV worden vastgesteld op € 600,- aan salaris voor de gemachtigde.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para>De kantonrechter,</para>
+    <para />
+    <parablock>
+      <para>rechtdoende in kort geding:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>wijst de vordering van [eiseres] af;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>veroordeelt [eiseres] in de proceskosten, tot aan deze uitspraak aan de zijde van FNV vastgesteld op:</para>
+      <para>- € 600,- aan salaris voor de gemachtigde;</para>
+      <para>en indien gedaagde niet binnen 14 dagen na de datum van dit vonnis vrijwillig aan het vonnis heeft voldaan, begroot op:</para>
+      <para>- € 50,- aan nasalaris, te verhogen met een bedrag van € 68,00 aan betekeningskosten onder de voorwaarde dat betekening van dit vonnis heeft plaatsgevonden, een en ander voor zover van toepassing inclusief btw;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Dit vonnis is gewezen door mr. C. van Steenderen-Koornneef en uitgesproken ter openbare terechtzitting.</para>
+      <para>540</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>

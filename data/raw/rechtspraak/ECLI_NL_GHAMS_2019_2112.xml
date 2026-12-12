@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2019:2112</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T03:21:10</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-06-25</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2019-06-19</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.257.698/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>TRA 2019/89 met annotatie van I. Zaal</rdf:li>
+          <rdf:li>RO 2019/60</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2019:2112">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2019:2112</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2019-06-25T16:29:12</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-06-25</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2019:2112 Gerechtshof Amsterdam , 19-06-2019 / 200.257.698/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2019:2112:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>WEOR; gedeeltelijk niet-ontvankelijk; afwijzing verzoek; art. 5 WEOR</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2019:2112:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>beschikking</para>
+    <para>___________________________________________________________________ </para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.257.698/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 19 juni 2019</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DE EUROPESE ONDERNEMINGSRAAD VAN [A]</emphasis>,</para>
+      <para>gevestigd te [....] ,</para>
+      <para>
+        <emphasis role="bold">VERZOEKER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. L.C.J. Sprengers</emphasis>, kantoorhoudende te Utrecht,</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">
+          [B]
+        </emphasis>,</para>
+      <para>gevestigd te [....] ,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. H.M.J. Bogaard </emphasis>en<emphasis role="bold"> mr. M.C.E. Peels</emphasis>, beiden kantoorhoudende te Amsterdam.</para>
+    </parablock>
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>In het vervolg zal verzoeker (ook) worden aangeduid met de EOR en verweerster met [B] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <parablock>
+        <para>De EOR heeft bij op 11 april 2019 ter griffie van de Ondernemingskamer ingekomen verzoekschrift met producties de Ondernemingskamer verzocht:</para>
+        <para>I. met betrekking tot een hierna nader te duiden splitsing van de organisatie in [C] en [D] (<emphasis role="underline">project [E]</emphasis>)</para>
+      </parablock>
+      <para>a. te verklaren dat [B] gehouden is de EOR te consulteren op grond van artikel 5 van de medezeggenschapovereenkomst over wijzigingen in de organisatie met betrekking tot genoemde splitsing van de organisatie, alsook over de verdere uitvoering daarvan voor zover het ondernemingen betreft binnen Europa;</para>
+      <para>b. te verklaren dat [B] tekort is geschoten in de informatieverplichting jegens de EOR om ongevraagd en/of desgevraagd informatie te verschaffen met betrekking tot de organisatiewijzigingen als gevolg van de splitsing in [C] en [D] ;</para>
+      <para>c. [B] op te dragen om binnen 48 uur na betekening van de te wijzen beschikking aan de EOR de vereiste informatie te verschaffen, waaronder in het verzoekschrift nader omschreven informatie;</para>
+      <para>d. [B] een verbod op te leggen, tevens als voorlopige voorziening, om verdere uitvoering te geven aan de organisatorische veranderingen ten aanzien van splitsing in [C] en [D] tot het moment waarop de consultatie van de EOR hierover is geëindigd, en </para>
+      <para>II. met betrekking tot het hierna nader te duiden <emphasis role="underline">Project [F]</emphasis></para>
+      <para>e. te verklaren dat [B] tekort is geschoten in de informatieverplichting jegens de EOR om ongevraagd en/of desgevraagd informatie te verschaffen met betrekking tot genoemd project;</para>
+      <para>f. [B] op te dragen om binnen 48 uur na betekening van de te wijzen beschikking aan de EOR de vereiste informatie te verschaffen, waaronder in het verzoekschrift nader omschreven informatie;</para>
+      <para>g. [B] een verbod op te leggen, tevens als voorlopige voorziening, om direct of indirect mee te werken aan een overdracht van de zeggenschap over de onderneming aan een derde partij en daartoe enige overeenkomst aan te gaan, voordat de consultatie van de EOR met inachtneming van de Wet op de Europese Ondernemingsraden (WEOR) is afgerond.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>Bij e-mail van 12 april 2019 heeft [B] de Ondernemingskamer verzocht, kort gezegd, het verzoek op de voet van artikel 27 Rv met gesloten deuren te behandelen. Hierop is op 23 april 2019 een reactie binnengekomen van mr. Sprengers. De Ondernemingskamer heeft eveneens op 23 april 2019 partijen bericht dat genoemd verzoek bij aanvang van de terechtzitting in het openbaar zal worden behandeld en dat de Ondernemingskamer vervolgens op dat verzoek zal beslissen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>
+        [B] heeft bij op 25 april 2019 ter griffie van de Ondernemingskamer ingekomen verweerschrift met producties geconcludeerd tot niet ontvankelijk verklaring van de EOR in zijn verzoek, dan wel tot afwijzing van dat verzoek.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.5</nr>
+      <para>Ter openbare terechtzitting van de Ondernemingskamer van 9 mei 2019 heeft de Ondernemingskamer het verzoek van [B] tot behandeling van het verzoek van de EOC met gesloten deuren toegewezen, waarna de deuren zijn gesloten. Daarna is – zakelijk weergegeven – het volgende aan de orde geweest.</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>De advocaten hebben de standpunten van de onderscheiden partijen toegelicht aan de hand van – aan de Ondernemingskamer en de wederpartij overgelegde – aantekeningen en onder overlegging van op voorhand aan de Ondernemingskamer en de wederpartij gezonden nadere producties.</para>
+        </listitem>
+        <listitem>
+          <para>Na schorsing heeft mr. Sprengers aangekondigd dat partijen doende zijn procesafspraken te maken met betrekking tot de informatievoorziening en overleg over Project [F] en dat de EOR het verzoek voor zover dat ziet op Project [F] zal intrekken zodra die afspraken schriftelijk zijn vastgelegd.</para>
+        </listitem>
+        <listitem>
+          <para>Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt.</para>
+        </listitem>
+        <listitem>
+          <para>Namens [B] is toegezegd dat aan de EOR in het kader van de te maken procesafspraken tevens bepaalde informatie zal worden verstrekt.</para>
+        </listitem>
+        <listitem>
+          <para>De Ondernemingskamer heeft medegedeeld op een termijn van vier weken uitspraak te doen.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.6</nr>
+      <para>De Ondernemingskamer heeft partijen bij brief van 10 mei 2019 bericht, zakelijk weergegeven, dat gebleken is dat de termijn van de benoeming van [G] , een van de raden die deel uitmaakte van de zittingscombinatie op 23 april 2019, is verstreken en dat als gevolg hiervan een uitspraak van de Ondernemingskamer in de samenstelling ten tijde van de mondelinge behandeling, zou leiden tot een aantastbare beschikking (vgl. HR 18 november 2016, NJ 2017, 202 (Meavita)). In de brief heeft de Ondernemingskamer partijen twee mogelijkheden voorgehouden ten einde te voorkomen dat de te wijzen beschikking om deze reden aantastbaar zou zijn:</para>
+      <para>a. Van de zitting wordt een proces-verbaal opgemaakt dat voorafgaand aan de uitspraak aan partijen wordt toegezonden en de Ondernemingskamer zal, na vervanging van de betreffende raad door een andere raad, die kennisneemt van het dossier en dit proces-verbaal, opnieuw beraadslagen in raadkamer en uitspraak doen. (vgl. HR 22 december 2017, NJ 2019, 145, r.o. 3.7). </para>
+      <para>b. De Ondernemingskamer zal een nieuwe mondelinge behandeling gelasten, alwaar partijen de gelegenheid hebben hun standpunten toe te lichten ten overstaan van een zetel waarvan [G] geen deel uit maakt (vgl. HR 15 april 2016, NJ 2019, 144). </para>
+      <para>In de brief staat voorts dat de onder a. genoemde mogelijkheid instemming vergt van beide partijen teneinde zeker te stellen dat de uitspraak op dit punt niet aantastbaar is. De Ondernemingskamer heeft partijen verzocht op de brief te reageren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.7</nr>
+      <para>Bij e-mail van 13 mei 2019 heeft mr. Sprengers de Ondernemingskamer bericht dat de EOR zich kan vinden in de geboden optie a. om aan de hand van een opgemaakt proces-verbaal, het overleg in raadkamer met een andere raad te laten plaatsvinden. Bij e-mail van 14 mei heeft mr. Bogaard de Ondernemingskamer bericht eveneens akkoord te zijn met deze optie.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.8</nr>
+      <para>Bij e-mail van 20 mei 2019 heeft de Ondernemingskamer partijen het van de terechtzitting van 9 mei 2019 opgemaakte proces-verbaal toegestuurd en partijen in de gelegenheid gesteld te reageren op eventuele onjuistheden en/of onvolledigheden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.9</nr>
+      <para>Bij e-mail van 24 mei 2019 heeft mr. Sprengers verzocht om een aanpassing of aanvulling. Daarop is gereageerd door mr. Bogaard bij e-mail van 29 mei 2019.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.10</nr>
+      <para>Bij brief van 28 mei 2019 heeft mr. Sprengers het verzoek van de EOR voor zover dat ziet op onderdeel II e, f en g (zie hierboven onder 1.2) ingetrokken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.11</nr>
+      <para>Op 4 juni 2019 heeft de Ondernemingskamer partijen een aanvullend proces-verbaal doen toekomen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.12</nr>
+      <para>De Ondernemingskamer heeft beraadslaagd, waarbij een andere raad, [H] , in de zetel is betrokken in plaats van [G] .</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De vaststaande feiten </title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>
+        [B] is een mondiaal opererend <emphasis role="italic">measurement and data analytics </emphasis>bedrijf [....] . De moedervennootschap is gevestigd in de Verenigde Staten en genoteerd aan de beurs in New York. De activiteiten van de onderneming zijn in twee segmenten verdeeld, te weten <emphasis role="italic">[I]</emphasis> en <emphasis role="italic">[J] .</emphasis> Deze segmenten zijn juridisch en organisatorisch gesplitst. <emphasis role="italic">[I]</emphasis> (thans [C] ) richt zich op [....] . <emphasis role="italic">[J] </emphasis>(thans [D] ) richt zich op [....] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>In de EOR zijn vertegenwoordigers opgenomen uit 28 lidstaten van de Europese Unie en de Europese Ruimte, waarin [B] vestigingen heeft. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Binnen [B] vindt een <emphasis role="italic">strategic review</emphasis> (Project [F] ) van de organisatie plaats, waarbij een aantal strategische alternatieven voor de onderneming wordt onderzocht. Het bestuur van [B] overweegt in dat verband een aantal mogelijkheden. Tussen partijen is niet in geschil dat aan de EOR dienaangaande een consultatie- en informatierecht toekomt. Met het oog hierop hebben zij afspraken gemaakt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <parablock>
+        <para>In een <emphasis role="italic">Organizational Update</emphasis> van 30 januari 2019 heeft de CEO van [B] het volgende bericht doen uitgaan met betrekking tot project [E] : </para>
+        <para>“<emphasis role="italic">Today we are announcing bold changes that will accelerate our transformation and create a significant cultural shift as we evolve into a truly product-driven company. We are establishing a new way of working designed to maximize our focus and increase our velocity. The new paradigm will help us to pinpoint the right products to bring to market and will make the company more modern and more agile- allowing us to leverage cloud platforms, and create transparency and accountability for each and every one of us. </emphasis></para>
+        <para>
+          <emphasis role="italic">So please welcome two new business units: [C] and [D] . Each component will operate as a complete unit (…)” </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <parablock>
+        <para>Tijdens een telefonisch overleg (<emphasis role="italic">hang out call</emphasis>) op 31 januari 2019 met (vertegenwoordigers van) [B] heeft de EOR in het kader van project [E] naar voren gebracht dat de EOR teleurgesteld is “<emphasis role="italic">that we have not (..) been informed and consulted on this big change in the company’s structure</emphasis>.” Daarop is geantwoord dat het gaat om een “<emphasis role="italic">reorganizational re-alignment</emphasis>”, dat er geen verband is met de “<emphasis role="italic">strategic review</emphasis>” en: “<emphasis role="italic">We’re always adjusting our structure. We have had financial troubles. (…) CEO [K] saw an opportunity to streamline our business.”</emphasis></para>
+        <para>In het verslag van het overleg staat voorts, op de vraag of de nieuwe structuur nu op zijn plaats is,<emphasis role="italic"> “(…) Only Wednesday we began to announce the new roles and responsabilities. We need a transition phase. Not many people will be affected through the short term. It’s going to take the 1st quarter to settle in. (…)” </emphasis>Op de vraag of de juridische structuur van [D] en [C] dezelfde blijft:<emphasis role="italic"> “Yes, with some shared services supporting both units.” </emphasis>Op de vraag naar de huidige structuur vergeleken met de nieuwe: <emphasis role="italic">"it will stay more or less as it is for the commercial part.”</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <parablock>
+        <para>In een zogenoemde <emphasis role="italic">Townhallmeeting </emphasis>op 26 februari 2019 heeft [L] , CCO van [C] , in een toespraak onder meer het volgende naar voren gebracht. </para>
+        <para>“<emphasis role="italic">So you know that coming into 2019 [K] joined the organization and one of the first things he did was, he changed it. So in other words he restructured almost immediately. (…) </emphasis><emphasis role="underline italic">Firstly he wanted to have the ability to split [I] and [J]</emphasis><emphasis role="italic">, (…) </emphasis><emphasis role="underline italic">to separate the two</emphasis><emphasis role="italic">. (…) </emphasis></para>
+        <para>
+          <emphasis role="italic">(…) </emphasis>
+          <emphasis role="underline italic">There is a lot of work going on to work out how we separate [I] and [J] or [D] and [C] .</emphasis>
+          <emphasis role="italic"> (…) </emphasis>
+          <emphasis role="underline italic">So that process is being worked through at this moment</emphasis>
+          <emphasis role="italic">. There is no easy way to do that. It is painfully person by person and then allocating where they probably spend their most time.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>In de periode 29 januari 2019 tot en met 11 april 2019 heeft [B] met betrekking tot Project [E] de EOR voorzien van informatie. Daarnaast zijn overleg- en informatiebijeenkomsten gehouden.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <parablock>
+        <para>Artikel 5 WEOR bepaalt, zakelijk weergegeven, dat iedere belanghebbende de Ondernemingskamer kan verzoeken te bepalen dat gevolg dient te worden gegeven aan hetgeen is bepaald bij die wet (met uitzondering van art. 4 WEOR) of bij een overeenkomst als bedoeld in artikel 11 of 24 van de WEOR. In de WEOR zijn aan de EOR rechten toegekend in het kader van het verstrekken van informatie aan de EOR en raadpleging van de EOR.</para>
+        <para>Artikel 1 lid 1 sub g definieert het begrip ‘<emphasis role="italic">informatieverstrekking</emphasis>’ als volgt: “<emphasis role="italic">het verstrekken van gegevens over grensoverschrijdende aangelegenheden door het hoofdbestuur of een ander passender bestuursniveau aan werknemersvertegenwoordigers, op een zodanig tijdstip, op een zodanige wijze en met een zodanige inhoud dat werknemersvertegenwoordigers zich een grondig oordeel kunnen vormen over de gevolgen en, desgewenst, raadpleging met het hoofdbestuur of een ander passender bestuursniveau kunnen voorbereiden</emphasis>.”</para>
+        <para>Artikel 1 lid 1 sub h definieert het begrip ‘<emphasis role="italic">raadpleging</emphasis>’ als volgt: “<emphasis role="italic">het instellen van een dialoog en de uitwisseling van standpunten over voorgestelde maatregelen tussen het hoofdbestuur of een ander passender bestuursniveau en werknemersvertegenwoordigers, op een zodanig tijdstip, op een zodanige wijze en met een zodanige inhoud dat werknemersvertegenwoordigers in staat zijn op basis van de verstrekte informatie over voorgestelde maatregelen ten aanzien van grensoverschrijdende aangelegenheden waarmee de raadpleging verband houdt, binnen een redelijke termijn advies uit te brengen, waarmee rekening kan worden gehouden bij het nemen van het besluit.</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <parablock>
+        <para>Tussen de EOR en [B] is een medezeggenschapsovereenkomst van toepassing als bedoeld in de WEOR (hierna: de EOR-overeenkomst). In artikel 5 van deze overeenkomst zijn de bevoegdheden van de EOR opgenomen. Het artikel bepaalt onder 1 onder meer: <emphasis role="italic">“The [EOR] shall be informed about and consulted on the progress of the business of [ [B] ] and its prospects. When at least two countries are affected information will be shared and consultation undertaken concerning: (…)</emphasis></para>
+        <para> <emphasis role="italic">the structure of [ [B] ]</emphasis></para>
+        <para> <emphasis role="italic">its economic and financial situation</emphasis></para>
+        <para> <emphasis role="italic">proposed changes to the methods of production or sales</emphasis></para>
+        <para> <emphasis role="italic">(…)</emphasis></para>
+        <para> <emphasis role="italic">substantial changes in organisation,</emphasis></para>
+        <para> <emphasis role="italic">(…)</emphasis></para>
+        <para> <emphasis role="italic">the employment situation including future plans</emphasis></para>
+        <para> <emphasis role="italic">(…)”</emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>In artikel 5.2 van de EOR-overeenkomst staat dat [B] de EOR “<emphasis role="italic">as soon as possible</emphasis>” zal informeren “<emphasis role="italic">about all special circumstances and proposed decisions which will significantly affect the interests of the Employees of at least two different member states. </emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>Niet in geschil is dat in de EOR-overeenkomst de in de WEOR opgenomen bepalingen over informatieverstrekking en raadpleging in acht zijn genomen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Nu de EOR zijn verzoek onder II. sub e, f en g heeft ingetrokken (zie hierboven onder 1.2 en 1.10) zal de Ondernemingskamer de EOR in zoverre niet ontvankelijk verklaren in zijn verzoek. De Ondernemingskamer zal een oordeel geven over het resterende verzoek als opgenomen onder I. a tot en met d.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <parablock>
+        <para>De EOR heeft aan deze onderdelen van het verzoek ten grondslag gelegd dat artikel 5 van de EOR-overeenkomst met betrekking tot Project [E] van toepassing is. De deels reeds doorgevoerde organisatiewijziging om [B] te splitsen in [D] en [C] , als ook het verdere vervolgtraject voor zover het betrekking heeft op de landen waarvoor de EOR is ingesteld, moet ter informatie en ter raadpleging aan de EOR worden voorgelegd. Volgens de EOR valt Project [E] onder de volgende gronden van artikel 5.1 van de EOR-overeenkomst:</para>
+        <para>- <emphasis role="italic">substantial changes in organisation, </emphasis>omdat het de bedoeling is om te komen tot een “<emphasis role="italic">product driven technology company</emphasis>” en de onderneming over de hele linie wordt gesplitst waarbij personeelsleden onder de loep worden genomen om te beslissen aan welk deel zij toegerekend dienen te worden;</para>
+        <para>- <emphasis role="italic">the structure of [A] ,</emphasis> omdat de structuur van de onderneming weliswaar niet juridisch wijzigt, maar het systematisch doorvoeren van een splitsing als een structuurwijziging is te beschouwen;</para>
+        <para>- <emphasis role="italic">its economic and financial situation, </emphasis>omdat per segment de financiële prestaties afzonderlijk worden beoordeeld en de splitsing zowel wat betreft de beweegredenen van Project [E] (de noodzaak tot ingrijpen in verband met verslechterde resultaten) als wat betreft de uitwerking betrekking heeft op de economische en financiële situatie van [B] ;</para>
+        <para>- <emphasis role="italic">proposed changes to the methods of production processes, </emphasis>omdat de beweegredenen van project [E] mede erop gericht zijn om beter aan te sluiten bij de wensen van de klant;</para>
+        <para>- <emphasis role="italic">the employment situation including future plans </emphasis>omdat het project [E] gevolgen heeft voor de individuele werknemers.</para>
+        <para>In verband met het bovenstaande heeft de EOR gewezen op de teksten van aankondigingen waarmee wijzigingen in het kader van project [E] bekend zijn gemaakt (zie hierboven onder 2.4, 2.5 en 2.6). Volgens de EOR stelt [B] zich ten onrechte op het standpunt dat (i) de EOR met betrekking tot project [E] niet behoeft te worden geraadpleegd en (ii) zij aan de EOR voldoende informatie verschaft. In dat verband heeft de EOR verzocht om thans nog resterende informatie, die ziet op (i) gevolgen voor onderdelen die werkzaam zijn voor beide segmenten, zoals Finance, HR, Legal, Internal IT, (ii) de personele gevolgen voor degenen die zowel werkzaamheden verrichten voor [C] als voor [D] , (iii) gevolgen voor managementlagen en -functies, (iv) gevolgen voor de “<emphasis role="italic">countrymanagers</emphasis>”, en (iv) de bevoegdheid tot het aangaan van rechtshandelingen en (v) nieuwe organisatieschema’s.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>
+        [B] heeft zich verweerd en zich daarbij primair op het standpunt gesteld dat de verzoeken van de EOR niet kúnnen worden toegewezen en dat de EOR (in zoverre) niet ontvankelijk moet worden verklaard in het verzoek. Het verzoek strekt immers verder dan waarin de WEOR en de EOR-overeenkomst voorzien. Bovendien biedt artikel 5 van de WEOR geen grondslag voor het opleggen van voorlopige voorzieningen. Daarnaast is het verzoek met betrekking tot project [E] tardief gedaan nu de EOR al op 31 januari 2019 van Project [E] op de hoogte was. Subsidiair heeft [B] het standpunt ingenomen dat de verzoeken moeten worden afgewezen omdat Project [E] niet onder de verplichting tot raadpleging valt en omdat aan de EOR voldoende informatie is verschaft met betrekking tot dit project.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>Met betrekking tot de achtergrond en de status van Project [E] heeft [B] voorts het volgende naar voren gebracht. De bedrijfssegmenten <emphasis role="italic">[I]</emphasis> en <emphasis role="italic">[J]</emphasis> waren juridisch en organisatorisch al gesplitst. De hoogste managementlaag was niet toegespitst per bedrijfssegment en de verantwoordelijkheid voor beide onderdelen liep door elkaar. Daardoor was onvoldoende duidelijk en werd onvoldoende gecommuniceerd wie voor welk onderdeel op dat niveau verantwoordelijkheid droeg en werd niet het volle potentieel van ieder segment benut. Na een periode van tegenvallende resultaten en nadat een nieuwe CEO was aangetreden, is besloten om te onderzoeken hoe de organisatorische structuur op een meer efficiënte wijze kon worden vormgegeven zodat de structuur paste bij de reeds bestaande splitsing van beide bedrijfssegmenten. Dat bleek op een tamelijk eenvoudige manier te kunnen door een zodanige wijziging in de organisatorische structuur te brengen dat duidelijkheid kon worden verkregen over de taakverdeling en het dragen van verantwoordelijkheid. Dit heeft geresulteerd in Project [E] , waarbij de (reeds gesplitste) organisatie een <emphasis role="italic">rebranding</emphasis> heeft gekregen door de introductie van [C] (voorheen <emphasis role="italic">[I]</emphasis>) en [D] (voorheen <emphasis role="italic">[J]</emphasis>). Beoogd is om meer inzicht te krijgen in de allocatie van kosten. Ieder van beide segmenten wordt meer toegespitst per product. Project [E] behelst een verandering en een verduidelijking op het hoogste managementniveau, waarbij een (her)allocatie plaatsvindt van de hoogste managementlaag aan één van beide segmenten. Alleen op dit niveau zijn de rapportagelijnen en de verantwoordelijkheden aangepast. De directe gevolgen hiervan voor de werknemers onder de betreffende managementlaag zijn beperkt. In Europa worden de regionale Managing Directors direct geraakt, nu zij verantwoordelijk worden voor één van beide segmenten. Voor de overige werknemers zijn er geen wijzigingen in hun posities: zij blijven werkzaam bij hun huidige entiteit in hun huidige functie. Er is geen wijziging van arbeidsvoorwaarden of functieprofielen en evenmin is er een materiële wijziging in de huidige manier van werken. Werknemers die op dit moment werkzaam zijn voor één van beide segmenten, blijven dit ongewijzigd doen. De stelling van de EOR dat een volledige organisatorische splitsing wordt nagestreefd die direct de organisatie raakt en verder gaat dan slechts een wijziging van rapportagelijnen, is feitelijk onjuist. In Europa bestaat de scheiding tussen beide segmenten al lange tijd, met de uitzondering dat beide segmenten door hetzelfde management werden bestuurd. Het is juist dat een vergrote <emphasis role="italic">accountability </emphasis>wordt nagestreefd dat ziet op het afleggen van verantwoordelijkheid door en aan de hoogste managementlaag, maar er is geen wijziging voorzien ten aanzien van bijvoorbeeld financiële verslaglegging en productie- of verkoopprocessen. De door de EOR verzochte informatie (zie hierboven onder 3.5) is – afgezien van de informatie waarvan ter terechtzitting is toegezegd dat die aan de EOR zal worden verstrekt – niet voorhanden omdat een en ander niet aan de orde is. Ter terechtzitting is door [B] toegezegd dat een overzicht per kwartaal van het aantal fte in totaal en opgesplitst per land in Europa (een “<emphasis role="italic">head account</emphasis>”), verdeeld over [C] en [D] , zal worden verstrekt en een overzicht van rapportagelijnen, middelen en verantwoordelijkheden met betrekking tot cross nationale, regionale en globale teams, welk overzicht zal worden meegenomen in de kwartaalrapportage over het aantal fte’s.</para>
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>De Ondernemingskamer leidt uit de stukken en het verhandelde ter terechtzitting af dat de EOR door interne uitlatingen (zie hierboven onder 2.4, 2.5 en 2.6) de stellige indruk heeft gekregen dat Project [E] valt onder een van de hierboven onder 3.2 aangehaalde gronden van artikel 5.1 van de EOR-overeenkomst. Die toon roept vragen op, nu het in de betreffende uitlatingen gaat over kortweg “<emphasis role="italic">bold changes</emphasis>”, die niet eenvoudig te realiseren zijn. Ter terechtzitting heeft [B] toegelicht dat die toon blijk geeft van een cultuurverschil tussen Nederland en de Verenigde Staten, waar een ander type jargon wordt gebezigd. Wat daarvan ook zij, naar het oordeel van de Ondernemingskamer zijn die enkele uitlatingen onvoldoende voor de conclusie dat in het kader van Project [E] artikel 5.1 van de EOR-overeenkomst van toepassing is. Gezien het verweer van [B] heeft de EOR zijn stelling ter zake onvoldoende toegelicht. Concrete voorbeelden van relevante situaties waaruit de EOR heeft kunnen afleiden dat er meer aan de hand is dan een wijziging in rapportagelijnen van de hoogste managementlaag met het oog op verkrijgen van meer inzicht in de allocatie van kosten, heeft de EOR niet gegeven. De EOR heeft onvoldoende gesteld dat uit met hem gedeelde informatie is gebleken dat project [E] verder strekkende gevolgen zal hebben dan hetgeen [B] daarover heeft aangevoerd. Bij pleidooi heeft de EOR nog aangevoerd dat bij wijzigingen in de top ook rekening moet worden gehouden met de uitstralingseffecten naar de rest van de organisatie (andere rapportagelijnen, ten aanzien waarvan bijvoorbeeld de vraag rijst wat dit betekent voor het medezeggenschapstraject of de ondersteunende diensten), maar er zijn onvoldoende aanwijzingen dat zich op dat punt een situatie voordoet als bedoeld in artikel 5.2 jo. artikel 5.1 van de EOR-overeenkomst. De EOR heeft bij pleidooi voorts nog een tweetal producties overgelegd die betrekking hebben op herstructurering van de Finance en HR organisatie. [B] heeft er bij pleidooi echter op gewezen dat deze wijzigingen zien op onderdelen van [B] buiten Europa en bevestigd dat project [B] binnen Europa geen substantiële wijzigingen meebrengt. De Ondernemingskamer heeft gelet op het hiervoor overwogene, geen aanleiding om te veronderstellen dat hetgeen desgevraagd door of namens [B] naar voren is gebracht (in de kern: er is niet meer dan dit) onjuist zou zijn. Nu bovendien ter terechtzitting is afgesproken dat aan de EOR de hierboven onder 3.7 genoemde overzichten ter beschikking zullen worden gesteld, ziet de Ondernemingskamer geen aanleiding om te overwegen dat [B] in haar informatieverplichting tekort is geschoten jegens de EOR.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9</nr>
+      <para>Tot slot overweegt de Ondernemingskamer nog het volgende. [B] heeft toegezegd dat indien er voornemens ontstaan om de organisatie verder van elkaar te scheiden dan thans het geval is, [B] de verplichtingen uit de EOR-overeenkomst zal respecteren, voor zover een van de omstandigheden zoals genoemd in artikel 5.1 van de EOR-overeenkomst zich voordoet. Ter terechtzitting heeft [B] die toezegging aldus herhaald dat [B] haar verplichtingen uit de EOR-overeenkomst zal nakomen indien zich in de toekomst met betrekking tot een verdere uitvoering van het Project [E] alsnog een wijziging zal voordoen die valt onder de reikwijdte van artikel 5.1 van de EOR-overeenkomst. De EOR heeft er in dat verband ter terechtzitting op gewezen dat er een risico is op gefaseerde besluitvorming (salami-tactiek), dat de besluitvorming nooit onder de reikwijdte van artikel 5.1 van de EOR-overeenkomst zal vallen zolang [B] de wijzingen per land invoert en dat een optelsom van kleine wijzigingen, die ieder afzonderlijk niet consultatieplichtig zijn, uiteindelijk leidt tot een belangrijke wijziging in de organisatie. De Ondernemingskamer ziet op dit moment geen aanleiding voor zorg op dit punt, maar stelt daarbij tevens vast, meer in zijn algemeenheid, dat een dergelijke handelwijze in het kader van de toepassing van de WEOR en de EOR-overeenkomst de daarin neergelegde medezeggenschaprechten zou schenden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10</nr>
+      <para>De conclusie luidt dat onderdeel I a. tot en met d. van het verzoek zal worden afgewezen. Bij die stand van zaken behoeven de overige verweren geen nadere beoordeling. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart de EOR niet ontvankelijk in zijn verzoek voor zover dat verzoek ziet op hetgeen hierboven onder 1.2 is weergegeven onder II sub e, f en g;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>	wijst het verzoek voor het overige af.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. A.M.L. Broekhuijsen-Molenaar, voorzitter, mr. M.M.M. Tillema, en mr. A.J. Wolfs, raadsheren, en dr. P.M. Verboom en drs. M.A. Scheltema, raden, in tegenwoordigheid van mr. S.C. Prins en J. Bouman en uitgesproken ter openbare terechtzitting van de Ondernemingskamer van 19 juni 2019. </para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <para />
+    <para />
+    <para />
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>

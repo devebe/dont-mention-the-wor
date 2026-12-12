@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBOVE:2015:3589</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T08:55:17</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2015-07-27</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Overijssel" scheme="overheid.RechterlijkeMacht">Rechtbank Overijssel</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2015-07-28</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">4173357 \ CV EXPL  15-2564</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Enschede</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_insolventierecht">Civiel recht; Insolventierecht</dcterms:subject>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0005290">Burgerlijk Wetboek Boek 7</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0005290&amp;artikel=662">Burgerlijk Wetboek Boek 7 662</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0005290&amp;artikel=663">Burgerlijk Wetboek Boek 7 663</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0005290&amp;artikel=666">Burgerlijk Wetboek Boek 7 666</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0001860">Faillissementswet</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0001860&amp;artikel=10">Faillissementswet 10</dcterms:references>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR 2015/1423</rdf:li>
+          <rdf:li>RI 2015/90</rdf:li>
+          <rdf:li>RAR 2015/154</rdf:li>
+          <rdf:li>AR 2015/1898</rdf:li>
+          <rdf:li>JIN 2015/174 met annotatie van K.J. van Aardenne</rdf:li>
+          <rdf:li>JOR 2015/283 met annotatie van mr. E. Loesberg</rdf:li>
+          <rdf:li>TvPP 2015, afl. 5, p. 151</rdf:li>
+          <rdf:li>NTHR 2015, afl. 5, p. 283</rdf:li>
+          <rdf:li>JAR 2015/220 met annotatie van mr. J. van der Pijl</rdf:li>
+          <rdf:li>AR-Updates.nl 2015-0705</rdf:li>
+          <rdf:li>INS-Updates.nl 2015-0160</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2015-0705</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBOVE:2015:3589">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBOVE:2015:3589</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2015-07-27T13:24:15</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2015-07-28</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBOVE:2015:3589 Rechtbank Overijssel , 28-07-2015 / 4173357 \ CV EXPL  15-2564</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBOVE:2015:3589:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <parablock>
+        <para>In geval van een overgang van de onderneming vanuit een faillissement, voorbereid middels een pre-pack, is artikel 7:666 BW van toepassing. Derhalve zijn de regels van de overgang van een onderneming als bedoeld in art. 7:662 e.v. niet van toepassing. </para>
+        <para>Richtlijn 2001/23/EG leidt niet tot ander oordeel, nu het voor toepasselijkheid van artikel 5 van de Richtlijn, gaat om liquidatie van de vervreemder, de natuurlijke of rechtspersoon die de onderneming drijft en niet om de onderneming, het samenstel van activa/ de economische entiteit.</para>
+        <para>Niet gebleken van misbruik van faillissementsrecht door de verkrijgende vennootschap.</para>
+      </parablock>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBOVE:2015:3589:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK OVERIJSSEL</bridgehead>
+    <para>Team kanton en handelsrecht</para>
+    <para>Locatie Almelo </para>
+    <para />
+    <parablock>
+      <para>Zaaknummer	: 4173357 \ CV EXPL  15-2564</para>
+      <para>Uitspraak	: 28 juli 2015</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Vonnis in de zaak van:</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para>1. de vereniging met volledige rechtsbevoegdheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">FNV</emphasis>,</para>
+      <para>gevestigd te Amsterdam,</para>
+      <para>gemachtigde: mr. A.M.M. Broos, advocaat te Utrecht,</para>
+      <para>en </para>
+    </parablock>
+    <para>2. de vereniging met volledige rechtsbevoegdheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">CNV Vakmensen,</emphasis>
+      </para>
+      <para>gevestigd te Utrecht,</para>
+      <para>eisende partijen, hierna gezamenlijk ook wel 'de Bonden' te noemen,</para>
+      <para>gemachtigden: mr. J. Ipenburg, advocaat te Utrecht </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en </para>
+    </parablock>
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">Heiploeg Seafood International B.V.</emphasis>,</para>
+      <para>gevestigd te Zoutkamp,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">Heitrans International B.V</emphasis>.,</para>
+      <para>gevestigd te Zoutkamp,</para>
+      <para>gedaagde partijen, hierna gezamenlijk ook wel ' gedaagden' te noemen,</para>
+      <para>gemachtigden: mr. I. Spinath en mr. B.D. Nollen, advocaten te Amsterdam.</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <parablock>
+      <para>Deze blijkt uit het navolgende:</para>
+    </parablock>
+    <para />
+    <para>- de dagvaarding;</para>
+    <para>- de conclusie van antwoord;</para>
+    <para>- de conclusie van repliek, ook houdende een akteverzoek betreffende de rechtsopvolging van FNV Bondgenoten door FNV;</para>
+    <para>- de conclusie van dupliek.</para>
+    <para />
+    <parablock>
+      <para>Vervolgens heeft de rechtbank Noord Nederland, locatie Groningen, de zaak bij vonnis van </para>
+      <para>2 juni 2015 'vanwege betrokkenheid van de rechtbank Noord Nederland bij deze procedure' verwezen naar de rechtbank Overijssel, locatie Almelo, voor verdere behandeling.</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <parablock>
+      <para>De navolgende feiten die enerzijds zijn gesteld en anderzijds niet, dan wel onvoldoende gemotiveerd, zijn weersproken, worden als vaststaand aangenomen.</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Het Heiploeg concern [verder Heiploeg-oud], gevestigd te Zoutkamp, bestond blijkens uittreksels uit het handelsregister van de Kamer van Koophandel voor de op 28 januari 2014 uitgesproken faillissementen, uit - voor zover van belang voor de beoordeling van de onderhavige zaak - de volgende bedrijven:</para>
+      <para>1. Heiploeg Holding B.V., </para>
+      <para>2. Noord Zuid Beheer B.V., </para>
+      <para>3. Heiploeg B.V,</para>
+      <para>4. Goldfish B.V.,</para>
+      <para>5. Heiploeg Seafood B.V., </para>
+      <para>6. Heitrans B.V, </para>
+      <para>7. Heiploeg Beheer B.V.  en </para>
+      <para>8. Heiboer B.V.</para>
+      <para>Daarnaast maakte een vijftal vennootschappen naar buitenlands recht deel uit van het concern.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <parablock>
+        <para>De vennootschappen Heiploeg Holding B.V. en Noord Zuid Beheer B.V. hadden de functie van houdstermaatschappij.</para>
+        <para>Heiploeg B.V. was de werkmaatschappij. Deze had als bedrijfsomschrijving:</para>
+        <para>
+          <emphasis role="italic">"Het exploiteren van een groothandel in vis, gepelde en ongepelde garnalen, puf en nest en visconserven; garnalenpellerij en garnalen- en garnalendoppendrogerij. Maal- en menginrichting en vismeel- en gritfabriek. Fabricage van grondstoffen voor Indische gerechten, import en/of export van garnalen en vis. Al hetgeen tot bovengenoemde behoort, zowel de handel in haar onbewerkte, verwerkte en bewerkte producten."</emphasis>
+        </para>
+        <para>Heiploeg Seafood B.V. fungeerde sinds 1980 als personeelsvennootschap.</para>
+        <para>Ten tijde van het faillissement vonden in Goldfish B.V. geen activiteiten meer plaats.</para>
+        <para>Heitrans B.V. was de transportvennootschap binnen het concern. </para>
+        <para>Heiploeg Beheer B.V. hield zich bezig met <emphasis role="italic">'het beleggen in onroerende goederen, vorderingen, effecten en andere waarde-objecten'.</emphasis></para>
+        <para>Heiboer B.V. hield zich bezig met de exploitatie van één of meer agrarische bedrijven. Heiboer B.V. en Heiploeg Beheer B.V. zijn wel gefailleerd maar niet betrokken in de hierna te vermelden doorstart.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Alle Nederlandse vennootschappen van Heiploeg-oud waren gevestigd te Zoutkamp aan de Panserweg 14. Daar vonden de feitelijke werkzaamheden plaats.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>Heiploeg-oud heeft in 2011 een verlies geleden van meer dan 75 miljoen euro. Het concern moest bij de banken aankloppen voor herfinanciering. Over 2012 werd een verlies geleden van 12,5 miljoen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>Op 27 november 2013 heeft de Europese Unie aan een viertal vennootschappen van het Heiploeg-concern een boete opgelegd van in totaal € 27.082.000,-. De banken waren niet bereid deze boete te financieren. Deze boete diende uiterlijk 28 februari 2014 te zijn voldaan.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>Vanaf dat moment werden de mogelijkheden van een pre-pack onderzocht. Daarbij gaat het, kort gezegd, om een voor faillissement voorbereide doorstart, ten behoeve waarvan een door de rechtbank aangewezen beoogd curator (stille bewindvoerder) ‘meekijkt’ om, zodra het faillissement is uitgesproken, snel(ler) te kunnen handelen aangezien hij dan van de stand van zaken op de hoogte is. In dat kader zijn verschillende partijen uitgenodigd om een bieding te doen. Drie partijen brachten een bieding uit. De bieding van de besloten vennootschap Parlevliet en Van der Plas Beheer B.V. werd als beste beoordeeld en met haar werd verder onderhandeld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <parablock>
+        <para>Bij brief van 15 januari 2014 hebben de vennootschappen van Heiploeg-oud de rechtbank Noord Nederland, locatie Groningen, verzocht een beoogd curator en beoogd rechter-commissaris te benoemen, die, zodra de faillissementsaanvraag van de verschillende Heiploeg vennootschappen wordt ingediend, tot curator en rechter-commissaris zullen worden benoemd. Bij brief van 16 januari 2014 heeft de rechtbank twee beoogd curatoren (stille bewindvoerders) aangewezen en zich uitgelaten over de beoogd rechter-commissaris. Voorts staat in de brief van 16 januari 2014 het navolgende:</para>
+        <para>
+          <emphasis role="italic">" </emphasis>
+          <emphasis role="underline italic">Doel van de regeling</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Doel van deze regeling is het realiseren van een zo hoog mogelijke opbrengst ten behoeve van de gezamenlijke schuldeisers. De aanwijzing van de stille bewindvoerders biedt een mogelijkheid om in relatieve rust een verkoop of reorganisatie vanuit een insolventie voor te bereiden. Door de aanwijzing van de stille bewindvoerders en beoogd rechter-commissaris, kunnen betrokkenen voorafgaande aan de daadwerkelijke insolventie kennisnemen van hun standpunten tijdens insolventie. In het onderhavige geval heeft u aan het verzoek ten grondslag gelegd dat Heiploeg in onderhandeling is met een derde en met het bankenconsortium. De onderhandeling zou gebaat zijn bij de betrokkenheid van een stille bewindvoerder terwijl de productie voortgezet wordt.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline italic">Uitgangspunten</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De stille bewindvoerders en beoogd rechter-commissaris hebben geen enkele wettelijke bevoegdheid of taak. Zij zijn feitelijk aanwezig om mee te kijken, zich te informeren en te laten informeren. De stille bewindvoerders en beoogd rechter-commissaris kunnen hun mening geven en waar nodig adviseren waarbij de beoogd rechter-commissaris toezicht houdt op het functioneren van de stille bewindvoerders en in beginsel alleen met hen contact heeft over de gang van zaken. De stille bewindvoerders en de beoogd rechter-commissaris laten zich daarbij leiden door de belangen van de gezamenlijke schuldeisers, als ware de insolventie reeds uitgesproken. In het geval van een latere insolventieprocedure zal in de openbare verslagen verantwoording worden afgelegd over de periode van stille bewindvoering.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Heiploeg is gehouden volledige medewerking te verlenen aan de stille bewindvoerders.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Heiploeg is onder meer gehouden om aan de stille bewindvoerders gevraagd en ongevraagd alle inlichtingen te verschaffen en inzicht te geven in haar administratie. De verantwoordelijkheid voor de juistheid en volledigheid van de verstrekte informatie, ligt bij betrokkenen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">[…]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Indien de rechtbank van oordeel is dat niet wordt voldaan aan de verplichtingen in deze brief of wordt gehandeld in strijd met het bij de aanwijzing van een stille bewindvoerder beoogde doel, dan kan de rechtbank daaruit de gevolgtrekking maken die zij geraden acht, waaronder het benoemen van een andere curator of bewindvoerder in het geval van een insolventie."</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Op 21 januari 2014 zijn in het handelsregister van de Kamer van Koophandel ingeschreven:</para>
+      <para />
+      <parablock>
+        <para>Heiploeg Holding International B.V. <emphasis role="italic">(aandeelhouder P.P.C.C. B.V., bestuurder Parlevliet en Van der Plas Beheer B.V.)</emphasis>, Noord Zuid Beheer International B.V. <emphasis role="italic">(aandeelhouder Heiploeg Holding International B.V., bestuurder Parlevliet en Van der Plas Beheer B.V.)</emphasis> , Heiploeg International B.V. <emphasis role="italic">(aandeelhouder Heiploeg Holding International B.V., bestuurder Parlevliet en Van der Plas Beheer B.V.),</emphasis> Goldfish International B.V. <emphasis role="italic">(aandeelhouder Heiploeg Holding International B.V., bestuurder Parlevliet en Van der Plas Beheer B.V.)</emphasis>, Heiploeg Seafood International B.V. <emphasis role="italic">(aandeelhouder Heiploeg Holding International B.V., bestuurder Parlevliet en Van der Plas Beheer B.V.)</emphasis> en Heitrans International B.V. <emphasis role="italic">(aandeelhouder Heiploeg Holding International  B.V., bestuurder Parlevliet en Van der Plas Beheer B.V.)</emphasis>.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <parablock>
+        <para>Bij de aangifte tot faillietverklaring ex artikel 4 Fw, gedateerd 27 januari 2014, hebben de vennootschappen Heiploeg Holding B.V., Heiploeg Beheer B.V., Heiploeg B.V., Goldfish B.V., Heiboer B.V., Heitrans B.V., Heiploeg Seafood B.V. en Noord Zuid Beheer B.V. de rechtbank Noord Nederland, locatie Groningen, verzocht hen in staat van faillissement te verklaren.</para>
+        <para>Het faillissement van deze vennootschappen is door de rechtbank Noord Nederland, locatie Groningen, op 28 januari 2014 uitgesproken met benoeming van de twee stille bewindvoerders tot curatoren en de beoogd rechter-commissaris tot rechter-commissaris.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <parablock>
+        <para>Heiploeg International B.V. is de nieuwe werkmaatschappij. Haar activiteiten worden in het handelsregister van de Kamer van Koophandel omschreven als:</para>
+        <para>
+          <emphasis role="italic">"Het importeren, exporteren, verkopen, distribueren, het handelen in, de marketing van en het adviseren met betrekking tot alle in zoet- en zout water voorkomende vissen en organismen, en daaraan verwante producten, daaronder begrepen, maar niet beperkt tot schelp-, schaal- en weekdieren, als ook andere producten die van belang kunnen zijn voor de vennootschap."</emphasis>
+        </para>
+        <para>De werkzaamheden worden verricht aan de Panserweg 4 te Zoutkamp. Parlevliet en Van der Plas hebben de eigendom van het bedrijfspand verkregen.</para>
+        <para>Heiploeg Seafood International B.V. fungeert als personeelsvennootschap.</para>
+        <para>Heitrans International B.V. verricht het transport voor de nieuwe vennootschappen en heeft personeel in dienst.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <parablock>
+        <para>Van de ca. 300 Nederlandse werknemers van Heiploeg-oud zijn er 90 ontslagen. Er zijn 210 werknemers in dienst getreden van Heiploeg-nieuw. Zij verrichten veelal op hun oude werkplekken de werkzaamheden die zij ook voor faillissement verrichtten, tegen minder gunstige arbeidsvoorwaarden. </para>
+        <para>Heiploeg-nieuw heeft de bedrijfspanden van Heiploeg-oud in eigendom verworven en in gebruik genomen. Heiploeg-nieuw heeft nagenoeg dezelfde klantenkring als Heiploeg-oud voor de faillissementen had.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12</nr>
+      <parablock>
+        <para>Op 4 februari 2014 is het openbaar verslag van de curatoren, over de periode van de stille bewindvoering, gepubliceerd. Daarin is voor zover van belang, onder meer het navolgende opgenomen:</para>
+        <para>
+          <emphasis role="italic">"[…]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Als gevolg van de opgelegde boete komen de reorganisatieplannen van de groep in een stroomversnelling. Bestuurders, commissarissen en banken komen tot de conclusie dat een toekomstige verantwoorde exploitatie alleen mogelijk is na sanering al dan niet met een nieuwe aandeelhouder. Een door hen daartoe opgemaakt businessplan is gevalideerd door een gerenommeerd accountantskantoor. […].</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">[…]Beoogd curatoren hebben op donderdag 16 januari jl. de eerste gesprekken gevoerd met de directie van de Heiploeg Group en haar advocaat. Het beoogde doorstartplan is daarin ter sprake gebracht en er zijn werkafspraken gemaakt.[…]."</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Bij de datum 22 januari 2014 staat vermeld:</para>
+        <para>
+          <emphasis role="italic">"De eerste door mr Bouman opgestelde koopovereenkomst tussen banken en P&amp;P [Parlevliet en Van der Plas Beheer B.V., kantonrechter]komt beschikbaar. Diverse partijen verstrekken input voor verdere invulling.[…]."</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Bij de datum 24 januari 2014 staat vermeld:</para>
+        <para>
+          <emphasis role="italic">"Beoogd curatoren hebben in de ochtend een voortgangsoverleg op de rechtbank gehad met de beoogd rechter-commissaris onder meer omtrent de concept activaovereenkomst. Verder is deze dag tussen directie, beoogd curatoren en koper onder meer de concept activaovereenkomst onderwerp van debat, zoals de arbeidsvoorwaarden en het minimaal te noemen aantal werknemers dat in de doorstart betrokken wordt, de bepalingen omtrent eigendomsvoorbehouden, bepalingen omtrent retentierechten ingeroepen in het buitenland en in Nederland etc."</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Bij 25 en 26 januari 2014 staat vermeld:</para>
+        <para>
+          <emphasis role="italic">"Verdere voortgang concept koopovereenkomst.'</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Bij 27 januari 2014 staat vermeld:</para>
+        <para>
+          <emphasis role="italic">[…] Er is dan weliswaar op de meeste punten een akkoord over de activa overeenkomst bereikt tussen de directie, banken en koper, echter er zijn nog wel diverse open einden (waar de hele volgende dag, 28 januari overlopende in 29 januari diep in de nacht nog over (door) onderhandeld is door curatoren, banken en koper),"</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13</nr>
+      <parablock>
+        <para>Op 24 februari 2014 is het eerste faillissementsverslag van de curatoren gepubliceerd. Daarin is, voor zover van belang, onder meer het navolgende opgenomen (pag. 5):</para>
+        <para>
+          <emphasis role="italic">"[…] </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De stille bewindvoering heeft geduurd van 16 tot en met 27 januari 2014, waarna op </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">28 januari de faillissementen zijn uitgesproken.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">[...] </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De curatoren hebben in de loop van de dag over de (inhoud van de) activa overeenkomst met de banken en P&amp;P onderhandeld tot 29 januari 's-ochtends vroeg om 3 uur de handtekeningen gezet konden worden. Daarmee was de doorstart onder de naam Heiploeg International B.V. een feit.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">[…]."</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16</nr>
+      <parablock>
+        <para>Op 28 januari 12.30 uur hebben de beoogd curatoren een persbericht doen uitgaan waarin onder meer het volgende staat vermeld:</para>
+        <para>
+          <emphasis role="italic">"[…] Met de strategische partner Parlevliet &amp; Van der Plas uit Katwijk is vervolgens tot een eindresultaat onderhandeld, dat voor de gezamenlijke schuldeisers naar het oordeel van de (beoogde) curatoren het best haalbare resultaat was gelet op de omstandigheden van het geval. […]."</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het geschil </title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>
+        <emphasis role="underline">De vordering</emphasis>
+      </para>
+      <paragroup>
+        <nr>3.1.1</nr>
+        <parablock>
+          <para>De bonden vorderen bij vonnis:</para>
+          <para>A<emphasis role="bold">.</emphasis> te verklaren voor recht:</para>
+          <para>
+            <emphasis role="underline">primair:</emphasis>
+          </para>
+          <para>I.	 dat op de doorstart van Heiploeg-oud c.s. in Heiploeg-nieuw c.s. de Richtlijn 2001/23/EG van toepassing is;</para>
+          <para>II	dat de werknemers van Heiploeg B.V., Heiploeg Seafood B.V. en Heitrans B.V. op basis van richtlijnconforme interpretatie van de artikelen 7:662 e.v. BW per 27 januari 2014, dan wel op een door de kantonrechter in goede justitie te bepalen datum van rechtswege, met behoud van hun arbeidsvoorwaarden, in dienst zijn gekomen bij Heiploeg Seafood International B.V. (dit geldt voor de werknemers van Heiploeg B.V. en Heiploeg Seafood B.V.), respectievelijk Heitrans International B.V.</para>
+          <para>
+            <emphasis role="underline">subsidiair:</emphasis>
+          </para>
+          <para>voor zover de kantonrechter oordeelt dat de richtlijn 2001/23/EG niet van toepassing is op de doorstart van Heiploeg-oud c.s. in Heiploeg-nieuw c.s. en/of dat de tekst van artikel 7:666 BW een richtlijnconforme interpretatie uitsluit:</para>
+          <para>dat de artikelen 7:662 e.v. BW desalniettemin van toepassing zijn, nu het zwaartepunt van de verkoop van de activa van Heiploeg-oud c.s. bij deze pre-pack duidelijk lag voor de faillissementen van Heiploeg-oud c.s. , als gevolg waarvan de werknemers van Heiploeg B.V., Heiploeg Seafood B.V. en Heitrans B.V. per 27 januari 2014, dan wel op een door de kantonrechter in goede justitie te bepalen datum, van rechtswege met behoud van hun arbeidsvoorwaarden, in dienst zijn gekomen bij Heiploeg Seafood International B.V. (dit geldt voor de werknemers van Heiploeg B.V. en Heiploeg Seafood B.V.), respectievelijk Heitrans International B.V.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>De bonden vorderen voorts bij vonnis, voor zover mogelijk uitvoerbaar bij voorraad, Heiploeg Seafood International B.V. en Heitrans International B.V. te veroordelen:</para>
+          <para>B<emphasis role="bold">. 	o</emphasis>m alle werknemers die op 27 januari 2014 in dienst waren bij Heiploeg B.V., Heiploeg Seafood B.V. (de oud-werknemers van Heiploeg B.V. en Heiploeg Seafood B.V.), dan wel Heitrans International B.V., waarbij de werknemers die zijn ontslagen schriftelijk worden uitgenodigd om aan het begin van de eerstvolgende maand, dan wel vanaf het eerste moment waarop zij daartoe in de gelegenheid zijn, hun oude werkzaamheden te hervatten, dan wel, wanneer zij hun oude werkzaamheden niet wensen te hervatten, in overleg te treden over een beëindiging van hun arbeidsovereenkomst, dit binnen een maand na betekening van het in deze te wijzen vonnis, onder verbeurte van een dwangsom van € 500,- per dag per werknemer, voor elke dag dat Heiploeg Seafood International B.V. en Heitrans International B.V. nalaten om ten aanzien van enige werknemer aan deze veroordeling te voldoen, waarbij het maximum van de te verbeuren dwangsom wordt gesteld op € 50.000,- per werknemer; </para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>C<emphasis role="bold">.</emphasis>	om aan alle werknemers die vanuit Heiploeg B.V., Heiploeg Seafood B.V. en Heitrans B.V. vanaf de doorstart bij Heiploeg Seafood International B.V., dan wel Heitrans International B.V. in dienst zijn, dan wel sindsdien in dienst zijn geweest (dit is dus de groep werknemers die na het faillissement is overgenomen) een correcte en inzichtelijke berekening te verstrekken van het sedert 27 januari 2014, dan wel vanaf een door de kantonrechter in goede justitie te bepalen datum, achterstallig loon en de achterstallige overige arbeidsvoorwaarden, dit binnen een maand na betekening van het in deze te wijzen vonnis, onder verbeurte van een dwangsom van € 500,- per dag per werknemer, voor elke dag dat Heiploeg Seafood International B.V. en Heitrans International B.V. nalaten om ten aanzien van enige werknemer aan deze veroordeling te voldoen, waarbij het maximum van de te verbeuren dwangsom wordt gesteld op € 50.000,- per werknemer;</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>D<emphasis role="bold">.	</emphasis>om over te gaan tot betaling van het achterstallige loon en de overige achterstallige arbeidsvoorwaarden van alle werknemers die vanuit Heiploeg B.V., Heiploeg Seafood B.V. en Heitrans B.V. vanaf de doorstart bij Heiploeg Seafood International B.V., dan wel Heitrans International B.V. in dienst zijn, dan wel in dienst zijn geweest voor de periode dat ze dit zijn geweest, waarbij het loon dient te worden vermeerderd met de wettelijke verhoging ex artikel 7:625 BW, gesteld op 50% van het loon, en waarbij alle betalingen dienen te worden vermeerderd met de wettelijke rente vanaf de vervaldata tot aan de datum der voldoening, één en ander met gelijktijdige verstrekking van een bruto/netto specificatie, die binnen twee maanden na betekening van het in deze zaak te wijzen vonnis, onder verbeurte van een dwangsom van € 500,- per dag per werknemer, voor elke dag dat Heiploeg Seafood International B.V. en Heitrans International B.V. nalaten om ten aanzien van enige werknemer aan deze veroordeling te voldoen, waarbij het maximum van de te verbeuren dwangsom wordt gesteld op € 50.000,- per werknemer;</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>E.	tot tijdig en correcte betaling van het toekomstig verschuldigde loon, als ook de overige arbeidsvoorwaarden aan alle werknemers die vanuit Heiploeg B.V., Heiploeg Seafood B.V. en Heitrans B.V. vanaf de doorstart bij Heiploeg Seafood International B.V., dan wel Heitrans International B.V.  in dienst zijn, en dit voor zo lang als zij in dienst zijn, vanaf twee maanden na betekening van het in deze zaak te wijzen vonnis, onder verbeurte van een dwangsom van € 500,- per dag per werknemer, voor elke dag dat Heiploeg Seafood International B.V. en Heitrans International B.V. nalaten om ten aanzien van enige werknemer aan deze veroordeling te voldoen, waarbij het maximum van de te verbeuren dwangsom wordt gesteld op € 50.000,- per werknemer;</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>F.	 tot betaling van de proceskosten, waaronder het salaris van de gemachtigde van de bonden.</para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.2</nr>
+        <para>Ter onderbouwing van hun vorderingen hebben de bonden, kort samengevat, gesteld dat de uitzondering van artikel 7:666 BW op de toepasselijkheid van de artikelen 7:662 e.v. BW in geval van de overgang van een onderneming in casu niet van toepassing is althans buiten toepassing dient te worden gelaten omdat het doel van de faillissementen van de vennootschappen van Heiploeg-oud niet op liquidatie van de respectievelijke ondernemingen, maar op de continuïteit van die ondernemingen was gericht. Er heeft (mogelijk) enkel een goedkope herstructurering plaatsgevonden die zich aan controle van de vakbonden heeft onttrokken. Dat het doel gericht was op continuïteit blijkt uit het feit dat de activatransactie (de overgang van de onderneming) en de faillissementen zijn voorbereid middels een zogenoemde pre-pack, het productieproces geen moment heeft stilgelegen, de organisatiestructuur en het klantenbestand (nagenoeg) hetzelfde zijn gebleven. Omdat niet liquidatie maar continuïteit van de ondernemingen het doel was, dient artikel 7:666 BW, al dan niet na Richtlijnconforme interpretatie buiten toepassing te worden gelaten en dienen de bepalingen omtrent de overgang van de onderneming als bedoeld in artikel 7: 662 BW onverkort toepassing te vinden. Voor het beroep op Richtlijnconforme interpretatie verwijzen de bonden naar de rechtspraak van het Hof van Justitie van de EG in de jaren 1985 e.v., waaruit de conclusie getrokken zou moeten worden dat de uitzondering van artikel 5 van Richtlijn 20012/23/EG niet van toepassing is bij een doorstart vanuit een faillissement als dat faillissement niet gericht is op liquidatie maar op continuïteit van de ondernemingen.</para>
+      </paragroup>
+      <paragroup>
+        <nr>3.1.3</nr>
+        <para>Subsidiair stellen de bonden dat het zwaartepunt van de verkoop van de activa van de vennootschappen van Heiploeg-oud lag voor de datum waarop het faillissement werd uitgesproken, weshalve het tijdstip van de overgang voor de faillissementsdatum lag en aan de toepasselijkheid van de uitzondering van artikel 7: 666 BW niet wordt toegekomen. </para>
+      </paragroup>
+      <paragroup>
+        <nr>3.1.4</nr>
+        <para>Tot slot stellen de bonden bezwaar te hebben tegen de pre-pack en die, nu die wegens gebrek aan transparantie tot misbruik kan leiden, ter beoordeling te willen voorleggen.</para>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>
+        <emphasis role="underline">Het verweer </emphasis>
+      </para>
+      <paragroup>
+        <nr>3.2.1</nr>
+        <para>Gedaagden concluderen tot afwijzing van de vorderingen van de bonden met veroordeling van de bonden (hoofdelijk) in de proceskosten, uitvoerbaar bij voorraad.</para>
+      </paragroup>
+      <paragroup>
+        <nr>3.2.2</nr>
+        <para>Gedaagden betwisten niet dat de activatransacties van Heiploeg-oud naar Heiploeg-nieuw als overgang van de onderneming zijn te kwalificeren. Zij stellen zich, kort samengevat, op het standpunt dat artikel 7:666 BW wel van toepassing is nu de overgang van de ondernemingen heeft plaatsgevonden vanuit het faillissement van de vervreemders, de vennootschappen van Heiploeg-oud. Gedaagden stellen dat artikel 7:666 BW noch de Richtlijn nadere eisen stelt met betrekking tot doel of modaliteiten van de faillissementsprocedure. De door de bonden aangehaalde arresten zien, aldus gedaagden, op andersoortige insolventieprocedures dan de faillissementsprocedure. Richtlijnconforme interpretatie kan niet tot het buiten toepassing laten van artikel 7:666 BW leiden. Voorts wijzen gedaagden er op dat het in geval van artikel 5 van de Richtlijn 2001/23/EG gaat om liquidatie van de vervreemder, de vennootschap die de onderneming drijft en niet om liquidatie van de onderneming.  </para>
+      </paragroup>
+      <paragroup>
+        <nr>3.2.3</nr>
+        <parablock>
+          <para>Ook de stelling dat het 'zwaartepunt' van de verkoop of overgang voor de faillissementsdatum zou hebben gelegen en om die reden aan de toepasselijkheid van artikel 7:666 BW niet wordt toegekomen, wordt door gedaagden betwist. Mede onder verwijzing naar het Celtec-arrest (HvJ EG 26 mei 2005, C-478/03) stellen gedaagden dat de overgang plaatsvindt op het moment dat de exploitatie van de onderneming van de vervreemder op de verkrijger over gaat. Dat was na de datum waarop de faillissementen zijn uitgesproken. Er dient derhalve niet uit gegaan te worden van de datum waarop de overeenkomst tot de overgang is gesloten. Voor het geval dat dit wel zo zou zijn, wijzen gedaagden er op dat de overeenkomsten eerst in de nacht van 28 op 29 januari 2014, dus na faillissement, tot stand zijn gekomen. Bovendien zijn de afspraken gemaakt uitgaande van een koop vanuit het faillissement van de vennootschappen van Heiploeg-oud. </para>
+          <para>Van misbruik is geen sprake geweest. Meerdere partijen hebben biedingen kunnen doen, er was toezicht door de stille bewindvoerders en de faillissementen waren onafwendbaar. Door gebruikmaking van de pre-pack kon een hogere opbrengst voor de schuldeisers worden gerealiseerd omdat 'going concern' kon worden overgedragen, en kon meer werkgelegenheid behouden blijven.</para>
+        </parablock>
+        <para />
+      </paragroup>
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <para>Gedaagden hebben tegen het 'akteverzoek betreffende rechtsopvolging' geen bezwaar gemaakt. Derhalve zal de vereniging met volledige rechtsbevoegdheid FNV, zijnde rechtsopvolger van de vereniging met volledige rechtsbevoegdheid FNV Bondgenoten, als eiser sub 1 wordt aangemerkt. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>De vraag die beantwoord dient te worden is of op de overgang van de ondernemingen van de vennootschappen van Heiploeg-oud naar Heiploeg-nieuw artikel 7:666 BW, dat bepaalt dat de bepalingen omtrent de overgang van de onderneming niet van toepassing zijn indien 'de werkgever in staat van faillissement is verklaard en de onderneming tot de boedel behoort', al dan niet van toepassing is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <parablock>
+        <para>De faillissementen hebben in het kader van een zogenoemde pre-pack plaatsgevonden. Daartoe zijn ten behoeve van de beoogde doorstart en voorafgaand aan het faillissement, meerdere partijen in de gelegenheid gesteld biedingen uit te brengen. Vervolgens is met één partij, de uiteindelijke koper, verder onderhandeld en heeft de rechtbank, op verzoek van de vervreemders, Heiploeg-oud, beoogd curatoren/stille bewindvoerders aangewezen en een beoogd rechter-commissaris benoemd. Op het moment dat de overeenkomst met de koper, in ieder geval op hoofdlijnen, rond was zijn de faillissementen aangevraagd en uitgesproken. </para>
+        <para>Voor deze handelwijze, wel pre-pack genoemd, worden als voordelen veelal genoemd dat, anders dan bij een 'gewone' doorstart na faillissement, de onderhandelingen met de verkrijger al voor faillissement plaatsvinden, waardoor de beoogde doorstart sneller geëffectueerd kan worden, een zo hoog mogelijke opbrengst ten behoeve van de schuldeisers verkregen kan worden en meer werkgelegenheid behouden kan blijven. De beoogd curator kijkt als 'stille bewindvoerder' mee en is aldus in het dossier ‘ingewerkt’ op het moment dat het faillissement wordt uitgesproken en de doorstart, overgang definitief gemaakt moet worden. Als bezwaren worden veelal genoemd het gebrek aan transparantie, het ontbreken van normale marktwerking, strijd met de regels van de overgang van een onderneming, het ontbreken van voldoende mogelijkheden tot medezeggenschap en het risico op misbruik/oneigenlijk gebruik van het faillissementsrecht. </para>
+        <para>In Nederland bestaat voor de pre-pack geen wettelijke basis. Een wetsvoorstel (de Wet Continuïteit Ondernemingen I) ter zake is in voorbereiding en is inmiddels naar de Tweede Kamer gestuurd.<footnote-ref linkend="_af7e1f76-1a8b-40b9-8980-b02814f79498" /></para>
+        <para>Hoewel over de vraag of de pre-pack thans binnen de Nederlandse insolventieregelingen past geen eenstemmigheid bestaat, werkt een meerderheid van insolventie-teams van de rechtbanken aan de pre-pack mee. De rechtbank Overijssel behoort niet tot die meerderheid.</para>
+        <para>De hiervoor aangehaalde bezwaren en het ontbreken van een wettelijke basis voor pre-pack zijn voor de bonden reden de vraag naar de gevolgen voor de toepasselijkheid van de regels van de overgang van een onderneming ter toetsing voor te leggen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <parablock>
+        <para>Het beroep van de bonden op het buiten toepassing laten van artikel 7:666 BW, omdat materieel gezien van een faillissement geen sprake zou zijn omdat het doel van de pre-pack niet is gericht op liquidatie maar op continuïteit van de onderneming, kan niet slagen. </para>
+        <para>Artikel 7:666 BW is van toepassing als 'de werkgever in staat van faillissement is verklaard en de onderneming tot de boedel behoort'. Nadere voorwaarden worden niet gesteld. Het faillissement van de werkgevers, de vennootschappen van Heiploeg-oud, is op </para>
+        <para>28 januari 2014 door de rechtbank Noord Nederland uitgesproken. Gesteld noch gebleken is dat daartegen door belanghebbenden ingevolge artikel 10 Faillissementswet (Fw) verzet is ingesteld. Derhalve dient als vaststaand te worden aangenomen dat er sprake is van faillissement van de verschillende werkgevers, terwijl de ondernemingen die aan gedaagden zijn overgedragen deel uitmaakten van de boedels van die gefailleerde vennootschappen. Daarmee is aan de voorwaarden van artikel 7:666 BW voldaan.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <para>Ook Richtlijnconforme interpretatie kan, noch daargelaten de vraag of de rechtszekerheid<footnote-ref linkend="_748ace64-a853-4b44-a33c-0eaeb5f37594" /> daaraan niet in de weg staat en contra legem zou zijn, gelet op de duidelijke tekst van artikel 7:666 BW, er niet toe leiden dat artikel 7: 666 BW niet van toepassing is. Daartoe wordt het volgende overwogen.</para>
+      <para />
+      <paragroup>
+        <nr>4.5.1</nr>
+        <para>In artikel 2 lid 1 onder a van Richtlijn 2001/23/EG wordt de vervreemder gedefinieerd als <emphasis role="italic">'iedere natuurlijke of rechtspersoon die door een overgang in de zin van artikel 1, lid 1, de hoedanigheid van ondernemer ten aanzien van de onderneming, de vestiging of het onderdeel van de onderneming of vestiging verliest'</emphasis> en als verkrijger <emphasis role="italic">'iedere natuurlijke of rechtspersoon die door een overgang in de zin van artikel 1, lid 1, de hoedanigheid van ondernemer ten aanzien van de onderneming, de vestiging of het onderdeel van de onderneming of vestiging verkrijgt'.</emphasis></para>
+        <para />
+        <parablock>
+          <para>Ingevolge artikel 5 lid 1 van Richtlijn zijn de artikelen 3 en 4 (de bepalingen over het behoud van de rechten van werknemers bij de overgang van een onderneming) niet van toepassing op een overgang wanneer <emphasis role="italic">'de vervreemder verwikkeld is in een faillissementsprocedure of in een soortgelijke procedure met het oog op de liquidatie van het vermogen van de vervreemder onder toezicht van een bevoegde overheidsinstantie […]'</emphasis></para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.5.2</nr>
+        <parablock>
+          <para>Ingevolge artikel 2 lid 1 onder a juncto artikel 1 lid 1 van de Richtlijn kan de overgang zien op 'de onderneming', ter onderscheiding van 'een onderdeel van de onderneming'. Het kan derhalve de gehele onderneming betreffen. Ingevolge artikel 5 is de uitzondering bij faillissement van de vervreemder (de werkgever als bedoeld in artikel </para>
+          <para>7:666 BW) derhalve ook van toepassing als de overgang (nagenoeg) de gehele onderneming betreft. Dat derhalve van een (nagenoeg) ongewijzigde voortzetting van de onderneming sprake is staat, anders dan door de bonden betoogd, aan toepasselijkheid van artikel </para>
+          <para>7:666 BW niet in de weg. </para>
+          <para>Ook gaat het, anders dan door de bonden is betoogd, niet om vereiste 'liquidatie van de onderneming', maar om 'liquidatie van de vervreemder', te weten de (natuurlijke of) rechtspersoon waarvan de onderneming, de economische entiteit, boedelbestanddeel is. Gesteld noch gebleken is dat daar geen sprake van is geweest. Dat de overgang 'going concern' heeft plaatsgevonden en reeds voor faillissement was voorbereid, staat aan toepasselijkheid van artikel 5 van de Richtlijn en/of artikel 7: 666 BW niet in de weg.</para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.5.3</nr>
+        <parablock>
+          <para>In 1985, in het arrest Abels<footnote-ref linkend="_c610ac0f-5a63-412e-8d0b-e5e269f2184d" />, heeft het HvJ geoordeeld dat Richtlijn 77/187/EG, de eerste inzake de overgang van een onderneming, ondanks het ontbreken van een daartoe strekkende bepaling, niet van toepassing is in geval de onderneming in een gefailleerde boedel valt, maar wel in geval van surséance van betaling. </para>
+          <para>Het HvJ oordeelde in rechtsoverweging 23 van dit arrest dat de Richtlijn de lidstaten niet verplicht deze toe te passen bij de overgang van een onderneming<emphasis role="italic"> 'die plaatsvindt in het kader van een faillissement, dat is gericht op een vereffening van het vermogen van de vervreemder onder toezicht van de bevoegde gerechtelijke instantie</emphasis>'. Reden was dat onverkorte toepassing van de Richtlijn een averechts effect zou (kunnen) hebben op de werkgelegenheid omdat dreiging van de toepasselijkheid van de Richtlijn ondernemingen minder aantrekkelijk maken voor overdracht.</para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.5.4</nr>
+        <para>Na het arrest Abels zijn in de periode van 1991-1998 door het HvJ de arresten D'Urso (1991)<footnote-ref linkend="_4749fd91-57e9-45a9-a6fa-329b36753fd2" />, Spano/Fiat (1995)<footnote-ref linkend="_9fc8d0c9-9654-43c2-9adb-512016f4f4fd" />, Dethier (1998)<footnote-ref linkend="_d2eee4c7-db98-4fd6-be41-2c56cf78b45b" /> en Europieces (1998)<footnote-ref linkend="_6d085604-02ee-4bb7-a4dd-8e41f6a46115" /> gewezen. De bonden leiden uit die arresten af dat voor de toepasselijkheid van artikel 5 van de Richtlijn gekeken moet worden naar het doel en de modaliteiten van de betreffende insolventieperiode, ook in geval van de faillissementsprocedure. Gedaagden betwisten dat. Ter zake wordt als volgt overwogen. Nu deze arresten zijn gewezen voor respectievelijk in het jaar waarin de, in het arrest Abels geformuleerde, uitzondering in de Richtlijn (toen, in 1998, artikel 4bis, thans artikel 5 Richtlijn 2001/23/EG) werd opgenomen, dient de tekst van de Richtlijn uitgangspunt te zijn. Uit de tekst van artikel 5 van de Richtlijn kan niet worden afgeleid dat voor de toepasselijkheid van dit artikel in geval van een faillissementsprocedure nadere eisen worden gesteld. In dit artikel staat '<emphasis role="italic"> in een </emphasis><emphasis role="underline italic">faillissementsprocedure</emphasis><emphasis role="italic"> of in </emphasis><emphasis role="underline italic">een soortgelijke procedure met het oog op de liquidatie van het vermogen van de vervreemder onder toezicht van de bevoegde overheidsinstantie</emphasis>' (onderstrepingen kantonrechter). De andere eisen zien niet op de faillissementsprocedure maar op de 'soortgelijke procedure'. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.5.5</nr>
+        <para>Nu met het opstellen van de Richtlijn 98/50/EG codificatie van de rechtspraak van het HvJ is beoogd, komt aan de arresten wel enige betekenis toe. In genoemde arresten neemt het HvJ telkens tot uitgangspunt dat (de Nederlandse) faillissementsprocedure onder de uitzondering van (thans) artikel 5 valt, omdat in die procedure sprake is van liquidatie ten gunste van de schuldeisers van de vervreemder, onder overheidstoezicht. Dat de na het arrest Abels gewezen arresten betrekking hadden op andere insolventieprocedures dan de faillissementsprocedure doet aan het uitgangspunt dat door het HvJ in het arrest Abels ten grondslag is gelegd aan het oordeel omtrent de niet-toepasselijkheid van de regels van een overgang van de onderneming in geval van een doorstart vanuit de faillissementsprocedure niet af. Dit betekent dat als een faillissementsprocedure niet meer aan die criteria voldoet, de (prejudiciële) vraag kan worden gesteld of die concrete faillissementsprocedure wel onder de uitzondering van artikel 5 van de Richtlijn valt. Anders dan de bonden betogen is van een dergelijke situatie in het onderhavige geval geen sprake. Ten onrechte nemen zij tot uitgangspunt dat de voorwaarde van liquidatie betrekking heeft op de onderneming in plaats van op de vervreemder, de natuurlijke of rechtspersoon die de onderneming drijft. Dat een faillissement te voorkomen c.q. niet nodig was is niet gesteld. Evenmin is (voldoende onderbouwd) gesteld dat de vervreemdende vennootschappen niet zijn geliquideerd, de opbrengst van de verkoop van de ondernemingen niet is aangewend ten behoeve van de schuldeisers en/of aan de voorwaarde van overheidstoezicht niet is voldaan. Dat de onderhandelingen over de overgang al voor de faillissementen zijn gevoerd en (nagenoeg) zijn afgerond, doet daaraan niet af.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.5.6</nr>
+        <para>Hoezeer de bonden terecht wijzen op:</para>
+        <itemizedlist mark="-">
+          <listitem>
+            <para>het ontbreken van een wettelijke regeling ter zake van de pre-pack, </para>
+          </listitem>
+          <listitem>
+            <para>de bezwaren die kleven aan en </para>
+          </listitem>
+          <listitem>
+            <para>de risico's op misbruik dan wel oneigenlijk gebruik van het faillissementsrecht bij een pre-pack, </para>
+          </listitem>
+        </itemizedlist>
+        <para>staan die bezwaren aan toepasselijkheid van artikel 7:666 BW in dit geval niet in de weg.</para>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <parablock>
+        <para>Tot slot dient de vraag beantwoord te worden of het tijdstip van de overgang voor de faillissementsdatum heeft gelegen, weshalve er op het moment van de overgang (nog) geen sprake was van een faillissement en om die reden de uitzondering van artikel 7:666 BW niet  van toepassing is. </para>
+        <para>In het arrest Celtec<footnote-ref linkend="_8d2eccf7-49e6-4050-898d-a7f8b0845920" /> heeft het HvJ onder meer overwogen dat het tijdstip van de overgang samenvalt met het moment waarop de verkrijger de exploitatie van de onderneming van de vervreemder overneemt. Dat is dus het moment van levering, welk moment veelal niet samen zal vallen met het moment waarop de overeenkomst strekkende tot de overneming tot stand komt. Het tijdstip hangt, aldus het HvJ niet af van instemming van de vervreemder, verkrijger, noch van die van de werknemers of vakbonden. </para>
+        <para>Ook de Hoge Raad ging in de zaak Happé/Scheepstra<footnote-ref linkend="_97c34b9e-46a8-47d0-8d63-fbc9e7973bb8" /> uit van het moment van overgang na faillissementsdatum, hoewel enkele bestanddelen al eerder, tijdens de surseance waren overgegaan. </para>
+        <para>Ook de contractuele leer van het zwaartepunt wordt wel gehanteerd. De kantonrechter verwijst naar de zaak Alphacare waarin zowel het hof Den Haag als de CRvB<footnote-ref linkend="_c161c13d-a7f8-40e0-910c-23cbecbc551e" /> de datum van de tussen vervreemder en verkrijger gemaakte afspraken tijdens de surseance als tijdstip van overgang namen. Aan de vraag wanneer de exploitatie daadwerkelijk overging is geen overweging gewijd.</para>
+        <para>De kantonrechter houdt vast aan de norm zoals door het HvJ in het Celtec-arrest verwoord. De datum van overgang van de exploitatie, de 'change of control', is bepalend. Die lag na faillissementsdatum. Dat sluit ook aan bij de term 'overgang'.</para>
+        <para>Bovendien kon Heiploeg-oud, zo de overeenkomst met Parlevliet en Van der Plas Beheer B.V. al voor faillissementsdatum (nagenoeg) rond was, de overeenkomst zelf niet nakomen. Na faillissementsdatum was zij immers beschikkingsonbevoegd. Voor faillissement kon niet worden nagekomen omdat de overeenkomst werd gesloten onder de voorwaarde van (nog) uit te spreken faillissement(en). Die moet dan door de curator met toestemming van de rechter-commissaris, bekrachtigd en uitgevoerd worden. Van een contractuele benadering van de ‘overgang’ kan derhalve geen sprake zijn. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <parablock>
+        <para>Gelet op hetgeen hiervoor is overwogen is artikel 7:666 BW van toepassing op de in geding zijnde overgang van de ondernemingen en staat dat aan toepasselijkheid van artikel </para>
+        <para>7: 663 e.v. BW in de weg. De vorderingen van de bonden zullen worden afgewezen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <para>De bonden zullen als de in het ongelijk gestelde partijen in de kosten worden veroordeeld.</para>
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Rechtdoende</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Wijst de vorderingen af.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Veroordeelt de bonden in de kosten van de procedure, aan de zijde van gedaagden begroot op € 1600,- aan salaris gemachtigden.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Verklaart dit vonnis uitvoerbaar bij voorraad.</para>
+      </parablock>
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>Dit vonnis is gewezen te Almelo door mr. Ellen W. de Groot kantonrechter, en op </para>
+        <para>28 juli 2015 in het openbaar uitgesproken in tegenwoordigheid van de griffier.</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <footnote id="_af7e1f76-1a8b-40b9-8980-b02814f79498" label="1">
+    <para> Kamerstukken II 34218, 2014-2015 nr. 1 t/m 4.</para>
+  </footnote>
+  <footnote id="_748ace64-a853-4b44-a33c-0eaeb5f37594" label="2">
+    <para> Hoge Raad,  5 april 2013, ECLI:NL:HR:2013 BZ1780, inzake Albron.</para>
+  </footnote>
+  <footnote id="_c610ac0f-5a63-412e-8d0b-e5e269f2184d" label="3">
+    <para> HvJ EG 7 februari 1985, NJ 1985, 900.</para>
+  </footnote>
+  <footnote id="_4749fd91-57e9-45a9-a6fa-329b36753fd2" label="4">
+    <para> HvJ EG 25 juli 1991, NJ 1994, 168.</para>
+  </footnote>
+  <footnote id="_9fc8d0c9-9654-43c2-9adb-512016f4f4fd" label="5">
+    <para> HvJ EG 7 december 1995, NJ 1996, 743.</para>
+  </footnote>
+  <footnote id="_d2eee4c7-db98-4fd6-be41-2c56cf78b45b" label="6">
+    <para> HvJ EG 12 maart 1998, JAR 1998/100.</para>
+  </footnote>
+  <footnote id="_6d085604-02ee-4bb7-a4dd-8e41f6a46115" label="7">
+    <para> HvJ EG 12 november 1998, JAR 1999/15.</para>
+  </footnote>
+  <footnote id="_8d2eccf7-49e6-4050-898d-a7f8b0845920" label="8">
+    <para> HvJ EG 26 mei 2005, JAR 2005, 205.</para>
+  </footnote>
+  <footnote id="_97c34b9e-46a8-47d0-8d63-fbc9e7973bb8" label="9">
+    <para> HR 30 oktober 1987, NJ 1988, 191 m.nt. P.A. Stein.</para>
+  </footnote>
+  <footnote id="_c161c13d-a7f8-40e0-910c-23cbecbc551e" label="10">
+    <para> Hof Den Haag 26 november 2004, LJN AR8066, CRvB 29 juni 2005, USZ 2005/325.</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

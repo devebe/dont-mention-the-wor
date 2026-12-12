@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBNHO:2020:5483</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T15:23:34</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-07-20</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Holland" scheme="overheid.RechterlijkeMacht">Rechtbank Noord-Holland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2020-06-22</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">8180511</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Haarlem</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2020-0911</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2020-0911</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2020:5483">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2020:5483</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2020-07-30T15:51:05</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-07-30</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBNHO:2020:5483 Rechtbank Noord-Holland , 22-06-2020 / 8180511</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBNHO:2020:5483:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ontbinding arbeidsovereenkomst stichtingsbestuurder wegens verstoorde arbeidsrelatie/gebrek aan draagvlak. Geen ernstige verwijtbaarheid dus geen billijke vergoeding. Wel transitievergoeding op basis van ancienniteit inclusief voorgaand dienstverband.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBNHO:2020:5483:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK NOORD-HOLLAND</bridgehead>
+    <para>Handel, Kanton en Insolventie</para>
+    <para>locatie Haarlem</para>
+    <para />
+    <parablock>
+      <para>Zaaknr./rolnr.: 8180511 AO VERZ 19-153 </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Uitspraakdatum: 22 juni 2020</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking in de zaak van:</emphasis>
+      </para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr> [verzoeker sub 1] ,</title>
+    <parablock>
+      <para>statutair bevestigd te [vestigingsplaats]</para>
+      <para>verzoekende partij  </para>
+      <para>gemachtigde: mr. T.J.C.M. Broekman</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr> [verzoeker sub 2]</title>
+    <parablock>
+      <para>statutair gevestigd te [vestigingsplaats]</para>
+      <para>verzoekende partij</para>
+      <para>gemachtigde: mr. T.J.C.M. Broekman</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        [verweerder] </para>
+      <para>wonende te [woonplaats]</para>
+      <para>verwerende partij</para>
+      <para>verder te noemen: [verweerder]</para>
+      <para>gemachtigde: mr. M.C. Schepel </para>
+    </parablock>
+    <para />
+  </section>
+  <section role="procesverloop">
+    <title>
+      <nr>1</nr>Het procesverloop</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>
+        [verzoeker sub 1] en [verzoeker sub 2] hebben een verzoek gedaan tot ontbinding van de arbeidsovereenkomst met [verweerder] . [verweerder] heeft een verweerschrift en tegenverzoek ingediend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 28 mei 2020 heeft een zitting plaatsgevonden. Partijen hebben hun standpunt aan de hand van een pleitnota toegelicht. De griffier heeft aantekeningen gemaakt van wat partijen ter toelichting van hun standpunten naar voren hebben gebracht. Voorafgaand aan de zitting  hebben verzoekers bij brief van 1 mei 2020 hun verzoeken gewijzigd en nadere stukken toegezonden. [verweerder] heeft bij brief van 25 mei 2020 nog stukken toegezonden. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [verweerder] , geboren [in 1969] , is op 1 januari 1996 in dienst getreden bij [rechtspersoon X] (hierna: [rechtspersoon X] ) in de functie van ‘administratief medewerker op afroep’.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [verweerder] is op 1 mei 2005 in dienst getreden bij [rechtspersoon Y] op basis van een contract voor bepaalde tijd tot 1 december 2005 in de functie van beleidsmedewerker/leidinggevende B voor 21,6 uur per week.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>
+        [verweerder] is sinds 1 januari 2006 op basis van een arbeidsovereenkomst voor onbepaalde tijd aangesteld als enig bestuurder van [rechtspersoon X] , tegen een salaris van (thans) € 10.458,35 bruto per maand.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Op 15 juli 2010 is [rechtspersoon X] via een juridische fusie opgegaan in [verzoeker sub 1] . [verweerder] is na de fusie voorzitter van de Raad van Bestuur geworden van [verzoeker sub 1] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Op 14 november 2016 is [verzoeker sub 2] opgericht door [verzoeker sub 1] . [verzoeker sub 2] is bestuurder van vier dochterstichtingen (waaronder [verzoeker sub 1] ), die zich bezig houden met de exploitatie van internaten en gezinshuizen, zorgactiviteiten, jeugdhulp, peuterspeelzalen en kinderopvangverblijven en met de ondersteuning door vrijwilligers in activiteiten als zorg, peuterspeelzalen en tussenschoolse opvang. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>
+        [verweerder] is sinds de oprichting in 2016 enig bestuurder van [verzoeker sub 2] (geweest).  Het MT van de stichting bestond uit: [verweerder] als enig bestuurder, acht regiodirecteuren en de directeur bedrijfsvoering. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>In april 2019 heeft de Raad van Toezicht van [verzoeker sub 2] (hierna: RvT) van de advocaat van een aantal werknemers een (klokkenluiders-)melding over (het functioneren van) [verweerder] ontvangen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Naar aanleiding van deze melding heeft in mei 2019 een gesprek plaatsgevonden tussen een delegatie van de RvT en de betreffende werknemers, waarna de RvT een extern bureau opdracht heeft gegeven de meldingen te inventariseren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Op 9 september 2019 heeft de RvT [verweerder] geïnformeerd over voornoemde melding en de inhoud daarvan als volgt samengevat:</para>
+      <para>- onprofessionele communicatie- en managementstijl van de bestuurder;</para>
+      <para>- onbehoorlijk bestuur; en</para>
+      <para>- vermoeden van onrechtmatige handelingen. </para>
+      <para>Aan [verweerder] is gevraagd op korte termijn een reactie te geven en een vervolg voor te stellen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Bij e-mail van 13 september 2019 heeft [verweerder] gereageerd door aan te geven dat hij meer duidelijkheid wil over de melding, dat de aantijgingen niet waar zijn en dat, wanneer een MT-lid vindt dat de verhoudingen niet in orde zijn, hij zijn best zal doen om dat te verbeteren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>In een vervolggesprek op 20 september 2019 heeft de RvT met [verweerder] gesproken over het voornemen een interim Voorzitter Raad van Bestuur aan te stellen naast [verweerder] .  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Nadat de RvT was gestart met de werving van een interim bestuurder, ontving zij op  15 oktober 2019 een brief van zes regiodirecteuren, waarin – voor zover relevant – het volgende is opgenomen:</para>
+      <para />
+      <parablock>
+        <para>‘<emphasis role="italic">Op 11 oktober ontving één van ons het verzoek om a.s. dinsdag 15 oktober een gesprek te voeren met een bureau dat een –interim-voorzitter Raad van Bestuur zal zoeken. Dit verzoek heeft bij ons de noodzaak versterkt om te reflecteren op het proces dat wij doorlopen. Op basis daarvan hebben wij de volgende vragen. </emphasis></para>
+      </parablock>
+      <para />
+      <para>
+        <emphasis role="italic">1. Op dinsdag 1 oktober heeft een overleg plaatsgehad tussen de RvT en acht regiodirecteuren uit het MT. De RvT heeft daar haar voorgenomen besluit bekend gemaakt en aan elk van de acht regiodirecteuren verzocht om telefonisch aan de voorzitter van de RvT kenbaar te maken:</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">a. Of er vertrouwen is in de voorzitter van de raad van bestuur;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">b. Wat het oordeel is over het voorgenomen besluit om een interim voorzitter van de Raad van Bestuur (RvB) te gaan werven. Met die keuze zal huidige voorzitter RvB, voortaan bestuurder zijn.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">Ons is informeel bekend dat zes van de acht regiodirecteuren zich op punt a. negatief hebben uitgesproken en positief op het voornemen een interim voorzitter van de RvB aan te gaan stellen. Door deze zes regiodirecteuren is het vertrouwen in de bestuurder opgezegd en is aangegeven dat zij van mening zijn dat het belang van de organisatie met het tweede doel van het voorgenomen besluit, namelijk dat de huidige voorzitter van de RvB aanblijft als bestuurder, niet is gediend. Door een aantal regiodirecteuren is daarnaast aangegeven dat zij niet langer kunnen functioneren binnen de organisatie als hij als bestuurder een rol blijft vervullen. Met dit schrijven willen wij bevestigen dat wij ook als collectief in de afgelopen weken hebben moeten constateren dat wij het vertrouwen in het aanblijven van de huidige voorzitter van de RvB als bestuurder negatief op adviseren en derhalve collectief niet kunnen blijven functioneren met hem als bestuurder’</emphasis>. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Vervolgens is door de RvT het voorgenomen ontslag van [verweerder] geagendeerd op de reeds geplande vergadering van 4 november 2019. [verweerder] is hiervoor op 17 oktober 2019 uitgenodigd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>In de ochtend van 4 november 2019 (voorafgaand aan de vergadering) heeft de OR mondeling positief advies gegeven over het voorgenomen besluit tot ontslag van [verweerder] . Dit advies is (naderhand) als volgt schriftelijk bevestigd aan de RvT:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">‘De ondernemingsraad is het unaniem eens met het voorgenomen besluit van de raad van toezicht betreffende het ontslag van de bestuurder en het aanstellen van een interim bestuurder.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De Ondernemingsraad steunt dit voorgenomen besluit vanwege het ontbreken van het vertrouwen in de bestuurder mede door de aanwezigheid van een angstcultuur. In de afgelopen jaren heeft de ondernemingsraad weinig gelijkwaardige samenwerking mogen ervaren. De ondernemingsraad voelt zich niet altijd serieus genomen in haar werkzaamheden. Zo worden afspraken regelmatig niet nagekomen, worden stukken niet op tijd aangeleverd en worden onze vragen niet of niet transparant beantwoord door de bestuurder. Verder heeft de ondernemingsraad geconstateerd dat bestuurder voorbij ging aan de verschillende Cao's en procedures’</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>Nadat [verweerder] in de vergadering van 4 november 2019 over het voorgenomen ontslag is gehoord, is unaniem door de RvT besloten [verweerder] met ingang van 5 november 2019 te ontslaan als statutair bestuurder van [verzoeker sub 2] en hem met ingang van 8 november 2019 op non-actief te stellen totdat de rechter uitspraak heeft gedaan in de te starten ontbindingsprocedure. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>Op 8 april 2020 heeft [betrokkene 1] , ex-statutair bestuurder van dochterorganisatie [dochterorganisatie] , - voor zover relevant – het volgende schriftelijk verklaard: </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">‘(…).</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De cultuur binnen [verzoeker sub 2] was gericht op procedures, controle, wantrouwen, top-down sturing, niet transparant. […]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">
+            [verweerder] houding en optreden zorgde voor een angstcultuur waarbij mensen hem niet durfden  tegen te spreken en hem uit de weg gingen; dit is zeer ongezond voor een organisatie. Als ik dit soort punten bespreekbaar wilde maken bij [verweerder] , zag ik geen enkele zelfreflectie; integendeel: het lag altijd aan een ander. (…)’</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op 11 april 2020 heeft [betrokkene 2] , regiodirecteur bij [verzoeker sub 2] voor de regio [regio] , - voor zover relevant – schriftelijk het volgende verklaard:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">‘(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De rode draad de afgelopen jaren was niet enkel dat zaken niet op orde waren in de organisatie, maar vooral ook de moeizame communicatie met [verweerder] . Gebrek aan transparantie was een issue, maar ook zijn uitgangspunt controle in plaats van vertrouwen. Hij vertrouwde niemand, vond niemand goed genoeg en sprak dit vervolgens ook nog ongenuanceerd uit. Dit zorgde voor een onveilige werksfeer. Dit gold niet alleen voor mij, maar ook voor mijn collega's op het regiokantoor. […]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ook in het MT had dit zijn weerslag. We waren niet met de strategie en toekomst van de organisatie bezig maar met details. Ook waren we veel tijd kwijt aan de zaken die niet goed liepen. Tegelijkertijd was er door de houding van [verweerder] jegens ons ook sprake van onveiligheidsgevoelens in het MT.  (…)’</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op 14 april 2020 heeft [betrokkene 3] , regiodirecteur voor [verzoeker sub 2] , - voor zover relevant – schriftelijk het volgende verklaard:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>‘<emphasis role="italic">(…)</emphasis></para>
+        <para>
+          <emphasis role="italic">Samen met andere MT-leden en niet MT-leden heb ik via een advocaat een klokkenluidersmelding gedaan in het voorjaar van 2019. Dit was voor ons een noodgreep. Wij zagen in de organisatie grote problemen en wij voelden ons zeer onveilig en deze punten waren voor ons absoluut niet bespreekbaar te maken met [verweerder] .</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Hieronder probeer ik een beeld te geven (niet volledig) van de problemen:</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">* Het merendeel van het MT ervaarde een zeer onveilige werksfeer in de organisatie. Die was voor ons het gevolg van de stijl van leidinggeven door [verweerder] . Ik weet dat ook buiten de kring van het MT door andere mensen die met [verweerder] te maken de werkomgeving als onveilig werd ervaren. (…)</emphasis>’</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op 15 april 2020 heeft [betrokkene 4] , regiodirecteur [verzoeker sub 2] [regio] , - voor zover relevant – schriftelijk het volgende verklaard:  </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">‘(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ik ben zelf werkzaam voor de organisatie sinds 1982.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">In de afweging tussen loyaliteit aan de bestuurder en het belang van continuïteit van [verzoeker sub 2] heb ik mij genoodzaakt gevoeld te kiezen voor het belang van continuïteit van de organisatie en heb ik in 2019 mij als klokkenluider gemeld bij de RvT omdat ik absoluut geen vertrouwen meer had in het functioneren van [verweerder] als bestuurder. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Het optreden van [verweerder] . in zijn rol als bestuurder leidde met name in de laatste jaren tot een onveilige werksfeer binnen de organisatie en binnen het MT. Ook belemmerde mij dit in mijn functioneren als regio directeur. (…)’.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op 15 april 2020 heeft [betrokkene 5] , thans interim bestuurder van [verzoeker sub 2] , voor zover relevant, schriftelijk het volgende verklaard: </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>‘(…)</para>
+        <para>
+          <emphasis role="italic">Verstoorde maar ook gestoorde verhoudingen, zo zou ik het willen duiden. Mijn indruk is dat vrijwel alles door [verweerder] werd bepaald en besloten zonder voldoende interne ruggenspraak of overleg. Regiodirecteuren hadden onvoldoende inzicht in hun situatie maar werden wel door [verweerder] aangesproken en onder druk gezet, zo heb ik uit de organisatie vernomen. Kafka-achtig en onveilig, zo werd het door (een deel van) de organisatie beleefd. […]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Mijn conclusie is dat de RvT niet anders kon dan [verweerder] te ontslaan uit zijn functie van lid van de RvB. Er was (en is) onvoldoende draagvlak voor hem in de organisatie (…)’</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op 29 april 2020 heeft [betrokkene 6] , Manager P&amp;O bij [verzoeker sub 2] – voor zover relevant – schriftelijk het volgende verklaard:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">‘(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">In zijn algemeenheid kan ik zeggen dat er in de organisatie een gevoel van onveiligheid heerste. […]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Na ruim drie jaar werkzaam te zijn bij de organisatie kan ik ook heel goed duiden waar dit gevoel vandaan komt. Het fundament ontbreekt op heel veel vlakken. […] De bestuursstijl van [verweerder] droeg voor mij ook niet bij aan een gevoel vvan veiligheid. […]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ook in het MT zag ik dergelijke patronen terug. Ik was geen formeel lid van het MT maar heb me wel een beeld kunnen vormen, omdat ik op afroep meer en meer aanwezig was bij de maandelijkse vergaderingen. Het MT was verdeeld en de verhoudingen waren verstoord, de agenda-onderwerpen waren heel operationeel en na het MT was vaak duidelijk dat er weinig draagvlak was voor de genomen besluiten.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)’</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek </title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Het verzoek luidt (na wijziging) als volgt:</para>
+      <para />
+      <parablock>
+        <para>A.	indien UEA [verzoeker sub 1] als werkgever aanmerkt, verzoekt [verzoeker sub 1] om de arbeidsovereenkomst met [verweerder] per de eerst mogelijke datum te ontbinden; in dat geval verzoekt [verzoeker sub 2] UEA om de arbeidsovereenkomst met [verweerder] per de eerst mogelijke datum <emphasis role="underline">voorwaardelijk</emphasis> te ontbinden voor het geval dat onherroepelijk in rechte komt vast te staan dat niet [verzoeker sub 1] maar [verzoeker sub 2] als werkgever moet worden aangemerkt;</para>
+        <para>B.	indien UEA [verzoeker sub 2] als werkgever aanmerkt verzoekt [verzoeker sub 2] om de arbeidsovereenkomst met [verweerder] per de eerst mogelijke datum  te ontbinden; in dat geval verzoekt [verzoeker sub 1] UEA om de arbeidsovereenkomst met [verweerder] per de eerst mogelijke datum <emphasis role="underline">voorwaardelijk</emphasis> te ontbinden voor het geval dat onherroepelijk in rechte komt vast te staan dat niet [verzoeker sub 2] maar [verzoeker sub 1] als werkgever  moet  worden aangemerkt;</para>
+        <para>C.	[verweerder] te veoordelen in de kosten van deze procedure.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Aan het verzoek leggen [verzoeker sub 1] en [verzoeker sub 2] - samengevat – het volgende ten grondslag. Primair wordt verzocht de arbeidsovereenkomst met [verweerder] te ontbinden op grond van een verstoorde arbeidsrelatie (artikel 7:669 lid 3 sub g BW). Deze verstoring bestaat eruit dat de meerderheid van het MT gezamenlijk expliciet naar de RvT het vertrouwen in [verweerder] hebben opgezegd en hebben aangegeven niet te kunnen blijven functioneren indien [verweerder] als bestuurder aanblijft. Aangezien [verweerder] samen met het MT moet zorgen voor de aansturing van een grote en complexe organisatie met een belangrijke maatschappelijke verantwoordelijkheid, is hiermee een onhoudbare situatie ontstaan waardoor ingrijpen noodzakelijk was. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Subsidiair wordt verzocht de arbeidsovereenkomst te ontbinden op grond van artikel 7:669 lid 3 sub h BW, nu de arbeidsovereenkomst feitelijk inhoudsloos is geworden door het rechtsgeldig genomen besluit van de RvT tot ontslag van [verweerder] als statutair bestuurder. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>Nu [verweerder] niet in het MT kan aanblijven en er buiten het MT geen andere passende functie voor hem is, ligt herplaatsing niet in de rede en dient de arbeidsovereenkomst tegen de eerst mogelijke datum te worden ontbonden. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Het verweer en zelfstandig tegenverzoek</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>
+        [verweerder] verweert zich tegen het verzoek en stelt dat de verzochte ontbinding moet worden afgewezen. Daartoe is – samengevat – het volgende aangevoerd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>De aan [verweerder] gemaakte verwijten over zijn functioneren zijn ongefundeerd. [verweerder] heeft jarenlang uitstekend gefunctioneerd. De aantijgingen die door de (klokkenluider-)melders zijn gedaan, zijn onjuist en van gebrek aan draagvlak is geen sprake. De verstoorde werkverhouding, voor zover daarvan al sprake is, is te wijten aan het onzorgvuldige optreden van de RvT. Herplaatsing is niet aan de orde nu daarvoor vereist is dat [verweerder] opnieuw tot voorzitter van de Raad van Bestuur benoemd moet worden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Voor het geval de arbeidsovereenkomst wordt ontbonden, verzoekt [verweerder] om toepassing te geven aan de opzegtermijn van zes maanden en om aan hem een transitievergoeding toe te kennen, berekend op basis van een indiensttreding op 1 januari 1996 en zonder toepassing van de Wet Normering Topinkomens (WNT). [verweerder] verzoekt verder om toewijzing van een billijke vergoeding van € 825.000,- omdat hij door het ernstig verwijtbaar handelen van de RvT grote schade lijdt. Verder verzoekt [verweerder] [verzoeker sub 2] en [verzoeker sub 1] te veroordelen tot het doen van een eindafrekening en tot betaling van een vergoeding voor assessmentkosten en advocaatkosten. Tot slot wordt verzocht om [verzoeker sub 2] en [verzoeker sub 1] te veroordelen in de proceskosten, te vermeerderen met nakosten. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">Het verzoek</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Formele werkgever</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>Allereerst zal worden beoordeeld wie de formele werkgever van [verweerder] is. De kantonrechter volgt het standpunt van [verweerder] dat hij bij [verzoeker sub 2] in dienst is. De reden hiervoor is dat [verweerder] laatstelijk ten behoeve van die partij arbeid heeft verricht, hij van die partij loon voor deze arbeid heeft ontvangen en die partij ook als werkgever op de loonstroken vermeld staat. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">het verzoek van [verzoeker sub 2]</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ontbinding</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>De kern van de voorliggende vraag is of de arbeidsovereenkomst tussen [verweerder] en [verzoeker sub 2] moet worden ontbonden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is. In de wet, het Burgerlijk Wetboek (hierna: BW), is bepaald wat een redelijke grond is (artikel 7:669 lid 3 BW). Ook is voor ontbinding vereist dat herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt (artikel 7:669 lid 1 BW). Onder een redelijke grond voor ontbinding wordt onder andere verstaan een verstoorde arbeidsverhouding, zodanig dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren. Dit is de zogenoemde g-grond (artikel 7:669 lid 3, onderdeel g, BW), waarop door verzoekers een beroep wordt gedaan. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>Naar het oordeel van de kantonrechter is voldoende gebleken dat de verhouding tussen [verweerder] en [verzoeker sub 2] ernstig en duurzaam is verstoord. Dat wordt als volgt toegelicht.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>In de functie van [verweerder] als enig bestuurder is het noodzakelijk dat hij in voldoende mate het vertrouwen heeft van zijn MT en dat hij met de betrokken leden daarvan in voldoende mate kan samenwerken. Uit de hiervoor in 2.12 weergegeven brief van 15 oktober 2019 van zes MT-leden en uit de naderhand overgelegde verklaringen van vier MT-leden (regiodirecteuren) en het Hoofd P&amp;O (zoals weergegeven onder 2.16) blijkt duidelijk dat er bij hen geen draagvlak meer bestaat voor een verdere samenwerking met [verweerder] vanwege ernstige kritiek op onder meer zijn communicatie- en managementstijl. Het gebrek aan vertrouwen is dusdanig dat zes van de negen MT-leden hebben aangegeven op te stappen als [verweerder] als bestuurder aanblijft. [betrokkene 5] (hierna: [betrokkene 5] ), thans interim bestuurder van [verzoeker sub 2] , bevestigt dit beeld in haar schriftelijke verklaring. Zij geeft op basis van gesprekken met regiodirecteuren en stafmedewerkers aan dat sprake is van ‘<emphasis role="italic">verstoorde maar ook gestoorde verhoudingen’</emphasis>, dat de werksfeer door (een deel van) de organisatie als onveilig wordt ervaren en dat er onvoldoende draagvlak voor [verweerder] in de organisatie is. Tot slot is van belang dat ook de OR positief over het voorgenomen ontslagbesluit heeft geadviseerd vanwege het bestaan van een angstcultuur en een gebrek aan (gelijkwaardige) samenwerking met [verweerder] .  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>Dat [verweerder] , zoals door hem is aangevoerd, volgens de RvT altijd goed heeft gefunctioneerd, doet – ook als dit zou komen vast te staan - aan het voorgaande niet af; dit brengt geen verandering in het thans weggevallen draagvlak. Ook het verweer dat de ingebrachte verklaringen een vertekend beeld geven en niet geloofwaardig zijn, wordt gepasseerd. De verklaringen bevatten een veelheid aan concrete en gedetailleerde voorbeelden, hebben ieder hun eigen invalshoek, zijn gebaseerd op eigen contacten met [verweerder] en zijn door de opstellers zelf ondertekend. Het is daarom niet aannemelijk dat de aantijgingen volledig ‘uit de lucht gegrepen’ zijn om [verweerder] op valse gronden te (laten) ontslaan. Tot slot heeft [verweerder] aangevoerd dat draagvlak bij het MT niet essentieel is om zijn functie te kunnen vervullen, omdat het MT inmiddels is vervangen door een directieteam bestaande uit externe personen. De kantonrechter volgt [verweerder] hierin niet. Ondanks het (tijdelijk) tussenschuiven van een extra managementlaag blijven de regiodirecteuren verantwoordelijk voor de activiteiten in hun regio en zijn goede onderlinge samenwerking met het bestuur en onderling vertrouwen cruciaal.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>Herplaatsing is niet aan de orde, nu [verzoeker sub 2] heeft gesteld dat er gelet op de omstandigheden geen herplaatsingsmogelijkheden zijn, althans dat herplaatsing niet in de reden ligt, en [verweerder] dit niet althans onvoldoende heeft betwist. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <para>De kantonrechter zal gelet op het voorgaande overgaan tot ontbinding van de arbeidsovereenkomst wegens een verstoorde arbeidsrelatie. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Billijke vergoeding</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.9.</nr>
+      <para>De kantonrechter ziet geen aanleiding om aan [verweerder] een billijke vergoeding toe te kennen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.11.</nr>
+      <para>Op grond van artikel 7:671b lid 9 aanhef en sub c BW kan een billijke vergoeding alleen worden toegekend, indien de ontbinding van de arbeidsovereenkomst het gevolg is van ernstig verwijtbaar handelen of nalaten van de werkgever. Uit de wetsgeschiedenis volgt dat ernstig verwijtbaar handelen of nalaten van een werkgever zich slechts zal voordoen in uitzonderlijke gevallen, bijvoorbeeld als er als gevolg van laakbaar gedrag van de werkgever een verstoorde arbeidsrelatie is ontstaan, als een werkgever grovelijk de verplichtingen niet nakomt die voortvloeien uit de arbeidsovereenkomst en er als gevolg daarvan een verstoorde arbeidsverhouding ontstaat of als een werkgever een valse grond voor ontslag aanvoert met als enig oogmerk een onwerkbare situatie te creëren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.12.</nr>
+      <para>Het ernstig verwijtbaar handelen bestaat er volgens [verweerder] (samengevat) uit dat een valse grond voor ontslag wordt aangevoerd om een onwerkbare situatie te creëren en langs die weg een ontslag te realiseren, dat hij te laat op de hoogte is gebracht van de klokkenluidersmelding, dat er geen hoor- en wederhoor over de melding heeft plaatsgevonden, dat hij geen mogelijkheid heeft tot verbetering en dat de governance niet in acht is genomen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.13.</nr>
+      <para>Van een valse ontslagreden is naar het oordeel van de kantonrechter niet gebleken. Zoals hiervoor in 5.6 is overwogen, is niet aannemelijk dat de aantijgingen in de overgelegde verklaringen van de MT-leden ‘uit de lucht gegrepen’ zijn om [verweerder] op valse gronden te (laten) ontslaan. Ook is niet aannemelijk geworden dat al in mei 2019 zou zijn besloten dat [verweerder] weg moest en dat de periode daarna uitsluitend is gebruikt om dossier op te bouwen. Die zienswijze valt niet te rijmen met het feit dat de RvT aanvankelijk tijdelijk een interim-bestuurder naast [verweerder] wilde aanstellen. Daaruit valt ook af te leiden dat het de intentie van de RvT was om [verweerder] de gelegenheid te geven tot een oplossing te komen. Dat het zover niet is gekomen, valt de RvT niet aan te rekenen, maar is het gevolg van de brief van zes MT-leden van 15 oktober 2019. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.14.</nr>
+      <para>Het kan zo zijn dat de procedureregels met betrekking tot de (klokkenluiders-)melding niet op alle punten correct zijn nageleefd. <?linebreak?>Dat levert naar het oordeel van de kantonrechter echter geen grond voor (ernstige) verwijtbaarheid op. Niet gebleken of aannemelijk is dat er een causaal verband bestaat tussen het handelen van de RvT en de ontstane vertrouwensbreuk met het MT, die kennelijk al bestond ten tijde van de melding. Uit eerdergenoemde verklaringen blijkt dat het gebrek aan vertrouwen diep zit en zich in de loop van meerdere jaren heeft opgebouwd als gevolg van het eigen optreden van [verweerder] . Het is daarom ook niet aannemelijk dat het tij nog gekeerd had kunnen worden wanneer [verweerder] eerder over de melding was ingelicht en/of uitgebreider over de aantijgingen was gehoord. Het is gezien de aard en ernst van de melding bovendien niet onbegrijpelijk dat de RvT enige tijd heeft genomen om te bezien wat haar te doen stond, zonder daar [verweerder] in te betrekken. De daarbij in acht genomen tijd is wellicht wat lang geweest, maar is (deels) te verklaren door het feit dat de RvT ervoor heeft gekozen de klachten eerst door een extern onafhankelijk bureau te laten inventariseren voordat zij hierover met [verweerder] in gesprek ging. De slotsom is dan ook dat er geen sprake is van ernstig verwijtbaar handelen en/of nalaten van [verzoeker sub 1] en [verzoeker sub 2] , zodat er geen aanleiding voor toekenning van een billijke vergoeding bestaat.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.15.</nr>
+      <para>Omdat aan de ontbinding geen billijke vergoeding wordt verbonden, hoeft [verzoeker sub 2] geen gelegenheid te krijgen het verzoek in te trekken (vgl. HR 28 september 2018, ECLI:NL:HR:2018:1812).</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ontbindingsdatum</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.16.</nr>
+      <para>De arbeidsovereenkomst wordt met toepassing van artikel 7:671b lid 9 aanhef en sub a BW ontbonden met ingang van 1 augustus 2020. Daarbij is rekening gehouden met de wettelijke opzegtermijn van vier maanden, waarop de proceduretijd in mindering is gebracht. Voor toepassing van een opzegtermijn van zes maanden, zoals door [verweerder] verzocht, bestaat geen aanleiding. [verzoeker sub 2] heeft gemotiveerd betwist dat een van de wet afwijkende opzegtermijn is afgesproken en het bestaan van een dergelijke afspraak blijkt evenmin uit de stukken. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.17.</nr>
+      <parablock>
+        <para>De kantonrechter zal bepalen dat partijen ieder hun eigen proceskosten moeten betalen, omdat geen sprake is van (ernstig) verwijtbaar handelen of nalaten van een van beide partijen.  <?linebreak?></para>
+        <para>
+          <emphasis role="underline">het verzoek van Stichting- [verzoeker sub 1]</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.18.</nr>
+      <para>Gelet op het voorgaande wordt het verzoek van [verzoeker sub 1] om de arbeidsovereenkomst met [verweerder] <emphasis role="underline">voorwaardelijk</emphasis> te ontbinden - voor het geval dat onherroepelijk in rechte komt vast te staan dat [verzoeker sub 1] als werkgever moet  worden aangemerkt - op dezelfde gronden toegewezen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">het tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.19.</nr>
+      <para>
+        [verweerder] heeft in zijn verweerschrift verzocht om - wanneer de ontbinding van de arbeidsovereenkomst wordt uitgesproken - de partij die als formele werkgeefster is te beschouwen, te veroordelen tot het bepaalde in onderdelen 2 tot en met 6, zoals genoemd onder het kopje ‘Met conclusie’. De kantonrechter vat deze vorderingen op als een zelfstandig tegenverzoek en zal die hierna beoordelen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Opzegtermijn</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.20.</nr>
+      <para>Het verzoek tot toepassing van een opzegtermijn van zes maanden hoeft niet meer te worden behandeld, omdat daarop hiervoor al is beslist. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Transitievergoeding</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.21.</nr>
+      <para>Het verzoek tot betaling van een transitievergoeding zal op grond van artikel 7:673 lid 1 sub a onderdeel 2 BW worden toegewezen.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.22.</nr>
+      <para>Het antwoord op de vraag of [verweerder] onder de werkingssfeer van de WNT valt, kan in het midden blijven, nu de transitievergoeding een uit de wet voortvloeiende uitkering is die buiten de reikwijdte van de WNT valt (zie bijv Hof Den Bosch 20 december 2018, JAR 2019/34). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.23.</nr>
+      <para>Voor wat betreft de berekening van de transitievergoeding heeft [verweerder] zich op het standpunt gesteld dat zijn datum van in diensttreding 1 januari 1996 is, omdat hij sindsdien zonder onderbreking werkzaam zou zijn geweest voor ( [rechtspersoon X] , de rechtsvoorganger van) [verzoeker sub 2] . [verzoeker sub 1] en [verzoeker sub 2] menen dat moet worden uitgegaan van 1 januari 2006, zijnde de ingangsdatum van de arbeidsovereenkomst voor de functie van bestuurder. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.24.</nr>
+      <para>In artikel 7:673 lid 4 BW is bepaald dat voor de berekening van de duur van de arbeidsovereenkomst voorafgaande arbeidsovereenkomsten tussen dezelfde partijen, die elkaar met tussenpozen van ten hoogste zes maanden hebben opgevolgd, worden samengeteld. Deze samentelling is ook van toepassing indien de werknemer achtereenvolgens in dienst is geweest bij verschillende werkgevers die ten aanzien van de verrichte arbeid redelijkerwijs geacht worden elkaars opvolger te zijn. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.25.</nr>
+      <para>Uit de stukken blijkt dat [verweerder] op 1 januari 1996 als ‘administratief medewerker op afroep’ bij [rechtspersoon X] in dienst is getreden op basis van een arbeidsovereenkomst zonder einddatum en dat hij op 1 januari 2006 als bestuurder bij [rechtspersoon X] is gestart. Op 15 juli 2010 is [rechtspersoon X] gefuseerd met [verzoeker sub 1] en is [verweerder] dus van rechtswege overgegaan naar [verzoeker sub 1] . Uit de stukken blijkt niet dat de overeenkomst van 1 januari 1996 is beëindigd vóórdat [verweerder] op 1 januari 2006 als bestuurder werd aangesteld. [verweerder] heeft gemotiveerd betwist dat dit het geval is geweest en heeft een overzicht verstrekt van werkzaamheden die hij in de periode van 1996 tot 2006 voor [rechtspersoon X] heeft verricht. Het ligt onder de gegeven omstandigheden op de weg van de werkgever om te bewijzen dat de betreffende overeenkomst wél langer dan zes maanden vóór aanvang van de arbeidsovereenkomst van 1 januari 2006, is geëindigd. Daarin is zij niet geslaagd. De arbeidsovereenkomst met [rechtspersoon Y] levert dit bewijs niet. Gezien de beperkte arbeidsomvang (60%) is niet uit te sluiten dat de twee dienstverbanden naast elkaar hebben bestaan. Ook het door het Hoofd P&amp;O geproduceerde overzicht van gewerkte aantal uren over de periode 1996 tot en met 2005 levert onvoldoende bewijs op dat de arbeidsovereenkomst van 1 januari 1996 voor 1 januari 2006 is geëindigd. Voor de samentelling zoals bedoeld in artikel 7:673 lid 4 BW is immers slechts relevant of twee arbeidsovereenkomsten tussen dezelfde partijen elkaar hebben opgevolgd met een onderbreking van ten hoogste zes maanden, en niet hoeveel uren er uit hoofde van die arbeidsovereenkomsten is gewerkt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.26.</nr>
+      <para>De kantonrechter gaat bij de berekening van de transitievergoeding dus uit van een indiensttreding op 1 januari 1996 en van een (door [verweerder] als juist erkend) bruto maandloon van € 12.721,80. Het toe te wijzen bedrag komt daarmee uit op € 140.999,95 bruto. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Billijke vergoeding </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.27.</nr>
+      <para>Het verzoek om toekenning van een billijke vergoeding hoeft niet meer te worden behandeld, omdat daarop hiervoor al is beslist. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Eindafrekening, assessmentkosten, advocaatkosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.28.</nr>
+      <para>Het verzoek van [verweerder] tot het doen van een eindafrekening, waaronder begrepen uitbetaling van opgebouwd vakantiegeld, openstaande vakantiedagen en opgebouwde vrije dagen zal worden toegewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.29.</nr>
+      <para>Het verzoek van [verweerder] tot vergoeding van de kosten van assessment ter bepaling van zijn arbeidsmarktperspectief wordt afgewezen. De vordering is onvoldoende onderbouwd. Bovendien worden de kosten geacht te zijn gedekt door de transitievergoeding, nu deze (deels) tot doel heeft de transitie van werk naar werk te bevorderen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.30.</nr>
+      <para>Het verzoek tot vergoeding van de advocaatkosten wordt afgewezen. Deze vordering is onvoldoende onderbouwd. Bovendien is voor een afzonderlijke vergoeding naast de proceskostenveroordeling slechts plaats onder bijzondere omstandigheden, zoals misbruik van procesrecht. Van dergelijke omstandigheden is niet gebleken. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten	</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.31.</nr>
+      <para>De kantonrechter zal bepalen dat partijen ieder hun eigen proceskosten moeten betalen, omdat geen sprake is van (ernstig) verwijtbaar handelen of nalaten van een van beide partijen.  </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">het verzoek van [verzoeker sub 2]</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>6.1.</nr>
+      <para>ontbindt de tussen [verweerder] en [verzoeker sub 2] bestaande arbeidsovereenkomst met ingang van 1 augustus 2020;</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">het tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.2.</nr>
+      <para>veroordeelt [verzoeker sub 2] om aan [verweerder] een transitievergoeding te betalen van € 140.999,95 bruto;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.3.</nr>
+      <para>veroordeelt [verzoeker sub 2] tot het doen van de eindafrekening, waaronder begrepen uitbetaling van opgebouwd vakantiegeld, openstaande vakantiedagen en opgebouwde vrije dagen, binnen twee weken na de datum van de beschikking; </para>
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">het verzoek van [verzoeker sub 1]</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.4.</nr>
+      <para>ontbindt – uitsluitend voor het geval dat onherroepelijk in rechte komt vast te staan dat niet [verzoeker sub 2] maar [verzoeker sub 1] als werkgever moet  worden aangemerkt – de arbeidsovereenkomst tussen [verzoeker sub 1] en [verweerder] met ingang van 1 augustus 2020;</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">het tegenverzoek </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.5.</nr>
+      <para>veroordeelt - uitsluitend voor het geval dat onherroepelijk in rechte komt vast te staan dat [verzoeker sub 1] als werkgever  moet worden aangemerkt - [verzoeker sub 1] om aan [verweerder] een transitievergoeding te betalen van € 140.999,95 bruto; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.6.</nr>
+      <para>veroordeelt - uitsluitend voor het geval dat onherroepelijk in rechte komt vast te staan dat [verzoeker sub 1] als werkgever  moet  worden aangemerkt - [verzoeker sub 1] tot het doen van de eindafrekening, waaronder begrepen uitbetaling van opgebouwd vakantiegeld, openstaande vakantiedagen en opgebouwde vrije dagen, binnen twee weken na de datum van de beschikking; </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">in alle verzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.7.</nr>
+      <para>bepaalt dat iedere partij de eigen proceskosten betaalt;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.8.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gewezen door mr D.P. Ruitinga, kantonrechter en op bovengenoemde datum in het openbaar uitgesproken in aanwezigheid van de griffier. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>De griffier								De kantonrechter</para>
+      </parablock>
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

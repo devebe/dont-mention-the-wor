@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:HR:2017:982</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-06-19T10:14:30</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2017-06-01</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Hoge_Raad_der_Nederlanden" scheme="overheid.RechterlijkeMacht">Hoge Raad</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2017-06-02</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">16/04301</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#cassatie">Cassatie</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:GHAMS:2016:2020" psi:type="http://psi.rechtspraak.nl/cassatie" psi:aanleg="http://psi.rechtspraak.nl/eerdereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#(Gedeeltelijke) vernietiging met terugwijzen">In cassatie op : ECLI:NL:GHAMS:2016:2020, (Gedeeltelijke) vernietiging met terugwijzen</dcterms:relation>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:PHR:2017:175" psi:type="http://psi.rechtspraak.nl/conclusie" psi:aanleg="http://psi.rechtspraak.nl/eerdereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#gedeeltelijk contrair">Conclusie: ECLI:NL:PHR:2017:175, Gedeeltelijk contrair</dcterms:relation>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747">Wet op de ondernemingsraden</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=1">Wet op de ondernemingsraden 1</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=2">Wet op de ondernemingsraden 2</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=22">Wet op de ondernemingsraden 22</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=25">Wet op de ondernemingsraden 25</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=26">Wet op de ondernemingsraden 26</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=36">Wet op de ondernemingsraden 36</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0001860">Faillissementswet</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0001860&amp;artikel=40">Faillissementswet 40</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0001860&amp;artikel=176">Faillissementswet 176</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0001827">Wetboek van Burgerlijke Rechtsvordering (geldt in geval van digitaal procederen)</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0001827&amp;artikel=289">Wetboek van Burgerlijke Rechtsvordering (geldt in geval van digitaal procederen) 289</dcterms:references>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>NJB 2017/1287</rdf:li>
+          <rdf:li>RvdW 2017/629</rdf:li>
+          <rdf:li>AR 2017/2828</rdf:li>
+          <rdf:li>TRA 2017/75 met annotatie van I. Zaal</rdf:li>
+          <rdf:li>RN 2017/75</rdf:li>
+          <rdf:li>RI 2017/80</rdf:li>
+          <rdf:li>RAR 2017/122</rdf:li>
+          <rdf:li>ARO 2017/112</rdf:li>
+          <rdf:li>AR 2017/3928</rdf:li>
+          <rdf:li>RO 2017/59</rdf:li>
+          <rdf:li>Ondernemingsrecht 2017/121 met annotatie van B.I. Kraaipoel, S.F.H. Jellinghaus</rdf:li>
+          <rdf:li>JONDR 2017/754</rdf:li>
+          <rdf:li>NJ 2017/453 met annotatie van B. Barentsen</rdf:li>
+          <rdf:li>AR 2017/5712</rdf:li>
+          <rdf:li>JOR 2017/248 met annotatie van prof. mr. S.C.J.J. Kortmann</rdf:li>
+          <rdf:li>JIN 2017/115 met annotatie van E.S. Ebels</rdf:li>
+          <rdf:li>TvI 2017/27 met annotatie van P. Hufman</rdf:li>
+          <rdf:li>JAR 2017/172 met annotatie van mr. C. Nekeman</rdf:li>
+          <rdf:li>AR-Updates.nl 2017-0677</rdf:li>
+          <rdf:li>OR-Updates.nl 2017-0177</rdf:li>
+          <rdf:li>INS-Updates.nl 2017-0191</rdf:li>
+          <rdf:li>ArA 2018/1 met annotatie van W.H.A.C.M. Bouwens</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2017-0677</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:HR:2017:982">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:HR:2017:982</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2017-06-01T13:51:26</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2017-06-02</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:HR:2017:982 Hoge Raad , 02-06-2017 / 16/04301</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:HR:2017:982:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ondernemingsrecht. Geldt adviesrecht ondernemingsraad (art. 25 WOR) ook tijdens faillissement? Verkoop activa (art. 176 Fw) al dan niet in kader van doorstart; instandhouding en voortzetting onderneming. Komen de kosten van de procedure ingevolge art. 22 WOR voor rekening van de boedel?</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:HR:2017:982:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <parablock>
+      <para>2 juni 2017</para>
+      <para>Eerste Kamer</para>
+      <para>16/04301</para>
+      <para>LZ/AS</para>
+      <para />
+      <para> </para>
+      <para>Hoge Raad der Nederlanden</para>
+      <para />
+      <para>Beschikking</para>
+      <para />
+      <para> </para>
+      <para>in de zaak van:</para>
+      <para />
+      <para />
+      <para>de ONDERNEMINGSRAAD VAN <?linebreak?>DA RETAILGROEP B.V. EN VAN <?linebreak?>RETAIL SHARED SERVICE CENTRE B.V.,<?linebreak?>gevestigd te Zwolle, </para>
+      <para />
+      <para>VERZOEKER tot cassatie,</para>
+      <para />
+      <para>advocaten:  mr. J.P. Heering en<?linebreak?>            mr. F.M. Dekker,</para>
+      <para />
+      <para />
+    </parablock>
+    <parablock>
+      <para>		t e g e n</para>
+      <para />
+      <para />
+    </parablock>
+    <parablock>
+      <para>1. DA RETAILGROEP B.V.<?linebreak?>gevestigd te Amsterdam,<?linebreak?></para>
+      <para>2. RETAIL SHARED SERVICE CENTRE B.V.,<?linebreak?>gevestigd te Amsterdam, </para>
+      <para />
+      <para>3. mr. Joris LENSINK, in zijn hoedanigheid van curator van verweersters 1 en 2,<?linebreak?>kantoorhoudende te Amsterdam, </para>
+      <para />
+      <para>VERWEERDERS in cassatie,</para>
+      <para />
+      <para>niet verschenen.</para>
+    </parablock>
+    <para>Partijen zullen hierna ook worden aangeduid als de OR respectievelijk DA Retailgroep, Retail SSC en de curator en gezamenlijk als DA Retailgroep c.s.</para>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het geding in feitelijke instantie</title>
+    <parablock>
+      <para>	Voor het verloop van het geding in feitelijke instantie verwijst de Hoge Raad naar de beschikking in de zaak 200.184.273/01 OK van de ondernemingskamer van het gerechtshof Amsterdam van 26 mei 2016;</para>
+      <para>	De beschikking van de ondernemingskamer is aan deze de beschikking gehecht.</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>Het geding in cassatie</title>
+    <parablock>
+      <para>	Tegen de beschikking van de ondernemingskamer heeft de OR beroep in cassatie ingesteld. Het cassatierekest is aan deze beschikking gehecht en maakt daarvan deel uit.</para>
+      <para>	DA Retailgroep c.s. hebben geen verweerschrift ingediend.</para>
+      <para>	De conclusie van de Advocaat-Generaal T. Hartlief strekt tot vernietiging van de beschikking van de ondernemingskamer van 26 mei 2016, doch uitsluitend wat betreft de afwijzing van het verzoek met betrekking tot de redelijke kosten van de procedure bij de ondernemingskamer en afdoening op de wijze als onder 7.8 van de conclusie vermeld.</para>
+      <para>
+        <emphasis role="underline">3.	Beoordeling van het middel</emphasis>
+      </para>
+    </parablock>
+    <paragroup>
+      <nr>3.1</nr>
+      <para>In cassatie kan van het volgende worden uitgegaan.</para>
+      <para>( i)	DA Retailgroep hield een groothandel in farmaceutische producten, parfums en cosmetica in stand. Retail SSC verleende onder meer diensten aan drogisten. <?linebreak?>DA Holding B.V. (hierna: DA Holding) is aandeelhoudster van beide vennootschappen.</para>
+      <parablock>
+        <para>(ii)	De OR is ingesteld voor DA Retailgroep en Retail SSC.</para>
+        <para>(iii)	Op 23 december 2015 is aan DA Retailgroep en Retail SSC voorlopig surseance van betaling verleend.</para>
+        <para>(iv)	De bewindvoerder heeft hierna gesprekken gevoerd met de huisbankier van DA Retailgroep en Retail SSC en met andere partijen over een mogelijke doorstart van de activiteiten. Uiteindelijk hebben twee partijen, waaronder de vennootschap NDS, die deel uitmaakt van de Mosadex-groep, een bod gedaan op de activa van DA Retailgroep en Retail SSC.</para>
+      </parablock>
+      <para>( v)	Op 29 december 2015 zijn DA Retailgroep en Retail SSC failliet verklaard. De curator heeft, met toestemming van de rechter-commissaris, gekozen voor het (iets lagere) bod van NDS. Aan deze keuze lagen mede overwegingen van werkgelegenheid ten grondslag.</para>
+      <parablock>
+        <para>(vi)	De curator heeft met machtiging van de rechter-commissaris de arbeidsovereenkomsten van de medewerkers van DA Retailgroep en Retail SSC opgezegd.</para>
+        <para>(vii)	Naar aanleiding van een daartoe strekkend verzoek heeft de curator de OR op hoofdlijnen geïnformeerd over (het besluit tot) de overdracht van de bedrijfsactiviteiten aan NDS.</para>
+        <para>(viii) De OR heeft de curator verzocht te bevestigen dat hij de kosten die de OR zou gaan maken voor juridische bijstand, als boedelschuld zou beschouwen. Na overleg met de rechter-commissaris heeft de curator dat verzoek afgewezen. </para>
+      </parablock>
+      <para />
+      <paragroup>
+        <nr>3.2.1</nr>
+        <para>De OR heeft op de voet van art. 26 Wet op de ondernemingsraden (hierna: WOR) beroep ingesteld bij de ondernemingskamer tegen het besluit tot overdracht van activa door DA Retailgroep en Retail SSC aan NDS. Hij heeft de ondernemingskamer verzocht te verklaren dat DA Retailgroep c.s. bij afweging van alle betrokken belangen in redelijkheid niet tot het besluit van 29 december 2015 hebben kunnen komen en DA Retailgroep c.s. te veroordelen in de kosten van het geding. Ter onderbouwing van zijn beroep heeft de OR aangevoerd dat het bestreden besluit een besluit is in de zin van art. 25 lid 1 WOR, dat deze bepaling ook in faillissement geldt, dat de OR over het bestreden besluit niet is geïnformeerd, dat met hem geen overleg is gevoerd en aan hem geen advies is gevraagd.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.2.2</nr>
+        <parablock>
+          <para>De ondernemingskamer heeft het beroep van de OR afgewezen. Daartoe heeft zij als volgt overwogen:</para>
+          <para>“3.5 […] Over de vraag of het adviesrecht van een ondernemingsraad in het algemeen ook (al dan niet onverkort) geldt gedurende het faillissement van de (rechts)persoon die de onderneming in stand hield, geeft de wet niet met zoveel woorden uitsluitsel. Richtinggevende jurisprudentie van de Hoge Raad hierover ontbreekt eveneens. De parlementaire geschiedenis biedt evenmin voldoende aanknopingspunten ter beantwoording van die vraag. In de literatuur zijn de meningen verdeeld. Uit het rapport <emphasis role="italic">“Ondernemingen in financiële moeilijkheden en de arbeidsrechtelijke positie van hun werknemers"</emphasis> (aan het WODC uitgebracht door Onderzoekcentrum Onderneming &amp; Recht, Radboud Universiteit) d.d. 5 april 2016 komt naar voren dat de ondernemingsraad tijdens faillissement in de praktijk slechts in enkele gevallen actief wordt betrokken bij de besluitvorming door de curator.</para>
+        </parablock>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Het adviesrecht laat zich naar het oordeel van de Ondernemingskamer niet eenvoudig met het faillissementsrecht rijmen. Het adviesrecht gaat uit van de situatie dat de onderneming zich niet in een insolvente toestand bevindt. De ondernemingsraad is vertegenwoordiger van de werknemers enerzijds en overlegpartner van de ondernemer anderzijds, een en ander in het belang van het goed functioneren van de onderneming in al haar doelstellingen. Als uitgangspunt geldt daarbij dat werknemers via de ondernemingsraad worden betrokken bij de totstandkoming van besluiten in de onderneming, waardoor zij in belangrijke mate worden geraakt. Het adviesrecht vastgelegd in artikel 25 WOR is een van de middelen daartoe. De mogelijkheid tot uitoefening daarvan dient te worden geboden op een moment dat het advies nog van wezenlijke invloed kan zijn op het te nemen besluit. De invloed van een eventueel advies en daarmee de reikwijdte van een eventueel adviesrecht van de ondernemingsraad wordt in een faillissementssituatie echter wezenlijk beperkt door de noodlijdende toestand van de onderneming en door het doel van het faillissementsrecht. Een van de hoofdtaken van een faillissementscurator betreft immers de vereffening van de boedel: de bestanddelen van de boedel dienen te gelde te worden gemaakt, opdat de gezamenlijke schuldeisers van de failliet uit die opbrengst zoveel mogelijk voldaan kunnen worden. De wet geeft de curator daartoe specifieke bevoegdheden die, ten behoeve van de belangen van de gezamenlijke schuldeisers, afbreuk doen aan de rechten die anderen, onder wie werknemers, in een normale situatie hebben. Zo heeft de curator bijvoorbeeld de mogelijkheid om – met machtiging van de rechter-commissaris – de arbeidsovereenkomsten van de werknemers op te zeggen zonder dat een ontslagvergunning is vereist. De curator zal bij het te gelde maken van de activa de belangen van de werknemers van de failliete onderneming weliswaar mee laten wegen – zoals hij ook in het onderhavige geval heeft gedaan – maar de hoogte van de opbrengst voor de faillissementsboedel zal voor de curator leidend zijn. Het is daarom zeer de vraag in hoeverre het advies van de ondernemingsraad op een voorgenomen besluit van de curator tot verkoop van die activa nog van wezenlijke invloed zou kunnen zijn, gelet op het primaat van de belangen van de gezamenlijke schuldeisers van de failliet in het faillissementsrecht. Tot slot overweegt de Ondernemingskamer dat de termijn van een maand ex artikel 25, zesde lid WOR ook niet goed valt in te passen in een situatie van faillissement. Het adviesrecht is derhalve naar het oordeel van de Ondernemingskamer in beginsel onverenigbaar met de op de afwikkeling van de boedel gerichte rol van de curator. Of, en zo ja, in welke gevallen een uitzondering op dit beginsel denkbaar is, kan hier, gelet op het volgende, in het midden blijven.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>Op basis van de stukken en hetgeen ter terechtzitting naar voren is gebracht, is voldoende vast komen te staan dat de curator de onderneming van de gefailleerde vennootschappen gedurende de faillissementen niet heeft voortgezet: zo heeft hij bijvoorbeeld de leveranties aan de franchisenemers vanuit het distributiecentrum direct stopgezet. Zijn handelingen als curator waren beperkt tot het verder, met toestemming van de rechter-commissaris, uitvoering geven aan het door hem als bewindvoerder tijdens de surseances in gang gezette biedingsproces en het daarna verder afwikkelen van de failliete boedels. De curator heeft de ondernemingen aldus niet in stand gehouden. Hij was dientengevolge niet gehouden (vooraf) advies van de OR met betrekking tot dat besluit te vragen en evenmin verplicht de kosten van deze procedure voor rekening van de boedels te laten komen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>De slotsom luidt dat het verzoek, inclusief de gevraagde proceskostenveroordeling, zal worden afgewezen. (…)”</para>
+      <para />
+      <paragroup>
+        <nr>3.3.1</nr>
+        <para>Onderdeel 1 klaagt dat onjuist is het oordeel van de ondernemingskamer dat het adviesrecht van de ondernemingsraad (in beginsel) niet geldt in de situatie dat de onderneming failliet is verklaard. De ondernemingskamer miskent daarmee dat de medezeggenschapsrechten van een ondernemingsraad gedurende een faillissement onverkort blijven gelden. Onderdeel 2 klaagt dat onjuist is het oordeel van de ondernemingskamer dat voor de toepasselijkheid van het adviesrecht van de ondernemingsraad ten minste vereist is dat de curator de onderneming voortzet.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.2</nr>
+        <para>Op grond van art. 2 WOR is de ondernemer die een onderneming in stand houdt waarin in de regel ten minste 50 personen werkzaam zijn, in het belang van het goed functioneren van die onderneming in al haar doelstellingen, verplicht om ten behoeve van het overleg met en de vertegenwoordiging van de in de onderneming werkzame personen een ondernemingsraad in te stellen en jegens deze raad de voorschriften, gesteld bij of krachtens de WOR, na te leven. Voor de toepassing van het bij of krachtens de WOR bepaalde, wordt ingevolge art. 1 lid 1, onder c, WOR onder onderneming verstaan: elk in de maatschappij als zelfstandige eenheid optredend organisatorisch verband waarin krachtens arbeidsovereenkomst of krachtens publiekrechtelijke aanstelling arbeid wordt verricht. Ondernemer is in dit verband ingevolge art. 1 lid 1, onder d, WOR: de natuurlijke persoon of de rechtspersoon die een onderneming in stand houdt.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.3</nr>
+        <parablock>
+          <para>Het faillissement van een natuurlijke persoon of rechtspersoon die een onderneming in de zin van de WOR in stand houdt, leidt op zichzelf niet ertoe dat die onderneming ophoudt te bestaan of niet langer in stand wordt gehouden. De gevolgen van de faillietverklaring en de met het faillissement na te streven doeleinden zijn ook niet zodanig dat de toepasselijkheid van de WOR zich in algemene zin niet verdraagt met de toepasselijkheid van de Faillissementswet.</para>
+          <para>Voor zover het faillissementsrecht dat meebrengt, oefent de curator tijdens het faillissement de bevoegdheden van de ondernemer uit en is hij als zodanig op een lijn te stellen met de ondernemer in de zin van de WOR. Dit sluit niet uit dat hij tevens aangemerkt kan worden als bestuurder in de zin van die wet, namelijk als hij op grond van zijn taken en bevoegdheden op grond van de Faillissementswet alleen dan wel samen met anderen in de onderneming rechtstreeks de hoogste zeggenschap uitoefent bij de leiding van de arbeid. Behoudens het hierna in 3.3.4 en 3.3.5 overwogene is de curator in deze hoedanigheden gehouden ervoor zorg te dragen dat de voorschriften gesteld bij of krachtens de WOR tijdens het faillissement worden nageleefd.</para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.4</nr>
+        <parablock>
+          <para>Het aan de ondernemingsraad toekomende adviesrecht van art. 25 WOR ziet in beginsel niet op (besluiten tot) verkoop van goederen op de voet van art. 176 Fw en op (besluiten tot) ontslag van werknemers op de voet van art. 40 Fw, ook niet als zodanige verkoop of zodanig ontslag tot gevolg heeft dat de onderneming wordt beëindigd. De handelingen van de curator zijn dan gericht op liquidatie van het (ondernemings)vermogen, waartoe de Faillissementswet hem bevoegd maakt, en de door het adviesrecht van art. 25 WOR beschermde belangen moeten in een dergelijk geval wijken voor de belangen van de schuldeisers bij een voortvarende en voor de boedel zo voordelig mogelijke afwikkeling.</para>
+          <para>Indien echter de verkoop van activa plaatsvindt in het kader van een voortzetting of doorstart van (delen van) de onderneming door dezelfde of een andere entiteit, waarbij het vooruitzicht bestaat van behoud van arbeidsplaatsen, is een daarop gericht besluit adviesplichtig op grond van art. 25 lid 1 WOR (bijvoorbeeld onderdeel a of c).</para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.5</nr>
+        <para>Voorts verdient opmerking dat de voorschriften die zijn gesteld bij of krachtens de WOR, niet in alle gevallen verenigbaar zijn met het faillissement van de natuurlijke persoon of rechtspersoon die de onderneming in stand houdt, zodat zij dan niet of niet onverkort kunnen worden toegepast. Zo mag de curator afwijken van de formele vereisten die art. 25 lid 2-6 WOR stelt in verband met de advisering door de ondernemingsraad als de omstandigheden van het geval dit vergen. De ondernemingsraad en de curator dienen zich bij de verwezenlijking van de doeleinden van de WOR als zodanig jegens elkaar te gedragen naar hetgeen door redelijkheid en billijkheid wordt gevorderd.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.6</nr>
+        <para>Uit het voorgaande volgt dat onjuist is het oordeel van de ondernemingskamer dat het adviesrecht van de ondernemingsraad in beginsel niet geldt in de situatie dat de onderneming failliet is verklaard. Datzelfde geldt voor haar oordeel dat voor de toepasselijkheid van het adviesrecht van de ondernemingsraad ten minste is vereist dat de curator de onderneming voortzet. Voorts wordt terecht geklaagd dat de enkele omstandigheden dat de leveranties aan de franchisenemers zijn stopgezet en dat de curator zich heeft beperkt tot het uitvoering geven aan het biedingsproces en de afwikkeling van de boedel, ontoereikend zijn voor het oordeel dat de curator de onderneming  niet in stand heeft gehouden in de zin van de WOR. De klachten van de onderdelen 1 en 2 slagen derhalve.</para>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Onderdeel 3 klaagt over het oordeel van de ondernemingskamer dat de curator niet verplicht was de kosten van deze procedure (op de voet van art. 22 WOR) voor rekening van de boedels van DA Retailgroep en Retail SSC te laten komen (rov. 3.7). Het onderdeel klaagt bovendien dat de gevraagde proceskostenveroordeling is afgewezen (rov. 3.8). De ondernemingskamer heeft beide oordelen gegrond op haar overweging dat de curator de onderneming van DA Retailgroep en Retail SSC niet heeft voortgezet dan wel niet in stand heeft gehouden en dientengevolge niet gehouden was advies van de OR over het in deze procedure aan de orde zijnde besluit te vragen. Nu de onderdelen 1 en 2, die zijn gericht tegen deze overweging, met succes zijn voorgesteld, slaagt ook onderdeel 3.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>De omvang van de ingevolge art. 22 WOR te vergoeden kosten kan alsnog aan de orde worden gesteld in een afzonderlijke procedure op de voet van art. 36 lid 2 WOR. </para>
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Naast het hiervoor in 3.5 overwogene geldt dat de ondernemingskamer op de voet van art. 289 Rv bevoegd is ten gunste van de OR een proceskostenveroordeling uit te spreken ten laste van DA Retailgroep c.s., indien laatstbedoelde partijen ten opzichte van de OR in dit geding kunnen worden aangemerkt als in het ongelijk gestelde partijen. Het staat de ondernemingskamer vrij het liquidatietarief niet toe te passen en DA Retailgroep c.s., in overeenstemming met het bepaalde in art. 22 lid 2 WOR, te veroordelen in de werkelijke (redelijke) kosten die aan de zijde van de OR in het geding voor de ondernemingskamer zijn gevallen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>Beslissing</title>
+    <parablock>
+      <para>De Hoge Raad:</para>
+      <para>vernietigt de beschikking van de ondernemingskamer van 26 mei 2016;</para>
+      <para>wijst het geding terug naar de ondernemingskamer ter verdere behandeling en beslissing;</para>
+      <para>veroordeelt DA Retailgroep c.s. in de kosten van het geding in cassatie, tot op deze uitspraak aan de zijde van de OR begroot op € 853,07 aan verschotten en € 2.600,-- voor salaris.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Dit arrest is gewezen door de vice-president C.A. Streefkerk als voorzitter en de raadsheren, G. de Groot, M.V. Polak, C.E. du Perron en M.J. Kroeze, en in het openbaar uitgesproken door de raadsheer G. de Groot op <emphasis role="underline">2 juni 2017</emphasis>.</para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

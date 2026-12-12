@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2024:9798</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-01-15T12:23:36</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-10-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2024-10-03</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11025794 VZ VERZ 24-3483</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:GHDHA:2025:1894" psi:type="http://psi.rechtspraak.nl/hogerBeroep" psi:aanleg="http://psi.rechtspraak.nl/latereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#overig">Hoger beroep: ECLI:NL:GHDHA:2025:1894, Overig</dcterms:relation>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2024-1293</rdf:li>
+          <rdf:li>AR-Updates.nl 2024-1293</rdf:li>
+          <rdf:li>Sdu Nieuws Arbeidsrecht 2024/378</rdf:li>
+          <rdf:li>RAR 2025/11</rdf:li>
+          <rdf:li>TRA 2025/6 met annotatie van F.M. Dekker</rdf:li>
+          <rdf:li>RO 2025/6</rdf:li>
+          <rdf:li>JONDR 2025/117</rdf:li>
+          <rdf:li>JIN 2025/38 met annotatie van mr. F.L. Bakker, mr. M. Westhoeve</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2024:9798">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2024:9798</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-09T13:58:07</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-10-09</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2024:9798 Rechtbank Rotterdam , 03-10-2024 / 11025794 VZ VERZ 24-3483</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2024:9798:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Art. 27 WOR. Ondernemer heeft na overname door Amerikaans bedrijf de oude bonusregeling ingetrokken en een nieuwe regeling (die van de Amerikaanse moeder) ingevoerd. De OR vraagt een verklaring voor recht dat dat besluit instemmingsplichtig was en nu geen instemming is gevraagd, het besluit nietig is. De kantonrechter oordeelt dat inderdaad sprake is van een instemmingsplichtig besluit, omdat het beloningssysteem is gewijzigd. Het besluit moet aan de (Nederlandse) ondernemer, die werkgever is van de werknemers die het betreft, worden toegerekend. Het Nederlandse medezeggenschapsrecht kan niet opzij worden gezet door besluiten die worden genomen door een buitenlandse moedervennootschap.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2024:9798:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>locatie Rotterdam</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zaaknummer: 11025794 VZ VERZ 24-3483</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>datum uitspraak: 3 oktober 2024 (bij vervroeging)</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">De ondernemingsraad van PPD (Netherlands) B.V.</emphasis>,</para>
+      <para>vestigingsplaats: Ede,</para>
+      <para>verzoekster,</para>
+      <para>gemachtigde: mr. J.M.M. Janssen,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">PPD (Netherlands) B.V.</emphasis>,</para>
+      <para>vestigingsplaats: Rotterdam,</para>
+      <para>verweerster,</para>
+      <para>gemachtigden: mr. T. Yekhlef en mr. J.H. Hagoort.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De partijen worden hierna ‘de Ondernemingsraad’ en ‘PPD’ genoemd.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het dossier bestaat uit de volgende processtukken:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het verzoekschrift (ontvangen op 3 april 2024), met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>het verweerschrift (ontvangen op 3 september 2024), met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>de akte overlegging aanvullende producties van de Ondernemingsraad, met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>de e-mail van de gemachtigde van PPD van 10 september 2024, met bijlage;</para>
+        </listitem>
+        <listitem>
+          <para>de spreekaantekeningen van de gemachtigde van de Ondernemingsraad;</para>
+        </listitem>
+        <listitem>
+          <para>de spreekaantekeningen van de gemachtigde van PPD.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 12 september 2024 is de zaak tijdens een zitting besproken. Daarbij waren aanwezig:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>namens de Ondernemingsraad de heer [persoon A] ( [functie 1] ), bijgestaan door mr. J.M.M. Janssen en mr. P. Van Kuijk;</para>
+        </listitem>
+        <listitem>
+          <para>namens PPD mevrouw [persoon B] ( [functie 2] ), bijgestaan door mr. T. Yekhlef.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>2</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Waar gaat deze zaak over?</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>Het geschil tussen de Ondernemingsraad en PPD gaat over een wijziging van de  bonusregeling die geldt voor bepaalde medewerkers van PPD. Binnen PPD gold voor medewerkers vanaf functieschaal 8 en hoger een Long-Term Incentive Program (LTI). Dit programma gaf aanvankelijk recht op een bonus in de vorm van een geldbedrag. Toen PPD een beursgenoteerde onderneming werd, werd de bonus uitgekeerd in de vorm van opties in PPD. Sinds eind 2021 is PPD een dochteronderneming van het Amerikaanse Thermo Fisher Scientific Inc. (hierna: ‘Thermo Fisher’). In het voorjaar van 2022, na de overname, zijn in het kader van een overgangsregeling bonussen uitgekeerd die overeenkwamen met de waarde van de LTI, omdat PPD zelf geen beursnotering meer had. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Sinds 2023 wordt de LTI (met terugwerkende kracht) niet meer uitgevoerd, maar is The Thermo Fisher Equity Award Program (EAP) ingevoerd. Volgens PPD is dit besluit door Thermo Fisher genomen voor alle ondernemingen die wereldwijd tot het concern behoren. Toekenning van een (jaarlijkse) bonus gebeurt nu door het voordragen van (een beperkte groep) medewerkers door de manager van die medewerkers, waarna door Thermo Fisher (in de VS) wordt besloten of deze voordracht wordt gevolgd en een bonus wordt uitgekeerd. De voordracht en toekenning van de bonus zijn onder meer afhankelijk van het presteren van de desbetreffende medewerker en de financiële ruimte die door Thermo Fisher wordt gegeven voor de uit te keren bonussen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>De Ondernemingsraad is van mening dat PPD op grond van artikel 27 lid 1 van de Wet op de Ondernemingsraden (WOR) instemming had moeten vragen voor het besluit om de LTI te vervangen door de EAP, omdat het gaat om een wijziging van een beloningssysteem. Vast staat dat PPD geen instemming heeft gevraagd. PPD is van mening dat geen instemming nodig is, omdat (i) geen sprake is van een wijziging van het beloningssysteem en (ii) geen sprake is van een besluit van PPD, maar van moederbedrijf Thermo Fisher. Dit besluit mag volgens PPD niet aan haar worden toegerekend. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De Ondernemingsraad vraagt een verklaring voor recht dat het intrekken van de LTI en het invoeren van de EAP een instemmingsplichtig besluit is en dat het besluit, bij gebrek aan instemming, nietig is. Zij vraagt ook om PPD te verbieden om uitvoering te geven aan het besluit en PPD te gebieden om de gevolgen van de uitvoering van het besluit ongedaan te maken en uitvoering te blijven geven aan de LTI, totdat met instemming van de Ondernemingsraad is besloten tot een andere regeling. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het beloningssysteem is gewijzigd</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>De kantonrechter oordeelt dat het besluit om de LTI te vervangen door de EAP een wijziging van het beloningssysteem inhoudt als bedoeld in artikel 27 lid 1 onder c WOR. Het gaat hier om een verandering van het beoordelingskader. De LTI gaf medewerkers vanaf een bepaalde loonschaal een gegarandeerd recht op een bonus. Onder de EAP gelden voorwaarden die voorheen niet golden, zoals de prestaties van de desbetreffende medewerkers, een maximum aan het aantal te belonen medewerkers binnen een loonschaal  en het beschikbare budget. Hierdoor zullen minder medewerkers onder de LTI aanspraak hebben op een bonus. Het besluit heeft daarom gevolgen voor de onderlinge rangorde en vormt een trendbreuk met het verleden. Het besluit heeft gelet op het voorgaande ook niet in de eerste plaats betrekking op primaire arbeidsvoorwaarden, zoals het basissalaris.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Omdat het besluit om de LTI te vervangen door de EAP een wijziging van een belonings- of functiewaarderingssysteem als bedoeld in artikel 27 lid 2 onder c WOR is, had PPD daarvoor instemming moeten vragen aan de Ondernemingsraad, tenzij sprake is van een besluit dat niet aan PPD kan worden toegerekend. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het besluit moet aan PPD worden toegerekend</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>De kantonrechter oordeelt dat het besluit van Thermo Fisher om de LTI te vervangen door de EAP aan PPD moet worden toegerekend. Daarom heeft het te gelden als een besluit dat door PPD is genomen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Vast staat dat er sprake is van een bijzondere (zeggenschaps)relatie tussen PPD en Thermo Fisher. PPD is immers een (volle) dochteronderneming van Thermo Fisher. Daarnaast heeft te gelden dat het besluit rechtstreeks ingrijpt op de onderneming van PPD. PPD stelt immers zelf dat zij uitvoering moet geven aan het besluit en dit komt er feitelijk op neer dat zij minder medewerkers dan onder de LTI een bonus zal (kunnen) toekennen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Het besluit betreft beleid waarvoor nu juist in Nederland ondernemingsraden zijn ingesteld. De buitenlandse moedervennootschap van een Nederlandse onderneming zal zich rekenschap moeten geven van de in dit land geldende medezeggenschapswetgeving. Het omzeilen van die wetgeving door de Nederlandse ondernemer voor een voldongen feit te plaatsen, acht de kantonrechter niet juist. PPD kan zich ten aanzien van het bonusbeleid dus niet verschuilen achter beslissingen die zijn genomen op een hoger niveau in het concern elders in de wereld en die zij naar eigen zeggen maar ‘heeft te accepteren’. De beslissing van Thermo Fisher moet daarom worden toegerekend aan PPD. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Toewijsbaarheid van de verzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Nu sprake is van een besluit dat geacht moet worden te zijn genomen door PPD en dat valt onder de werking van artikel 27 lid 1 onder c WOR, had PPD instemming moeten vragen aan de Ondernemingsraad. Die instemming is niet gevraagd, laat staan gegeven door de Ondernemingsraad. De Ondernemingsraad heeft tijdig de nietigheid van het besluit ingeroepen. Dit betekent dat het besluit inderdaad nietig is. De kantonrechter zal, zoals door de Ondernemingsraad gevraagd, voor recht verklaren dat voor het besluit instemming had moeten worden gevraagd en dat het genomen besluit nietig is. Dat de Ondernemingsraad zich in eerdere situaties niet heeft beroepen op haar instemmingsrecht en dat in andere landen het besluit is geaccepteerd, is hierbij niet relevant. De Ondernemingsrecht heeft op goede gronden en tijdig gebruik gemaakt van het aan haar toekomende recht om deze procedure te starten. PPD heeft aan haar verweer op dit punt ook geen juridische consequenties verbonden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Omdat het besluit nietig is, zal de kantonrechter PPD verbieden om uitvoering te geven aan het besluit om de LTI te vervangen door de EAP. Artikel 27 lid 6 WOR in samenhang met artikel 36 lid 5 WOR geeft de Ondernemingsraad de bevoegdheid om dat in deze procedure te verzoeken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <parablock>
+        <para>De kantonrechter oordeelt dat zij het verzoek om PPD te gebieden om uitvoering te blijven geven aan de LTI en eventuele gevolgen van de uitvoering van het besluit tot vervangen van de bonusregeling ongedaan te maken, niet kan toewijzen. Tussen partijen is immers niet in geschil dat het feitelijk niet meer mogelijk is om de LTI toe te passen, nu deze gekoppeld is aan de uitkering van aandelen die niet meer werden verhandeld. Er zijn weliswaar in 2022 nog bonussen toegekend die overeenkwamen met de waarde van de LTI, maar de Ondernemingsraad heeft niet weersproken dat dit een éénjarige overgangsregeling betrof. Hieruit volgt dat het verzochte gebod niet executeerbaar is.</para>
+        <para>De kantonrechter is wel van oordeel dat PPD zo snel mogelijk en met instemming van de Ondernemingsraad een nieuw besluit dient te nemen over een nieuwe bonusregeling. Nu het besluit tot het vervangen van de LTI door de EAP nietig is, zal dit nieuwe besluit hebben te gelden vanaf 2023 (gebaseerd op de resultaten van 2022). </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>De kantonrechter ziet, mede gelet op het bepaalde in artikel 22a WOR, aanleiding de kosten van het geding te compenseren in die zin dat iedere partij de eigen kosten draagt.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De beschikking is uitvoerbaar bij voorraad</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>Deze beschikking wordt uitvoerbaar bij voorraad verklaard (artikel 288 Rv). Dat betekent dat de beschikking meteen mag worden uitgevoerd, ook als één van de partijen aan een hogere rechter vraagt om de zaak opnieuw te beoordelen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para>De kantonrechter:</para>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>verklaart voor recht dat PPD instemming had moeten vragen aan de Ondernemingsraad voor het intrekken van de LTI en het invoeren van de EAP;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>verklaart voor recht dat het besluit tot het vervangen van de LTI door de EAP nietig is;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>verbiedt PPD uitvoering en/of toepassing te geven aan het besluit tot het vervangen van de LTI door de EAP;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>compenseert de proceskosten zodat iedere partij de eigen kosten draagt;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6.</nr>
+      <para>wijst al het andere af.</para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. F. Aukema-Hartog en in het openbaar uitgesproken.</para>
+        <para>51909</para>
+      </parablock>
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

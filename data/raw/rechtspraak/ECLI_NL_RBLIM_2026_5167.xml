@@ -1,0 +1,1111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBLIM:2026:5167</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-08T11:05:02</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-05-26</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Limburg" scheme="overheid.RechterlijkeMacht">Rechtbank Limburg</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-05-26</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">C/03/349044 / HA RK 26-11</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Maastricht</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBLIM:2026:5167">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBLIM:2026:5167</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-08T11:04:53</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBLIM:2026:5167 Rechtbank Limburg , 26-05-2026 / C/03/349044 / HA RK 26-11</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBLIM:2026:5167:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ontslag bestuurder. Bevestiging gebrekkig besluit door aandeelhouders. Opzegverbod tijdens ziekte. Ontbinding op grond van een verstoorde arbeidsverhouding.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBLIM:2026:5167:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold caps">RECHTBANK Limburg</bridgehead>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Maastricht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: C/03/349044 / HA RK 26-11</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 26 mei 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [werknemer]
+        </emphasis>, </para>
+      <para>te [plaats 1] ,</para>
+      <para>verzoekende partij, verwerende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: [werknemer] ,</para>
+      <para>advocaat: mr. A.F.G. Welten,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [werkgever] BV</emphasis>, </para>
+      <para>te [plaats 2] ,</para>
+      <para>verwerende partij, verzoekende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: [werkgever] ,</para>
+      <para>advocaat: mr. R.J.C. Brouwer en J.E. van Nuland.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <para>- het verzoekschrift met bijlagen 1 t/m 57</para>
+      <para>- het verweerschrift tevens zelfstandig tegenverzoek tot voorwaardelijke ontbinding met bijlagen 1 t/m 26</para>
+      <para>- de mondelinge behandeling van 8 april 2026, waarvan door de griffier aantekeningen zijn gemaakt, en de spreekaantekeningen van beide partijen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De beschikking is bepaald op vandaag.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [werkgever] ontwerpt en distribueert totaaloplossingen voor Europese deurprofessionals. Het hoofdkantoor van [werkgever] is gevestigd in [plaats 2] . [werkgever] maakt onderdeel uit van de [groep] en is een (klein)dochter van [groep] . [werknemer] was statutair bestuurder van [werkgever] en alleen en zelfstandig bevoegd. Daarnaast zijn [persoon 1] , CEO van [groep] en [holding] B.V. alleen en zelfstandig bevoegd bestuurders van [werkgever] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [persoon 2] ( [persoon 2] ) is CFO bij [groep] . [persoon 3] ( [persoon 3] ) is MT-lid bij [werkgever] . [persoon 4] ( [persoon 4] ) was HR-manager bij [werkgever] , [persoon 5] is haar opvolgster. </para>
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>De gegevens van [werknemer] zijn:</para>
+      <para />
+      <parablock>
+        <para>Geboortedatum: 		[datum] 1971</para>
+        <para>Datum indiensttreding: 	1 maart 2011</para>
+        <para>Loon: 			€ 150.000,= bruto per jaar</para>
+        <para>Vakantietoeslag: 	8%</para>
+        <para>Opzegtermijn: 		vier maanden</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Op enig moment heeft [werkgever] meer dan 50 werknemers in dienst. [werknemer] is in 2024 gestart met de oprichting van een ondernemingsraad. [werknemer] heeft daarvoor, via het bemiddelingsplatform Black Bear, gebruik gemaakt van juristen.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>
+        [persoon 1] stuurt [werknemer] , [persoon 3] , [persoon 2] en anderen op 9 januari 2025 een e-mail met de volgende inhoud:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Hallo zusammen,</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Mit Erstaunen habe ich gehört das hinter meinen Rücken externe Personen mit beratungen beauftragt wurden mit dem Ziel einen Betriebsrat zu gründen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Blutrausch steigt in mir hoch,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Wer hat beauftragt, wer bezahlt das?</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Haben wier zu viele Mitarbeiter in Holland?</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Müssen wir verlagern nach Spanien oder Tschechien oder anderswo hin?</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Hallo [persoon 6] , kannst Du bitte ein Teamsmeeting von 8:00 bis 8:45 ansetzen. </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>
+        [werknemer] reageert en deelt mee dat de oprichting van de ondernemingsraad in elk managementrapport en tijdens een presentatie is gemeld. Verder wijst [werknemer] erop dat het oprichten van een ondernemingsraad een verplichting is op grond van de wet indien er meer dan 50 werknemers in dienst zijn. [werknemer] legt uit dat hij in verband met de oprichting van de ondernemingsraad gebruik heeft gemaakt van Black Bear. </para>
+      <para />
+      <parablock>
+        <para>
+          [persoon 1] reageert daarop als volgt:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Take the phone – thats the reason why we habe the Teams tomorrow</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">It,s law since 1950</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Why it comes up now – who drove it – you?</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">It is not inly me who was suprised </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Vervolgens mengt [persoon 3] zich in de discussie en hij vraagt zich af of [groep] wel volledig is geïnformeerd omdat [werknemer] vage antwoorden gaf in reactie op vragen van [persoon 1] . [werknemer] reageert nogmaals met uitleg over de gang van zaken waarop [persoon 1] het volgende bericht stuurt:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">After some emails</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">for me it looks like the truth from a liar</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Op 10 januari 2025 vindt de teams meeting plaats. De uitnodiging die [werknemer] daarvoor ontving werd vlak voor aanvang ingetrokken. [werknemer] meldt zich daarna diezelfde dag ziek.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Een uitnodiging van [persoon 2] om in gesprek te gaan slaat [werknemer] af. Daarna heeft [werkgever] het personeel en externe relaties ervan op de hoogte gebracht dat [werknemer] niet langer de General Manager is van [werkgever] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>
+        [werknemer] bezoekt op 23 januari 2025 de bedrijfsarts en deze rapporteert dat sprake is van arbeidsongeschiktheid als gevolg van ziekte. [werknemer] kan zijn eigen of aangepast werk niet doen. De bedrijfsarts adviseert een interventie.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Op 27 januari 2025 besluit de aandeelhouder van [werkgever] tot het ontslag van [werknemer] als bestuurde vanwege een vertrouwensbreuk. De arbeidsovereenkomst blijft in stand omdat [werknemer] ziek is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Vervolgens is er gecorrespondeerd tussen de gemachtigde van [werknemer] en de voormalige gemachtigde van [werkgever] , [persoon 7] en op 6 mei 2025 heeft een gesprek plaatsgevonden. Een oplossing in onderling overleg wordt niet bereikt vanwege de arbeidsongeschiktheid van [werknemer] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>In een e-mail van 15 mei 2025 deelt [persoon 7] namens [werkgever] mee dat de aandeelhoudersbesluiten waarbij [werknemer] als statutair directeur is ontslagen, worden ingetrokken en als niet genomen dienen te worden beschouwd, omdat [werknemer] destijds niet kon worden gehoord.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Op 7 augustus 2025 vindt een consult plaats bij de bedrijfsarts. Deze rapporteert als volgt:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Door de relatieve rust en de behandelingen nemen de klachten af. Een start van de reintegratie wordt mogelijk. Terugkeer naar eigen werkgever lijkt niet meer mogelijk. In feite is het tijd voor mediaton of gesprek tussen advocaten. Een fictief opbouwschema zou kunnen zijn starten met halve dagen, na 2 weken 6 uur en 2 weken later cf contacturen.</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>Vervolgens vindt er een mailwisseling plaats tussen de gemachtigden. In een e-mail van 10 september 2025 deelt [werkgever] mee dat er een spoor II traject is opgestart. Een terugkeer naar de oude functie is niet aan de orde volgens [werkgever] . Bij de e-mail is een bericht gevoegd van de bedrijfsverpleegkundige waarin is bevestigd dat een spoor II traject opgestart moet worden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>Om duidelijkheid te krijgen over zijn juridische positie laat [werknemer] op 18 september 2025 een dagvaarding betekenen aan [werkgever] . De nieuwe (huidige) gemachtigde(n) van [werkgever] vragen [werknemer] de dagvaarding niet aan te brengen en stellen een gesprek voor. Dit gesprek vindt plaats op 9 oktober 2025. Tijdens dit gesprek overhandigt [werkgever] aan [werknemer] een uitnodiging voor een aandeelhoudersvergadering op 31 oktober 2025, met onder meer het ontslag van [werknemer] als statutair bestuurder op de agenda. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>In de tussentijd heeft de (nieuwe) HR-manager van [werkgever] , [persoon 5] ( [persoon 5] ), op 3 oktober 2025 per e-mail contact met de bedrijfsarts en zij vraagt of de bedrijfsarts wil bevestigen dat [werknemer] per 8 september 2025 hersteld kan worden gemeld, wat de bedrijfsarts in een e-mail aan [werkgever] bevestigt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>Op 17 oktober 2025 zendt [werkgever] een toelichting op de ontslaggronden aan [werknemer] . Tijdens de aandeelhoudersvergadering op 31 oktober 2025 verweert [werknemer] zich, waarna [werknemer] , na een kort beraad, is ontslagen als bestuurder. Diezelfde dag is de arbeidsovereenkomst door [werkgever] opgezegd met ingang van 1 maart 2026.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>Op 31 oktober 2025 vraagt [persoon 5] nogmaals aan de bedrijfsarts een bevestiging van de hersteldmelding van [werknemer] . De bedrijfsarts reageert dat zij de hersteldmelding ‘op kan sturen’.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Op 13 november 2025 vindt de volgende e-mailwisseling plaats tussen [persoon 5] en bedrijfsarts [bedrijfsarts 1] :</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Hoi [bedrijfsarts 1] ,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Daar ben ik weer inzake [werknemer] .</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Heeft dhr. [werknemer] ook vanuit jou een bevestiging ontvangen na het laatste consult? Met andere woorden was hij op de hoogte van het fictieve opbouwschema en de volgende hersteldmelding?</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [persoon 5] ,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ik heb dhr. [werknemer] op 3 oktober een mail gestuurd (nadat wij elkaar telefonisch gesproken hebben) met de volgende inhoud:</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ik heb zojuist contact gehad met [persoon 5] van [werkgever] .</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ik heb het voorgestelde fictieve opbouwschema concreet gemaakt.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">11-8 starten halve dagen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">25-8 zes uur per dag en 8-9 cf contracturen en hersteldmelding.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Er zou nu een herstelmelding moeten volgen.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Dit ter informatie.</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20.</nr>
+      <para>
+        [werknemer] vraagt op 17 november 2025 een deskundigenoordeel aan bij het Uwv. Het Uwv bevindt [werknemer] per 8 september 2025 niet geschikt voor de bedongen arbeid bij [werkgever] .</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek en het verweer</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>
+        [werknemer] verzoekt de rechtbank, voor zover mogelijk uitvoerbaar bij voorraad:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">primair</emphasis>
+        </para>
+        <para>I. voor recht te verklaren dat het aandeelhoudersbesluit van 31 oktober 2025 van [werkgever] een</para>
+        <para>non-existent aandeelhoudersbesluit is en derhalve rechtskracht mist en nietig is;</para>
+        <para>II. voor recht te verklaren dat de opzegging van 31 oktober 2025 niet rechtsgeldig is, omdat dit is gebaseerd op een non-existent aandeelhoudersbesluit en/of in strijd met het opzegverbod in artikel 7:670 BW is opgezegd, en aldus nietig is dan wel vernietigd wordt;</para>
+        <para>III. voor recht te verklaren dat de arbeidsovereenkomst tussen [werknemer] en [werkgever] na 1 maart 2026 blijft dan wel is blijven voortbestaan;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Subsidiair</emphasis>, </para>
+        <para>indien geoordeeld wordt dat de arbeidsovereenkomst tussen [werkgever] en [werknemer] door opzegging zijdens [werkgever] eindigt/is geëindigd per 1 maart 2026,</para>
+        <para>IV. aan [werknemer] ten laste van [werkgever] toe te kennen een billijke vergoeding op grond van  artikel 7:682 lid 3 BW, zoals vermeld en gespecificeerd onder randnummers 5.36 - 5.47 van het verzoekschrift, althans een door de rechtbank te bepalen billijke vergoeding;</para>
+        <para>V. aan [werknemer] ten laste van [werkgever] toe te kennen een transitievergoeding op grond van artikel 7:673 BW, zoals vermeld en gespecificeerd onder randnummer 5.49 - 5.49 van het verzoekschrift;</para>
+        <para>VI. aan [werknemer] ten laste van [werkgever] toe te kennen een vergoeding op grond van artikel 7:682 lid 7 BW, zoals vermeld en gespecificeerd onder randnummer 5.50 van dit verzoekschrift;</para>
+        <para>VII. [werkgever] te veroordelen tot uitbetaling van de per 1 maart 2026 opgebouwde maar niet</para>
+        <para>genoten verlofdagen zoals vermeld en gespecificeerd onder randnummer 5.56 van dit</para>
+        <para>verzoekschrift;</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Primair en subsidiair:</emphasis>
+        </para>
+        <para>VIII. [werkgever] te veroordelen tot betaling van de door [werknemer] in deze gemaakte kosten van</para>
+        <para>juridische bijstand, zijnde een bedrag ad € 20.000,- excl. btw, althans een door Uw</para>
+        <para>Rechtbank te bepalen bedrag;</para>
+        <para>IX. Het overeengekomen concurrentiebeding geheel dan wel gedeeltelijk te vernietigen dan</para>
+        <para>wel te matigen in duur, geografisch bereik en/of reikwijdte</para>
+        <para>X. [werkgever] te veroordelen tot betaling aan [werknemer] van de wettelijke rente vanaf het tijdstip</para>
+        <para>van opeisbaarheid van de hiervoor genoemde bedragen tot aan de dag der algehele</para>
+        <para>voldoening</para>
+        <para>Xl. [werkgever] te veroordelen in de kosten van de onderhavige procedure, het salaris van de</para>
+        <para>gemachtigde daaronder begrepen, vermeerderd met de wettelijke rente vanaf 14 dagen</para>
+        <para>na dagtekening van de beschikking.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>
+        [werkgever] verzoekt de rechtbank hetgeen door [werknemer] is verzocht af te wijzen en: </para>
+      <para>- indien bij een in kracht van gewijsde gegane rechtelijke uitspraak mocht blijken dat de arbeidsovereenkomst tussen partijen niet reeds is geëindigd met ingang van 1 maart 2026, deze arbeidsovereenkomst te ontbinden op grond van een redelijke grond in artikel 7:669 BW, primair bestaande uit ernstig verwijtbaar handelen van [werknemer] (e-grond), subsidiair uit hoofde van de a-grond en/of g-grond en/of de h-grond en meer subsidiair uit hoofde van de i-grond. </para>
+      <para>- Bij het bepalen van de einddatum van de arbeidsovereenkomst, deze primair met </para>
+      <para>onmiddellijke ingang te ontbinden vanwege de toepasselijkheid van de e-grond, subsidiair de arbeidsovereenkomst met inachtneming van de wettelijke opzegtermijn te ontbinden doch daarbij rekening te houden met de duur tussen de ontvangst van het verzoekschrift door de rechtbank en de dagtekening van de beschikking. </para>
+      <para>- Primair te bepalen dat aan [werknemer] geen transitievergoeding of enigerlei andere </para>
+      <para>(billijke) vergoeding toekomt vanwege ernstig verwijtbaar handelen, subsidiair aan [werknemer] uitsluitend de transitievergoeding toe te kennen. </para>
+      <para>- [werknemer] te veroordelen in de proceskosten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>
+        [werknemer] verzoekt in de voorwaardelijke ontbindingsprocedure om de verzoeken van [werkgever] af te wijzen. In geval van ontbinding verzoekt [werknemer] om een billijke vergoeding. In beide gevallen verzoekt [werknemer] [werkgever] in de proceskosten te veroordelen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>De stellingen van partijen zullen hieronder worden weergegeven en, zonodig, worden besproken.<footnote-ref linkend="_f18ee40d-ca5b-41b6-824a-14aa4afdd32a" /></para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">De ontslagbesluiten van 27 januari 2025 en 31 oktober 2025</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>
+        [werknemer] voert aan dat het besluit van 27 januari 2025 van de aandeelhouders om [werknemer] te ontslaan als statutair bestuurder gebrekkig is. [werknemer] is immers niet uitgenodigd voor de algemene vergadering, is niet gehoord over het voorgenomen ontslag en is evenmin in de gelegenheid gesteld zijn raadgevende stem uit te brengen. Ook is de ondernemingsraad niet in de gelegenheid gesteld advies uit te brengen over het voorgenomen ontslag. Gelet op de handelwijze van [werkgever] , waaronder de mededeling dat er voor [werknemer] geen plaats meer is bij [werkgever] , ziet [werknemer] af van vernietiging van het op 27 januari 2025 gegeven ontslag. [werknemer] voert aan dat ook het aandeelhoudersbesluit van 31 oktober 2025 niet genomen had kunnen worden, omdat een soortgelijk besluit reeds op 27 januari 2025 is genomen. Verder was het ontslag van [werknemer] voorafgaand aan de algemene vergadering een voldongen feit en was het opzegverbod wegens ziekte op die dag van toepassing. [werknemer] erkent dat het mogelijk is om een vernietigbaar besluit - dat van 27 januari 2025 - te bevestigen, maar het aandeelhoudersbesluit van 31 oktober 2025 kan niet als zodanig worden gekwalificeerd. [werkgever] heeft immers nadrukkelijk beoogt om een nieuw besluit te nemen en niet om het eerder op 27 januari 2025 genomen besluit te bevestigen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>
+        [werkgever] voert - in essentie - aan dat het besluit van 31 oktober 2025 rechtsgeldig is en dat bevestiging van het eerder op 27 januari 2025 genomen besluit mogelijk is en dat gebreken, klevend aan het besluit van 27 januari 2025, tijdens de algemene vergadering op 31 oktober 2025 zijn hersteld. [werknemer] was op dat moment bovendien niet langer ziek. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>De rechtbank stelt vast dat het aandeelhoudersbesluit van 27 januari 2025 vernietigbaar is op grond van artikel 2:15 lid 1 onder a BW. [werknemer] heeft echter niet om vernietiging van het besluit van 27 januari 2025 verzocht. De vraag is of [werkgever] de gebreken aan het besluit van 27 januari 2025 kon herstellen door op 31 oktober 2025 opnieuw te besluiten tot het ontslag van [werknemer] als bestuurder.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <parablock>
+        <para>Die vraag kan bevestigend worden beantwoord. Bevestiging van een vernietigbaar besluit is mogelijk en vindt plaats door hetzelfde orgaan als het orgaan dat het vernietigbare besluit heeft genomen. Bevestiging is alleen mogelijk bij strijd met wettelijke of statutaire bepalingen die het tot stand komen van besluiten regelen, niét in de andere gevallen van vernietigbaarheid. Een besluit dat vernietigbaar is wegens strijd met de redelijkheid en billijkheid of strijd met een reglement kan niet langs de weg van artikel 2:15 lid 6 BW worden bevestigd. Het bevestigingsbesluit moet worden genomen met inachtneming van dezelfde vereisten als voor het aantastbare besluit golden.</para>
+        <para>Het vernietigbare besluit geldt na bevestiging als onaantastbaar en wel vanaf het moment waarop het oorspronkelijk was genomen.</para>
+        <para>Bevestiging heeft tot gevolg dat het gebrekkige besluit niet meer kan worden vernietigd. Is echter vóór de bevestiging een vordering tot vernietiging van het besluit ingesteld, dan werkt bevestiging niet, zolang deze vordering aanhangig is. Wordt de vordering tot vernietiging toegewezen, dan geldt het vernietigde besluit als opnieuw genomen door het bevestigingsbesluit, tenzij uit de strekking daarvan het tegendeel voortvloeit.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>De rechtbank is van oordeel dat het aandeelhoudersbesluit van 31 oktober 2025 dient te worden gekwalificeerd als een bevestiging van het besluit van 27 januari 2025. Het onderwerp van de besluitvorming is gelijk - het ontslag van [werknemer] als bestuurder. In de notulen is vermeld dat [werknemer] in de gelegenheid wordt gesteld zijn raadgevende stem uit te brengen over dit ontslag en, anders dan op 27 januari 2025, ook over de beëindiging van de arbeidsovereenkomst. In het besluit van 27 januari 2025 is vermeld dat [werknemer] vanwege ziekte niet in de gelegenheid was om toen zijn raadgevende stem uit te brengen. In de notulen is verwezen naar de besluiten van 27 januari 2025 en dat deze besluiten zijn ingetrokken. [werkgever] heeft duidelijk beoogd om de gebreken aan het besluit van 27 januari 2025 te herstellen. [werknemer] voert aan dat het besluit van 31 oktober 2025 een lege huls is omdat hij al op 27 januari 2025 was ontslagen als bestuurder en de intrekking van dat besluit bij brief van 15 mei 2025 niet mogelijk is en [werkgever] daar ook geen feitelijk gevolg aan heeft gegeven. Dit standpunt volgt de rechtbank niet. Zoals hiervoor is overwogen is het mogelijk een op grond van artikel 2:15 lid 1 onder a BW vernietigbaar besluit te bevestigen. De intrekking van dit besluit bij brief van 15 mei 2025 heeft weliswaar inderdaad geen rechtsgevolg, maar de intrekking door de aandeelhouders van het besluit van januari 2025 heeft wel rechtsgevolg.<footnote-ref linkend="_fc5726a0-a3bd-4782-99fb-36cf4c7c802d" /> Het besluit van 31 oktober 2025 is dus geen lege huls, want aan het besluit van 27 januari 2025 kleefden gebreken en zonder herstel (d.w.z. intrekking en opnieuw besluiten), zou dit rechtsonzekerheid betekenen. Deze rechtsonzekerheid heeft [werkgever] beoogd op te heffen met het besluit van 31 oktober 2025. Tot slot heeft [werknemer] zich niet op het standpunt gesteld dat het besluit van 27 januari 2025 in strijd is genomen met de redelijkheid en de billijkheid (waardoor bevestiging niet mogelijk zou zijn). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>Hoewel [werknemer] aanvoert dat er nooit daadwerkelijk hoor en wederhoor heeft plaatsgevonden, leidt dit niet tot aantasting van het besluit van 31 oktober 2025. [werknemer] heeft voorafgaand aan de aandeelhoudersvergadering een toelichting op de ontslaggronden gegeven, is tijdens de vergadering gehoord en in de gelegenheid gesteld zijn raadgevende stem uit te brengen. Er is naar het oordeel van de rechtbank geen sprake van een gebrekkig besluit op 31 oktober 2025. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <parablock>
+        <para>Dit betekent dat het primaire verzoek van [werknemer] onder I zal worden afgewezen. Dit betekent ook dat er op 31 oktober 2025 een rechtsgeldig aandeelhoudersbesluit ten grondslag kon worden gelegd aan de opzegging van de arbeidsovereenkomst. </para>
+        <para>De te beantwoorden vervolgvraag is of er een opzegverbod gold en zo ja, wat de gevolgen daarvan zijn.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Het opzegverbod tijdens ziekte</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>
+        [werknemer] voert aan dat op 31 oktober 2025 het opzegverboden tijdens ziekte gold. [werknemer] betwist dat hij per 8 september 2025 weer arbeidsongeschikt was. De bedrijfsarts heeft [werknemer] sinds 7 augustus 2025 niet meer fysiek gezien en had niet zonder nader zorgvuldig onderzoek tot zijn advies op 3 oktober 2025 kunnen komen. Daarbij komt dat er <emphasis role="italic">eventueel</emphasis> sprake was van een fictief opbouwschema, het fictief opbouwschema niet in de praktijk is toegepast en het bovendien gaat om een hersteldmelding met terugwerkende kracht. [werknemer] heeft pas tijdens de aandeelhoudersvergadering van 31 oktober 2025 begrepen dat hij met terugwerkende kracht hersteld werd bevonden. De manager van [werkgever] had het bovendien eerder nog over een Spoor II traject. De bedrijfsarts heeft het in zijn e-mail van 13 november 2025 over een hersteld melding <emphasis role="italic">‘die zou moeten volgen’</emphasis>. [werknemer] heeft zich nooit hersteld gemeld. Het UWV is duidelijk in zijn deskundigenoordeel: [werknemer] kon zijn werk op 8 september 2025 niet doen. Ten tijde van de beweerdelijke hersteldatum liep bovendien nog een traject bij een psycholoog. Het deskundigenoordeel van het UWV moet in deze gevolgd worden. Ten tijde van de aandeelhoudersvergadering op 31 oktober 2025 was het opzegverbod nog van kracht.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Volgens [werkgever] was het opzegverbod op 31 oktober 2025 niet meer van kracht. De bedrijfsarts heeft [werknemer] en [werkgever] op 3 oktober 2025 laten weten dat [werknemer] op 8 september 2025 hersteld gemeld kon worden. De bedrijfsarts heeft daarover op 3 oktober 2025 telefonisch contact gehad met [werknemer] . Ter onderbouwing verwijst [werkgever] naar de e-mail van bedrijfsarts [bedrijfsarts 1] aan HR-manager [persoon 5] van 13 november 2025.<footnote-ref linkend="_af1164b9-4254-4822-b9c5-397dd54e3c2b" /> [werkgever] betwist dat [werknemer] pas op 31 oktober 2025 op de hoogte was van de hersteldmelding. [werkgever] voert aan dat het advies van 7 augustus 2025 van de bedrijfsarts niet komt te vervallen en overlegt een e-mail van bedrijfsarts [bedrijfsarts 2] dat het advies van zijn collega [bedrijfsarts 1] door het deskundigenoordeel niet is komen te vervallen. [werkgever] voert verder aan dat het deskundigenoordeel niet aansluit op de aanvraag van [werknemer] die immers ziet op de re-integratie inspanningen door [werkgever] . Volgens [werkgever] moet het deskundigenoordeel zo worden geïnterpreteerd dat de verzekeringsarts bedoeld heeft dat [werknemer] niet kon werken als gevolg van het arbeidsconflict en niet als gevolg van ziekte. Daarmee is het oordeel van de verzekeringsarts een bekrachtiging van het advies van de bedrijfsarts. Er is volgens [werkgever] sprake van niet medische situatieve arbeidsongeschiktheid. Dat [werknemer] nog onder behandeling was bij een psycholoog staat niet in de weg aan het aannemen van niet medische situatieve arbeidsongeschiktheid. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <parablock>
+        <para>De rechtbank is van oordeel dat [werknemer] op 8 september 2025 nog arbeidsongeschikt was vanwege ziekte voor de bedongen arbeid. Het deskundigenoordeel is voldoende gemotiveerd om die conclusie te dragen. In de pleitnota van mr. Welten is die motivering opgenomen uit het medisch onderzoeksverslag weergegeven en daarin staat de motivering van dit oordeel, namelijk dat [werknemer] nog bezig was met een behandeling/therapie, hij niet is gezien door de bedrijfsarts rondom 8 september 2025 en de fictieve opbouw niet in de praktijk is getoetst. </para>
+        <para>De verzekeringsarts heeft verder acht geslagen op de aard en omvang van de bedongen arbeid. Dat de bedrijfsarts telefonisch contact heeft gehad met [werknemer] op 3 oktober 2025 heeft [werknemer] betwist. Wel heeft hij erkend één week daarvoor met de bedrijfsarts te hebben gesproken, maar dat ging volgens [werknemer] niet over een hersteldmelding, maar over spoor II. Verder is er geen rapport gemaakt van enig telefoongesprek tussen de bedrijfsarts en [werknemer] . Ook is er geen afschrift van de e-mail die bedrijfsarts [bedrijfsarts 1] aan [werknemer] zou hebben gezonden overgelegd. Het is de keuze van [werkgever] geweest, althans het dient voor haar risico te komen, dat [werknemer] niet meer is gezien door een bedrijfsarts. Een e-mail van 23 maart 2026 waarin een andere bedrijfsarts ( [bedrijfsarts 2] ) ongemotiveerd verklaard dat het advies van bedrijfsarts [bedrijfsarts 1] niet komt te vervallen acht de rechtbank een onvoldoende onderbouwde weerspreking van deskundigenoordeel. Dat het deskundigenoordeel niet aansluit op de vraag doet er niet aan af dat dit oordeel inhoudt dat [werknemer] arbeidsongeschikt vanwege ziekte wordt bevonden op 8 september 2025. Dat het deskundigenoordeel een oordeel is over een moment in het verleden is, is correct, maar dat is niet ongebruikelijk (dat is nl. altijd het geval). Het deskundigenoordeel van het UWV ziet op de vraag of de werknemer ziek is en niet op de vraag of een werknemer zijn werk niet kan doen vanwege (louter) een arbeidsconflict. Daarmee is dit oordeel, anders dan [werkgever] probeert te betogen, uiteraard geen bekrachtiging van het advies van de bedrijfsarts. De motivering van dit advies wijst in het geheel niet in die richting.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>
+        [werkgever] voert aan dat [werknemer] in strijd met de goede procesorde handelt door passages uit het medisch oordeel van het UWV op te nemen in de pleitnota, maar dit medische oordeel niet over te leggen. De rechtbank volgt [werkgever] in zoverre in haar stelling dat het niet fraai is dat [werknemer] niet het volledige oordeel heeft overgelegd. [werknemer] had medische informatie daarin onleesbaar kunnen maken. Het gaat echter te ver om daaraan de conclusie te verbinden zoals door [werkgever] bepleit. [werknemer] heeft de conclusie en de motivering immers opgenomen in de pleitnota.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>Dit alles betekent dat ten tijde van de opzegging een opzegverbod gold. Daarmee is de opzegging vernietigbaar. [werknemer] verzoekt om verklaringen voor recht, maar de rechtbank begrijpt dat [werknemer] wenst dat de opzegging ook daadwerkelijk <emphasis role="italic">wordt</emphasis> vernietigd.<footnote-ref linkend="_10642ea7-8ba2-4d88-ac62-6f1fe473f433" /> Het gevolg daarvan is dat de arbeidsovereenkomst is blijven voortduren op 1 maart 2025 tot de dag van rechtsgeldige beëindiging. Dit zal de rechtbank vastleggen in een verklaring voor recht. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Subsidiaire en overige primaire en subsidiaire verzoeken van [werknemer]</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <para>Dit betekent dat de rechtbank niet toekomt aan de subsidiaire verzoeken tot toekenning van de diverse vergoedingen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>Op het verzoek tot vergoeding van de juridische kosten onder VIII, het verzoek tot vernietiging van het concurrentiebeding onder IX en betaling van wettelijke rente onder X en het verzoek tot veroordeling in de proceskosten onder XI zal de rechtbank aan het eind van deze beschikking beslissen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">Voorwaardelijk ontbindingsverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <parablock>
+        <para>
+          [werkgever] verzoekt om ontbinding, voor het geval bij in kracht van gewijsde gegane rechterlijke uitspraak zou blijken dat de arbeidsovereenkomst niet reeds met ingang van </para>
+        <para>1 maart 2026 geëindigd is. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Geen verwijtbaar handelen of nalaten als bedoeld in de e-grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16.</nr>
+      <para>Primair verzoekt [werkgever] om ontbinding op de e-grond, omdat [werknemer] volgens [werkgever] zijn medebestuurder [persoon 1] en de concerndirectie niet passend zou hebben geïnformeerd over de oprichting van een ondernemingsraad en [persoon 1] foutief zou hebben geïnformeerd over de daarmee gepaard gaande kosten voor het inschakelen van het bemiddelingsplatform Blackbear. Daarnaast legt [werkgever] aan de e-grond ten grondslag dat [werknemer] tegenover twee andere medewerkers heeft gerefereerd aan de ‘minder, minder’-uitspraken van Wilders in relatie tot [persoon 3] . Volgens [werkgever] heeft [werknemer] zich op discriminatoire wijze uitgelaten over [persoon 3] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17.</nr>
+      <para>
+        [werknemer] weerspreekt dat hij [persoon 1] en [persoon 2] niet heeft geïnformeerd over de oprichting van de ondernemingsraad. In de operationele maandrapportage van december 2025 is daarover melding gemaakt en tijdens een salesmeeting op 15 en 17 oktober 2024, waarbij het managementteam van [groep] , waaronder [persoon 1] , aanwezig waren is daar melding van gemaakt.<footnote-ref linkend="_1832e4a6-5895-423a-b648-e215de1256a9" /> Ook is er gesproken over Blackbear, onder andere op 25 september 2024. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18.</nr>
+      <para>Niet in geschil is dat er een wettelijke verplichting is om een ondernemingsraad op te richten in de organisatie van [werkgever] . [werkgever] stelt dat het verwijt wat [werknemer] wordt gemaakt niet is de oprichting van een ondernemingsraad op zichzelf, maar de in haar ogen gebrekkige communicatie daarover door [werknemer] . Uit de e-mail van [persoon 1] aan [werknemer] van 9 januari 2025 volgt echter dat [werknemer] , aanvankelijk (ook) de oprichting van een ondernemingsraad <emphasis role="italic">als zodanig</emphasis> wordt verweten (<emphasis role="italic">Haben wir zu viele Mitarbeiter in Holland? Müssen wir nach Spanien oder Tschechien oder anderswo hin?</emphasis>)’. Waarom anders heeft [persoon 1] het in deze e-mail over het aantal medewerkers en dreigt hij met verplaatsing naar andere landen? Dit blijkt ook uit het gegeven dat de ondernemingsraad haar taak neer heeft gelegd omdat het management van [groep] niet positief (lees: negatief) tegenover een ondernemingsraad stond.<footnote-ref linkend="_364a6fc7-38cd-4e55-8bca-6e7acf2584a7" /> [werkgever] voert aan dat [werknemer] over het oprichten van een ondernemingsraad overleg diende te voeren met [persoon 1] en [persoon 2] . Volgens [werkgever] heeft [werknemer] de oprichting van een ondernemingsraad niet één-op-één besproken met [persoon 1] en [persoon 2] , maar uit de e-mail van [persoon 1] en de opheffing van de ondernemingsraad blijkt dat [persoon 1] en het management van [werkgever] helemaal niets wilde weten van een ondernemingsraad. Dit plaatst het verwijt dat [werknemer] wordt gemaakt in een ander daglicht. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19.</nr>
+      <para>
+        [werknemer] betwist bovendien dat hij [persoon 1] en het management onvoldoende heeft geïnformeerd; hij stelt dat de oprichting van de ondernemingsraad en Black Bear aan de orde zijn gekomen tijdens de managementvergadering op 25 september 2024. In door [werkgever] overgelegde verklaringen van [persoon 1] , [persoon 2] en [persoon 3] staat dat [persoon 1] [werknemer] een vraag stelde over een financiële post van Blackbear en dat [werknemer] toen heeft geantwoord dat deze post zag op ICT-advies, maar dat het achteraf bleek te gaan om advieskosten voor het medezeggenschapsproject.<footnote-ref linkend="_f4d8c7d7-7807-4c53-831a-b987e46023a4" /> [werknemer] stelt dat er op dat moment nog geen financiële post van Blackbear in de boeken was opgenomen en dat de eerste factuur van Blackbear dateert van 20 oktober 2024, één maand nadat de beweerdelijke vraag zou zijn gesteld. Deze stelling heeft [werkgever] niet weersproken. Verder zijn de verklaringen achteraf opgemaakt, meer dan anderhalf jaar later, er zijn geen notulen gemaakt van deze vergadering en duidelijk is dat de oprichting van een ondernemingsraad binnen de organisatie van [werkgever] niet werd toegejuicht door [persoon 1] en het management. [werknemer] heeft sheets uit presentaties van september, oktober, november en december 2025 overgelegd waarin de status van de oprichting van de ondernemingsraad is vermeld. Daarmee staat vast dat [werknemer] [persoon 1] en het managementteam wel degelijk op de hoogte heeft gehouden van de stand van zaken omtrent het oprichten van een ondernemingsraad.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20.</nr>
+      <para>Los van dit alles is de oprichting van een ondernemingsraad gewoon een wettelijke verplichting. Ook al had [werknemer] er over gezwegen - wat niet het geval is - dan kan hem bezwaarlijk worden verweten dat hij heeft voldaan aan een wettelijke verplichting. Gelet op dit alles is de rechtbank is van oordeel dat [werknemer] op dit aspect geen verwijt valt te maken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21.</nr>
+      <para>
+        [werkgever] verwijt [werknemer] vervolgens dat hij in strijd met de statuten heeft gehandeld omdat de kosten die zijn gemaakt voor de aan Blackbear verstrekte opdracht een bedrag van € 10.000,- te boven gaan. [werknemer] had daarvoor goedkeuring moeten vragen aan de aandeelhouder, hetgeen [werknemer] heeft nagelaten. Volgens [werkgever] valt dit te kwalificeren als ernstig verwijtbaar handelen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.22.</nr>
+      <para>
+        [werknemer] betwist dat sprake is van (ernstig) verwijtbaar handelen. Onder meer voert [werknemer] aan dat het niet juist is dat de grens van € 10.000,- is overschreden. De facturen van Blackbear zien op meerdere rechtshandelingen en volgens de statuten geldt per rechtshandeling het beweerdelijke limietbedrag.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23.</nr>
+      <para>De rechtbank oordeelt als volgt. Blackbear heeft in de periode november 2024 tot en met februari 2025 vier facturen gestuurd, waarvan er twee zien op het opzetten van een ondernemingsraad voor een totaalbedrag van € 8.312,74. De grens van € 10.000,- is daarmee niet overschreden. De andere twee facturen bedragen in totaal € 12.525,92, waarmee die grens weliswaar is overschreden, maar niet dermate dat [werknemer] verwijtbaar, laat staan ernstig verwijtbaar, handelen kan worden verweten. Buiten dat, heeft de rechtbank sterk de indruk dat hier door [werkgever] is gezocht naar een verwijt dat [werknemer] gemaakt kan worden omdat deze kosten (deels) samenhangen met de oprichting van de door [werkgever] niet gewenste ondernemingsraad.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.24.</nr>
+      <para>
+        [werknemer] ’ verwijzing naar de minder-minder uitspraak van Wilders in relatie tot [persoon 3] is [werknemer] te verwijten. Alles overziend, waaronder ook het handelen van [werkgever] , is de rechtbank van oordeel dat [werknemer] daarvan weliswaar een verwijt valt te maken, maar niet zodanig dat sprake is van een voldragen e-grond. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.25.</nr>
+      <para>De kern van het verwijt van [werkgever] aan [werknemer] concentreert zich op de gang van zaken omtrent de oprichting van een ondernemingsraad; ook de andere omstandigheden die [werkgever] grondslag heeft gelegd aan de e-grond, zijn onvoldoende om tot het oordeel te komen dat sprake is van verwijtbaar handelen of nalaten. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Geen sprake van het vervallen van de arbeidsplaats als bedoeld in de a-grond </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.26.</nr>
+      <para>
+        [werkgever] heeft een beroep gedaan op de a-grond. [werkgever] stelt dat de organisatie in het verleden al kleiner is geworden, omdat verslaglegging vanuit de nevenvestigingen rechtstreeks plaatsvond aan Duitsland en de taken van [werknemer] eenvoudig waren op te vangen door [persoon 1] en [persoon 2] . De arbeidsplaats van [werknemer] is daarom vervallen, aldus [werkgever] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.27.</nr>
+      <para>
+        [werkgever] heeft slechts een A4 met een organogram overgelegd ter onderbouwing van het vervallen van de arbeidsplaats. De rechtbank is van oordeel dat [werkgever] daarmee deze ontslaggrond onvoldoende heeft onderbouwd en bovendien onvoldoende heeft gemotiveerd.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Er is sprake van een verstoorde arbeidsverhouding als bedoeld in de g-grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.28.</nr>
+      <para>
+        [werkgever] voert aan dat het vertrouwen in [werknemer] is komen te ontbreken doordat [werknemer] eigenmachtig optrad en ook over belangrijke onderdelen onvoldoende of geen overleg voerde met zijn medebestuurder en de aandeelhouder en de aandeelhouder diverse keren heeft moeten ingrijpen omdat [werknemer] de zaken onvoldoende onder controle had. [werkgever] benoemt onder meer de volgende voorbeelden:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>
+            [werknemer] heeft gedurende negen maanden de dagelijkse leiding van [voetbalclub] op zich genomen, zonder dit af te stemmen met [persoon 1] respectievelijk de aandeelhouder;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] heeft eenzijdig een organisatiewijziging doorgevoerd waarbij een nieuwe managementlaag van afdelingshoofden werd ingevoerd en MT-leden werden omzeild, zonder [persoon 1] hierover te informeren en consulteren;</para>
+        </listitem>
+        <listitem>
+          <para>Het zonder overleg vastleggen van een winstaanspraak voor personeel en het aanpassen van de beloningssystematiek boven CAO-niveau, waarvoor derden werden ingeschakeld. [werknemer] heeft volgens [werkgever] bij de personeelsleden een beeld gecreëerd dat zij aanspraak hebben op een 13de maand;<footnote-ref linkend="_65a0ae5d-fad4-4272-a0b8-805d4f2efc50" /></para>
+        </listitem>
+      </itemizedlist>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>Het eenzijdig invoeren van een marktstrategie, waardoor [werkgever] zou gaan concurreren met haar klanten;</para>
+        </listitem>
+        <listitem>
+          <para>Het nalaten melding te doen van aanzienlijke betalingsachterstanden jegens Chinese leveranciers;</para>
+        </listitem>
+        <listitem>
+          <para>Het laten liggen van een verzoek om teruggave van vennootschapsbelasting van de belastingdienst voor € 50.000,-;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] moest in december 2023 terugkomen van zijn verwachting dat er winst zou worden gemaakt;</para>
+        </listitem>
+        <listitem>
+          <para>In maart 2023 wordt er een investeringsstop ingevoerd, [werknemer] negeert deze investeringsstop en in 2023 bedragen de kosten voor personeelsopleiding het dubbele ten opzichte van die in de andere bedrijven. </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.29.</nr>
+      <para>
+        [werknemer] weerspreekt dat hij eigenmachtig heeft opgetreden. [werknemer] voert het volgende aan:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>
+            [persoon 1] hield zich niet dagdagelijks bezig met [werkgever] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] heeft niet eigenhandig de berekeningssystematiek voor de 13de maand aangepast;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] heeft geen organisatiewijziging doorgevoerd met als gevolg een nieuwe managementlaag. Hij betwist dat er geen MT-overleggen meer werden gehouden; </para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] erkent dat het loon van het personeel op de werkvloer meer bedraagt dan is bepaald in de cao, wat te maken heeft met de arbeidsmarktsituatie en bovendien met [persoon 1] en de concerndirectie is besproken. Het kantoorpersoneel krijgt niet meer betaald dan is bepaald in de cao; </para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] heeft de marktstrategie besproken met [persoon 1] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] betwist dat hij niet het financiële overzicht en de controle had; [werknemer] heeft [persoon 1] altijd direct geïnformeerd;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [werknemer] voert aan dat de inkoop van componenten altijd maanden van tevoren moet gebeuren, omdat deze deels uit Nederland (coils (bandstaal) en veren) maar veelal uit China moeten komen. De directe verantwoordelijkheid voor de voorraad lag bij de Supply Chain manager, [persoon 8] , en die heeft op verzoek van [werknemer] toen direct ingegrepen. [werknemer] heeft dit ook gemeld aan [persoon 1] en de</para>
+        </listitem>
+      </itemizedlist>
+      <para>concerndirectie. Dat heeft erin geresulteerd dat de voorraad af nam, alleen is dat dan maanden later pas zichtbaar;</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>De kosten 2023 waren grotendeels al gemaakt op het moment dat de investeringsstop volgde. De kosten 2024 zijn in afstemming gemaakt;</para>
+        </listitem>
+        <listitem>
+          <para>Verwezen wordt naar de notulen van de Gruppenleitersitzung van 20 november 2024. Daarvan heeft [werkgever] de spreadsheet als productie 21 overgelegd.</para>
+        </listitem>
+      </itemizedlist>
+      <para>Wat [werkgever] nalaat is de pagina ervoor te overleggen, waaruit blijkt dat het onderwerp scholing besproken is en de conclusie is dat de kosten “nachvolziehbar” oftewel begrijpelijk zijn;<footnote-ref linkend="_66c395c4-84d2-4890-a156-d0c884053bd0" /></para>
+      <para>- [werknemer] betwist dat de kosten voor het Blauwe Boekje het in productie 18 zijdens</para>
+      <parablock>
+        <para>
+          [werkgever] genoemde bedrag betroffen. Deze factuur heeft helemaal geen betrekking op</para>
+        <para>het Blauwe Boekje, maar op het project Employer Branding uit 2021, waarvan het</para>
+        <para>Blauwe Boekje in 2022 de resultante is. Het Blauwe Boekje is intern samengesteld</para>
+        <para>door afdelingen HR en Marketing van [werkgever] . De drukkosten van het Blauwe Boekje</para>
+        <para>waren een paar honderd euro. Het project Employer Branding heeft bovendien</para>
+        <para>navolging gekregen binnen de gehele [groep] ;</para>
+      </parablock>
+      <para>- [werknemer] betwist nadrukkelijk dat hij laat, selectief of onvolledig communiceerde over</para>
+      <para>financiële aangelegenheden. </para>
+      <para>- t.a.v. 5.23 verweerschrift (betalingsachterstanden Chinese leveranciers): Op verzoek</para>
+      <parablock>
+        <para>van [groep] moest de intercompany lening dalen om zo een sterkere groepsbalans te</para>
+        <para>krijgen teneinde te voldoen aan de bankovereenkomst. [werknemer] heeft dit, in</para>
+        <para>afstemming met [persoon 2] , als het ware gefinancierd door de betalingstermijn voor</para>
+        <para>crediteuren op te laten lopen. Ook dit aspect werd iedere maand besproken.</para>
+      </parablock>
+      <para>- Het is juist dat er nog een teruggave dienen te komen van de belastingdienst. Dit is ook direct opgenomen in de boeken en door de stroperigheid bij de Belastingdienst is dit niet eerder afgewikkeld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.30.</nr>
+      <para>
+        [werknemer] heeft vrijwel alle door [werkgever] naar voren gebrachte verwijten gemotiveerd weersproken.<footnote-ref linkend="_b08afd0e-7c0a-45db-90d1-25b0536aad23" /> Voor zover [werkgever] heeft willen betogen dat [werknemer] de verstoring in de arbeidsverhouding heeft veroorzaakt door eigenmachtig optreden is zij daarin niet geslaagd. Bovendien, uit de e-mail van [persoon 1] van 9 januari 2025 blijkt dat hij er geen moeite mee had om duidelijk kenbaar te maken wanneer hem iets niet zinde. Er is geen eerdere correspondentie overgelegd waaruit evident blijkt dat [werkgever] c.q. [persoon 1] van mening was dat [werknemer] te eigengereid optrad en dit ook ondubbelzinnig en duidelijk kenbaar maakte aan [werknemer] . Mogelijk is er gaande weg ruis in de communicatie tussen [werknemer] en [persoon 1] gekomen, maar uit de gedingstukken komt dit onvoldoende naar voren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.31.</nr>
+      <para>Dit neemt niet weg dat evident sprake is van een verstoorde arbeidsverhouding. Het kan van [werkgever] in redelijkheid niet worden gevergd de arbeidsovereenkomst te laten voortduren. De positie van [werknemer] als bestuurder verdraagt zich niet met een verstoring van de verhoudingen met zijn medebestuurder [persoon 1] en het managementteam. Hoewel [werkgever] fouten heeft gemaakt bij het nemen van haar ontslagbesluit op 27 januari 2025 en ook in de aanloop daarnaartoe verwijtbaar heeft gehandeld jegens [werknemer] (en ook nadien), waardoor haar een ernstig verwijt treft, ligt het in het geval van een bestuurder niet voor de hand om de arbeidsovereenkomst te laten voortduren, maar dient zich dit te vertalen in een billijke vergoeding (waarover hierna meer). Om diezelfde reden ligt herplaatsing van [werknemer] niet in de rede. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.32.</nr>
+      <para>Het verzoek gegrond op de vertrouwensbreuk houdt op zichzelf geen verband met de ziekte van [werknemer] en, voor zover er toch sprake is van enig verband, is sprake van omstandigheden die van dien aard zijn dat de arbeidsovereenkomst in het belang van [werknemer] behoort te eindigen.<footnote-ref linkend="_c79d4291-000d-4f6c-a207-03954cc4911e" /> De arbeidsovereenkomst tussen partijen heeft immers geen toekomst meer en partijen zullen toch, ook in het kader van de re-integratie, met elkaar door een deur moeten kunnen. Dit is partijen sinds januari 2025 niet gelukt en de rechtbank ziet dan geen mogelijkheden meer voor herstel van de verhoudingen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.33.</nr>
+      <para>
+        [werknemer] treft wel een verwijt omdat hij in relatie tot [persoon 3] heeft gerefereerd aan de ‘minder-minder’-uitspraak van Wilders, maar, gelet op de alle omstandigheden, is dit niet ernstig verwijtbaar. Wel zal de rechtbank deze omstandigheden betrekken bij de begroting van de billijke vergoeding. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.34.</nr>
+      <para>Dit betekent dat de rechtbank het verzoek om ontbinding, rekening houdend met een opzegtermijn van vier maanden, zal toewijzen per 1 oktober 2026 op grond van een verstoorde arbeidsverhouding.<footnote-ref linkend="_aa6a56d4-ae81-4aa8-99ee-de3f38657f70" /></para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ernstig verwijtbaar handelen of nalaten door [werkgever]</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.35.</nr>
+      <para>
+        [werknemer] stelt zich op het standpunt dat [werkgever] ernstig verwijtbaar jegens hem heeft gehandeld. Dit ernstig verwijtbaar handelen bestaat volgens [werknemer] uit de volgende omstandigheden:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>
+            [werkgever] heeft bij het nemen van het ontslagbesluit op 27 januari 2025 het beginsel van hoor en wederhoor, alsmede het recht van raadgevend advies, geschonden;</para>
+        </listitem>
+        <listitem>
+          <para>voorafgaand aan het ontslagbesluit heeft [werkgever] het voltallige personeel en de relaties van [werkgever] geïnformeerd over het ontslag van [werknemer] en als een voldongen feit gepresenteerd;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [werkgever] heeft in strijd met haar re-integratieverplichtingen gehandeld en [werknemer] ten onrechte met terugwerkende kracht begin oktober 2025 hersteld gemeld en deze hersteldmelding niet gecommuniceerd met [werknemer] .</para>
+        </listitem>
+      </itemizedlist>
+    </paragroup>
+    <paragroup>
+      <nr>4.36.</nr>
+      <para>
+        [werkgever] heeft gemotiveerd betwist dat zij ernstig verwijtbaar heeft gehandeld of nagelaten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.37.</nr>
+      <para>De rechtbank is van oordeel dat de ontbinding van de arbeidsovereenkomst het gevolg is van ernstig verwijtbaar handelen of nalaten van [werkgever] . De aanloop naar en de gebreken aan het ontslagbesluit van 27 januari 2025 zijn [werkgever] te verwijten. Het oprichten van de ondernemingsraad is de aanleiding geweest voor het ontslagbesluit. Indien het enkel ging op gebrekkige communicatie over de oprichting, dan was er immers geen reden geweest om druk op de ondernemingsraad uit te oefenen haar werkzaamheden neer te leggen of om te dreigen met verplaatsing van de onderneming naar andere landen. Deze aanleiding is op zichzelf al voldoende voor het aannemen van ernstige verwijtbaarheid aan de zijde van [werkgever] . Daar komt nog bij het voorafgaand informeren van het personeel en relaties van [werkgever] over een ontslagbesluit dat nog genomen moest worden en het niet uitnodigen van [werknemer] voor de aandeelhoudersvergadering, het niet horen van [werknemer] en het gegeven dat hij niet in de gelegenheid is gesteld zijn raadgevende stem uit te brengen. Dat het niet horen verband zou houden met zijn ziekte/afwezigheid moge zo zijn, maar [werkgever] had er voor kunnen kiezen om pas op de plaats te maken en de aandeelhoudersvergadering enige tijd uit te stellen, even rust te creëren. Vennootschapsrechtelijk zijn de gebreken weliswaar hersteld bij het nieuwe besluit in oktober 2025, maar dat betekent niet dat de gebreken die kleven aan het besluit van 27 januari 2025 niet meer mogen meewegen bij de beoordeling van de arbeidsrechtelijke ernstige verwijtbaarheid.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.38.</nr>
+      <para>De rechtbank is verder van oordeel dat de hersteldmelding, zonder dat [werknemer] is gezien door de bedrijfsarts, te kwalificeren valt als ernstig verwijtbaar handelen of nalaten. In het rapport van bedrijfsarts [bedrijfsarts 1] van 7 augustus 2025 heeft deze het over een mogelijk fictief opbouwschema.<footnote-ref linkend="_2da340d8-89b0-4a7f-b0a7-a02a31fffed5" /> Vervolgens is er door voormalig gemachtigde [persoon 7] en de nieuwe HR manager [persoon 5] gesproken over een spoor II traject. Tijdens een spoor II traject had het opbouwschema in de praktijk kunnen worden getoetst, maar dat is niet gebeurd. Het fictieve opbouwschema is daarom niet meer dan een inschatting hoe naar herstel toegewerkt zou kunnen worden. Juist omdat het opbouwschema niet aan de praktijk is getoetst, had het op de weg van [werkgever] gelegen om [werknemer] te laten zien door een bedrijfsarts alvorens tot een hersteldverklaring over te gaan. [werknemer] heeft weliswaar erkend dat hij bedrijfsarts [bedrijfsarts 1] heeft gesproken in de laatste week van september 2025, maar van dit gesprek is geen rapport opgesteld, noch is er enig onderzoek geweest op of rondom 8 september 2025. Door desondanks de arbeidsovereenkomst op te zeggen, terwijl [werknemer] nog ziek was, kan [werknemer] aanspraak maken op een billijke vergoeding.<footnote-ref linkend="_38642e0d-7e0e-41c5-a187-382aa14c9c22" /></para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Billijke vergoeding</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.39.</nr>
+      <para>Uit de rechtspraak van de Hoge Raad volgt dat het er bij de begroting van de billijke vergoeding, kort gezegd, om gaat dat de werknemer wordt gecompenseerd voor het ernstig verwijtbaar handelen of nalaten van de werkgever.<footnote-ref linkend="_9991c520-2a82-4bd9-85a8-96a6f96f3d01" /> De rechtbank kan daarbij rekening houden met de gevolgen van het ontslag voor zover die zijn toe te rekenen aan het aan de werkgever van het ontslag te maken verwijt. De Hoge Raad heeft in dat verband een niet-limitatieve lijst van gezichtspunten geformuleerd die van belang kunnen zijn bij de begroting van de billijke vergoeding. Daarbij geldt als uitgangspunt dat de rechtbank de billijke vergoeding dient te bepalen op een wijze die, en op het niveau dat, aansluit bij de uitzonderlijke omstandigheden van het geval. De billijke vergoeding heeft geen specifiek punitief karakter maar kan dienen als middel om de werkgever te wijzen op de noodzaak haar gedrag in eventuele volgende gevallen aan te passen. Dit laatste strookt met het gezichtspunt dat met de billijke vergoeding ook kan worden tegengegaan dat werkgevers ervoor kiezen een arbeidsovereenkomst op ernstig verwijtbare wijze te laten eindigen, omdat dit voor hen voordeliger is dan het op juiste wijze beëindigen van de arbeidsovereenkomst of het in stand houden daarvan.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.40.</nr>
+      <para>De rechtbank dient in het bijzonder een schatting te maken van de vermoedelijke duur van de arbeidsovereenkomst indien deze niet door het ernstig verwijtbaar handelen van [werkgever] zou zijn geëindigd. Met andere woorden, wat zou [werknemer] , het ontslag weggedacht, nog hebben kunnen verdienen op basis van de arbeidsovereenkomst van partijen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.41.</nr>
+      <para>
+        [werknemer] voert aan dat er in de arbeidsovereenkomst geen afspraken zijn gemaakt over een contractuele vergoeding, zodat daarbij bij bepaling van de billijke vergoeding geen rekening hoeft te worden gehouden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.42.</nr>
+      <para>
+        [werknemer] stelt dat hij nog steeds niet volledig is hersteld. Gelet op de omstandigheid dat [werkgever] keer op keer heeft herhaald dat een terugkeer naar [werkgever] niet mogelijk was én [werkgever] ook benadrukt heeft niet open te staan voor een mediationtraject, moet ervan worden uitgegaan dat het re-integratietraject in ieder geval nog tot 8 januari 2027 zou doorlopen en dat aan [werkgever] daarna een loonsanctie zou zijn opgelegd. waarbij gegeven de starre opstelling van [werkgever] aannemelijk is dat Uwv [werkgever] een loonsanctie van maximaal één jaar zal opleggen. In dat geval berekent [werknemer] het inkomensverlies op € 253.225,81 bruto. Als er vanuit wordt gegaan dat [werknemer] eerder arbeidsongeschikt wordt geacht, stelt hij na 1 maart 2026 nog enkele maanden de tijd nodig te hebben gehad om zelf weer tot rust te komen. Gelet op zijn eenzijdig arbeidsverleden, opleiding en de arbeidsmarkt in Zuid-Limburg, de manier waarop [werkgever] met hem is omgegaan en de wijze waarop [werkgever] zich tegenover derden heeft uitgelaten, verwacht [werknemer] tot 1 juli 2027 nodig te hebben om een vergelijkbare positie te bemachtigen en ook dan ligt een dienstverband met gelijke arbeidsvoorwaarden allerminst voor de hand. Hoe dan ook zal volgens [werknemer] sprake zijn van een zeer forse inkomensachteruitgang en de transitievergoeding volstaat dan niet. In dat geval berekent [werknemer] het inkomensverlies op € 200.000,00 bruto. In beide situaties geldt dat [werknemer] niet langer aanspraak kan maken op een vergoeding van € 1.700,- voor de leaseauto, een mobiliteitsvergoeding van € 261,- bruto en een vergoeding voor permanente opleiding voor € 4.500,- per jaar. [werkgever] betaalde zowel het werkgevers- als werknemersdeel van de pensioenpremie. Voor het eerste jaar komt dit neer op een bedrag van € 23.915,45 en daarna € 1.992,95 per maand. In geval van voortdurende arbeidsongeschiktheid verzoekt [werknemer] om een billijke vergoeding van € 260.000,- bruto en in geval van eerdere arbeidsgeschiktheid verzoekt [werknemer] om een billijke vergoeding van € 230.000,- bruto.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.43.</nr>
+      <parablock>
+        <para>
+          [werkgever] voert aan dat de bewering van [werknemer] dat hij tot 8 januari 2027 ziek zou zijn volstrekt ongemotiveerd is. [werknemer] heeft een groot netwerk, onder andere door zijn betrokkenheid bij [voetbalclub] en [werknemer] heeft ook aangegeven zich te willen richten op de arbeidsmarkt. Een redelijke aanname is dat [werknemer] dit doet omdat hij zich daartoe ook in staat acht. [werknemer] is registeraccountant, is aangesloten bij de NBA, de Koninklijke Nederlandse Beroepsorganisatie van accountants en heeft zijn Nivra opleiding gevolgd aan de [universiteit] . Uit het CV dat in het personeelsdossier zit van [werkgever] , volgt dat [werknemer] over gespecialiseerde kennis beschikt die hij bovendien op kosten van [werkgever] (artikel 3.2 arbeidsovereenkomst) jaarlijks mocht bijhouden. In redelijkheid mag een ruimere scope van [werknemer] worden verwacht en met de positie die hij bij [werkgever] heeft vervuld en de ervaring die hij heeft opgedaan, mag worden aangenomen dat [werknemer] goede vooruitzichten heeft op de arbeidsmarkt. </para>
+        <para>Al te eenvoudig wordt verder ongemotiveerd betoogd door [werknemer] dat het netwerk van [werknemer] stil blijft, als gevolg van de wijze van communiceren door [werkgever] . Het verband dat hier door [werknemer] wordt gesuggereerd, maar niet wordt aangetoond, wordt door [werkgever] bestreden. [werknemer] noemt de datum van 1 juli 2027. Zo lang zal het naar zijn verwachting duren totdat hij weer nieuw werk gevonden heeft. [werkgever] is van mening dat in redelijkheid niet van 1 juli 2027 is uit te gaan. Natuurlijk kan de toekomst niet voorspeld worden, maar ook bij het noemen van deze datum legt [werknemer] geen ondersteunende argumentatie over en wordt uitsluitend in zijn voordeel gerekend. Dat blijkt wel uit het feit dat [werknemer] in zijn berekening een WW-uitkering volledig buiten beschouwing laat. [werkgever] bestrijdt dat arbeidsvoorwaarden als bijvoorbeeld lease-auto en pensioen of kosten permanente opleiding, één-op-één zijn te betrekken in een berekening van een billijke vergoeding en vaste rechtspraak die de eenzijdige aanname van [werknemer] ondersteunt, ontbreekt. [werkgever] bestrijdt nadrukkelijk de opgevoerde post van € 260.000,- bruto respectievelijk € 230.000,- bruto, alleen al vanwege de ontbrekende WW-uitkering in de gemaakte berekeningen, maar los daarvan ook vanwege de volstrekt eenzijdige en arbitraire uitganspunten die door [werknemer] zijn gehanteerd. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.44.</nr>
+      <para>De rechtbank acht aannemelijk dat, het ernstig verwijtbaar handelen, weggedacht, [werknemer] niet per 27 januari 2025 als bestuurder zou zijn ontslagen. Ook neemt de rechtbank als uitgangspunt dat [werknemer] zonder het ernstig verwijtbaar handelen van [werkgever] niet in januari 2025 arbeidsongeschikt zou zijn geworden. De vraag is hoe lang het dienstverband in dat geval zou hebben voortgeduurd. Een omstandigheid die er dat verband van belang is, is dat [werknemer] al geruime tijd werkzaam was voor [werkgever] , sinds 1 maart 2011. Gedurende die jaren heeft [werknemer] goed gefunctioneerd. [werkgever] heeft weliswaar aangevoerd dat [werknemer] [persoon 1] en de concernleiding onvoldoende op de hoogte hield van belangrijke zaken, onvoldoende overleg voerde en eigenmachtig optrad, maar dat dit het geval was blijkt niet dan wel onvoldoende uit de stukken die [werkgever] ten bewijze daarvan heeft overgelegd. Bovendien blijkt niet dat [persoon 1] en/of de concernleiding [werknemer] hierop schriftelijk in niet mis te verstane bewoordingen heeft aangesproken. Dit betekent dat de rechtbank geen aanleiding heeft om te veronderstellen dat het dienstverband op korte termijn zou eindigen. De rechtbank gaat er dan ook vanuit dat het dienstverband nog zou voortduren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.45.</nr>
+      <para>De rechtbank gaat ervan uit dat [werknemer] op korte termijn zal zijn hersteld. [werknemer] is al geruime tijd onder behandeling van een therapeut. De rechtbank gaat uit van een effectieve behandeling. [werknemer] heeft geen onderbouwing gegeven van zijn standpunt dat hij gedurende twee jaren arbeidsongeschikt vanwege ziekte zal zijn. Zelf stelt [werknemer] dat hij, uitgaande van een einde van de arbeidsovereenkomst per 1 maart 2026, nog enkele maanden nodig heeft om tot rust te komen om het dossier [werkgever] volledig te kunnen afsluiten. De rechtbank gaat er dan ook vanuit dat [werknemer] , nadat deze beschikking is gewezen, op korte termijn hersteld zal zijn. De rechtbank overweegt verder dat [werknemer] al meer dan een jaar ermee bekend is dat [werkgever] een einde van de arbeidsovereenkomst nastreeft. [werknemer] heeft onvoldoende onderbouwd dat hij niet in staat is om zich op enigerlei wijze te oriënteren op de arbeidsmarkt. [werkgever] voert terecht aan dat [werknemer] zich in zijn zoektocht naar een nieuwe betrekking niet hoeft te beperken tot Zuid-Limburg. In geval van een functie van bestuurder mag worden verwacht dat de zoektocht zich richt op een ruimer gebied.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.46.</nr>
+      <para>De rechtbank gaat er vanuit dat [werknemer] in staat zal zijn om uiterlijk één klein jaar na het einde van de arbeidsovereenkomst een andere betrekking te vinden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.47.</nr>
+      <para>Partijen verschillen van mening of een eventuele WW uitkering in mindering moet worden gebracht op een billijke vergoeding. Omdat de ontbinding van de arbeidsovereenkomst het gevolg is van het ernstig verwijtbaar handelen van [werkgever] , ligt het op zichzelf niet voor de hand om de WW inkomsten in mindering te brengen op een billijke vergoeding. Van de andere kant is het zo dat [werknemer] al meer dan een jaar op de hoogte is van de wens van [werkgever] om de arbeidsovereenkomst met [werknemer] te beëindigen en het niet valt uit te sluiten dat [werknemer] in staat zal zijn een andere baan te vinden vóór 1 oktober 2026. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.48.</nr>
+      <para>De rechtbank heeft hiervoor al geoordeeld dat [werkgever] ernstig verwijtbaar heeft gehandeld jegens [werknemer] en dit is ook een component die zal worden meegewogen bij de bepaling van de hoogte van een billijke vergoeding. De wijze waarop [werknemer] zich tegen in elk geval één andere medewerker van [werkgever] heeft uitgelaten over [persoon 3] zal de rechtbank hierbij ook betrekken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.49.</nr>
+      <parablock>
+        <para>
+          [werknemer] heeft gesteld dat [werkgever] zowel het werkgevers- als werknemers deel van de pensioenpremie betaalt en dat het voor het eerste jaar neerkomt op een bedrag van </para>
+        <para>€ 23.915,45. [werkgever] heeft dit niet betwist. De rechtbank zal dan ook € 20.000,- meerekenen bij de billijke vergoeding.<footnote-ref linkend="_54915b36-f7d1-4d4d-ada1-1ee720fe33da" /></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.50.</nr>
+      <para>Al met al acht de rechtbank een billijke vergoeding van € 115.000,- bruto een voldoende compensatie voor het ernstig verwijtbaar handelen van [werkgever] .<footnote-ref linkend="_b95e74b7-bd47-4268-81a8-274a8080a6aa" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.51.</nr>
+      <para>De verzochte wettelijke rente over de billijke vergoeding wordt toegewezen, te rekenen vanaf de veertiende dag na de datum van deze beschikking. De vergoeding is immers opeisbaar geworden vanaf de datum van deze beschikking. [werkgever] krijgt veertien dagen om het bedrag te betalen. Na het verstrijken van deze termijn is sprake van verzuim en is [werkgever] wettelijke rente verschuldigd.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Transitievergoeding</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.52.</nr>
+      <para>
+        [werkgever] is een transitievergoeding verschuldigd aan [werknemer] op grond van artikel 7:673 lid 1 onder a BW. Deze bedraagt € 64.941,97 bruto. [werkgever] zal tot betaling van dit bedrag worden veroordeeld. De wettelijke rente over de transitievergoeding zal worden toegewezen vanaf 1 november 2026.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Juridische kosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.53.</nr>
+      <parablock>
+        <para>
+          [werknemer] heeft aanspraak gemaakt op vergoeding van kosten voor juridische bijstand van € 20.000,- exclusief btw op grond van artikel 6:96 lid 2 BW. De rechtbank is van oordeel dat enkel de kosten voor buitengerechtelijke werkzaamheden in aanmerking komen voor vergoeding op grond van artikel 6:96 lid 2 onder c BW en zal een bedrag van </para>
+        <para>€ 1.875,- toewijzen. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.54.</nr>
+      <para>
+        [werknemer] heeft verzocht om wettelijke rente toe te wijzen over deze kosten. [werknemer] heeft niet gesteld vanaf welke datum deze wettelijke rente naar zijn mening begint te lopen. [werknemer] heeft daarmee niet voldaan aan zijn stelplicht. De wettelijke rente over de verzochte juridische kosten zal de rechtbank daarom afwijzen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Concurrentiebeding</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.55.</nr>
+      <para>
+        [werkgever] heeft onder randnummer 8.3 van haar verweerschrift toegezegd af te zien van de bescherming van het concurrentiebeding vanaf de datum van beëindiging van de arbeidsovereenkomst. [werknemer] is dan ook met ingang van 1 oktober 2026 ontheven van zijn verplichtingen voortvloeiend uit het concurrentiebeding. Gelet op deze  toezegging van [werkgever] heeft [werknemer] geen belang meer bij zijn verzoek onder IX.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.56.</nr>
+      <parablock>
+        <para>
+          [werkgever] is grotendeels in het ongelijk gesteld en moet daarom de proceskosten (inclusief nakosten) betalen.</para>
+        <para>griffierecht		€    341,- </para>
+        <para>salaris advocaat		€ 4.102,- (2 x 1 punt van € 2.051,-) </para>
+        <para>nakosten		<emphasis role="underline">€    296,- </emphasis>(plus de verhoging zoals vermeld in de beslissing)</para>
+        <para>Totaal			€ 4.739,-</para>
+      </parablock>
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De rechtbank </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <parablock>
+        <para>verklaart voor recht dat de opzegging op 31 oktober 2025 niet rechtsgeldig is vanwege strijd met het opzegverbod tijdens ziekte en dat de arbeidsovereenkomst op </para>
+        <para>1 maart 2026 is blijven voortduren tot de dag van rechtsgeldige beëindiging;</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt [werkgever] om aan [werknemer] een vergoeding van € 1.875,- te betalen voor buitengerechtelijke kosten;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>stelt [werkgever] in de gelegenheid om het verzoek uiterlijk 11 juni 2026 in te trekken, door middel van een schriftelijke mededeling aan de griffier, met toezending van een kopie daarvan aan de (gemachtigde van) [werknemer] ,</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Voor het geval [werkgever] het verzoek niet binnen die termijn intrekt:</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>ontbindt de arbeidsovereenkomst met ingang van 1 oktober 2026;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <parablock>
+        <para>veroordeelt [werkgever] om aan [werknemer] een billijke vergoeding te betalen van </para>
+        <para>€ 115.000,- bruto, te vermeerderen met de wettelijke rente met ingang van de veertiende dag vanaf de datum van deze beschikking;</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <parablock>
+        <para>veroordeelt [werkgever] om aan [werknemer] een transitievergoeding te betalen van </para>
+        <para>€ 64.941,97 bruto, te vermeerderen met de wettelijke rente vanaf 1 november 2026;</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>veroordeelt [werkgever] in de proceskosten van € 4.739,-, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met € 98,- plus de kosten van betekening als [werkgever] niet tijdig aan de veroordelingen voldoet en de beschikking daarna wordt betekend;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <para>wijst het meer of anders verzochte af;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.9.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad;</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Voor het geval [werkgever] het verzoek binnen die termijn intrekt:</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.10.</nr>
+      <para>veroordeelt [werkgever] in de proceskosten van € 4.739,-, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met € 98,- plus de kosten van betekening als [werkgever] niet tijdig aan de veroordelingen voldoet en de beschikking daarna wordt betekend;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.11.</nr>
+      <para>veroordeelt [werknemer] tot betaling van de wettelijke rente als bedoeld in artikel 6:119 BW over de proceskosten als deze niet binnen veertien dagen na aanschrijving zijn betaald,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.12.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+      <para />
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. Otto en in het openbaar uitgesproken op </para>
+        <para>26 mei 2026.</para>
+      </parablock>
+      <para>
+        <?linebreak?>
+      </para>
+    </paragroup>
+  </section>
+  <footnote id="_f18ee40d-ca5b-41b6-824a-14aa4afdd32a" label="1">
+    <para> Waar de stellingen van partijen (omwille van de beperking van de omvang van de beschikking) niet volledig zijn weergegeven, betekent dit niet dat de rechtbank daar geen kennis van heeft genomen.</para>
+  </footnote>
+  <footnote id="_fc5726a0-a3bd-4782-99fb-36cf4c7c802d" label="2">
+    <para> Pagina 4 notulen AVA 31 oktober 2025, bijlage 40 verzoekschrift.</para>
+  </footnote>
+  <footnote id="_af1164b9-4254-4822-b9c5-397dd54e3c2b" label="3">
+    <para> Zie overweging 2.19 en productie 6 bij het verweerschrift.</para>
+  </footnote>
+  <footnote id="_10642ea7-8ba2-4d88-ac62-6f1fe473f433" label="4">
+    <para> Randnummer 5.17 van het verzoekschrift.</para>
+  </footnote>
+  <footnote id="_1832e4a6-5895-423a-b648-e215de1256a9" label="5">
+    <para> Bijlagen 8 en 9 bij het verzoekschrift.</para>
+  </footnote>
+  <footnote id="_364a6fc7-38cd-4e55-8bca-6e7acf2584a7" label="6">
+    <para> Bijlage 22 bij het verzoekschrift.</para>
+  </footnote>
+  <footnote id="_f4d8c7d7-7807-4c53-831a-b987e46023a4" label="7">
+    <para> Bijlagen 2 t/m 4 bij het verweerschrift.</para>
+  </footnote>
+  <footnote id="_65a0ae5d-fad4-4272-a0b8-805d4f2efc50" label="8">
+    <para> Bijlage 16 verweerschrift.</para>
+  </footnote>
+  <footnote id="_66c395c4-84d2-4890-a156-d0c884053bd0" label="9">
+    <para> Bijlage 50 verzoekschrift.</para>
+  </footnote>
+  <footnote id="_b08afd0e-7c0a-45db-90d1-25b0536aad23" label="10">
+    <para> Pleitnota [werknemer] randnummers 44 t/m 48.</para>
+  </footnote>
+  <footnote id="_c79d4291-000d-4f6c-a207-03954cc4911e" label="11">
+    <para> Artikel 7:671b lid 6 BW.</para>
+  </footnote>
+  <footnote id="_aa6a56d4-ae81-4aa8-99ee-de3f38657f70" label="12">
+    <para> Omdat de ontbinding het gevolg is van ernstig verwijtbaar handelen of nalaten van [werkgever] komt de duur van de procedure niet in mindering.</para>
+  </footnote>
+  <footnote id="_2da340d8-89b0-4a7f-b0a7-a02a31fffed5" label="13">
+    <para> Dit is af te leiden uit de woorden: <emphasis role="italic">“Een fictief opbouwschema zou kunnen zijn…”</emphasis>. Bijlage 30 bij het verzoekschrift.</para>
+  </footnote>
+  <footnote id="_38642e0d-7e0e-41c5-a187-382aa14c9c22" label="14">
+    <para> Artikel 7:681 lid 1 onder a BW.</para>
+  </footnote>
+  <footnote id="_9991c520-2a82-4bd9-85a8-96a6f96f3d01" label="15">
+    <para> Onder meer HR 30 juni 2017, ECLI:NL:HR:2017:1187 (New Hairstyle), HR 8 juni 2018, ECLI:NL:HR:2018:878 (Zinzia) en HR 30 november 2018, ECLI:NL:HR:2018:2218 (ServiceNow).</para>
+  </footnote>
+  <footnote id="_54915b36-f7d1-4d4d-ada1-1ee720fe33da" label="16">
+    <para> 10/12 maal € 24.000,-.</para>
+  </footnote>
+  <footnote id="_b95e74b7-bd47-4268-81a8-274a8080a6aa" label="17">
+    <para> 10 maal € 12.500,- aan gemiste inkomsten = € 125.000,- minus € 30.000,- aan verwachte inkomsten + € 20.000,- pensioenschade = € 115.000,- bruto.  </para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

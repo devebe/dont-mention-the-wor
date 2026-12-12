@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2023:4688</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T22:57:32</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-06-06</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2023-05-12</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">10311430 VZ VERZ 23-1077</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2023-0742</rdf:li>
+          <rdf:li>TRA 2023/92 met annotatie van D. Schwartz</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2023-0742</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2023:4688">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2023:4688</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-06-15T11:13:42</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-06-13</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2023:4688 Rechtbank Rotterdam , 12-05-2023 / 10311430 VZ VERZ 23-1077</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2023:4688:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Consumentenbond verzoekt ontbinding arbeidsovereenkomst wegens verstoorde arbeidsrelatie (g-grond) dan wel de combinatiegrond (i-grond). Afwijzing: wn is lid OR, niet aangetoond dat verzoek hier geen verband mee houdt.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2023:4688:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+<uitspraak.info>
+<bridgehead role="bold">
+RECHTBANK ROTTERDAM
+</bridgehead>
+<para>
+Locatie Rotterdam
+</para>
+<para />
+<parablock>
+<para>
+Zaaknummer: 10311430 VZ VERZ 23-1077
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+Uitspraak: 12 mei 2023
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+<emphasis role="bold">
+Beschikking van de kantonrechter
+</emphasis>
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+in de zaak van:
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+de vereniging met volledige rechtsbevoegdheid
+</para>
+<para>
+<emphasis role="bold">
+Consumentenbond
+</emphasis>
+,
+</para>
+<para>
+vestigingsplaats: Den Haag,
+</para>
+<para>
+verzoekster, tevens verweerster in het voorwaardelijk tegenverzoek,
+</para>
+<para>
+gemachtigden: mr. C.I. van Gent en mr. M.L. Veenhuijsen,
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+tegen
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+<emphasis role="bold">
+[verweerder01]
+</emphasis>
+,
+</para>
+<para>
+woonplaats: [woonplaats01] ,
+</para>
+<para>
+verweerder, tevens verzoeker in het voorwaardelijk tegenverzoek,
+</para>
+<para>
+gemachtigde: mr. D. Maats.
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+Partijen worden hierna “de Consumentenbond” en “ [verweerder01] ” genoemd.
+</para>
+</parablock>
+<para />
+</uitspraak.info>
+<section>
+<title>
+<nr>
+1
+</nr>
+De procedure
+</title>
+<para />
+<paragroup>
+<nr>
+1.1.
+</nr>
+<para>
+Het dossier bestaat uit de volgende processtukken:
+</para>
+<itemizedlist mark="-">
+<listitem>
+<para>
+het verzoekschrift, met bijlagen (1 tot en met 47), dat de rechtbank op 1 februari 2023 heeft ontvangen;
+</para>
+</listitem>
+<listitem>
+<para>
+het verweerschrift, tevens voorwaardelijk verzoekschrift, met bijlagen (1 tot en met 25);
+</para>
+</listitem>
+<listitem>
+<para>
+de e-mail namens mr. Maats van 23 maart 2023 met productie 26 van [verweerder01] ;
+</para>
+</listitem>
+<listitem>
+<para>
+de e-mail van mr. Van Gent van 24 maart 2023 met producties 48 tot en met 55;
+</para>
+</listitem>
+<listitem>
+<para>
+de zittingsaantekeningen van mr. Van Gent en mr. Veenhuijsen;
+</para>
+</listitem>
+<listitem>
+<para>
+de pleitnota van mr. Maats.
+</para>
+</listitem>
+</itemizedlist>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+1.2.
+</nr>
+<para>
+Op 31 maart 2023 is de zaak tijdens een mondelinge behandeling besproken. Daarbij waren aanwezig: de heer [naam01] en de heer [naam02] namens de Consumentenbond, bijgestaan door mr. Van Gent en mr. Veenhuijsen, en de heer [verweerder01] , bijgestaan door mr. Maats.
+</para>
+<para />
+</paragroup>
+</section>
+<section role="overwegingen">
+<title>
+<nr>
+2
+</nr>
+De zaak en de beoordeling daarvan
+</title>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+Samenvatting
+</emphasis>
+</para>
+</parablock>
+<para />
+<paragroup>
+<nr>
+2.1.
+</nr>
+<para>
+[verweerder01] werkt sinds 1 maart 2013 bij de Consumentenbond. De Consumentenbond wil dat de arbeidsovereenkomst wordt ontbonden wegens een verstoorde arbeidsrelatie (g-grond), dan wel wegens een combinatie van omstandigheden waardoor van de Consumentenbond niet kan worden gevergd de arbeidsovereenkomst te laten voortduren (i-grond). De kantonrechter zal dit verzoek afwijzen, omdat er sprake is van een opzegverbod; [verweerder01] is namelijk lid van de ondernemingsraad van de Consumentenbond en de Consumentenbond heeft niet aangetoond dat het ontbindingsverzoek hiermee geen verband houdt. Dit wordt hierna uitgelegd.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+Het wettelijk kader
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.2.
+</nr>
+<para>
+De kantonrechter kan de arbeidsovereenkomst op verzoek van de werkgever ontbinden als daar een redelijke grond voor is en herplaatsing van de werknemer in een andere passende functie binnen een redelijke termijn niet mogelijk is of niet in de rede ligt
+<footnote-ref linkend="_893ea3aa-3e79-4dca-ae81-940d936d1890" />
+. Bovendien mag er geen opzegverbod gelden
+<footnote-ref linkend="_b90c82d7-7486-4599-9ad7-4c1b88e16457" />
+. Een van de opzegverboden is lidmaatschap van een ondernemingsraad
+<footnote-ref linkend="_8e72001c-99bd-4361-b084-1e8ad92c3c33" />
+. Dit opzegverbod moet de werknemer die lid is van de ondernemingsraad beschermen tegen mogelijke represailles van de werkgever in verband met de hoedanigheid van werknemersvertegenwoordiger of de daarmee verbonden activiteiten. Ook moet dit opzegverbod waarborgen dat leden van een ondernemingsraad hun taken als werknemersvertegenwoordiger onafhankelijk kunnen uitoefenen.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.3.
+</nr>
+<para>
+[verweerder01] is sinds eind augustus 2022 lid van de ondernemingsraad van de Consumentenbond (hierna: de OR), zodat er voor hem een opzegverbod geldt. Dit heeft tot gevolg dat de kantonrechter zijn arbeidsovereenkomst alleen kan ontbinden als het ontbindingsverzoek geen verband houdt met dit lidmaatschap of er sprake is van omstandigheden die van dien aard zijn dat de arbeidsovereenkomst in het belang [verweerder01] behoort te eindigen
+<footnote-ref linkend="_b4eb5478-7240-4da8-b8cf-3897b513a636" />
+. Van dit laatste is geen sprake. De kantonrechter moet dus beoordelen of het ontbindingsverzoek verband houdt met het OR-lidmaatschap van [verweerder01] . Het is aan de Consumentenbond om te stellen en zo nodig te bewijzen dat er geen verband is tussen het ontbindingsverzoek en het OR-lidmaatschap van [verweerder01] . De Consumentenbond slaagt hier niet in, gelet op het volgende.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+Verband tussen het ontbindingsverzoek en het OR-lidmaatschap van [verweerder01]
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.4.
+</nr>
+<para>
+Op 1 augustus 2022 doet de OR een oproep aan de medewerkers om zich verkiesbaar te stellen voor drie vacatures bij de OR. [verweerder01] stuurt op 17 augustus 2022 een e-mail aan de OR
+<footnote-ref linkend="_835329de-0c68-4417-a987-5a05ea7b6f93" />
+waarin hij schrijft dat hij reserve-kandidaat is, wat volgens hem betekent dat hij automatisch mag toetreden tot de OR als er vacatures zijn. De vice-voorzitter van de OR reageert
+<footnote-ref linkend="_f3df2223-dbf8-444f-bf35-7660d4e6a0e2" />
+hierop dat er een uitzonderlijke situatie is ontstaan door het vertrekt van drie OR-leden en dat de OR op grond van het vernieuwde OR-reglement kan besluiten om nieuwe verkiezingen te organiseren. [verweerder01] stelt vervolgens aan de orde dat het reglement (uit juli 2022) niet van toepassing is, omdat dit tot stand is gekomen “
+<emphasis role="italic">
+nadat de situatie in kwestie ontstond
+</emphasis>
+” en dat sprake is van willekeur omdat bij het vertrek van het eerste OR-lid wel de reservelijst is aangesproken en bij de volgende vacatures niet
+<footnote-ref linkend="_eadd713f-6629-417d-b88e-423111e5d64a" />
+. [verweerder01] uit ook zijn verbazing over de reactie van de OR dat de directie akkoord is gegaan met aanpassingen in het reglement. [verweerder01] schrijft in dat kader:
+</para>
+<para />
+<parablock>
+<para>
+“
+<emphasis role="italic">
+De directie bestaat bij ons uit één persoon, [naam03] . [naam03] is – en dat was dus niet nodig volgens de WOR – akkoord gegaan met aanpassingen in het reglement. Daarmee heeft zij dus invloed op de samenstelling van de or. Dat vind ik een onjuiste gang van zaken. Zijn jullie het met mij op dit punt eens?
+</emphasis>
+”
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.5.
+</nr>
+<para>
+In zijn e-mail van 23 augustus 2022 kondigt [verweerder01] onder meer aan dat hij een juridische procedure gaat starten om toelating tot de OR te bewerkstelligen. De voorzitter van de OR reageert hierop dat de OR geen juridische procedure wenst en dat [verweerder01] welkom is. Hierop reageert [verweerder01] op 25 augustus 2022
+<footnote-ref linkend="_654a871f-416b-423b-a7c3-2ccad02c3b01" />
+als volgt:
+</para>
+<para />
+<parablock>
+<para>
+“
+<emphasis role="italic">
+Dank voor jullie 'warme' welkom.
+</emphasis>
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+M.b.t. de graagte om toe te treden: dat valt wel mee hoor. Belangrijker voor mij zijn enerzijds de eigenaardige en foutieve handelwijze (o.a. m.b.t. mijn lidmaatschap) van de or die ik zie, anderzijds het feit dat ik het gevoel heb dat de Consumentenbond momenteel een zwakke or heeft terwijl die een sterke nodig heeft. Als ik bijvoorbeeld kijk naar de mail aan het begin van deze mailwisseling, ondertekend door [naam04] , dan is het amateurisme binnen de or blijkbaar ongekend.
+</emphasis>
+</para>
+<para>
+<emphasis role="italic">
+Het laatste woord is hier nog niet over gesproken wat mij betreft, en ik wil ook echt tot op de bodem uitzoeken wie welke rol heeft gespeeld om mij buiten de or te houden, maar voor nu lijkt het me goed om van start te gaan. […]
+</emphasis>
+”
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.6.
+</nr>
+<para>
+[verweerder01] is dus kritisch over het optreden en het functioneren van de OR en hij maakt dit ook duidelijk aan de OR-leden. Hij doet dit weliswaar op een enigszins botte manier, maar er lijkt wel enige grond te zijn voor zijn kritiek op de gang van zaken bij de wijziging van het OR-reglement en het opvullen van de vacatures.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.7.
+</nr>
+<para>
+Op 8 september 2022 stuurt de heer [naam05] , directeur belangenbehartiging bij de Consumentenbond, een e-mail
+<footnote-ref linkend="_520f7dbb-7c18-404e-96fb-ed366560fc21" />
+aan de voorzitter van de OR met daarin het volgende:
+</para>
+<para />
+<parablock>
+<para>
+“
+<emphasis role="italic">
+Ik heb begrepen dat [naam06] zich heeft gekandideerd voor de OR. Graag maak ik van de gelegenheid gebruik om – als betrokken medewerker van de Consumentenbond – bezwaar te maken tegen een eventuele benoeming van [naam06] . Ik ben van mening dat bereidheid tot samenwerking en zelfreflectie belangrijke voorwaarden zijn voor een goede medezeggenschap. Op basis van enige ervaringen met [naam06] stel ik vast dat hij niet, of in eik geval onvoldoende over deze eigenschappen beschikt. In het belang van de ondernemingsraad zelf, de medewerkers en de organisatie zou het naar mijn overtuiging goed zijn om deze kandidatuur niet om te zeten in een benoeming tot OR-lid. Mocht je een nadere toelichting wensen, dan ben ik daartoe graag bereid. […]
+</emphasis>
+”
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+Een directielid van de Consumentenbond uit dus zijn bezwaren tegen het OR-lidmaatschap van [verweerder01] met de bedoeling hier een stokje voor te steken.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.8.
+</nr>
+<para>
+De heer [naam02] , manager operations, nodigt [verweerder01] per e-mail van 19 september 2022 uit voor een gesprek. [naam02] schrijft hierover:
+</para>
+<para />
+<parablock>
+<para>
+“
+<emphasis role="italic">
+Onderwerp van gesprek is je houding en gedrag binnen de Consumentenbond, directe aanleiding voor deze uitnodiging is de recente communicatie tussen jou en diverse collega's over je toetreden tot de Ondernemingsraad.
+</emphasis>
+”
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+Het gesprek vindt plaats op 3 oktober 2022 en in dat gesprek kondigt [naam02] aan dat de Consumentenbond de arbeidsovereenkomst met [verweerder01] wil beëindigen.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.9.
+</nr>
+<para>
+De directe aanleiding voor het gesprek op 3 oktober 2022, waarin de Consumentenbond het voornemen uit om de arbeidsovereenkomst te beëindigen, is dus de communicatie tussen [verweerder01] en de OR-leden over [verweerder01] toetreding tot de OR. Gelet op deze aanleiding, ook in combinatie met het bezwaar van een directielid van de Consumentenbond tegen het toetreden van [verweerder01] tot de OR, is het ontbindingsverzoek van de Consumentenbond niet los te zien van het (uiteindelijk tot stand gekomen) lidmaatschap van [verweerder01] van de OR. De Consumentenbond voert hier nog tegen aan dat de arbeidsrelatie tussen haar en [verweerder01] in de loop van de jaren zo ernstig verstoord is geraakt door de houding en opstelling van [verweerder01] dat van haar niet kan worden gevergd dat de arbeidsovereenkomst blijft voortduren. De kantonrechter kan uit de overgelegde stukken en de standpunten van partijen wel afleiden dat in het verleden verschillende discussies hebben gespeeld en nog spelen tussen [verweerder01] en (medewerkers van) de Consumentenbond, maar zoals uit het bericht van [naam02] is af te leiden, was de communicatie over de toetreding tot de OR de directe aanleiding voor het gesprek waarin de Consumentenbond [verweerder01] te kennen heeft gegeven dat de arbeidsovereenkomst moest eindigen. De Consumentenbond heeft onvoldoende onderbouwd dat op dit moment sprake is van een duurzaam ernstig verstoorde relatie tussen [verweerder01] en zijn collega’s en/of leidinggevenden die losstaat van zijn lidmaatschap van de OR. Overigens heeft de kantonrechter ook geen aanwijzingen dat er een onwerkbare situatie binnen de OR is ontstaan door het toetreden van [verweerder01] .
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+Tot slot
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.10.
+</nr>
+<para>
+Omdat de kantonrechter niet kan vaststellen dat het ontbindingsverzoek losstaat van het lidmaatschap van [verweerder01] van de OR, geldt het opzegverbod. De kantonrechter kan de arbeidsovereenkomst daarom niet ontbinden en zal het verzoek van de Consumentenbond afwijzen. Het voorwaardelijke tegenverzoek van [verweerder01] hoeft om deze reden niet te worden behandeld.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.11.
+</nr>
+<para>
+De Consumentenbond krijgt ongelijk en moet daarom de proceskosten betalen (artikel 237 Rv). De kantonrechter stelt deze kosten aan de kant van [verweerder01] tot vandaag vast op € 793,-.
+</para>
+<para />
+</paragroup>
+</section>
+<section role="beslissing">
+<title>
+<nr>
+3
+</nr>
+De beslissing
+</title>
+<para />
+<parablock>
+<para>
+de kantonrechter:
+</para>
+</parablock>
+<para />
+<paragroup>
+<nr>
+3.1.
+</nr>
+<para>
+wijst het verzoek van de Consumentenbond af;
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.2.
+</nr>
+<para>
+veroordeelt de Consumentenbond in de proceskosten die aan de kant van [verweerder01] tot vandaag worden vastgesteld op € 793,-;
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.3.
+</nr>
+<para>
+verklaart deze beschikking uitvoerbaar bij voorraad.
+</para>
+<para />
+<parablock>
+<para>
+Deze beschikking is gegeven door mr. C. van Steenderen-Koornneef, kantonrechter, en vandaag in het openbaar uitgesproken.424
+</para>
+</parablock>
+</paragroup>
+</section>
+<footnote id="_893ea3aa-3e79-4dca-ae81-940d936d1890" label="1">
+<para>
+Artikel 7:671b in combinatie met artikel 7:669, lid 3, onder g en i BW
+</para>
+</footnote>
+<footnote id="_b90c82d7-7486-4599-9ad7-4c1b88e16457" label="2">
+<para>
+Artikel 7:671b, lid 2 BW
+</para>
+</footnote>
+<footnote id="_8e72001c-99bd-4361-b084-1e8ad92c3c33" label="3">
+<para>
+Artikel 7:670 lid 4, aanhef en onder 1, BW
+</para>
+</footnote>
+<footnote id="_b4eb5478-7240-4da8-b8cf-3897b513a636" label="4">
+<para>
+Artikel 7:671b, lid 6, in combinatie met artikel 7:670, lid 4, aanhef en onder 1, BW
+</para>
+</footnote>
+<footnote id="_835329de-0c68-4417-a987-5a05ea7b6f93" label="5">
+<para>
+Bijlage 40 bij het verzoekschrift
+</para>
+</footnote>
+<footnote id="_f3df2223-dbf8-444f-bf35-7660d4e6a0e2" label="6">
+<para>
+Bijlage 40 bij het verzoekschrift
+</para>
+</footnote>
+<footnote id="_eadd713f-6629-417d-b88e-423111e5d64a" label="7">
+<para>
+Bijlage 40 bij het verzoekschrift
+</para>
+</footnote>
+<footnote id="_654a871f-416b-423b-a7c3-2ccad02c3b01" label="8">
+<para>
+Bijlage 40 bij het verzoekschrift
+</para>
+</footnote>
+<footnote id="_520f7dbb-7c18-404e-96fb-ed366560fc21" label="9">
+<para>
+Bijlage 10 bij het verweerschrift
+</para>
+</footnote>
+</uitspraak>
+</open-rechtspraak>

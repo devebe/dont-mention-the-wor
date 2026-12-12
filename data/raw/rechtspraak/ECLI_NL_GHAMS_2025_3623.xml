@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2025:3623</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-06-12T10:03:36</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2025-12-31</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2025-12-15</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.342.031/03OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>ARO 2025/152</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2025:3623">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2025:3623</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-01-07T08:19:54</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-01-07</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2025:3623 Gerechtshof Amsterdam , 15-12-2025 / 200.342.031/03OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2025:3623:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ondernemingskamer; enquêteprocedure; aanwijzing commissaris</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2025:3623:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <mediaobject>
+      <imageobject>
+        <imagedata align="center" scale="100" fileref="2dd76568-5383-450e-9e14-d7131a0732b9" depth="166" width="250" format="image/png" />
+      </imageobject>
+    </mediaobject>
+    <parablock>
+      <para>beschikking</para>
+      <para>___________________________________________________________________ </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.342.031/03 OK </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van  15 december 2025</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake </para>
+    </parablock>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr> [bestuurder 1] ,</title>
+    <para>wonend te [plaats] , </para>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [persoonlijke holding 1] .</emphasis>,</para>
+      <para>gevestigd te [plaats] ,</para>
+    </parablock>
+    <para>3. de vennootschap naar Belgisch recht </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">STERU N.V.</emphasis>,</para>
+      <para>gevestigd te Pelt, België,</para>
+      <para>
+        <emphasis role="bold">VERZOEKERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. W.L.H. Aerts</emphasis> en <emphasis role="bold">mr. R.A.M.D. Smit</emphasis>, beiden kantoorhoudende te Eindhoven,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [vennootschap A]
+        </emphasis>,</para>
+      <para>gevestigd te [plaats] ,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [vennootschap B]
+        </emphasis>,</para>
+      <para>gevestigd te [plaats] ,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. R.J.W. Analbers </emphasis>en <emphasis role="bold">mr. J.L. van Maanen</emphasis>, beiden kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>1</nr> [bestuurder 2] ,</title>
+    <para>wonend te [plaats] , </para>
+    <para>2.  de besloten vennootschap met beperkte aansprakelijkheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [persoonlijke holding 2]
+        </emphasis>,</para>
+      <para>       gevestigd te [plaats] , </para>
+    </parablock>
+    <para>3.  de vennootschap naar Belgisch recht,</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SPYKE N.V.</emphasis>,</para>
+      <para>gevestigd te Hamont-Achel, België,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaten:<emphasis role="bold"> mr. M.H.J. van Rest </emphasis>en <emphasis role="bold">mr. S.S. van Dam</emphasis>, beiden kantoorhoudende te Den Haag,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DE ONDERNEMINGSRAAD VAN [vennootschap B]</emphasis>,</para>
+      <para>gevestigd te [plaats] ,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>, </para>
+      <para>advocaat: <emphasis role="bold">mr. O.B.J. Poorthuis</emphasis>, kantoorhoudende te ’s-Hertogenbosch, </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Hierna zullen partijen en andere (rechts)personen (ook) als volgt worden aangeduid:</para>
+    </parablock>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>
+          [vennootschap A] als [vennootschap A] ;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [vennootschap B] als [vennootschap B] ;</para>
+      </listitem>
+      <listitem>
+        <para>deze vennootschappen gezamenlijk als [vennootschap A] c.s. of de Vennootschappen;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [bestuurder 2] als [bestuurder 2] ;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [persoonlijke holding 2] als [persoonlijke holding 2] ;</para>
+      </listitem>
+      <listitem>
+        <para>Spyke N.V. als Spyke;</para>
+      </listitem>
+      <listitem>
+        <para>deze belanghebbenden gezamenlijk als [bestuurder 2] c.s.;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [bestuurder 1] als [bestuurder 1] ;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [persoonlijke holding 1] als [persoonlijke holding 1] ;</para>
+      </listitem>
+      <listitem>
+        <para>Steru N.V. als Steru;</para>
+      </listitem>
+      <listitem>
+        <para>deze belanghebbenden gezamenlijk als [bestuurder 1] c.s.</para>
+      </listitem>
+      <listitem>
+        <para>de ondernemingsraad van [vennootschap B] als de ondernemingsraad;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [ELC] als ELC;</para>
+      </listitem>
+      <listitem>
+        <para>W.L. Meijer als Meijer of de OK-bestuurder;</para>
+      </listitem>
+      <listitem>
+        <para>mr. P.W. Schreurs als Schreurs of de OK-beheerder.</para>
+      </listitem>
+    </itemizedlist>
+    <para>1. <emphasis role="bold">Het verloop van het geding in beide zaken</emphasis></para>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>Voor het verloop van het geding verwijst de Ondernemingskamer naar haar beschikkingen van 12 mei 2021, 20 mei 2021, 27 oktober 2022, 31 augustus 2023, 16 oktober 2023, 11 januari 2024, 28 maart 2024, 4 april 2024, 12 april 2024 en 3 februari 2025, de beschikking in de gecombineerde zaken 200.342.107/02 (enquêteprocedure) en 20.349.760/01 (uittredingsprocedure) van 19 juni 2025, de beschikking van 10 december 2025 (200.342.031/03) en de beslissingen van de voorzitter van de Ondernemingskamer van 12 april en 3 juni 2024 in deze zaak. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>Bij beschikkingen van 12 en 20 mei 2021 heeft de Ondernemingskamer:</para>
+      <para />
+      <orderedlist numeration="arabic">
+        <listitem>
+          <para>een onderzoek bevolen naar het beleid en de gang van zaken van [vennootschap A] c.s. en Olden benoemd als onderzoeker;</para>
+        </listitem>
+        <listitem>
+          <para>bij wijze van onmiddellijke voorzieningen en vooralsnog voor de duur van het geding:</para>
+        </listitem>
+      </orderedlist>
+      <parablock>
+        <para>a. Meijer aangesteld als tijdelijk bestuurder;</para>
+        <para>b. Schreurs aangesteld als tijdelijk beheerder van één aandeel van iedere aandeelhouder in [vennootschap A] c.s. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>Bij beschikking van 3 februari 2025 heeft de Ondernemingskamer, samengevat en voor zover thans van belang:</para>
+      <orderedlist numeration="arabic">
+        <listitem>
+          <para>verstaan dat uit het verslag van het onderzoek in deze zaak blijkt van wanbeleid van [vennootschap A] c.s. en dat voor dit wanbeleid [bestuurder 2] en [persoonlijke holding 2] verantwoordelijk zijn;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [bestuurder 2] en [persoonlijke holding 2] veroordeeld tot betaling van de onderzoekskosten;</para>
+        </listitem>
+        <listitem>
+          <para>per de datum van de beschikking [bestuurder 2] ontslagen als bestuurder van [vennootschap A] en [persoonlijke holding 2] ontslagen als bestuurder van [vennootschap B] ;</para>
+        </listitem>
+        <listitem>
+          <para>Meijer vooralsnog voor de duur van twee jaar – voor zover nodig in afwijking van de statuten van [vennootschap A] c.s. – benoemd tot bestuurder van deze vennootschappen;</para>
+        </listitem>
+        <listitem>
+          <para>bepaald dat vooralsnog voor de duur van twee jaar de volgende aandelen ten titel van beheer worden overgedragen aan de OK-beheerder:</para>
+        </listitem>
+      </orderedlist>
+      <parablock>
+        <para>o één aandeel in [vennootschap B] , gehouden door [persoonlijke holding 2] ;</para>
+        <para>o één aandeel in [vennootschap B] , gehouden door [persoonlijke holding 1] ;</para>
+        <para>o één aandeel in [vennootschap A] , gehouden door Spyke N.V.;</para>
+        <para>o één aandeel in [vennootschap A] , gehouden door Steru N.V.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>Bij beschikking van 19 juni 2025 in de gecombineerde zaken heeft de Ondernemingskamer in de uittredingszaak het verzoek van [bestuurder 2] c.s. tot uittreding afgewezen. In de enquêteprocedure heeft de Ondernemingskamer bepaald, bij wijze van onmiddellijke voorziening, met onmiddellijke ingang en vooralsnog voor de duur van de procedure dat, in afwijking van artikel 23 van de statuten van [vennootschap A] en artikel 23 van de statuten van [vennootschap B] , een besluit tot statutenwijziging door de algemene vergaderingen van deze vennootschappen genomen kan worden met een normale meerderheid van de uitgebrachte stemmen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.5</nr>
+      <para>Bij beschikking van 10 december 2025 heeft de Ondernemingskamer – voor zover thans van belang – bij wijze van voorziening een nader aan te wijzen en aan partijen bekend te maken persoon benoemd tot commissaris van [vennootschap B] en [vennootschap A] </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>2</nr>Gronden van de beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer zal thans de hierna te vermelden persoon aanwijzen als commissaris, een en ander zoals bedoeld in de beschikking van 10 december 2025. </para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>Beslissingen:</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>wijst aan als commissaris zoals bedoeld in de beschikking van 10 december 2025: </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>drs. J.I.G.M. Sanders te Eindhoven;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad;</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. C.C. Meijer, voorzitter, mr. W.A.H. Melissen en mr. A.W.H. Vink, raadsheren, en mr. drs. G. Boon RA en mr. drs. F. Marring RA, raden, in tegenwoordigheid van mr. N.E.M. Keereweer, griffier, en in het openbaar uitgesproken door mr. A.W.H. Vink op 15 december 2025.  </para>
+    </parablock>
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>

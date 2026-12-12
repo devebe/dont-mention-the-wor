@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBDHA:2022:3234</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T20:06:12</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-04-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Den_Haag" scheme="overheid.RechterlijkeMacht">Rechtbank Den Haag</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2022-03-31</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">9598103 / 21-50775</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Den Haag</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2022-0510</rdf:li>
+          <rdf:li>JAR 2022/128</rdf:li>
+          <rdf:li>Prg. 2022/209</rdf:li>
+          <rdf:li>Sdu Nieuws Arbeidsrecht 2022/204</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2022-0510</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBDHA:2022:3234">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBDHA:2022:3234</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2022-05-03T16:51:45</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-05-03</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBDHA:2022:3234 Rechtbank Den Haag , 31-03-2022 / 9598103 / 21-50775</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBDHA:2022:3234:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Toestemming opzegging arbeidsovk o.g.v. 7:669 lid 3 sub a BW. Cao-ontslagcie niet bevoegd verklaard t.a.v. ongebonden werknemer. UWV verklaart zich niet bevoegd, want werkgever heeft cao-ontslagcie ingesteld. Bevoegd forum? Ontbinding voor zover vereist.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBDHA:2022:3234:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold caps">Rechtbank DEN HAAG</bridgehead>
+    <para />
+    <parablock>
+      <para>Zittingsplaats ’s-Gravenhage</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>nv/cd</para>
+      <para>Zaaknr.: 9598103 RP VERZ 21-50775 </para>
+      <para>Uitspraakdatum: 31 maart 2022</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter in de zaak van:</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid<emphasis role="bold"> NN Personeel B.V., </emphasis></para>
+      <para>gevestigd en kantoorhoudende te Den Haag,</para>
+      <para>verzoekende partij,</para>
+      <para>verwerende partij in de tegenverzoeken,</para>
+      <para>verder te noemen: NN,</para>
+      <para>gemachtigde: mr. M.S.R. Dijkstra,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder]
+        </emphasis>, </para>
+      <para>wonende te [woonplaats] , </para>
+      <para>verwerende partij,</para>
+      <para>verzoekende partij in de tegenverzoeken,</para>
+      <para>verder te noemen: [werknemer] ,</para>
+      <para>gemachtigde: mevr. mr. M.A.M. Lem.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section role="procesverloop">
+    <title>
+      <nr>1</nr>Het procesverloop</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>NN heeft bij verzoekschrift, binnengekomen bij de griffie op 20 december 2021, een verklaring voor recht verzocht ten aanzien van de vraag of het UWV bevoegd was kennis te nemen van het door NN ten aanzien van [werknemer] ingediende ontslagverzoek. Daarnaast heeft NN voorwaardelijk – namelijk voor het geval de kantonrechter van oordeel is dat het UWV bevoegd was – verzocht de arbeidsovereenkomst tussen partijen op zo kort mogelijke termijn te ontbinden op grond van artikel 7:671b lid 1 sub b BW. [werknemer] heeft op 7 maart 2022 een verweerschrift ingediend. Het verweerschrift bevat tevens een aantal tegenverzoeken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <parablock>
+        <para>Op 11 maart 2022 heeft de mondelinge behandeling van het verzoek en de tegenverzoeken  plaatsgevonden. Hierbij zijn verschenen mr. Dijkstra voornoemd en                mr. C.I. Gofferjé, gemachtigden van NN, alsmede [werknemer] in persoon, bijgestaan door                mr. Lem voornoemd. </para>
+        <para>De griffier heeft aantekeningen gemaakt van wat partijen ter toelichting van hun standpunten naar voren hebben gebracht. Deze aantekeningen zijn, evenals de aan de zijde van NN overgelegde spreekaantekeningen, in het procesdossier gevoegd.  </para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <parablock>
+        <para>NN heeft werknemers in dienst ten behoeve van de in Nederland gevestigde </para>
+        <para>dochtermaatschappijen van de naamloze vennootschap NN Group N.V. (hierna: NN Group). </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [werknemer] , geboren op [geboortedag] 1961, is op 1 februari 1988 in dienst getreden bij (een rechtsvoorganger van) NN. De laatste functie die [werknemer] vervulde, is die van NL Procurement level 1, bij de afdeling Finance van NN Investment Partners (hierna: NNIP), onderdeel van de NN Group.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Op 15 oktober 2018 heeft NN Group bij NNIP de adviesaanvraag “Finance NL” ingediend. Kort gezegd had deze aanvraag ten doel om de focus van de afdeling Finance terug te brengen naar de kernactiviteiten: accounting en reporting. Als onderdeel van de herinrichting van de afdeling Finance is besloten dat de functie van [werknemer] zou komen te vervallen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De Ondernemingsraad van NNIP heeft op 29 november 2018 een positief advies uitgebracht op de adviesaanvraag van 15 oktober 2018, waarna de voorgenomen reorganisatie is doorgevoerd. Op de gevolgen van de reorganisatie zijn zowel het Sociaal Kader Reorganisatie NN 1 april 2017 tot en met 31 december 2018 (hierna: het SKR), als het Reorganisatiekader NN en Delta Lloyd (hierna: het RK) van toepassing verklaard. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>
+        [werknemer] is per 1 december 2018 boventallig verklaard. [werknemer] heeft hier bezwaar tegen gemaakt en heeft – na ongegrondverklaring van dit bezwaar – beroep ingesteld bij de Beroepscommissie Sociaal Plan van NN. Bij beslissing van 15 februari 2019 heeft de Beroepscommissie het beroep ongegrond verklaard. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <parablock>
+        <para>Op grond van artikel 3.1 van het SKR heeft [werknemer] in verband met de boventallig- </para>
+        <para>verklaring recht op een begeleidingsperiode van (in ieder geval) zes maanden. Ter </para>
+        <para>toelichting op deze begeleidingsperiode vermeldt het SKR:   </para>
+        <para>“Uitgangspunt van je begeleiding is ‘van werk naar werk’ waarbij NN de noodzakelijke instrumenten beschikbaar stelt. We verwachten van jou dat je actief mee werkt aan het verkrijgen van werk binnen of buiten NN”. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Na contact te hebben gehad met de mobiliteitsadviseur van NN heeft [werknemer] gekozen voor begeleiding door het externe bureau Randstad. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Op 25 maart 2019 heeft [werknemer] zich ziek gemeld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Op 2 juli 2019 heeft NN haar cao-ontslagcommissie verzocht toestemming te verlenen de arbeidsovereenkomst met [werknemer] op te zeggen. Deze toestemming is vervolgens verleend, waarna NN de arbeidsovereenkomst met [werknemer] heeft opgezegd op grond van artikel 7:669 lid 3 sub a BW. Deze opzegging is door NN uiteindelijk ingetrokken, omdat nadien is gebleken dat [werknemer] , anders dan de verwachting van de bedrijfsarts, niet binnen vier weken hersteld was.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>
+        [werknemer] is op 7 augustus 2020 hersteld gemeld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Bij beslissing van 8 januari 2021 heeft NN wederom toestemming verkregen van de cao-ontslagcommissie om de arbeidsovereenkomst met [werknemer] op te zeggen. NN heeft hierop de arbeidsovereenkomst opgezegd per 1 maart 2021. Op grond van het SKR heeft [werknemer] een beëindigingsvergoeding van € 149.312,01 bruto ontvangen.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>
+        [werknemer] heeft vervolgens een verzoekschrift ingediend, waarin hij de kantonrechter primair heeft verzocht de opzegging van NN te vernietigen, kort gezegd omdat de cao-ontslagcommissie ten aanzien van hem niet bevoegd was te beslissen op het ontslagverzoek. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Bij beschikking van 28 juli 2021 (ECLI:NL:RBDHA:2021:8371) heeft de kantonrechter geoordeeld dat de cao-ontslagcommissie niet bevoegd was om NN toestemming te verlenen voor het opzeggen van de arbeidsovereenkomst met [werknemer] en de opzegging van de arbeidsovereenkomst (wegens strijd met artikel 7:671 BW) vernietigd. De kantonrechter overwoog:</para>
+      <para />
+      <parablock>
+        <para>“(…) De kantonrechter komt met het voorgaande tot het oordeel dat de CAO NN niet is geïncorporeerd in de arbeidsovereenkomst tussen NN Personeel en [werknemer] . (…) De bevoegdheid van de CAO Ontslagcommissie kan door NN Personeel niet met succes op het tweede lid van artikel 7:671a BW worden gegrond, nu [werknemer] niet aan de CAO NN is gebonden waarin deze is aangewezen. (…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>bepalingen in het SP (of het SKR), of het Reglement cao-ontslagcommissie kunnen er niet voor zorgen dat een ongebonden werknemer, zoals [werknemer] , gebonden wordt aan een ontslagcommissie. Hetzelfde geldt voor de cao. Een bepaling in de CAO NN kan er evenmin voor zorgen dat een ongebonden werknemer, zoals [werknemer] , gebonden wordt aan een ontslagcommissie. (…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Uit het voorgaande volgt dat de kantonrechter van oordeel is dat de bevoegdheid van de CAO Ontslagcommissie om toestemming te verlenen voor het opzeggen van de arbeidsovereenkomst niet kan worden ontleend aan gebondenheid van [werknemer] aan de CAO NN, hetzij door incorporatie van die cao in zijn arbeidsovereenkomst, hetzij doordat hij anderszins gebonden is aan deze cao.(…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op grond van artikel 14 Wet CAO is NN personeel, zoals zij stelt, verplicht de CAO NN ook waar het [werknemer] betreft te volgen. Dat houdt echter nog niet in dat [werknemer] gebonden is aan de CAO NN. Het heeft ermee te maken dat NN Personeel geen onderscheid mag maken tussen gebonden en ongebonden werknemers. Bovendien is het niet zo dat er <emphasis role="italic">dus</emphasis> voor haar een onaanvaardbare situatie ontstaat bij het vragen om toestemming om de arbeidsovereenkomst met [werknemer] te mogen opzeggen, althans dat valt niet in te zien zonder nadere onderbouwing van NN Personeel. Zij had bijvoorbeeld de door haar genoemde onaanvaardbare situatie kunnen voorkomen, door de bepalingen van de cao over het instellen van een ontslagcommissie algemeen verbindend te laten verklaren. De verwijzing naar ECLI:NL:HR:2002:AF2166 (Bollemeijer/TPG Post) kan hier niet tot een ander oordeel leiden. De in die uitspraak aan de orde zijnde casus wijkt op essentiële punten af van de voorliggende situatie. Partijen hebben nooit over de bevoegdheid van de CAO Ontslagcommissie overeenstemming bereikt. Het is daarnaast niet duidelijk waarom zou moeten worden aangenomen dat de bij de instelling van de CAO Ontslagcommissie betrokken vakbonden, rekening hebben gehouden met de belangen van ongebonden werknemers, zoals [werknemer] . (…)”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>Op 2 augustus 2021 heeft NN het UWV toestemming gevraagd om de arbeidsovereenkomst met [werknemer] te mogen opzeggen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>NN heeft bij beroepschrift van 25 oktober 2021 hoger beroep ingesteld tegen de beschikking van de kantonrechter van 28 juli 2021. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>Het UWV heeft zich bij beslissing van 29 oktober 2021 niet bevoegd verklaard van het ontslagverzoek van NN kennis te nemen. Het UWV overwoog:</para>
+      <para />
+      <parablock>
+        <para>“(…) Nu in deze procedure niet ter discussie staat dat werkgever bij cao een onafhankelijke ontslagcommissie heeft ingesteld, dient werkgever niet het UWV, maar de cao-ontslagcommissie toestemming te vragen voor het ontslag van werknemer. Wij achten ons niet bevoegd en zullen daarom geen beslissing op de ontslagaanvraag nemen. (…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Dat werknemer, zoals de kantonrechter van de rechtbank Den Haag bij uitspraak van 28 juli 2021 (…) heeft geoordeeld niet gebonden is aan (een uitspraak van) de cao-ontslagcommissie maakt dit niet anders. De regering heeft dat tijdens de parlementaire behandeling van de Wwz als volgt toegelicht: “Het feit dat de werkgever gebonden is aan de cao waarmee een sectorale commissie is ingesteld is bepalend voor de te volgen rechtsgang. Het is immers de werkgever die om toestemming moet vragen voor opzegging van de arbeidsovereenkomst wegens het vervallen van een arbeidsplaats wegens bedrijfseconomische reden. Het enkele feit dat de werknemer niet direct, door lidmaatschap of algemeen verbindendverklaring gebonden is aan de cao doet daar niet aan af” (Kamerstukken II, vergaderjaar 2013/2014, 33 818, nr. 7, pagina 131-132).</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Dat dit in geval van ongebonden werknemers tot problemen kan leiden is door de regering onderkend. De regering heeft erop gewezen dat in de Wet op het algemeen verbindend en onverbindend verklaren van bepalingen van collectieve arbeidsovereenkomsten (Wet avv) de mogelijkheid is opgenomen om bepalingen van een cao over het instellen van een ontslagcommissie gedurende een termijn van vijf jaar algemeen verbindend te laten verklaren. Gedurende deze periode zijn ongebonden werkgevers en ongebonden werknemers onverkort gebonden aan de algemeen verbindend verklaarde cao-bepalingen. Deze oplossing voorziet echter niet in de situatie waarin sprake is van een ondernemings-cao. Deze cao kan immers niet algemeen verbindend worden verklaard. De regering gaat er in dat geval van uit dat partijen zich rekenschap zullen geven van de werking van het cao-recht en dit bij hun afwegingen betrekken om al dan niet tot instelling van een cao-commissie of afwijkende ontslagvolgorde te besluiten. Onderdeel hiervan is ook de beantwoording van de vraag of binnen een onderneming al dan niet gebruik wordt gemaakt van incorporatiebedingen in arbeidsovereenkomsten (…). </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Werkgever is in casu gebonden aan een ondernemings-cao en had bij de afweging tot instelling van een cao-ontslagcommissie van het voorgaande kennis kunnen nemen. Al met al betekent dit dat werkgever dus had kunnen weten dat dit ten aanzien van een ongebonden werknemer tot problemen zou kunnen leiden. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>We onderkennen dat de werkgever hierdoor in een lastige positie komt nu de kantonrechter de opzegging met toestemming van de cao-ontslagcommissie heeft vernietigd en UWV zich niet bevoegd verklaart. (…)”</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek en de tegenverzoeken</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <parablock>
+        <para>NN verzoekt te verklaren voor recht dat het UWV bevoegd is om NN toestemming te verlenen voor het opzeggen van de arbeidsovereenkomst met [werknemer] , ofwel voor recht te verklaren dat het UWV hiertoe niet bevoegd is. </para>
+        <para>Indien en voor zover de kantonrechter van oordeel is dat het UWV wel bevoegd was kennis te nemen van het ontslagverzoek, verzoekt NN de arbeidsovereenkomst met [werknemer] op grond van artikel 7:671b lid 1 sub b BW op zo kort mogelijke termijn te ontbinden, zonder toekenning van een vergoeding aan [werknemer] . Tot slot verzoekt NN [werknemer] te veroordelen in de kosten van het geding. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <parablock>
+        <para>Aan de gevorderde verklaring voor recht legt NN, kort samengevat, ten grondslag dat – in het geval de cao-ontslagcommissie niet bevoegd zou zijn – in elk geval het UWV bevoegd zou moeten zijn om kennis te nemen van het ontslagverzoek ten aanzien van [werknemer] . Als zowel de cao-commissie als het UWV niet bevoegd zijn  om kennis te nemen van het ontslagverzoek van [werknemer] , ontstaat immers een situatie, waarin NN nergens terecht kan voor het ontslag van [werknemer] . Dit kan nooit de bedoeling zijn geweest van de wetgever. </para>
+        <para>Voor het geval de kantonrechter tot het oordeel komt dat het UWV bevoegd was kennis te nemen van het ontslagverzoek, stelt NN zich op het standpunt dat de arbeidsovereenkomst dient te worden ontbonden wegens bedrijfseconomische omstandigheden (artikel 7:669 lid 3 sub a BW), als gevolg waarvan de functie van [werknemer] is komen te vervallen. Zijn functie was uniek en niet uitwisselbaar met enige andere functie binnen NN. </para>
+        <para>NN heeft daarnaast voldoende herplaatsingsinspanningen verricht en aannemelijk gemaakt dat [werknemer] binnen de organisatie van NN niet kan worden herplaatst. Van enig opzegverbod is geen sprake. Tot slot wijst NN op het feit dat [werknemer] in maart 2021 al een ontslagvergoeding heeft ontvangen, zodat geen aanleiding bestaat hem een aanvullende (billijke) vergoeding toe te kennen. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De tegenverzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>
+        [werknemer] verzoekt NN te veroordelen tot betaling van een bedrag van € 18.269,12 bruto en van € 27.403,68 bruto, te vermeerderen met de wettelijke rente vanaf de dag van het verweerschrift tot de dag der algehele voldoening. Meer subsidiair verzoekt [werknemer] :</para>
+      <orderedlist numeration="arabic">
+        <listitem>
+          <para>te verklaren voor recht dat NN ten opzichte van [werknemer] toerekenbaar tekort geschoten is in de nakoming van de arbeidsovereenkomst ex artikel 7:686 BW, door aan [werknemer] eenzijdig de werkzaamheden behorend bij zijn functie per 1 december 2019 te ontnemen, en NN verplicht is de (inkomens- en pensioen)schade die [werknemer] dientengevolge lijdt aan hem te vergoeden;</para>
+        </listitem>
+        <listitem>
+          <para>te verklaren voor recht dat de door [werknemer] te lijden (inkomens- en pensioen)schade dient te worden berekend uitgaande van de fictieve situatie dat [werknemer] vanaf datum ontbinding arbeidsovereenkomst tot aan zijn pensioenleeftijd in dienst van NN zou zijn gebleven, en derhalve over de periode tot 1 februari 2028;</para>
+        </listitem>
+        <listitem>
+          <para>NN te veroordelen om aan [werknemer] te voldoen de door hem geleden en nog te lijden inkomens- en pensioenschade, nader op te maken bij staat;</para>
+        </listitem>
+        <listitem>
+          <para>NN te veroordelen om aan [werknemer] te vergoeden alle kosten (van rechtsbijstand) die [werknemer] vanaf 1 december 2019 heeft moeten maken ter zake het vaststellen van de aansprakelijkheid van NN en de vaststelling van de dientengevolge door hem geleden en nog te lijden schade, nader op te maken bij staat;</para>
+        </listitem>
+        <listitem>
+          <para>NN te veroordelen in de kosten van deze procedure. </para>
+        </listitem>
+      </orderedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <parablock>
+        <para>Kort samengevat legt [werknemer] hieraan ten grondslag dat zijn werkzaamheden in de functie van Junior Services Officer/Procurement 1 niet, althans niet geheel zijn vervallen, zodat hij aanspraak kan maken op voortzetting van zijn werkzaamheden. </para>
+        <para>NN heeft [werknemer] evenwel eenzijdig alle werkzaamheden ontnomen, waarmee NN tekort is geschoten in één van de kernprestaties van de arbeidsovereenkomst. [werknemer] lijdt hierdoor inkomens- en pensioenschade. </para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Het verweer</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <parablock>
+        <para>
+          [werknemer] verweert zich tegen het verzoek van NN en voert daartoe – samengevat – het volgende aan. </para>
+        <para>Primair stelt [werknemer] zich op het standpunt dat NN geen enkel rechtens relevant belang heeft bij de onderhavige procedure, omdat het gerechtshof Den Haag eerst een oordeel moet vellen over de vraag of de cao-ontslagcommissie bevoegd is. Door dit oordeel niet af te wachten en het onderhavige verzoek in te dienen, maakt NN misbruik van recht. Ook handelt NN hiermee in strijd met de eisen van redelijkheid en billijkheid of (ongeschreven) zorgvuldigheidnormen, alsmede met de eisen van een goede procesorde. </para>
+        <para>Verder verwijst [werknemer] naar de inhoud van de Kamerstukken I en II, 33818. De regering merkt hierin op dat de bepalingen van een ondernemings-cao (zoals die van NN) niet algemeen verbindend kunnen worden verklaard en dat cao-partijen zich rekenschap moeten geven van de werking van het cao-recht bij de afweging om al dan niet over te gaan tot instelling van cao-commissie of afwijkende ontslagvolgorde. Onderdeel hiervan is ook de vraag of binnen een onderneming gebruik wordt gemaakt van incorporatiebedingen in arbeidsovereenkomsten. Kennelijk heeft NN dit niet gedaan, althans een bewust risico genomen op dit punt. NN heeft zichzelf dan ook in deze situatie met de cao-ontslagcommissie gebracht. Bovendien kan NN wel degelijk komen tot een einde van het dienstverband van ongebonden werknemers, namelijk door het sluiten van een beëindigingsovereenkomst. Gelet op het voorgaande is [werknemer] van mening dat NN hem opnieuw ten onrechte in een procedure heeft betrokken, als gevolg waarvan hij schade lijdt, in de vorm van onnodig gemaakte proceskosten. NN dient de door hem gemaakte kosten in de UWV procedure en de onderhavige procedure te vergoeden. Deze kosten bedragen in totaal € 9.719,33. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Ten aanzien van het verzoek tot ontbinding verwijst [werknemer] naar het door hem in de UWV-procedure gevoerde verweer. Verder wijst [werknemer] op het feit dat hij conform het SKR recht heeft op een begeleidingsperiode van ten minste zes maanden. Aangezien [werknemer] van 25 maart 2019 tot 7 augustus 2020 arbeidsongeschikt is geweest en thans ook sprake is van arbeidsongeschiktheid, is hij niet in staat geweest het begeleidingstraject te doorlopen. NN heeft het UWV dan ook prematuur om toestemming gevraagd. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">In de tegenverzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Op het verweer van NN wordt hierna, voor zover van belang, nader ingegaan. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>Het gaat in deze zaak allereerst om de vraag of het UWV zich terecht niet bevoegd heeft verklaard ten aanzien van het door NN op 2 augustus 2021 voor [werknemer] ingediende ontslagverzoek. Indien de kantonrechter van oordeel is dat het UWV wel bevoegd was van het ontslagverzoek kennis te nemen, ligt vervolgens de vraag voor of de arbeidsovereenkomst tussen partijen moet worden ontbonden op grond van bedrijfseconomische omstandigheden. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Bevoegdheid UWV</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>De vraag of het UWV bevoegd is van het ontslagverzoek kennis te nemen, moet </para>
+      <para />
+      <parablock>
+        <para>worden beoordeeld aan de hand van de bijzondere en specifieke feiten en omstandigheden van dit geval.</para>
+        <para>In dat kader is van belang dat de kantonrechter te Den Haag bij beschikking van 28 juli 2021 heeft geoordeeld dat de cao-ontslagcommissie ten aanzien van [werknemer] niet bevoegd was toestemming te verlenen voor het opzeggen van de arbeidsovereenkomst en dat NN van deze beschikking in hoger beroep is gekomen. De beschikking van de kantonrechter is een declaratoire beschikking en zolang die beschikking niet in hoger beroep is vernietigd moet de kantonrechter in deze procedure van hetgeen in die beschikking is beslist en van de gevolgen daarvan uitgaan. De mondelinge behandeling in hoger beroep is gepland op 1 april 2022. </para>
+        <para>Daarnaast is van belang dat het UWV zich op 29 oktober 2021 niet bevoegd heeft verklaard om kennis te nemen van het door NN ingediende ontslagverzoek, vanwege het feit dat NN een onafhankelijke cao-ontslagcommissie heeft ingesteld. Een en ander leidt inderdaad bij deze stand van zaken tot een situatie dat NN in verband met de toetsing van het ontslag van [werknemer] nergens terecht kan.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>Ook in het geval het gerechtshof Den Haag de beschikking van de kantonrechter van 28 juli 2021 bekrachtigt, leidt dit dus tot een situatie waarin NN voor het ontslag van [werknemer] zowel niet bij de cao-ontslagcommissie noch bij het UWV terecht kan. Dat zou leiden tot een situatie dat NN de arbeidsovereenkomst met een niet aan een cao gebonden werknemer als [werknemer] niet zou kunnen beëindigen op grond van bedrijfseconomische redenen, anders dan door het sluiten van een ontbindingsovereenkomst. Naar het oordeel van de kantonrechter is hiermee het belang van NN bij de onderhavige procedure voldoende gebleken en is het niet zo, zoals [werknemer] aanvoert, dat NN hiermee misbruik van recht maakt. Ook is geen sprake van handelen in strijd met de eisen van redelijkheid en billijkheid, de (ongeschreven) zorgvuldigheidnormen of de eisen van een goede procesorde.    </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>Op zichzelf is juist dat NN – veronderstellende dat de cao-ontslagcommissie onbevoegd is – wellicht had kunnen voorkomen dat zij in deze situatie terecht zou komen, bijvoorbeeld door het met [werknemer] (opnieuw) overeenkomen van een (dynamisch) incorporatiebeding. Maar gedane (of niet gedane) zaken nemen geen keer. Dit neemt echter niet weg, dat NN als werkgever hoe dan ook bij een bevoegd forum terecht moet kunnen om een ontslag wegens bedrijfseconomische redenen af te dwingen. Voor zover [werknemer] aanvoert dat NN het dienstverband met ongebonden werknemers ook bij onbevoegdheid van de cao-ontslagcommissie en het UWV tot een einde kan brengen, namelijk door middel van een beëindigingsovereenkomst, gaat [werknemer] eraan voorbij dat dit veronderstelt dat partijen hierover overeenstemming kunnen bereiken. Echter, indien deze overeenstemming er niet is – zoals in dit geval – moet NN, als gezegd, het ontslagverzoek wegens bedrijfseconomische omstandigheden ter beoordeling kunnen voorleggen en dat is onder deze omstandigheden               – waarin op grond van de beschikking van de kantonrechter van 28 juli 2021 de cao-ontslagcommissie ten aanzien van [werknemer] niet bevoegd is verklaard – aan het UWV.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <parablock>
+        <para>Gelet op het voorgaande kan NN worden ontvangen in haar verzoek tot ontbinding van de arbeidsovereenkomst (artikel 7:671b lid 1 sub b BW) en heeft zij geen belang bij de door haar verzochte verklaring voor recht ten aanzien van de (on)bevoegdheid van het UWV. Het verzoek zal op dit punt dan ook worden afgewezen. </para>
+        <para>Voorafgaand aan de verdere beoordeling van het verzoek van NN merkt de kantonrechter op dat het – in geval van toewijzing van het verzoek – een ontbinding ‘voor zover vereist’ betreft. Als het gerechtshof Den Haag in hoger beroep immers beslist dat de cao-ontslagcommissie NN wel bevoegd was toestemming te verlenen voor het opzeggen van de arbeidsovereenkomst met [werknemer] , dan is de arbeidsovereenkomst al tot een einde gekomen.  </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Verzoek tot ontbinding arbeidsovereenkomst</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>NN heeft het verzoek tijdig ingediend, nu het is ontvangen binnen twee maanden na de dag waarop de toestemming door het UWV is geweigerd, althans het UWV zich niet bevoegd heeft verklaard.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <parablock>
+        <para>Op zichzelf is niet in geschil dat [werknemer] momenteel arbeidsongeschikt is. Wel verschillen partijen van mening over de vraag op welk moment [werknemer] ziek is geworden. </para>
+        <para>Bij arrest van 18 februari 2022 heeft de Hoge Raad (ECLI:NL:HR:2022:276) overwogen dat een opzegverbod wegens ziekte niet in de weg staat aan ontbinding, in het geval de werknemer arbeidsongeschikt is geworden in de periode gelegen tussen de ontslagaanvraag bij het UWV en het verzoek om ontbinding aan de kantonrechter. </para>
+        <para>In dit geval is de ontslagaanvraag bij het UWV op 2 augustus 2021 ingediend en heeft NN  onweersproken gesteld dat zij pas op 13 september 2021, via het verweerschrift van [werknemer] , op de hoogte is geraakt van zijn arbeidsongeschiktheid. [werknemer] heeft zich namelijk niet (eerder) via de bij NN geldende procedures ziekgemeld, aldus NN. [werknemer] heeft hierop geen nadere feiten en omstandigheden aangevoerd ter onderbouwing van zijn verweer, dat hij al vanaf 6 juli 2021 arbeidsongeschikt is. De kantonrechter gaat dan ook uit van 13 september 2021 als eerste ziektedag. Gelet op hetgeen hiervoor is overwogen is het opzegverbod tijdens ziekte dus niet van toepassing.  </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <para>Uit artikel 7:669 lid 1 BW volgt dat een arbeidsovereenkomst alleen kan worden ontbonden indien daar een redelijke grond voor is en herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt. In artikel 7:669 lid 3 onderdeel a BW is als redelijke grond genoemd: <emphasis role="italic">‘het vervallen van arbeidsplaatsen als gevolg van de beëindiging van de werkzaamheden van de onderneming of het, over een toekomstige periode van ten minste 26 weken bezien, noodzakelijkerwijs vervallen van arbeidsplaatsen als gevolg van het wegens bedrijfseconomische omstandigheden treffen van maatregelen voor een doelmatige bedrijfsvoering’</emphasis>. NN heeft deze grond aan haar verzoek ten grondslag gelegd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.9.</nr>
+      <parablock>
+        <para>Uit de Memorie van Toelichting (Kamerstukken II 2013/14, 33 818, nr. 3) volgt dat (i) de rechter het verzoek moet toetsen aan dezelfde (wettelijke) criteria als het UWV doet, (ii) de werkgever aannemelijk zal moeten maken dat de beslissing die aan het verval van arbeidsplaatsen ten grondslag ligt, noodzakelijk is in het belang van een doelmatige bedrijfsvoering en (iii) er ruimte moet zijn voor de werkgever om dergelijke beslissingen te nemen. De werkgever moet zijn onderneming zo kunnen inrichten dat het voortbestaan ervan ook op langere termijn verzekerd is. Bij de toetsing van die beslissing van de werkgever past dan ook een zekere mate van terughoudendheid van de rechter. </para>
+        <para>Gelet op de hiervoor onder (i) genoemde voorwaarde toetst de kantonrechter dus onder meer aan de Ontslagregeling (de nadere regels als bedoeld in artikel 7:671a lid 8 BW).    </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Redelijke grond</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.10.</nr>
+      <para>NN stelt zich op het standpunt dat – conform de adviesaanvraag (zie 2.3) – is besloten de focus van de afdeling Finance van NNIP terug te brengen naar de kernactiviteiten: accounting en reporting. Binnen de afdeling Finance was een aantal activiteiten ondergebracht die geen bijdrage leveren aan deze kernactiviteiten, waaronder de functie van [werknemer] , die was ingedeeld in de functiefamilie Procurement op Level 1. In het kader van deze functie vervulde [werknemer] velerlei kleinere taken, waaronder het verzorgen van drukwerk, relatiegeschenken en materialen voor afdelingsuitjes, het maken van portretfoto’s van medewerkers voor het intranet van NNIP en het assisteren bij evenementen. In belangrijke mate assisteerde [werknemer] daarbij de werknemers die primair verantwoordelijk zijn voor het uitvoeren van deze zaken, zoals de secretaresses van de afdeling Finance. NNIP heeft uit kostenoverwegingen besloten dat de positie van [werknemer] kwam te vervallen per 1 december 2018. Dit betekende dat de medewerkers die in de eerste plaats verantwoordelijk zijn voor de uitvoering van deze zaken, de taken voortaan zelf uitvoeren. Daarnaast werd een aantal van de activiteiten die [werknemer] verrichtte, ook al verricht door medewerkers van de afdeling Distribution &amp; Marketing. NNIP vond het echter wenselijk om de marketingactiviteiten centraal te beleggen en niet afzonderlijk per afdeling. De taken van [werknemer] met een marketingaspect zijn daarom bij de afdeling Distribution                &amp; Marketing van NNIP belegd, aldus NN. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.11.</nr>
+      <parablock>
+        <para>
+          [werknemer] voert samengevat aan dat hij per 1 april 2009 aan de slag is gegaan als Evenementen Coördinator, waarbij hij zich binnen de afdeling Marketing (van een rechtsvoorganger van NN) voor 50% bezig hield met daaraan gerelateerde werkzaamheden. De overige tijd was [werknemer] verantwoordelijk voor al het print- en drukwerk (30%), budgetbewaking van events (10%) en voor abonnementen van Marketing &amp; Communicatie (10%). Per 1 januari 2011 is [werknemer] benoemd in de functie van Junior Services Officer, team Services, afdeling Marketing Operations in Den Haag. Twee jaar later is de functie van [werknemer] verplaatst naar de Event Desk van de afdeling Sales Strategy &amp; Management en in 2015 vervolgens naar de afdeling Finance. Dit laatste had enkel te maken met communicatieproblemen tussen [werknemer] en zijn leidinggevende. Daarom is overeengekomen dat [werknemer] zijn eigen werkzaamheden voortaan fysiek op de afdeling van Finance zou gaan verrichten en dit heeft hij ook gedaan. In 2017 heeft NN Group opdracht gegeven (aan Hay Korn Ferry) om een geheel nieuw functiehuis binnen NN Group door te voeren. Als gevolg hiervan is de functienaam van de functie van [werknemer] gewijzigd in NL Procurement 1. Gelet op de functiebeschrijvingen van de functies Marketing Communicatie Operations en Marketing &amp; Customer Journey had de functie van [werknemer] echter in één van deze twee functies moeten worden gewijzigd. NNIP heeft dit (vermoedelijk bewust) nagelaten. </para>
+        <para>De werkzaamheden van [werknemer] , althans die behorend bij de functie Junior Service Officer/NL Procurement Level 1, zijn niet komen te vervallen, maar volledig toebedeeld aan 1,2 fte Marketing Communicatie Operations en aan drie nieuwe medewerkers die in de functie Marketing Customer Journey zijn benoemd, aldus [werknemer] . </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.12.</nr>
+      <para>In zijn verweer legt [werknemer] sterk de nadruk op de diverse functies die hij bij (de rechtsvoorgangers van) NN heeft vervuld en de bijbehorende werkzaamheden. De meest recente punten die hij aanstipt zijn zijn verplaatsing naar de afdeling Finance in 2015 en het in 2017 indelen van zijn functie in de functiefamilie Procurement. Gesteld noch gebleken is echter dat [werknemer] tegen beide wijzigingen bezwaar heeft gemaakt. Weliswaar voert [werknemer] aan dat hij over de wijziging van zijn functie(naam) naar NL Procurement 1 vragen heeft gesteld aan zijn destijds leidinggevende, maar dit is iets anders dan het maken van officieel bezwaar tegen het onderbrengen van zijn functie in een andere functiefamilie. Voor zover [werknemer] dus aanvoert dat hij – gelet op de inhoud van zijn werkzaamheden – ten onrechte in deze functie is geplaatst en dat zijn functie had moeten worden gewijzigd in die van Marketing Communicatie Operations dan wel Marketing &amp; Customer Journey, zal de kantonrechter hieraan voorbij gaan.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.13.</nr>
+      <para>Voor de vraag of [werknemer] terecht boventallig is verklaard, dient te worden beoordeeld of de werkzaamheden die hij feitelijk vervulde in de functie NL Procurement Level 1 zijn komen te vervallen, dan wel op andere wijze in de organisatie zijn belegd. [werknemer] heeft in dit verband niet, althans onvoldoende gemotiveerd betwist dat hij de door NN genoemde feitelijke werkzaamheden (zoals het verzorgen van drukwerk en relatiegeschenken) in het kader van deze functie heeft uitgevoerd. Juist is, dat een deel van deze werkzaamheden is blijven bestaan binnen de organisatie van NN. Naar het oordeel van de kantonrechter heeft NN echter in voldoende mate onderbouwd dat deze werkzaamheden op andere plaatsen in de organisatie van NN op andere wijze zijn belegd en dat de overige werkzaamheden zijn komen te vervallen, met als gevolg dat de functie van [werknemer] binnen de afdeling Finance is komen te vervallen. Als ondernemer heeft NN (binnen bepaalde grenzen) ook de beleidsvrijheid om haar organisatie (uit kostenoverwegingen en/of efficiency) op een andere wijze in te richten. Anders dan [werknemer] kennelijk meent, is voor de beoordeling niet relevant dat NNIP per 1 januari 2022 zou zijn overgenomen door Goldman Sachs. Verder heeft NN onweersproken gesteld dat de functie van [werknemer] niet uitwisselbaar is met enige andere functie binnen NN, zodat van afspiegeling geen sprake is (geweest).   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.14.</nr>
+      <para>Gelet op hetgeen hiervoor is overwogen komt de kantonrechter tot het oordeel dat er sprake is van het vervallen van de arbeidsplaats van [werknemer] als gevolg van het treffen van maatregelen wegens bedrijfseconomische redenen ten behoeve van een doelmatiger bedrijfsvoering. Dit levert een redelijke grond voor ontbinding op, zoals bedoeld in artikel 7:669 lid 3, onderdeel a BW. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Herplaatsing en de begeleidingsperiode</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.15.</nr>
+      <parablock>
+        <para>Vervolgens ligt de vraag voor of herplaatsing van [werknemer] , binnen een redelijke termijn, al dan niet met behulp van scholing, in een andere passende functie mogelijk is of in de rede ligt. De vraag of dit mogelijk is, moet worden beoordeeld aan de hand van de criteria als genoemd in de artikelen 9 en 10 van de Ontslagregeling.</para>
+        <para>Verder is van belang dat in artikel 3.1 van het SKR is bepaald dat [werknemer] recht heeft op een begeleidingsperiode van zes maanden. Hiertoe wordt zo snel mogelijk (na het bekend worden van de boventalligheid) contact opgenomen door het begeleidingsteam en wordt samen met een adviseur van dat team een plan van aanpak gemaakt (artikel 3.3 van het SKR). Vervolgens kan bijvoorbeeld een outplacementbureau worden ingeschakeld, zoals in het geval van [werknemer] ook is gebeurd. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.16.</nr>
+      <para>Hoewel [werknemer] aanvoert dat nergens uit blijkt dat NN heeft gedaan wat mogelijk was om hem te herplaatsen binnen NNIP dan wel het concern, blijkt het tegendeel al uit de door NN overgelegde e-mailberichten. Zo is kort na het indienen van de adviesaanvraag in oktober 2018 al verzocht na te gaan of voor [werknemer] een vacature beschikbaar was binnen NN Group en is eenzelfde verzoek in augustus 2021 opnieuw gedaan. Ook blijkt uit de overgelegde e-mailberichten dat partijen in oktober en november 2018 hebben gesproken over de mogelijkheden en de te nemen stappen. Dit heeft er uiteindelijk in geresulteerd dat [werknemer] – nadat hij definitief boventallig was geworden – een traject is gestart bij Randstad, waarvoor het intakegesprek heeft plaatsgevonden op 20 februari 2019. NN heeft in dit verband onweersproken gesteld dat het enige tijd in beslag heeft genomen voordat [werknemer] het zoekprofiel had ingevuld, op basis waarvan naar passende (interne en externe) vacatures kon worden gezocht en hij zijn cv had toegestuurd. Het cv van [werknemer] is vervolgens voorgelegd aan het Hoofd Recruitment NN Group met het verzoek na te gaan of er passende vacatures voor [werknemer] voorhanden waren of verwacht werden. Dit bleek niet zo te zijn. Dat NN zich niet zou hebben ingespannen om [werknemer] in een passende functie te plaatsen, is dus niet juist. Ook in het kader van de door NN ingediende ontslagaanvragen en de onderhavige procedure heeft NN voldoende toegelicht dat zij de mogelijkheden tot herplaatsing in een passende vacature, binnen een redelijke termijn, heeft onderzocht. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.17.</nr>
+      <parablock>
+        <para>
+          [werknemer] heeft nog aangevoerd dat de begeleidingsperiode geen aanvang heeft genomen, omdat door hem geen plan van aanpak is ondertekend. In het SKR is het ondertekenen van een plan van aanpak echter niet als voorwaarde gesteld voor het starten van de begeleidingsperiode. Uit hoofdstuk 3 van het SKR volgt dat deze start op het moment dat de werknemer boventallig is verklaard, in dit geval dus 1 december 2018. </para>
+        <para>De begeleidingsperiode is per 25 maart 2019 opgeschort vanwege de arbeidsongeschiktheid van [werknemer] . NN heeft onweersproken gesteld dat zij [werknemer] , nadat hij op 7 augustus 2020 weer arbeidsgeschikt was verklaard, heeft geïnformeerd dat de begeleidingsperiode weer kon worden hervat per 24 augustus 2020 en dat hij daartoe contact kon opnemen met de mobiliteitsadviseur van NN of met Randstad, hetgeen hij vervolgens niet heeft gedaan. Dit betekent echter niet, dat deze periode niet meetelt als begeleidingsperiode. [werknemer] heeft ook geen feiten en omstandigheden aangevoerd, op basis waarvan kan worden geconcludeerd dat hij niet in staat was de begeleidingsperiode weer te hervatten. Voor zover [werknemer] heeft aangevoerd dat NN het UWV prematuur om toestemming heeft gevraagd om de arbeidsovereenkomst op te zeggen, omdat zij de begeleidingsperiode van 6 tot 9 maanden (in het geval van verlenging) had moeten afwachten, geldt dat deze periode gelet op het voorgaande al ruimschoots was verstreken. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.18.</nr>
+      <para>Conclusie is dat de kantonrechter het verzoek van NN zal toewijzen en dat de arbeidsovereenkomst met toepassing van artikel 7:671b lid 9, onderdeel a, BW                             – voor zover nog vereist – zal worden ontbonden met ingang van 1 juni 2022. Dat is de datum waarop de arbeidsovereenkomst bij regelmatige opzegging zou zijn geëindigd, verminderd met de duur van deze procedure.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De tegenverzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.19.</nr>
+      <para>
+        [werknemer] heeft nog verzocht NN te veroordelen tot betaling van een bedrag van                 € 18.269,12 bruto en van € 24.403,68 bruto. Deze bedragen zijn echter op geen enkele wijze onderbouwd, zodat dit verzoek alleen daarom al dient te worden afgewezen. Voor zover deze bedragen zien op een billijke vergoeding, als bedoeld in artikel 7:682 lid 1 sub b BW, geldt dat dit verzoek ook al is gedaan in de ‘artikel 7:681 BW procedure’ waarvan thans hoger beroep is ingesteld. Of grond is voor toekenning van een dergelijke vergoeding, dient aldus in die procedure te worden beoordeeld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.20.</nr>
+      <para>Meer subsidiair heeft [werknemer] een aanvullende schadevergoeding verzocht omdat NN hem – in strijd met de inhoud van de arbeidsovereenkomst – eenzijdig alle werkzaamheden behorende bij de functie Junior Services Officer / Procurement 1 heeft ontnomen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.21.</nr>
+      <para>Los van de vraag of het mogelijk is om op grond van artikel 7:686 BW een aanvullende schadevergoeding te verzoeken, waarbij het daaraan ten grondslag gelegde feitencomplex gelijk is aan de verzoeken die zijn gedaan in de ‘7:681 BW procedure’ tussen partijen, is de kantonrechter van oordeel dat in dit geval geen grond bestaat voor toewijzing van dit verzoek. Gelet op hetgeen hiervoor is overwogen heeft NN [werknemer] namelijk terecht boventallig verklaard per 1 december 2018. Dit betekent dat de functie van [werknemer] per die datum is vervallen en dat NN niet langer verplicht was om hem in staat te stellen de bij deze functie behorende werkzaamheden uit te voeren. Het verzoek tot toekenning van een aanvullende schadevergoeding wordt dan ook afgewezen, evenals de in dit verband gevorderde verklaringen voor recht. Daarmee zullen alle tegenverzoeken van [werknemer] worden afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.22.</nr>
+      <parablock>
+        <para>
+          [werknemer] heeft verzocht NN te veroordelen tot betaling van de door hem gemaakte proceskosten in de UWV procedure en de onderhavige procedure, omdat NN hem ten onrechte in deze procedures heeft betrokken. Zoals hiervoor is overwogen, is (samengevat) van misbruik van recht dan wel het onnodig voeren van deze procedure niet gebleken. De kantonrechter zal het verzoek op dit punt dan ook afwijzen. </para>
+        <para>Wel is de kantonrechter van oordeel dat het redelijk is dat partijen in deze procedure ieder hun eigen proceskosten dragen en de kantonrechter zal aldus beslissen</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">in  het inleidende verzoek </emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>6.1.</nr>
+      <para>ontbindt – voor zover de opzegging van de arbeidsovereenkomst per 1 maart 2021 geen effect heeft gesorteerd – de arbeidsovereenkomst tussen partijen met ingang van 1 juni 2022;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.2.</nr>
+      <para>wijst af het meer of anders verzochte; </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">in de tegenverzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.3.</nr>
+      <para>wijst de verzoeken af; </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">in alle verzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.4.</nr>
+      <para>bepaalt dat iedere partij de eigen proceskosten draagt.</para>
+      <para />
+      <para />
+      <parablock>
+        <para>Deze beschikking is gewezen door mr. C.W.D. Bom, kantonrechter en op 31 maart 2022 in het openbaar uitgesproken in aanwezigheid van de griffier. </para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

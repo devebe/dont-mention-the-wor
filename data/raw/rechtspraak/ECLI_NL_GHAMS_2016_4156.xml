@@ -1,0 +1,735 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2016:4156</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T00:18:13</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2016-10-19</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2016-10-19</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.194.151/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=25&amp;g=2015-01-01">Wet op de ondernemingsraden 25</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=26&amp;g=2013-01-01">Wet op de ondernemingsraden 26</dcterms:references>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>JONDR 2016/1063</rdf:li>
+          <rdf:li>AR 2016/3027</rdf:li>
+          <rdf:li>ARO 2016/173</rdf:li>
+          <rdf:li>Ondernemingsrecht 2017/10 met annotatie van J.J.M. van Mierlo</rdf:li>
+          <rdf:li>RO 2017/4</rdf:li>
+          <rdf:li>TRA 2017/9 met annotatie van I. Zaal</rdf:li>
+          <rdf:li>AR 2017/1400</rdf:li>
+          <rdf:li>AR 2017/1407</rdf:li>
+          <rdf:li>AR 2017/1399</rdf:li>
+          <rdf:li>JIN 2017/26 met annotatie van S.F.H. Jellinghaus, M. Milbou</rdf:li>
+          <rdf:li>JAR 2016/278 met annotatie van mr. E.H. Damen</rdf:li>
+          <rdf:li>JOR 2017/63 met annotatie van mr. R.G.J. de Haan</rdf:li>
+          <rdf:li>OR-Updates.nl 2016-0274</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2016:4156">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2016:4156</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2016-10-19T15:18:33</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2016-10-19</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2016:4156 Gerechtshof Amsterdam , 19-10-2016 / 200.194.151/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2016:4156:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK. Adviesrecht van de ondernemingsraad. Besluit adviesopdracht betreffende overdracht van de zeggenschap over de onderneming kennelijk onredelijk; intrekking bevolen; voorzieningen toegewezen; voorlopige voorzieningen afgewezen.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2016:4156:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>beschikking</para>
+    <para>___________________________________________________________________ </para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.194.151/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 19 oktober 2016</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">de ONDERNEMINGSRAAD VAN SEAWAY HEAVY LIFTING ENGINEERING B.V.</emphasis>, </para>
+      <para>gevestigd te Zoetermeer,</para>
+      <para>
+        <emphasis role="bold">VERZOEKER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. H.T. ten Have</emphasis>, kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SEAWAY HEAVY LIFTING ENGINEERING B.V.</emphasis>,</para>
+      <para>gevestigd te Zoetermeer,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid </para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SHL HOLDING NL B.V.</emphasis>,</para>
+      <para>gevestigd te Zoetermeer,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTERS</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. F.G. Defaix </emphasis>en<emphasis role="bold"> mr. E.K.W. van Kampen</emphasis>, </para>
+      <para>beiden kantoorhoudende te Rotterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <para>3. de vennootschap naar het recht van Cyprus</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SEAWAY HEAVY LIFTING HOLDING LIMITED</emphasis>,</para>
+      <para>gevestigd te Limassol, Cyprus,</para>
+    </parablock>
+    <para>4. de vennootschap naar het recht van Cyprus</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">K&amp;S BALTIC OFFSHORE (CYPRUS) LIMITED</emphasis>,</para>
+      <para>gevestigd te Limassol, Cyprus,</para>
+    </parablock>
+    <para>5. de vennootschap naar het recht van Gibraltar</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">ACERGY (GIBRALTAR) LIMITED</emphasis>,</para>
+      <para>gevestigd te Gibraltar,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTERS</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. K. van Kranenburg-Hanspians</emphasis>, kantoorhoudende te Amsterdam.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>In het vervolg zullen partijen en andere (rechts)personen (ook) als volgt worden aangeduid: </para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>verzoeker met de Ondernemingsraad;</para>
+        </listitem>
+        <listitem>
+          <para>verweersters sub 1 met SHL Engineering;</para>
+        </listitem>
+        <listitem>
+          <para>verweerster sub 2 met SHL Holding;</para>
+        </listitem>
+        <listitem>
+          <para>verweersters sub 1 en 2 gezamenlijk (ook) met de Nederlandse vennootschappen;  </para>
+        </listitem>
+        <listitem>
+          <para>verweerster sub 3 met SHL Holding Cyprus; </para>
+        </listitem>
+        <listitem>
+          <para>verweerster sub 4 met K&amp;S Cyprus;</para>
+        </listitem>
+        <listitem>
+          <para>verweerster sub 5 met Acergy;</para>
+        </listitem>
+        <listitem>
+          <para>verweersters sub 3 tot en met 5 met de buitenlandse vennootschappen;</para>
+        </listitem>
+        <listitem>
+          <para>verweersters sub 4 en 5  met de aandeelhouders;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [A] met [A] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [B] met [B] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [C] met [C] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [D] met [D] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [E] met [E] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [F]  met [F] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [G] met [G] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [H] met [H] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [I] met [I] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [J] met [J] ;</para>
+        </listitem>
+        <listitem>
+          <para>
+            [K] met [K] ;</para>
+        </listitem>
+        <listitem>
+          <para>Goldman Sachs International met Goldman Sachs of GSI.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>De Ondernemingsraad heeft bij op 27 juni 2016 ter griffie van de Ondernemingskamer ingekomen verzoekschrift met producties de Ondernemingskamer verzocht, bij beschikking voor zover mogelijk uitvoerbaar bij voorraad, voor recht te verklaren dat verweersters in redelijkheid niet hebben kunnen komen tot het besluit dat op 26 mei 2016 aan de Ondernemingsraad bekend is gemaakt met betrekking tot het geven van een adviesopdracht aan Goldman Sachs over een mogelijke aandelenoverdracht van de aandelen die K&amp;S Cyprus en Acergy houden in SHL Holding Cyprus. De Ondernemingsraad heeft tevens verzocht bij wijze van een voorziening, tevens bij wijze van een voorlopige voorziening, verweersters te gebieden voornoemd besluit in te trekken en de gevolgen daarvan ongedaan te maken en hen te verbieden handelingen te verrichten of te doen verrichten ter uitvoering van het besluit. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>De Nederlandse vennootschappen hebben bij op 4 augustus 2016 ter griffie van de Ondernemingskamer ingekomen verweerschrift met producties de Ondernemingskamer verzocht de Ondernemingsraad niet ontvankelijk te verklaren in zijn verzoek, dan wel de verzoeken af te wijzen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>De buitenlandse vennootschappen hebben bij op 5 augustus 2016 ter griffie van de Ondernemingskamer ingekomen verweerschrift met producties de Ondernemingskamer verzocht zich onbevoegd te verklaren, dan wel de Ondernemingsraad niet ontvankelijk te verklaren, dan wel de verzoeken af te wijzen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.5</nr>
+      <para>De verzoeken zijn behandeld ter openbare terechtzitting van de Ondernemingskamer van 25 augustus 2016. Bij die gelegenheid hebben de advocaten de standpunten van de onderscheiden partijen toegelicht  aan de hand van – aan de Ondernemingskamer en de wederpartij overgelegde – aantekeningen. Partijen hebben op voorhand aan de Ondernemingskamer en de wederpartijen gezonden nadere producties in het geding gebracht, waaronder, op verzoek van de Ondernemingskamer, van de zijde van de buitenlandse vennootschappen een “<emphasis role="italic">letter of engagement</emphasis>” tussen Goldman Sachs enerzijds en de aandeelhouders anderzijds. Naar aanleiding hiervan heeft de Ondernemingsraad zijn verzoek in die zin aangepast dat het beroep tegen het bestreden besluit zich mede uitstrekt over een eventueel na 26 mei 2016 genomen besluit zoals dat blijkt uit de “<emphasis role="italic">letter of engagement</emphasis>.” [A] , [B] , aanwezig als gevolmachtigden/bestuurders van de Nederlandse vennootschappen, de voorzitter van Ondernemingsraad en de advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De vaststaande feiten </title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>SHL Engineering, opgericht 27 november 1985, maakt deel uit van een groep van vennootschappen (hierna: SHL) die <emphasis role="italic">offshore transport</emphasis> en <emphasis role="italic">heavy-lift</emphasis> installatie diensten aanbiedt voor de olie- en gasindustrie en voor de <emphasis role="italic">renewable energy</emphasis> industrie (zie hierna onder 2.15, het zogenaamde <emphasis role="italic">Beatrice </emphasis>Project). SHL Engineering houdt zich in dat verband bezig met ingenieursontwerpen en adviezen en het verlenen van andere diensten in verband met werkzaamheden ten behoeve van de olie- en gasindustrie, meer in het bijzonder op het gebied van het ontwerpen, construeren, installeren, transporteren, ophijsen en herstellen van offshore installaties. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>K&amp;S Cyprus is een dochtervennootschap van de Cypriotische investeringsmaatschappij Morcell Limited. [E] is lid van het bestuur van Morcell Limited. Acergy is een dochteronderneming van Subsea 7, een offshore onderneming met een beursnotering aan de beurs van Oslo. [C] en [G] zijn lid van het Executive Management Team van Subsea 7. K&amp;S Cyprus en Acergy houden ieder 50% van de aandelen in SHL Holding Cyprus die op haar beurt alle aandelen houdt in SHL Holding. SHL Holding houdt alle aandelen in SHL Engineering en in de volgende vennootschappen:</para>
+      <para />
+      <itemizedlist mark="-">
+        <listitem>
+          <para>Seaway Heavy Lifting Offshore Crew B.V.;</para>
+        </listitem>
+        <listitem>
+          <para>SHL Offshore Contractors B.V.;</para>
+        </listitem>
+        <listitem>
+          <para>SHL Contracting Germany GmbH;</para>
+        </listitem>
+        <listitem>
+          <para>SHL Contracting UK Limited;</para>
+        </listitem>
+        <listitem>
+          <para>SHL Contracting France SAS.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+      <parablock>
+        <para>	Van deze vennootschappen vormen [A] en [B] het statutair bestuur. SHL Holding Cyprus is tevens de moedervennootschap van een aantal Cypriotische </para>
+        <para>	vennootschappen: </para>
+      </parablock>
+      <para />
+      <itemizedlist mark="-">
+        <listitem>
+          <para>SHL Stanislav Yudin Limited, welke entiteit eigenaar is van het schip Stanislav Yudin;</para>
+        </listitem>
+        <listitem>
+          <para>Seaway Heavy Lifting Shipping Limited, welke entiteit onder andere eigenaar is van het tweede schip van SHL, Oleg Strashnov;</para>
+        </listitem>
+        <listitem>
+          <para>Seaway Heavy Lifting Limited, welke entiteit zich bezig houdt met <emphasis role="italic">contracting;</emphasis></para>
+        </listitem>
+        <listitem>
+          <para>Seaway Heavy Lifting Contracting Limited, welke entiteit zich bezig bezighoudt met het contracteren van de crew op de schepen.</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+      <parablock>
+        <para>	Van deze vennootschappen vormen [C] , [E] , [H] en [I] het statutair bestuur. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Het bestuur van K&amp;S Cyprus bestaat uit [L] , [D] en [E] . [C] maakt deel uit van het bestuur van Acergy. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>Het bestuur van SHL Holding Cyprus bestaat uit [C] , [E] , [H] en [I] . Het  plaatsvervangend bestuur bestaat uit [G] , [F] , [H] en [M] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>
+        [A] en [B] zijn gezamenlijk bevoegd bestuurders van SHL Holding (zie hierna 2.13). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>Het bestuur van SHL Engineering bestaat uit [J] , [N] , [D] en [C] . Zij zijn ieder zelfstandig bevoegd. [A] (CEO) en [B] (CFO) houden zich bezig met de dagelijkse gang van zaken van SHL Engineering. Zij zijn – naast [K] (COO) en [O] (CTO) – gevolmachtigden op basis van beperkte volmachten. [A] en [B] zijn in die hoedanigheid bevoegd SHL Engineering in alle aangelegenheden te vertegenwoordigen, met uitzondering van onder meer het aangaan van kort- of langlopende schulden, het aangaan van een investering, acquisitie, aankoop, huur, charter of andere financiële verplichtingen indien daarmee een bedrag van meer dan één miljoen euro is gemoeid, het verstrekken van een lening, het aangaan van overeenkomsten die niet tot de normale bedrijfsvoering van de onderneming behoren, het aangaan van een wezenlijke reorganisatie van de organisatie of de structuur van SHL Engineering en het verrichten van handelingen waarvoor op grond van Boek 2 BW instemming of beoordeling van het bestuur nodig is. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>SHL Holding Cyprus en SHL Holding zijn niet meer dan holdingvennootschappen. Er vinden geen ondernemingsactiviteiten plaats. Een en ander houdt verband met de gekozen fiscale structuur.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>SHL Engineering heeft tussen de 250 en 263 werknemers. Bij SHL Contracting Limited Cyprus zijn ongeveer 160 werknemers in dienst. Binnen SHL wordt voorts gebruik gemaakt van uitzendkrachten en <emphasis role="italic">contractors.</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Binnen SHL bestaat een <emphasis role="italic">Board of Directors</emphasis>, ook wel aangeduid met <emphasis role="italic">J.V. Supervisory Board (</emphasis>hierna: de <emphasis role="italic">Board of Directors</emphasis>). Deze <emphasis role="italic">Board of Directors</emphasis> wordt benoemd door de aandeelhouders en bestaat uit [C] , [E] , [G] , en [F] . Het <emphasis role="italic">Executive Management Team</emphasis> van SHL bestaat uit [A]  (CEO) en [B] (CFO).  De taak en de positie van de <emphasis role="italic">Board of Directors</emphasis> houdt, volgens het document <emphasis role="italic">Board of Directors</emphasis>, onder meer het volgende in. “<emphasis role="italic">The Board of Directors oversees the company’s main mission and vision and reviews the strategy the Executive Management recommends for the company. The Board provides (…) Executive Management with management Guidelines, which will be updated when deemed necessary. Furthermore the Board will review policies set for the Company.</emphasis>” Eens per kwartaal komen de <emphasis role="italic">Board of Directors </emphasis>en het <emphasis role="italic">Executive Management Team</emphasis> bij elkaar om te spreken over in ieder geval:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>
+            <emphasis role="italic">“Financial Performance</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Bids and Contracts</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Progress against strategic objectives</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Remuneration</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Significant Investments.”</emphasis>
+          </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+      <parablock>
+        <para>	Belangrijke beslissingen van het “<emphasis role="italic">Executive Management</emphasis>, <emphasis role="italic">which affect or could affect the </emphasis></para>
+        <para>
+          <emphasis role="italic">	company as a whole require Board approval prior to implementation</emphasis>”. (…) <emphasis role="italic">Furthermore, the Chief Executive Officer</emphasis> (Ondernemingskamer: [A] ) <emphasis role="italic">has monthly telephone conferences with the Board Representative to discuss company performance and progress. (…) The Board is provided with a monthly Management Report to ensure timely Board supervision on company performance and to ensure timely information provision</emphasis>.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>In het document “<emphasis role="italic">Treasure Policy</emphasis>” staat onder meer het volgende. “<emphasis role="italic">This policy sets guidelines for management and employees of SHL. It details the guidelines employees and management should consider when conducting financing and hedging activities for or on behalf of SHL. Board of Directors appraises the policy on an annual basis. (…) Treasure activities above and beyond the scope of normal business activities (…) are prohibited, except where explicitly approved by the CFO and the Board. (…) The Board is responsible for setting the Policy in terms of establishing the risk framework within management should operate. The Board will delegate to the CFO the overall responsibility for implementing treasury  policy across the SHL structure. (…) The authorities associated with the policy are set out in Authority Matrix of SHL.” </emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <para>In maart 2015 hebben de aandeelhouders Goldman Sachs een opdracht verstrekt om een “<emphasis role="italic">price check” </emphasis>te verrichten van hun aandelen in SHL Holding Cyprus en, afhankelijk van de uitkomst daarvan, te onderzoeken of er in de markt mogelijk geïnteresseerde kopers voor de aandelen zouden zijn. [A] en [B] zijn over deze opdracht in september 2015 geïnformeerd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12</nr>
+      <para>In de eerste maanden van 2016 hebben de aandeelhouders Goldman Sachs verzocht om in vervolg op de opdracht van maart 2015 op te treden als <emphasis role="italic">“financial adviser in connection with the possible sale of the share capital of the Company (the “Proposed Transaction”), a 50%-50% joint venture between the Shareholders.”</emphasis> In de <emphasis role="italic">engagement letter </emphasis>van Goldman Sachs<emphasis role="italic">, </emphasis>waarvan de overgelegde versie op 29 juli 2016 door [E] en op 4 augustus 2016 door [C] is ondertekend, worden in Bijlage B de volgende <emphasis role="italic">services</emphasis> van Goldman Sachs beschreven, waarbij met “<emphasis role="italic">the Company</emphasis>” SHL Holding Cyprus wordt bedoeld:</para>
+      <para />
+      <itemizedlist mark="-">
+        <listitem>
+          <para>
+            <emphasis role="italic">Participation with the Company, Shareholders and other advisers in the development of the structure of the Proposed Transaction.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Assistance in identifying potential purchasers(s).</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">To the extent requested by the shareholders (…) assistance to the Company in the co-ordination of the due diligence investigation.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Performance of financial analyses.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Assistance in preparation of a teaser (…), an information memorandum describing the Company for distribution to potential purchasers, determining the appropriate recipients of the teaser (…) and information memorandum as may be agreed with the Shareholders, receiving indications of interest from potential purchasers in acquiring the Company, making available to such persons additional information relating to the Company as may be agreed between GSI and the Shareholders.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Assistance in the preparation of any management slides for the purpose of management presentations to potential purchasers, and co-ordinating visits of potential purchasers.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">In consultation with the Shareholders, consideration of bona fide offers by purchasers and advice to the Shareholders as to the respective merits of the offers so made.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">If applicable, assist the Shareholders along with their other professional advisors in preparing an electronic dataroom.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Advice and support on the process of inviting potential purchasers to submit indicative and final offers.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Advice regarding the financial implications of the Proposed Transaction for the Company and the Shareholders and the prospective financial benefits of the Proposed Transaction to  the Shareholders.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Advice in relation to, or participation in, the negotiations of financial aspects of the agreements and other documents, as requested by the Shareholders (although the Company and the Shareholders shall bear the primary responsibility for the conduct of the negotiations).</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Review, with the Company, the Shareholders and other relevant advisers, of the Company’s working capital, cashflow and indebtedness position.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Assistance in the co-ordination of the work undertaken by the Company, the Shareholders and other advisers in connection with the Proposed Transaction.</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Such other related matters as may be requested and agreed in writing.”</emphasis>
+          </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13</nr>
+      <para>Op 30 maart 2016 zijn de statuten van SHL Holding gewijzigd. Tot 30 maart 2016 bestond het bestuur van SHL Holding uit [C] , [E] , [F] en [G] . Vanaf die datum zijn [A] en [B] bestuurders van SHL Holding. In de statuten staat onder meer:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">“Artikel 6.1 Bestuur</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(...)</emphasis>
+        </para>
+      </parablock>
+      <paragroup>
+        <nr>6.1.6.</nr>
+        <parablock>
+          <para>
+            <emphasis role="italic">Onverminderd het elders in deze statuten bepaalde, zijn aan de goedkeuring van de algemene vergadering onderworpen besluiten van het bestuur omtrent:</emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">	(…)</emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">	g. een voorstel tot wijziging van de statuten;</emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">	(…) </emphasis>
+          </para>
+        </parablock>
+        <para>
+          <emphasis role="italic">l. het uitoefenen van stemrecht op aandelen gehouden door de vennootschap; en</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">m. een belangrijke wijziging van de identiteit of het karakter van de vennootschap of </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">haar onderneming.</emphasis>
+        </para>
+      </paragroup>
+      <paragroup>
+        <nr>6.1.7</nr>
+        <parablock>
+          <para>
+            <emphasis role="italic">De algemene vergadering kan in haar daartoe strekkend besluit duidelijk te </emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">omschrijven andere besluiten van het bestuur aan haar goedkeuring onderwerpen. </emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">(…)</emphasis>
+          </para>
+        </parablock>
+      </paragroup>
+      <paragroup>
+        <nr>6.1.8</nr>
+        <parablock>
+          <para>
+            <emphasis role="italic">Het bestuur dient zich te gedragen naar de aanwijzingen van de algemene </emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">vergadering, tenzij deze aanwijzingen in strijd zijn met het belang van de </emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">vennootschap en de met haar verbonden onderneming.</emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">(…)</emphasis>
+          </para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>
+            <emphasis role="bold italic">Artikel 6.2 Benoeming, schorsing en ontslag van bestuurders</emphasis>
+          </para>
+        </parablock>
+      </paragroup>
+      <paragroup>
+        <nr>6.2.1.</nr>
+        <parablock>
+          <para>
+            <emphasis role="italic">Bestuurders worden benoemd door de algemene vergadering. De algemene </emphasis>
+          </para>
+          <para>
+            <emphasis role="italic">vergadering kan hen te allen tijde schorsen en ontslaan.”</emphasis>
+          </para>
+        </parablock>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>2.14</nr>
+      <para>Naar aanleiding van een bericht in De Telegraaf van 30 maart 2016 waarin staat dat SHL te koop zou staan en dat Boskalis geïnteresseerd zou kunnen zijn, heeft [A] , op het intranet van SHL Engineering medegedeeld dat hij navraag heeft gedaan bij de aandeelhouders en dat het bericht ongefundeerd is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15</nr>
+      <para>In een persbericht van SHL van 23 mei 2016 staat onder de kop <emphasis role="italic">Beatrice Offshore Wind Farm: a major EPCI Contract award for Seaway Heavy Lifting </emphasis>onder andere het volgende: <emphasis role="italic">“Subsea 7 S.A. today announced the award of an EPCI contract by Beatrice Offshore Windfarm Limited (BOWL). The contract value is in excess of US $ 1.3 billion. This contract will be jointly executed by Seaway Heavy Lifting and Subsea 7. The scope of the work includes the engineering, procurement, construction and installation (EPCI) of the turbine foundations and array cables, and the transport and installation of transmission modules for the Beatrice offshore wind farm, offshore Scotland (UK). (…) Seaway Heavy Lifting will perform the work in alliance with Subsea 7.  Seaway Heavy Lifting will jointly project manage, design, engineer, fabricate and install the jacket foundations, and array cables for the 84 wind turbines and will perform the transportation and installation of the offshore transmission modules. Project management and engineering has already started at Seaway Heavy Lifting’s offices in Zoetermeer and Glasgow and Subsea 7’s office in Aberdeen. Offshore installation activities will be executed in 2017 and 2018 using Seaway Heavy Lifting’s heavy lift vessels, Stanislav Yudin and Oleg Strashnov. (…). [A] , CEO of Seaway Heavy Lifting commented that: “The Beatrice project is a major step forward in achieving our ambition to be a leading EPCI contractor in the offshore renewables industry. (…)”. </emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16</nr>
+      <para>Op 26 mei 2016 hebben [A] en [B] de Ondernemingsraad mondeling geïnformeerd dat SHL te koop staat en dat Goldman Sachs is gevraagd om te adviseren over de verkoop van de aandelen van K&amp;S Cyprus en Acergy in SHL Holding Cyprus.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17</nr>
+      <para>Bij brief van 17 juni 2016 aan SHL Engineering (ter attentie van [A] , [J] en [C] ) heeft mr. Ten Have namens de Ondernemingsraad verzocht (i) te bevestigen dat de Ondernemingsraad een adviesrecht heeft met betrekking tot het voorgenomen besluit tot overdracht van de aandelen en dat de Ondernemingsraad over het proces dienaangaande zal worden geïnformeerd en  (ii) <emphasis role="italic">“to inform the Works Council, preferably in writing, about (a) the assignment given to Goldman Sachs, (b) the steps taken in the contemplated transaction, (c) the intention of K&amp;S and Subsea 7 with a view to the contemplated transaction, (d) the expected consequences for SHL Holding NL and its Dutch subsidiaries and the employees and (e) the proposed timing of the process of the contemplated sale and the consultation of the Works Council.</emphasis>”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18</nr>
+      <para>Bij e-mailbericht van 24 juni 2014 heeft Ten Have namens de Ondernemingsraad naar aanleiding van een bespreking van tussen onder anderen de voorzitter van de Ondernemingsraad en [A] , aan [A] en [B] het volgende geschreven. “<emphasis role="italic">As mentioned, the works council believes that it should be integrated in the sale process at short notice and that this would be beneficial to all involved. Unfortunately, our take away is in line with previous indications that we are put ‘on hold’ and time will pass whilst the transaction process is moving quickly. (…) Also, as employees representatives, we must ensure that our consultation rights are not adversely affected. For that reason, we have to consider our position.”</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19</nr>
+      <para>In een e-mailbericht van 27 juni 2016 heeft de voorzitter van de Ondernemingsraad aan [A] en [B] bericht, zakelijk weergegeven, dat de Ondernemingsraad heeft besloten een verzoek aanhangig te maken bij de Ondernemingskamer omdat er geen aanwijzingen zijn dat de Ondernemingsraad zal worden betrokken bij het proces “<emphasis role="italic">around the sale of Seaway Heavy Lifting</emphasis>” en dat een eerder gedane mededeling van [A] over 15 tot 20 geïnteresseerde kopers, bevestigt dat het verkoopproces snel gaat. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20</nr>
+      <para>In een overlegvergadering van 1 juli 2016 heeft [A] aan de Ondernemingsraad een tijdslijn bekend gemaakt die het volgende inhoudt. Er is een zogenaamd <emphasis role="italic">teaser document</emphasis> verzonden aan drie groepen partijen: <emphasis role="italic">sponsors, strategics in market </emphasis>en <emphasis role="italic">strategics other. </emphasis>Er zal een meer gedetailleerd pakket aan informatie naar een kleinere groep geïnteresseerde partijen worden gestuurd en aan deze partijen zal worden gevraagd een <emphasis role="italic">indicative offer</emphasis> uit te brengen. Daarna zullen de aandeelhouders besluiten hoe verder te handelen. Dit proces zal in de komende twee weken plaatsvinden. Vervolgens zal het management worden verzocht geselecteerde potentiële kopers te ontmoeten en de onderneming te presenteren. Nadat geselecteerde partijen zijn gevraagd een <emphasis role="italic">final offer</emphasis> uit te brengen, kunnen onderhandelingen met een beperkter aantal potentiële kopers volgen en kan de uiteindelijke beslissing om door te gaan met een verkoop worden genomen. De Ondernemingsraad heeft in de overlegvergadering naar voren gebracht betrokken te willen worden bij “<emphasis role="italic">the ‘format’ in which interested parties have to present their bids</emphasis>” en bij de selectie van partijen die worden gevraagd een “<emphasis role="italic">indicative offer</emphasis>” uit te brengen. Het MT heeft de bereidheid uitgesproken de Ondernemingsraad te betrekken bij de fase waarin, na de ‘<emphasis role="italic">indicative offers</emphasis>’ de volgende selectie van de potentiële kopers is gemaakt.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21</nr>
+      <para>
+        [A] heeft in juli 2016 een managementpresentatie gehouden voor potentiële kopers.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22</nr>
+      <para>Bij brief van 14 juli 2016 heeft de Ondernemingsraad de aandeelhouders geïnformeerd over zijn visie op zijn rol in het verkoopproces. In de brief staat onder meer: <emphasis role="italic">“(…) the full SHL organization in Zoetermeer brings the added value to the complete SHL Group and as such support the price you are looking for in the contemplated sale. For this sole reason, we feel that you should recognize the Works Council as your partner from the start of this transaction process. We also believe our involvement would be advantageous to you. (…) After the first announcement of the contemplated transaction process dated 26 May 2016, the Works Council requested information from the shareholders on this process. However, as the requested documentation, or any other information, was not received by the Works Council, we decided to submit our case to court. (…) the intention of this case for the Works Council is to a) To obtain confirmation of a statutory right of advice on the detailed instruction of a transition advisor b) To (indirectly) obtain confirmation of a statutory right of advice on a contemplated transaction c) Provide the shareholder with a clear signal of their presence d) Gain information on the ongoing potential sale process. (…)”</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23</nr>
+      <para>Bij e-mail van 15 juli 2015 heeft [C] aan de Ondernemingsraad laten weten dat een formele reactie zal volgen.  Bij e-mail van 29 juli 2016 aan mr. Ten Have is aan de Ondernemingsraad een “<emphasis role="italic">vrijwillig adviesrecht</emphasis>” toegekend bij een voorgenomen besluit tot verkoop van de aandelen aan een koper.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.24</nr>
+      <para>In de overlegvergaderingen van 21 juli 2016, 1 augustus 2016, 8 augustus 2016 en 12 augustus 2016 zijn geen nadere mededelingen gedaan over het verkoopproces (“<emphasis role="italic">MT is not allowed to provide an update on the possible transaction”).</emphasis></para>
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>De Ondernemingsraad heeft aan zijn verzoek in de kern ten grondslag gelegd dat verweersters ten onrechte hebben nagelaten de Ondernemingsraad advies te vragen over het besluit tot het geven van een adviesopdracht aan Goldman Sachs over een mogelijke aandelenoverdracht van de aandelen die K&amp;S Cyprus en Acergy houden in SHL Holding Cyprus, zoals dat op 26 mei 2016 aan de Ondernemingsraad bekend is gemaakt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>De buitenlandse vennootschappen hebben in hun verweer primair gesteld dat de Ondernemingskamer niet bevoegd is om van het geschil kennis te nemen. Zij hebben daartoe gesteld dat de rechtsverhouding tussen de Ondernemingsraad en de buitenlandse vennootschappen valt onder het begrip burgerlijke en handelszaken van artikel 1 lid 1 van de EEX Verordening II en dat op grond van artikel 24 sub 2 van die Verordening niet de Ondernemingskamer maar de relatief bevoegde rechter in Cyprus respectievelijk in Gibraltar bij uitsluiting bevoegd is om van het geschil kennis te nemen. De Ondernemingskamer verwerpt dit verweer. De behandeling van het onderhavige geschil kan niet worden aangemerkt als een burgerlijke of handelszaak als bedoeld in artikel 1 lid 1 van de EEX Verordening II. Voor dit oordeel heeft de Ondernemingskamer in aanmerking genomen dat een andersluidende opvatting zou meebrengen, dat het stelsel van artikel 25 en 26 WOR in de – frequent voorkomende – gevallen waarin een buitenlandse rechtspersoon de betrokken ondernemer of medeondernemer in de zin van artikel 1 lid 1 aanhef en onder d WOR is, niet voldoende tot haar recht zou komen. Overigens is dit oordeel ook in overeenstemming met de in artikel 7 aanhef en onder 5  EEX-Verordening II neergelegde regel dat een persoon die woonplaats heeft op het grondgebied van een lidstaat ten aanzien van een geschil betreffende de exploitatie van een filiaal, van een agentschap of enige andere vestiging, kan worden opgeroepen in een andere lidstaat voor het gerecht van de plaats waar het filiaal, het agentschap of andere vestiging gelegen is. De Ondernemingskamer overweegt tot slot nog  dat artikel 24 sub 2 van de EEX-Verordening II in het onderhavige geschil niet aan de orde is, nu dit artikel betrekking heeft op de geldigheid, de nietigheid of de ontbinding van vennootschappen dan wel van de besluiten van hun organen, terwijl het in dit geschil gaat  om het adviesrecht van de Ondernemingsraad.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>De Nederlandse vennootschappen hebben in hun verweer primair gesteld dat de Ondernemingsraad niet ontvankelijk moet worden verklaard in zijn verzoek omdat het besluit waartegen het beroep zich keert niet bestaat. De Ondernemingskamer verwerpt dit verweer onder verwijzing naar de hierboven aangehaalde <emphasis role="italic">engagement letter</emphasis>. Daarbij merkt de Ondernemingskamer op dat dit document op verzoek van de Ondernemingskamer de dag voorafgaand aan de zitting in het geding is gebracht en dat de Ondernemingsraad dit document, ondanks een verzoek daartoe (zie de brief van 17 juni 2016, hierboven onder 2.17), niet eerder heeft gezien. De Ondernemingsraad kende derhalve niet de exacte bewoordingen, maar was wel op de hoogte van de kern van de inhoud van de opdracht (zie de mededelingen van [A] aan de Ondernemingsraad onder 2.20). [B] en [A] kenden evenmin de letterlijke bewoordingen van de adviesopdracht. Zij hebben desgevraagd ter terechtzitting medegedeeld dat zij niet de beschikking hadden over de <emphasis role="italic">engagement letter </emphasis>en dat ook zij deze voorafgaand aan de zitting voor het eerst hebben gezien. Zij werden pas over de adviesopdracht geïnformeerd toen Goldman Sachs met de uitvoering ervan bezig was. In dit verband stelt de Ondernemingskamer vraagtekens bij de data waarop de <emphasis role="italic">engagement letter </emphasis>door [C] (4 augustus 2016) en [E] (29 juli 2016) is ondertekend. Ter terechtzitting kon hierover namens de aandeelhouders onvoldoende opheldering worden gegeven. Geen der bestuurders was aanwezig om vragen van de Ondernemingskamer te beantwoorden en telefonisch contact van mr. Van Kranenburg met [C] leidde niet tot meer duidelijkheid. Vaststaat, mede gelet op het feit dat [A] in juli 2016 een managementpresentatie heeft gehouden voor potentiële kopers, dat de opdracht om te adviseren – mede gelet op de tijdslijn die in de overlegvergadering van 1 juli 2016 aan de Ondernemingsraad bekend is gemaakt – begin 2016 aan Goldman Sachs moet zijn verstrekt terwijl uit de <emphasis role="italic">engagement letter </emphasis>blijkt dat die opdracht een vervolg is op een eerdere opdracht van maart 2015. Wat hiervan ook zij: de Ondernemingskamer stelt vast dat de in het geding gebrachte versie van de <emphasis role="italic">engagement letter </emphasis>de neerslag is van het in de eerste maanden van 2016 genomen besluit tot het geven van een adviesopdracht aan Goldman Sachs, welk besluit op 26 mei 2016 aan de Ondernemingsraad bekend is gemaakt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Ook het verweer van verweersters dat de Ondernemingsraad geen belang heeft bij de procedure omdat hem reeds een vrijwillig adviesrecht is toegekend en op die grond niet ontvankelijk in zijn verzoek moet worden verklaard, wordt door de Ondernemingskamer terzijde geschoven. Het bij e-mail van 29 juni 2016 toegezegde <emphasis role="italic">vrijwillig adviesrecht</emphasis> strekt immers minder ver dan het adviesrecht dat de Ondernemingsraad in de onderhavige procedure aan de orde stelt en komt daaraan derhalve niet volledig tegemoet.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>Ter terechtzitting heeft mr. Van Kranenburg namens de buitenlandse vennootschappen medegedeeld dat de werkzaamheden die Goldman Sachs verricht op basis van de adviesopdracht zijn stopgezet en dat de adviesopdracht spoedig zal worden ingetrokken. Op grond hiervan heeft de Ondernemingsraad geen belang meer bij de procedure en dient hij niet ontvankelijk te worden verklaard in zijn verzoek, aldus de buitenlandse vennootschappen. Deze stelling is ter terechtzitting ook door de Nederlandse vennootschappen ingenomen. De Ondernemingskamer is van oordeel dat deze enkele mededelingen ter terechtzitting die niet nader konden worden toegelicht door het bestuur van de aandeelhouders niet kunnen leiden tot een niet ontvankelijk verklaring, te meer daar een loutere stopzetting van werkzaamheden de opdracht aan Goldman Sachs – en daarmee het besluit tot het geven van een adviesopdracht –  niet raakt en de gestelde spoedige intrekking van die opdracht zowel qua tijdstip als reikwijdte ongewis is gebleven. Ook dit verweer is hiermee verworpen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>De buitenlandse vennootschappen hebben voorts, onder meer onder verwijzing naar de hierboven onder 2.22 aangehaalde brief van de Ondernemingsraad aan de aandeelhouders, gesteld dat de Ondernemingsraad met het entameren van de onderhavige procedure zijn procesbevoegdheid misbruikt dan wel in redelijkheid niet tot de uitoefening van die bevoegdheid kan komen dan wel anderszins misbruik maakt van recht of in strijd handelt met redelijkheid en billijkheid. Naar het oordeel van de Ondernemingskamer is er geen enkel aanknopingspunt voor de juistheid van deze stelling. Ook dit verweer is verworpen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>De Ondernemingsraad heeft gesteld dat hem, gelet op het bepaalde in artikel 25 lid 1 sub a van de WOR, bij een voorgenomen overdracht van de aandelen die de aandeelhouders houden in SHL Holding Cyprus een adviesrecht toekomt nu een dergelijke overdracht leidt tot een overdracht van de zeggenschap in SHL Engineering. Daarnaast heeft hij gesteld dat hem, gelet op het bepaalde in artikel 25 lid 1 sub n van de WOR, inhoudende dat aan een ondernemingsraad een adviesrecht toekomt bij een voorgenomen besluit tot het verstrekken en formuleren van een adviesopdracht aan een deskundige buiten de onderneming betreffende onder andere een overdracht van zeggenschap, een adviesrecht toekomt aangaande de opdracht aan Goldman Sachs. Volgens de Ondernemingsraad is de wijze waarop SHL in de markt wordt gezet, bepalend voor het profiel van een mogelijke koper. In een opdracht tot advisering aan Goldman Sachs dient de visie van de Ondernemingsraad aangaande onder meer behoud van werkgelegenheid, het blijven van één onderneming, het behouden van cultuur, het voortzetten van medezeggenschap en meer in zijn algemeenheid de toekomst van de onderneming te worden meegewogen, aldus de Ondernemingsraad.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>De Ondernemingskamer overweegt hieromtrent als volgt. Uit de bewoordingen van Bijlage B van de <emphasis role="italic">engagement letter </emphasis>blijkt dat er een verband is tussen de aan Goldman Sachs gegeven adviesopdracht en de mogelijke verkoop door de aandeelhouders van de aandelen die zij houden in SHL Holding Cyprus. In die relatie ligt besloten dat de aard en de inhoud van de adviesopdracht aan Goldman Sachs aan een mogelijke verkoop en overdracht van die aandelen gestalte geeft en dat daarmee, zoals de Ondernemingsraad samenvattend met  juistheid heeft gesteld, de toekomst van SHL Engineering en haar werknemers (mede) wordt bepaald. Naar het oordeel van de Ondernemingskamer is een besluit tot een dergelijke verkoop en overdracht niet alleen een besluit tot overdracht van de zeggenschap in SHL Holding Cyprus, maar, gelet op de verhouding tussen SHL Holding Cyprus en SHL Holding, tevens een besluit tot overdracht van de zeggenschap over de onderneming van SHL Engineering. De Ondernemingskamer wijst er in dat verband op dat SHL Holding een 100% dochtervennootschap is van SHL Holding Cyprus, dat er in SHL Holding geen (relevante) ondernemingsactiviteit plaatsvindt, dat zij een onderdeel is van een fiscale structuur en dat bovendien het bestuur van SHL Holding, dat op elk moment door SHL Holding Cyprus kan worden geschorst of ontslagen, voor de besluiten zoals genoemd in artikel 6.1 van de statuten (zie hierboven onder 2.13), waaronder een besluit tot het uitoefenen van het enig stemrecht in SHL Engineering, de goedkeuring van SHL Holding Cyprus nodig heeft. Een toekomstig houder van de aandelen in SHL Holding Cyprus krijgt derhalve tevens de volledige zeggenschap in SHL Engineering. Op zichzelf is dus voldaan aan de relatie tussen artikel 25 lid 1 onder n en artikel 25 lid 1 onder a van de WOR en is het besluit tot het geven van de betreffende adviesopdracht aan Goldman Sachs een adviesplichtig besluit.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9</nr>
+      <para>Voor de vraag of de Ondernemingsraad een rechtsgeldig beroep kan doen op een adviesrecht met betrekking tot het besluit tot het geven van een opdracht aan Goldman Sachs jegens (een of meer van de) verweersters geldt voorts het volgende. Vaststaat dat dit besluit van de aandeelhouders, daarbij vertegenwoordigd door [C] en [E] , gelet op de relatie met een (mogelijk) besluit van de aandeelhouders tot een aandelenoverdracht zoals hierboven onder 3.8 uiteengezet, naar zijn aard en inhoud aan hen is voorbehouden. Het besluit kan in dit geval ook niet aan SHL Engineering worden toegerekend (het leerstuk “toerekening” is hier niet van toepassing). Daarmee staat tevens vast dat de Ondernemingsraad jegens SHL Engineering geen adviesrecht toekomt met betrekking tot het besluit tot het geven van een adviesopdracht aan Goldman Sachs. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10</nr>
+      <para>Vast staat voorts dat het besluit tot het geven van een adviesopdracht aan Goldman Sachs door K&amp;S en Acergy in hun hoedanigheid als aandeelhouders is genomen. De vraag die  thans voorligt is of de aandeelhouders tevens als medeondernemers van SHL Engineering moeten worden gezien en of zij dientengevolge mede in die hoedanigheid het besluit tot het geven van een adviesopdracht aan Goldman Sachs hebben genomen. Daarvoor is ten minste noodzakelijk dat het besluit rechtstreeks ingrijpt in de onderneming van SHL Engineering en dat de aandeelhouders stelselmatig de mogelijkheid hebben om op zodanige wijze invloed uit te oefenen op SHL Engineering dat gezegd moet worden dat zij de onderneming van SHL Engineering mede in stand houden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.11</nr>
+      <para>Zoals hierboven reeds uiteengezet, wordt met het besluit tot het geven van de adviesopdracht, de toekomst van de onderneming (mede) bepaald. Daaruit volgt tevens dat het besluit tot het geven van een adviesopdracht rechtstreeks ingrijpt in de onderneming van SHL Engineering. Dit laatste klemt te meer nu SHL Engineering object is (of een der objecten) van de adviesopdracht: een mogelijke verkoop en overdracht van de aandelen zal in ieder geval de (waarde van de) onderneming van SHL Engineering en de daarin ondergebrachte activiteiten betreffen. Het besluit een adviesopdracht aan Goldman Sachs te verstrekken heeft betrekking op de voorbereiding van een mogelijke verkoop van (in ieder geval) SHL Engineering, dat een essentieel onderdeel van SHL vertegenwoordigt. Anders gezegd: SHL Engineering is een belangrijke <emphasis role="italic">asset</emphasis> ten aanzien van die verkoop. Ook in dit verband moet er vanuit worden gegaan dat de beide holdings, waarin geen ondernemingsactiviteiten plaatsvinden, geen wezenlijke betekenis hebben. Met betrekking tot de Cypriotische vennootschappen overweegt de Ondernemingskamer nog dat die vennootschappen in het kader van de adviesopdracht mogelijk van betekenis zijn (eveneens als <emphasis role="italic">asset</emphasis>), maar dat dit de reeds getrokken conclusie onverlet laat dat het besluit tot het geven van een opdracht rechtstreeks ingrijpt in de onderneming van SHL Engineering. Nog daargelaten dat er gelet op de gemotiveerde, met stukken onderbouwde en daartegenover onvoldoende weersproken stellingen van de Ondernemingsraad van uit kan worden gegaan dat SHL Engineering de kern van SHL vormt, is het voor de beoordeling van de vraag of het besluit advies te vragen rechtstreeks ingrijpt in de onderneming van SHL Engineering, niet bepalend dat er binnen SHL eveneens activiteiten zijn bij de Cypriotische ondernemingen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.12</nr>
+      <para>Met betrekking tot de vraag of de aandeelhouders de mogelijkheid hebben om direct of indirect stelselmatig invloed uit te oefenen op de onderneming van SHL Engineering overweegt de Ondernemingskamer het volgende. De stelling van de Nederlandse vennootschappen dat niet de aandeelhouders maar het statutair bestuur van SHL Holding Cyprus ( [I] , [H] , [C] en [E] ) verantwoordelijk is voor het <emphasis role="italic">overall</emphasis> beleid van SHL en de strategische kernbeslissingen neemt die de hele groep aangaan, vindt geen steun in de overgelegde stukken. Uit de door de Ondernemingsraad overgelegde stukken blijkt ontegenzeggelijk dat de <emphasis role="italic">Board of Directors </emphasis>bestaande uit [C] , [E] , [G] en [F] , allen door de aandeelhouders benoemd, het belangrijkste orgaan binnen SHL is, dat deze <emphasis role="italic">Board of Directors </emphasis>alle strategische kernbeslissingen neemt binnen SHL en door middel van een uitgewerkt systeem van communicatie en informatie zichzelf op de hoogte stelt van hetgeen zich binnen de onderneming van SHL afspeelt. In dat verband wijst de Ondernemingskamer op de positie van [E] en [C] : [E] is lid van het bestuur van K&amp;S Cyprus, [C] is lid van het bestuur van Acergy en beiden zijn lid van de <emphasis role="italic">Board of Directors. </emphasis>Uit dit een en ander leidt de Ondernemingskamer af dat de aandeelhouders – via deze personen –  rechtstreeks betrokken zijn bij de <emphasis role="italic">Board of Directors</emphasis> en dat zij via deze <emphasis role="italic">Board </emphasis>zichzelf van invloed verzekeren op de onderneming van SHL. Weliswaar hebben de Nederlandse vennootschappen gesteld dat het (hierboven onder 2.9 aangehaalde) document over de <emphasis role="italic">Board of Directors</emphasis> dateert uit 2011 en niet meer <emphasis role="italic">up to date</emphasis> is, maar zij hebben nagelaten een recentere versie in het geding te brengen of de relevantie van die stelling nader te duiden. De stelling van de Nederlandse vennootschappen dat de besluitvormingsprocessen tussen SHL Engineering, SHL Holding Cyprus en de aandeelhouders niet zijn verweven (en dat er dus geen invloed door de aandeelhouders wordt uitgeoefend in SHL Engineering) is evenmin voldoende toegelicht, gezien de door de Ondernemingsraad overgelegde documenten waaronder een “<emphasis role="italic">Corporate Authorisation Matrix</emphasis>”, een “<emphasis role="italic">Communication/consultation structure matrix</emphasis> en een document aangaande  “<emphasis role="italic">Treasure Policy”</emphasis> (zie hierboven onder 2.10). Uit de genoemde documenten leidt de Ondernemingskamer af dat de aandeelhouders via de <emphasis role="italic">Board of Directors </emphasis>stelselmatig direct of indirect invloed kunnen uitoefenen op de totale gang van zaken in SHL en uiteindelijk via de <emphasis role="italic">Board of Directors</emphasis> over alle belangrijke beslissingen gaan in SHL en dus ook in SHL Engineering en dat er een uitgewerkt systeem van verdeling van bevoegdheden, communicatie en interactie is (onder andere met betrekking tot het EPCI Contract en het Beatrice project, zie hierboven onder 2.15), waarbij de <emphasis role="italic">Board of Directors</emphasis> als het er op aan komt steeds het laatste woord heeft. De stelling van de buitenlandse vennootschappen dat de aandeelhouders geen instructies geven die [B] en [A] dienen op te volgen is in dat verband onvoldoende duidelijk: voor zover zij daarmee beogen het standpunt in te nemen dat zo’n instructie niet mogelijk is, is de stelling onjuist gelet op de overgelegde autorisatiematrix en de bevoegdheden van de <emphasis role="italic">Board of Directors</emphasis>. Voor zover zij beogen te stellen dat zo’n instructie feitelijk niet voorkomt, is die stelling onvoldoende uitgewerkt. Verweersters hebben weliswaar gesteld – onder verwijzing naar overgelegde verklaringen van [J] , [D] , [C] en [N]  inhoudende dat zij als statutair bestuurders <emphasis role="italic">in fact a non-existing role </emphasis>hebben – dat [A] en [B] alle strategische en operationele beslissingen nemen, maar die stelling moet worden beoordeeld binnen het gegeven dat [B] en [A] beperkte volmachten hebben en dat zij zijn gebonden aan de autorisatiematrix. De Ondernemingskamer leest  de overgelegde verklaringen dan ook aldus dat [A] en [B] binnen de kaders en beperkingen van die volmachten en van de autorisatiematrix binnen SLH Engineering de feitelijke leiding hebben. De stelling van de buitenlandse vennootschappen dat [A] en [B] niet aan de statutair bestuurders rapporteren over de stand van zaken van SHL Engineering maar persoonlijk aan de aandeelhouders is hiermee in overeenstemming. Daarmee zal worden gedoeld op [C] en [E] in hun hoedanigheid van lid van de <emphasis role="italic">Board of Directors</emphasis>. Dit sluit overigens volledig aan bij het feit dat [A] en [B] lid zijn van het Executive Management Team van SHL (zie hierboven onder 2.9) en ook in die hoedanigheid rapporteren aan de <emphasis role="italic">Board of Directors</emphasis>.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.13</nr>
+      <para>Uit de voorgaande overwegingen volgt dat de aandeelhouders via de <emphasis role="italic">Board of Directors</emphasis> stelselmatig direct of indirect invloed kunnen uitoefenen op de gang van zaken in SHL Engineering. Die conclusie volgt eveneens uit de formele vennootschapsstructuur van SHL. Ondanks hun positie als statutair bestuurders van SHL Holding en gevolmachtigden van SHL Engineering, bestaat er, als het er op aan komt, geen ruimte voor [B] en [A] om belangrijke strategische beslissingen binnen SHL Engineering te nemen zonder (indirecte) goedkeuring van de aandeelhouders. De Ondernemingskamer verwijst wederom naar de beperkingen van de volmacht (zie hierboven onder 2.6) en naar artikel 6.1 en 6.2 van de statuten van SHL Holding (hierboven onder 2.13). Ook vanuit deze structuur bezien vervullen [E] en [C] , beiden lid van het bestuur van SHL Holding Cyprus en ieder lid van het bestuur van een van de twee aandeelhouders, een belangrijke rol. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.14</nr>
+      <para>De conclusie luidt dat de aandeelhouders tevens medeondernemers zijn van SHL Engineering. Zij houden de onderneming van SHL Engineering mede in stand.  Het besluit tot het geven van de adviesopdracht aan Goldman Sachs, is door hen derhalve niet alleen genomen in hun hoedanigheid van aandeelhouders, maar tevens in hun hoedanigheid van medeondernemers. In samenhang met hetgeen is overwogen onder 3.8 tot en met 3.11 leidt dit tot het oordeel dat aan de Ondernemingsraad jegens K&amp;S en Acergy een adviesrecht toekomt dat hem ten onrechte is onthouden. Het verzoek voor recht te verklaren dat K&amp;S en Acergy bij afweging van de betrokken belangen niet in redelijkheid hebben kunnen komen tot het besluit dat op 26 mei 2016 aan de Ondernemingsraad bekend is gemaakt met betrekking tot het geven van een adviesopdracht aan Goldman Sachs over een mogelijke aandelenoverdracht van de aandelen die K&amp;S Cyprus en Acergy houden in SHL Holding Cyprus, zal worden toegewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.15</nr>
+      <para>De gevraagde voorzieningen zullen eveneens worden toegewezen. De door verweersters gestelde belangen (onrust in de markt en bij potentiële verkopers, vraagtekens bij de betrouwbaarheid van de buitenlandse vennootschappen) wegen in dit verband niet zwaar genoeg om anders te oordelen. Daarbij neemt de Ondernemingskamer in aanmerking dat volgens de eigen stellingen van verweersters de opdracht aan Goldman Sachs zal worden ingetrokken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.16</nr>
+      <para>Dat rechten van derden door toewijzing van de gevraagde voorzieningen niet kunnen worden geschaad, volgt reeds uit de wet.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.17</nr>
+      <para>Met het geven van deze beschikking bestaat er voor het treffen van voorlopige voorzieningen geen belang. Het verzoek daartoe zal worden afgewezen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>	De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>	verklaart dat de vennootschap naar het recht van Cyprus K&amp;S Baltic Offshore (Cyprus) Limited, gevestigd te Cyprus en de vennootschap naar het recht van Gibraltar Acergy (Gibraltar) Limited, gevestigd te Gibraltar, bij afweging van de betrokken belangen niet in redelijkheid hebben kunnen komen tot het besluit dat op 26 mei 2016 aan de Ondernemingsraad bekend is gemaakt met betrekking tot het geven van een adviesopdracht aan Goldman Sachs over een mogelijke aandelenoverdracht van de aandelen die K&amp;S Cyprus en Acergy houden in SHL Holding Cyprus;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>	gebiedt K&amp;S Cyprus en Acergy het besluit in te trekken en de gevolgen daarvan ongedaan te maken;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>	verbiedt K&amp;S Cyprus en Acergy uitvoering te geven aan het besluit;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>	wijst het meer of anders verzochte af;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>	verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. A.M.L. Broekhuijsen-Molenaar, voorzitter, mr. M.M.M. Tillema en mr. A.J. Wolfs, raadsheren, en  prof. dr. mr. F. van der Wel RA en prof. dr. M.N. Hoogendoorn RA, raden, in tegenwoordigheid van mr. S.M. Govers, griffier, en uitgesproken ter openbare terechtzitting van de Ondernemingskamer van 19 oktober 2016. </para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

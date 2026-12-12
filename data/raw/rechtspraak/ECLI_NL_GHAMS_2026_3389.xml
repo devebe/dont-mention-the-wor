@@ -1,0 +1,906 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2026:3389</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-04T17:54:02</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-04</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-12-04</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.377.433/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:3389">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:3389</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-04T17:45:52</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-04</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2026:3389 Gerechtshof Amsterdam , 04-12-2026 / 200.377.433/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2026:3389:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ondernemingskamer; enquêteprocedure; toewijzing verzoek en aanhouding onderzoek; onmiddellijke voorzieningen.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2026:3389:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <mediaobject>
+      <imageobject>
+        <imagedata align="center" scale="100" fileref="f8b1e59f-fa20-4408-8fda-d164c442ff43" depth="146" width="250" format="image/png" />
+      </imageobject>
+    </mediaobject>
+    <parablock>
+      <para>beschikking</para>
+      <para>___________________________________________________________________ </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.377.433/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 4 december 2026</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid </para>
+      <para>
+        <emphasis role="bold">AUDAX GROEP B.V.</emphasis>,</para>
+      <para>gevestigd te Gilze, </para>
+      <para>
+        <emphasis role="bold">VERZOEKSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. I. Spinath, S.E. Streng</emphasis> en <emphasis role="bold">G.P. van Hooft</emphasis>, allen kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid </para>
+      <para>
+        <emphasis role="bold">AUDAX GROEP B.V.</emphasis>,</para>
+      <para>gevestigd te Gilze, </para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. I. Spinath, S.E. Streng</emphasis> en <emphasis role="bold">G.P. van Hooft</emphasis>, allen kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">LECTOR CAPITAL B.V.</emphasis>,</para>
+      <para>gevestigd te ’s-Hertogenbosch,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. J.W. de Groot</emphasis> en <emphasis role="bold">M.V.A. Heuten</emphasis>, beiden kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <para>2. de rechtspersoon naar buitenlands recht</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">BON BIDA B.V.</emphasis>,</para>
+      <para>gevestigd te Wuustwezel, België,</para>
+    </parablock>
+    <para>3. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">AVIS STAGNUM HOLDING B.V.</emphasis>,</para>
+      <para>gevestigd te ’s-Hertogenbosch,</para>
+    </parablock>
+    <para>4. de rechtspersoon naar buitenlands recht</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">DEVATRADE B.V.</emphasis>,</para>
+      <para>gevestigd te Knokke-Heist, België,</para>
+    </parablock>
+    <para>5. <emphasis role="bold">[UBO van Bon Bida]</emphasis>,</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>niet verschenen,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <bridgehead role="bold">6 [bestuurder van Lector Capital],</bridgehead>
+    <parablock>
+      <para>niet bij advocaat verschenen,</para>
+      <para>7. de besloten vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">PLANE STRATEGY &amp; MARKETING B.V.</emphasis>,</para>
+      <para>gevestigd te Heeze-Leende,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>niet verschenen,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <bridgehead role="bold">8 [bestuurder van Audax],</bridgehead>
+    <parablock>
+      <para>wonende te Noordlaren,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. I. Spinath, S.E. Streng </emphasis>en <emphasis role="bold">G.P. van Hooft</emphasis>, allen kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <bridgehead role="bold">9 [commissaris 1],</bridgehead>
+    <parablock>
+      <para>wonende te Scheveningen,</para>
+      <para>10. <emphasis role="bold">[commissaris 2]</emphasis>,</para>
+      <para>wonende te Utrecht,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mrs. L.J.J. Kerstens</emphasis> en <emphasis role="bold">L.J.P. van der Werf</emphasis>, beiden kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <bridgehead role="bold">11 de ONDERNEMINGSRAAD VAN AUDAX GROEP B.V.,</bridgehead>
+    <parablock>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. J.A. van de Hel</emphasis>, kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>12. <emphasis role="bold">Mr. B.F. LOUWERIER</emphasis>, kantoorhoudende te Breda en handelend in zijn hoedanigheid van observator in de openbare akkoordprocedure van Audax Groep B.V., Bruna B.V., RDC Holding B.V., Betapress B.V., Audax Publishing B.V., Audax Diensten B.V. en Beatus B.V.,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. S.A.C.R. Wahlbrinck</emphasis>, kantoorhoudende te Breda,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <bridgehead role="bold">13 [A],</bridgehead>
+    <parablock>
+      <para>wonende te Antwerpen, België, </para>
+      <para>14. <emphasis role="bold">[oud bestuurder van Audax]</emphasis>, </para>
+      <para>wonende te Schilde,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>niet bij advocaat verschenen,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en tegen</para>
+    </parablock>
+    <para />
+    <para />
+    <bridgehead role="bold">15 [B],</bridgehead>
+    <para>wonende te Tilburg, </para>
+    <para>16. <emphasis role="bold">[C]</emphasis>,</para>
+    <para>wonende te ’s-Hertogenbosch,</para>
+    <para>17. <emphasis role="bold">[D]</emphasis>,</para>
+    <parablock>
+      <para>wonende te Vosselaar,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>niet verschenen.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Hierna zullen de hieronder genoemde partijen als volgt worden aangeduid:</para>
+    </parablock>
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="colA" />
+        <colspec colname="colB" />
+        <tbody>
+          <row>
+            <entry>
+              <para>verzoeker en verweerster als:</para>
+            </entry>
+            <entry>
+              <para>Audax</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 1 als:</para>
+            </entry>
+            <entry>
+              <para>Lector Capital</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 2 als:</para>
+            </entry>
+            <entry>
+              <para>Bon Bida</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 3 als:</para>
+            </entry>
+            <entry>
+              <para>Avis Stagnum</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 4 als:</para>
+            </entry>
+            <entry>
+              <para>Devatrade</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 5 als:</para>
+            </entry>
+            <entry>
+              <para>
+                [UBO van Bon Bida]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 6 als:</para>
+            </entry>
+            <entry>
+              <para>
+                [bestuurder van Lector Capital]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 7 als:</para>
+            </entry>
+            <entry>
+              <para>Plane Strategy</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 8 als:</para>
+            </entry>
+            <entry>
+              <para>
+                [bestuurder van Audax]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 9 als:</para>
+            </entry>
+            <entry>
+              <para>
+                [commissaris 1]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 10 als:</para>
+            </entry>
+            <entry>
+              <para>
+                [commissaris 2]
+              </para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 11 als:</para>
+            </entry>
+            <entry>
+              <para>de OR</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 12 als:</para>
+            </entry>
+            <entry>
+              <para>de Observator</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>belanghebbende sub 17 als:</para>
+            </entry>
+            <entry>
+              <para>
+                [D]
+              </para>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+    <para />
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De zaak in het kort</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Deze zaak gaat over Audax, dat aan het hoofd staat van een Nederlands mediaconcern. Audax is begin 2026 overgenomen door Lector Capital voor € 1,- met de toezegging dat zij een kapitaalinjectie in Audax zou doen van € 8,6 miljoen. Die kapitaalinjectie is uitgebleven. Audax dient als structuurvennootschap met een gemitigeerd regime een raad van commissarissen te hebben. Vanaf begin 2026 tot 16 september 2026 is er echter geen raad van commissarissen in functie geweest omdat de oude raad van commissarissen bij de overname is afgetreden en de algemene vergadering van Audax (lees: Lector Capital) aanvankelijk naliet een nieuwe raad van commissarissen te benoemen. [bestuurder van Lector Capital], grootaandeelhouder van Lector Capital, is in april 2026 enig bestuurder van Audax geworden. Nadat op 16 september 2026 een nieuwe raad van commissarissen is geïnstalleerd, heeft deze ernstige vermoedens gekregen dat [bestuurder van Lector Capital] diverse transacties heeft verricht die ten goede komen aan (familieleden van) de aandeelhouders van Lector Capital, maar Audax benadelen. De raad van commissarissen heeft op 9 oktober 2026 [bestuurder van Lector Capital] geschorst en [bestuurder van Audax] aangewezen als tijdelijk bestuurder. Vervolgens heeft [bestuurder van Lector Capital] zich op het standpunt gesteld dat de raad van commissarissen niet rechtsgeldig is benoemd, en de raad van commissarissen hem dus niet kon schorsen en [bestuurder van Audax] niet als tijdelijk bestuurder kon aanwijzen. Op 6 november 2026 heeft [bestuurder van Lector Capital] de pers bericht dat hij niet langer geschorst is. [bestuurder van Audax] is namens Audax op 5 november 2026 een WHOA-procedure gestart in verband met betalingsachterstanden van Audax. Voor Audax geldt nu een afkoelingsperiode tot 6 januari 2027. De Observator dient toezicht te houden op de totstandkoming van een akkoord met de schuldeisers van Audax. [bestuurder van Audax] is namens Audax ook een kort geding gestart tegen Lector Capital om betaling van de kapitaalinjectie af te dwingen, dat op 16 december 2026 zal dienen. Tot slot heeft [bestuurder van Audax] de Ondernemingskamer namens Audax verzocht een onderzoek te gelasten bij Audax naar (onder meer) de financieringsverplichtingen die Lector Capital is aangegaan, de acties van het bestuur om nakoming daarvan te bewerkstelligen, de transacties rond (indirect) aandeelhouders in 2026 en inrichting en functioneren van de governance van Audax. Ook heeft [bestuurder van Audax] de Ondernemingskamer namens Audax gevraagd met spoed onmiddellijke voorzieningen bij Audax te treffen, onder meer met het doel om te voorkomen dat Lector Capital haar zeggenschapsrechten als enig aandeelhouder van Audax gebruikt om de terugkeer van [bestuurder van Lector Capital] als enig bestuurder te bewerkstelligen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De Ondernemingskamer oordeelt dat sprake is van gegronde redenen om aan een juist beleid en een juiste gang van zaken van Audax te twijfelen en gelast een onderzoek. Ook treft de Ondernemingskamer onmiddellijke voorzieningen voor de duur van het geding. De door Lector Capital gehouden aandelen in Audax worden ten titel van beheer overgedragen aan een beheerder. Voor het geval [bestuurder van Audax] niet rechtsgeldig als tijdelijk bestuurder zou zijn aangewezen, wordt zij tot bestuurder van Audax benoemd totdat de algemene vergadering van Audax (lees: de beheerder van aandelen) in het bestuur van Audax heeft voorzien. Tot slot schorst de Ondernemingskamer – voor zover rechtens vereist – een andere grootaandeelhouder van Lector Capital als voorzitter van de raad van commissarissen van Audax en benoemt een onafhankelijk voorzitter van de raad van commissarissen met beslissende stem. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <parablock>
+        <para>Audax heeft bij verzoekschrift van 15 november 2026 de Ondernemingskamer verzocht, samengevat, </para>
+        <para>1. een onderzoek te bevelen naar het beleid en de gang van zaken van Audax over de periode</para>
+        <para>vanaf 19 december 2025; </para>
+        <para>2. als onmiddellijke voorzieningen voor de duur van de procedure: </para>
+        <para>a. Lector Capital als ordemaatregel, zonder voorafgaande mondelinge behandeling, te verbieden te besluiten tot opheffing van de schorsing die de raad van commissarissen van Audax aan [bestuurder van Lector Capital] heeft opgelegd;</para>
+        <para>b. alle door Lector Capital gehouden aandelen in het kapitaal van Audax minus één aandeel ten titel van beheer over te dragen aan een door de Ondernemingskamer te benoemen beheerder; </para>
+        <para>c. [UBO van Bon Bida] te schorsen als voorzitter van de raad van commissarissen van Audax en een derde persoon te benoemen tot onafhankelijke voorzitter van de raad van commissarissen van Audax en te bepalen dat dat deze een doorslaggevende stem heeft;</para>
+        <para>d. artikel 12 lid 4 van de statuten van Audax buiten werking te stellen;</para>
+        <para>e. of andere voorzieningen te treffen die de Ondernemingskamer juist acht; en</para>
+        <para>3. Lector Capital te veroordelen in de kosten van de procedure.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Ook op 15 november 2026 heeft Lector Capital desgevraagd toegezegd niet te zullen besluiten tot opheffing van de schorsing van [bestuurder van Lector Capital] tot de Ondernemingskamer uitspraak zal hebben gedaan.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>
+        [commissaris 1] en [commissaris 2] hebben bij verweerschrift van 27 november 2026 het verzoek van Audax gesteund.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Bij verweerschrift van 1 december 2026 heeft de Observator zich ten aanzien van het door Audax ingediende verzoek gerefereerd aan het oordeel van de Ondernemingskamer. De Observator heeft de Ondernemingskamer verder verzocht om hem aan te merken als belanghebbende in de zin van artikel 2:349a lid 1 BW en zodanige maatregelen te treffen dat over de vertegenwoordigingsbevoegdheid binnen Audax en de aan haar verbonden ondernemingen gedurende het WHOA-traject, althans gedurende de door de rechtbank Zeeland-West-Brabant afgekondigde afkoelingsperiode in het kader van het WHOA-traject binnen Audax en de aan haar verbonden ondernemingen, geen onduidelijkheid bestaat.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>De overige belanghebbenden hebben geen verweerschrift ingediend. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Het verzoek is behandeld op de zitting van de Ondernemingskamer van 3 december 2026. De standpunten van de verschillende partijen zijn toegelicht door de bovengenoemde advocaten en zijdens Audax mede door mr. L.P. Kortmann te Amsterdam, allen aan de hand van overgelegde aantekeningen. Lector Capital, Audax en [commissaris 1] en [commissaris 2] hebben voor de zitting nadere producties toegestuurd. Deze zijn aan het dossier toegevoegd. Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt. Ter zitting heeft [bestuurder van Lector Capital] uiteindelijk verklaard per direct terug te treden als statutair bestuurder van Audax. Hierop heeft Audax haar verzoek vermeerderd. Zij verzoekt nu ook bij wijze van onmiddellijke voorziening de benoeming van [bestuurder van Audax] als bestuurder van Audax totdat de algemene vergadering van Audax in het bestuur van Audax heeft voorzien. Geen van partijen heeft bezwaar gemaakt tegen deze vermeerdering van het verzoek.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Feiten</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Audax is opgericht in 1969. Zij staat aan het hoofd van een concern dat actief is in de verkoop, het uitgeven en het distribueren van (onder meer) boeken en tijdschriften. Het concern heeft ongeveer honderd eigen winkels en driehonderd franchisenemers onder de merken Bruna en AKO, de tijdschriftendistributie van Betapress en een uitgeefbedrijf. Het Audax-concern heeft ruim achthonderd werknemers. Ongeveer 2.400 werknemers zijn daarnaast werkzaam bij franchisenemers van Audax. Audax is een structuurvennootschap met een gemitigeerd regime als bedoeld in artikel 2:265a BW. Zij heeft een verplichte raad van commissarissen.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>In de statuten van Audax is onder meer het volgende bepaald:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“</emphasis>
+          <emphasis role="bold underline italic">Artikel 12. </emphasis>
+        </para>
+        <para>
+          <emphasis role="bold underline italic">Bestuur.</emphasis>
+        </para>
+        <para>(…)</para>
+        <para>
+          <emphasis role="italic">3. De Algemene Vergadering benoemt de bestuurders en is te allen tijde bevoegd iedere bestuurder te schorsen of te ontslaan. (…) Ook de Raad van Commissarissen is bevoegd iedere bestuurder te schorsen. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">4. Indien, in geval van schorsing van een bestuurder, hetzij door de Algemene Vergadering, hetzij door de Raad van Commissarissen, de Algemene Vergadering niet binnen drie maanden tot zijn ontslag heeft besloten, eindigt de schorsing. </emphasis>(…)<emphasis role="italic">”</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Lector Capital is opgericht op 7 januari 2026. De enige bestuurder van Lector Capital is [bestuurder van Lector Capital]. De aandeelhouders van Lector Capital zijn Plane Strategy, Bon Bida, Avis Stagnum en Devatrade. Plane Strategy en Bon Bida houden ieder 45% van de aandelen in Lector Capital. De zoon van [bestuurder van Lector Capital] is bestuurder van Plane Strategy. [UBO van Bon Bida] is de bestuurder van Bon Bida.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>Op 16 januari 2026 heeft Lector Capital alle aandelen in het kapitaal van Audax verworven van Stichting Continuïteit Audax tegen betaling van een koopprijs van € 1,-. Op dezelfde dag zijn alle leden van de raad van commissarissen van Audax afgetreden. In de tussen Lector Capital (in oprichting) als koper en Stichting Continuïteit Audax als verkoper gesloten koopovereenkomst van 19 december 2025 (hierna: de koopovereenkomst) staat onder meer het volgende:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“5.2 Koper verplicht zich om, naar eigen inzicht en binnen de kaders van deze Overeenkomst, voldoende liquiditeit beschikbaar te stellen aan de Vennootschap </emphasis>[Audax, toev. Ondernemingskamer]<emphasis role="italic">, met dien verstande dat Koper uiterlijk één Werkdag vóór de levering van de Aandelen een bedrag van €8.600.000 (zegge: acht miljoen zeshonderdduizend euro) zal storten op de derdengeldenrekening van de Notaris, welk bedrag uiterlijk op de eerste Werkdag na Levering van de Aandelen door de Notaris aan de Vennootschap zal worden uitgekeerd, ten behoeve van: </emphasis></para>
+        <para>
+          <emphasis role="italic">– versterking van de continuïteit van de onderneming; </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">– sanering van openstaande verplichtingen (waaronder Belastingdienst en UWV); en </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">– financiering van nieuwe activiteiten gericht op groei. </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>
+        <emphasis role="italic">De wijze waarop Koper deze liquide middelen inbrengt, zal gebeuren in aandelenkapitaal en/of een (achtergestelde) lening vanuit Koper aan de Vennootschap </emphasis>(…)<emphasis role="italic">.”</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>De koopovereenkomst is door partijen aangevuld bij addendum van 16 januari 2026 (hierna: het addendum). In het addendum staat onder meer het volgende:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“</emphasis>
+          <emphasis role="bold italic">3. Wijziging financieringsstructuur (artikel 5 Koopovereenkomst)</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>3.1</nr>
+      <para>
+        <emphasis role="italic">In afwijking van het bepaalde in artikel 5.2 van de Koopovereenkomst vervalt de verplichting van Koper om de in dat artikel bedoelde liquiditeit uiterlijk één Werkdag vóór levering van de Aandelen ter beschikking te stellen. De verplichting van Koper om op termijn een totaalbedrag van EUR 8.600.000 aan vermogen aan de Vennootschap beschikbaar te stellen blijft onverkort van kracht en het volledige bedrag dient uiterlijk op de laatste dag van de looptijd van de in het hiernavolgende artikel bedoelde overbruggingsfinanciering ter beschikking te zijn gesteld. Dit vermogen is bestemd voor de versterking van de continuïteit van de onderneming van de Vennootschap en voor de financiering van nieuwe activiteiten gericht op groei, zoals bedoeld in artikel 5.2 van de Koopovereenkomst.</emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>
+        <emphasis role="italic">Koper verplicht zich hierbij om voor de Vennootschap een overbruggingsfinanciering te realiseren met een totale hoofdsom van EUR 7.500.000 (de </emphasis>
+        <emphasis role="bold italic">Overbruggingsfinanciering</emphasis>
+        <emphasis role="italic">), ten behoeve van de sanering van de openstaande verplichtingen bij onder meer de Belastingdienst en het UWV. </emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>
+        <emphasis role="italic">De Overbruggingsfinanciering wordt aangetrokken bij Collin Crowdfund N.V. en bestaat uit een kortlopende lening die rechtstreeks aan de Vennootschap wordt verstrekt. </emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <parablock>
+        <para>
+          <emphasis role="italic">De Overbruggingsfinanciering kent in hoofdlijnen de volgende voorwaarden: </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">- maximale looptijd: 9 maanden; </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">- de eerste 8 maanden aflossingsvrij, gevolgd door een slottermijn ter grootte van het volledige uitstaande leenbedrag; </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">- rente: 9,0% per jaar, </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">- exit fee: 2,0% </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">- succesfee: 2,5%. </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>
+        <emphasis role="italic">De Overbruggingsfinanciering zal kort na de levering van de Aandelen aan de Vennootschap beschikbaar worden gesteld.” </emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6.</nr>
+      <para>Lector Capital heeft de in artikel 3.2 van het addendum genoemde overbruggingsfinanciering niet aan Audax verstrekt of doen verstrekken. Evenmin heeft zij de in de koopovereenkomst en het addendum bedoelde financiering van € 8.600.000 (hierna: de kapitaalinjectie) aan Audax verstrekt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7.</nr>
+      <para>Op 1 april 2026 is [oud bestuurder van Audax] afgetreden als (enig) bestuurder van Audax. Op 8 april 2026 is [bestuurder van Lector Capital] als bestuurder van Audax ingeschreven in het handelsregister. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8.</nr>
+      <para>
+        [bestuurder van Lector Capital] heeft bij e-mail van 1 oktober 2026 aan (onder andere) de advocaat van Audax bevestigd dat de algemene vergadering van Audax op 16 september 2026 heeft besloten tot benoeming van [UBO van Bon Bida], [commissaris 1], [commissaris 2], [bestuurder van Audax] en [D] als leden van de raad van commissarissen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9.</nr>
+      <para>In een besluit van de raad van commissarissen van 9 oktober 2026 staat onder meer het volgende:</para>
+      <para />
+      <parablock>
+        <para>“(…)</para>
+        <para>j. <emphasis role="italic">Het bestuur van de Vennootschap bestaat uit de heer </emphasis><emphasis role="bold italic">[[...]] [bestuurder van Lector Capital], </emphasis><emphasis role="italic">enig bestuurder met de titel algemeen directeur, zelfstandig bevoegd, in functie sinds 8 april 2026, hierna te noemen de </emphasis><emphasis role="bold italic">"Bestuurder". </emphasis><emphasis role="italic">(…)</emphasis></para>
+        <para>k. <emphasis role="italic">In geval van ontstentenis of belet van de enige bestuurder berust het bestuur van de Vennootschap ingevolge artikel 13 lid 16 van de statuten tijdelijk bij een persoon die daartoe door de Raad van Commissarissen steeds moet zijn aangewezen. Onder belet wordt in ieder geval verstaan de omstandigheid dat de bestuurder is geschorst. </emphasis></para>
+        <para>l. (…)</para>
+        <para>
+          <emphasis role="underline">Gronden voor de schorsing</emphasis>
+        </para>
+        <para>m. <emphasis role="italic">De Raad van Commissarissen heeft, mede op basis van de verklaringen van de Bestuurder zelf zoals vastgelegd in Memorandum 01 (zie overweging o), kennisgenomen van onder meer de volgende feiten en omstandigheden:</emphasis></para>
+        <para>a. <emphasis role="bold italic">Van Ditmar-uitkering. </emphasis><emphasis role="italic">Een bedrag van € 200.000 exclusief omzetbelasting (€ 244.000 inclusief omzetbelasting) is vanuit de Vennootschap via de Aandeelhouder uitgekeerd ten gunste van de vennootschappen van de Bestuurder en van de heer [[...]] [UBO van Bon Bida]. De Bestuurder heeft verklaard dat de chief financial officer van de Vennootschap hem voorafgaand aan de uitkering uitdrukkelijk had geadviseerd daarvan afte zien, gelet op de financiële positie van de Vennootschap, de positie van haar crediteuren en haar liquiditeitsbehoefte. De Bestuurder heeft erkend dat de uitkering achteraf bezien niet had moeten plaatsvinden.</emphasis></para>
+        <para>b. <emphasis role="bold italic">Aanstelling partner</emphasis><emphasis role="italic">. De partner van de Bestuurder is in dienst van de Vennootschap tegen een salaris van € 5.200 per maand en staat in de personeelsadministratie vermeld als Senior Support Officer Juridische Zaken. Volgens de Bestuurder verricht zij geen werkzaamheden voor Juridische Zaken, maar is zij aangesteld als zijn chauffeur en bezoekt zij daarnaast winkels. Bij de besluitvorming over deze aanstelling had de Bestuurder als enig bestuurder een direct of indirect persoonlijk belang dat tegenstrijdig is met het belang van de Vennootschap (artikel 2:239 lid 6 BW).</emphasis></para>
+        <para>c. <emphasis role="bold italic">Inzet dochter</emphasis><emphasis role="italic">. De dochter van de Bestuurder verricht werkzaamheden voor de Vennootschap. Op welke grondslag, onder welke naam en tegen welke vergoeding dat gebeurt, is niet vastgesteld. Haar naam komt niet voor op de actuele personeels- en loonlijst.</emphasis></para>
+        <para>d. <emphasis role="bold italic">Malta</emphasis><emphasis role="italic">. De Vennootschap loopt volgens de Bestuurder een financieel risico van € 250.000 op grond van een mondelinge afspraak, waarvan geen schriftelijke vastlegging is overgelegd.</emphasis></para>
+        <para>e. <emphasis role="bold italic">Inschrijving Raad van Commissarissen</emphasis><emphasis role="italic">. De Bestuurder heeft de Benoeming niet binnen de daarvoor geldende termijn van een week ter inschrijving in het handelsregister opgegeven (artikel 20 lid 2 Handelsregisterwet 2007). Hij heeft op 2 oktober 2026 toegezegd de daarvoor benodigde stukken die dag te ondertekenen. Dat heeft hij, ook na verzoeken van 1, 2 en 6 oktober 2026, niet gedaan.</emphasis></para>
+        <para>n. <emphasis role="italic">Deze feiten en omstandigheden, in onderlinge samenhang bezien, rechtvaardigen naar het oordeel van de Raad van Commissarissen dat de Bestuurder met onmiddellijke ingang wordt geschorst, mede om een ongestoord onderzoek mogelijk te maken naar de onderwerpen die in de Memoranda aan de orde komen. De Raad van Commissarissen heeft daarbij het belang van de Vennootschap en de met haar verbonden onderneming, de belangen van de Bestuurder en de eisen van redelijkheid en billijkheid als bedoeld in artikel 2:8 BW tegen elkaar afgewogen </emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>(…)		</para>
+        <para>
+          <emphasis role="bold italic">BESLUIT</emphasis>
+          <emphasis role="italic">:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">1. Ingevolge artikel 13 lid 16 van de statuten mevrouw [[...]] [bestuurder van Audax] met ingang van heden aan te wijzen als de persoon bij wie in geval van ontstentenis of belet van de enige bestuurder het bestuur van de Vennootschap tijdelijk berust, hierna te noemen de "</emphasis>
+          <emphasis role="bold italic">Tijdelijk Bestuurder</emphasis>
+          <emphasis role="italic">".</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">2. De Bestuurder ingevolge artikel 12 lid 3 van de statuten met onmiddellijke ingang te schorsen als bestuurder van de Vennootschap.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">3. Vast te stellen dat als gevolg van de schorsing sprake is van belet van de enige bestuurder, en dat het bestuur van de Vennootschap met ingang van de schorsing tijdelijk berust bij de Tijdelijk Bestuurder, die de Vennootschap zelfstandig vertegenwoordigt, totdat de schorsing is geëindigd of anderszins in het bestuur is voorzien</emphasis>. (…)<emphasis role="italic">”</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10.</nr>
+      <para>Bij brief van 9 oktober 2026 is [bestuurder van Lector Capital] op de hoogte gesteld van de inhoud van het onder 3.9. bedoelde besluit. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.11.</nr>
+      <para>In een brief van 14 oktober 2026 aan de raad van commissarissen heeft de toenmalige advocaat van [bestuurder van Lector Capital] geprotesteerd tegen de schorsing en daarnaast onder meer het volgende geschreven: </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“</emphasis>
+          <emphasis role="bold italic">4.2	(Dubieuze) rol heer [UBO van Bon Bida]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">52. Hiervoor is al kort opgemerkt dat het optreden van de beoogd RvC tegen de heer [bestuurder van Lector Capital] moeilijk te rijmen valt met de betrokkenheid van de beoogd voorzitter van de RvC </emphasis>[[UBO van Bon Bida], toev. Ondernemingskamer]<emphasis role="italic"> bij dezelfde gedragingen die de heer [bestuurder van Lector Capital] verweten worden. De rol van de heer [UBO van Bon Bida] is daarom een relevant gegeven in deze kwestie, en die zal hierna nader worden uitgediept, ook omdat de heer [bestuurder van Lector Capital] zich kan voorstellen dat niet alle beoogd RvC-leden op dit punt over dezelfde informatie beschikken. Het is bovendien in het belang van de Vennootschap dat hier eenzelfde mate van aandacht en onderzoek aan besteed wordt als aan de aan de heer [bestuurder van Lector Capital] tegengeworpen gedragingen, gezien de rol van de heer [UBO van Bon Bida] als 45%-aandeelhouder, en beoogd RvC-voorzitter.</emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Onduidelijkheid rol en betalingen</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">53. De heer [UBO van Bon Bida] factureert sinds het begin van dit jaar elke vier weken circa EUR 20.000 (exclusief omzetbelasting) aan de Vennootschap. Deze facturering vindt plaats vanuit verschillende vennootschappen (Zoute Holding CommV en Bon Bida B.V.), onder de omschrijving "voorschot onkosten" dan wel "Management fee". Hier ligt geen getekende overeenkomst aan ten grondslag en de heer [UBO van Bon Bida] bekleedt geen formele functie binnen de Vennootschap. De heer [bestuurder van Lector Capital] heeft de heer [UBO van Bon Bida] hier verschillende keren op aangesproken en hem ook een aantal keer een conceptovereenkomst toegestuurd om e.e.a. te formaliseren, maar de heer [UBO van Bon Bida] heeft hieraan nooit opvolging gegeven.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">54. In feite gedroeg de heer [UBO van Bon Bida] zich, wanneer hem dat zo uitkwam, als feitelijk bestuurder van de Vennootschap. Zie onder meer hiervoor ten aanzien van het Malta-dossier, waar hij namens de Vennootschap een sponsorafspraak maakte. Dat blijkt ook wel uit het feit dat hij de vergoeding zelf op enig moment is gaan kwalificeren als "Management fee".</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Betrokkenheid bij schorsingsgronden die aan de heer [bestuurder van Lector Capital] verweten worden</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">55. De heer [UBO van Bon Bida] is dan ook vanaf het begin van de overname van de Vennootschap overal bij betrokken geweest en was overal van op de hoogte. Dat geldt ook voor de aan de heer [bestuurder van Lector Capital] tegengeworpen schorsingsgronden. Zo was de heer [UBO van Bon Bida] volledig op de hoogte van de inzet van de partner en dochter van de heer [bestuurder van Lector Capital] en heeft hij daar nooit vraagtekens bij gezet of zorgen over geuit.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">56. Bij de Van Ditmar-uitkering en het Malta-dossier is zijn betrokkenheid nog groter. De Van Ditmar-uitkering is in gelijke mate ten goede gekomen aan de vennootschap van de heer [UBO van Bon Bida] als aan de vennootschap van de heer [bestuurder van Lector Capital]. De heer [UBO van Bon Bida] was op de hoogte van de voorgenomen uitkering en heeft daar ook op aangedrongen. Bij het Malta-dossier is hiervoor al toegelicht dat het de heer [UBO van Bon Bida] was die namens de Vennootschap een zeer grote financiële verplichting meende te kunnen en moeten aangaan.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Betaling van schulden van familievennootschap [UBO van Bon Bida] Assets vanuit groep van de Vennootschap</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">57. [UBO van Bon Bida] Assets, de familievennootschap van de heer [UBO van Bon Bida], is op grond van een Belgisch vonnis veroordeeld tot betaling van EUR 32.141,72. De heer [UBO van Bon Bida] mailt hierover op 7 mei 2026 aan zijn advocaat (met de heer [bestuurder van Lector Capital] in cc): "Zojuist afgesproken dat Audax dit op een 3e rekening plaatst". Een besluit van een bevoegd orgaan van de Vennootschap hierover is de heer [bestuurder van Lector Capital] echter niet bekend. Op 3 augustus 2026 betaalt groepsvennootschap Beatus B.V. vervolgens een bedrag van EUR 34.099,36 aan een Belgische gerechtsdeurwaarder. De heer [bestuurder van Lector Capital] is niet bekend met een besluit, een overeenkomst of een factuur op naam van de Vennootschap of Beatus B.V. die deze betaling rechtvaardigt.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Huur van een distributiepand in Walsoorden</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">58. De Vennootschap huurt een logistieke locatie van circa 29.000m2. De heer [bestuurder van Lector Capital] heeft deze huurovereenkomst destijds getekend op instigatie van de heer [UBO van Bon Bida], die hem verzekerde dat op korte termijn een koper voor de locatie beschikbaar zou zijn en dat de Vennootschap daarvan zou profiteren. Van een koper is vervolgens niets gebleken. De zoon van de heer [UBO van Bon Bida] lijkt voor 50% eigenaar te zijn van de vennootschap die de locatie verhuurt, wat bij de heer [bestuurder van Lector Capital] het sterke vermoeden heeft doen postvatten dat de Vennootschap hier voor het privékarretje van de heer [UBO van Bon Bida] is gespannen.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          [bestuurder van Lector Capital] heeft zich in deze brief bovendien en voor het eerst op het standpunt gesteld dat de raad van commissarissen van Audax niet rechtsgeldig is benoemd.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.12.</nr>
+      <para>Bij brief van de advocaat van Audax van 29 oktober 2026 en bij e-mail van [commissaris 1] en [commissaris 2] van diezelfde datum is [UBO van Bon Bida] verzocht vrijwillig terug te treden als commissaris van Audax. [UBO van Bon Bida] is niet op dat verzoek ingegaan. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.13.</nr>
+      <para>In een e-mail van 30 oktober 2026 heeft [D] geschreven dat hij per direct aftreedt als commissaris van Audax.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.14.</nr>
+      <para>Bij e-mail van haar advocaat van 30 oktober 2026 heeft Audax Lector Capital gesommeerd om de kapitaalinjectie uiterlijk op 6 november 2026 aan Audax ter beschikking te stellen en uiterlijk op 2 november 2026 te bevestigen dat Lector Capital zal overgaan tot het verschaffen van de kapitaalinjectie. Lector Capital heeft aan deze sommaties geen gehoor gegeven. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.15.</nr>
+      <para>Audax, vertegenwoordigd door [bestuurder van Audax], heeft op 5 november 2026 voor diverse vennootschappen binnen haar groep WHOA-startverklaringen bij de griffie van de rechtbank Zeeland-West-Brabant gedeponeerd en om een afkoelingsperiode verzocht. De rechtbank Zeeland-West-Brabant heeft op 6 november 2026 een voorlopige afkoelingsperiode afgekondigd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.16.</nr>
+      <para>Op 6 november 2026 heeft [bestuurder van Lector Capital] aan de pers laten weten dat hij niet langer geschorst was. Bij e-mail van 9 november 2026 heeft [bestuurder van Lector Capital] namens Lector Capital aan Audax verzocht om een algemene vergadering bijeen te roepen, gericht op het nemen van besluiten strekkende tot het opheffen van de schorsing van [bestuurder van Lector Capital] als bestuurder van Audax en het opzeggen van het vertrouwen in de gehele raad van commissarissen. In een e-mail van 13 november 2026 heeft [bestuurder van Lector Capital] vervolgens aangekondigd dat Lector Capital voornemens was om buiten vergadering te besluiten tot opheffing van zijn schorsing, met onmiddellijke ingang. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.17.</nr>
+      <para>Bij beschikking van de rechtbank Zeeland-West-Brabant van 19 november 2026 (ECLI:NL:RBZWB:2026:11363) is de Observator als zodanig ex artikel 376 lid 9 Fw aangesteld in de openbare akkoordprocedure die Audax Groep B.V., Bruna B.V., RDC Holding B.V., Betapress B.V., Audax Publishing B.V., Audax Diensten B.V. en Beatus B.V. op 5 november 2026 zijn gestart. Ook is in deze beschikking een afkoelingsperiode afgekondigd tot 6 januari 2027.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.18.</nr>
+      <para>Op 16 december 2026 zal de behandeling plaatsvinden van een kortgedingprocedure bij de rechtbank Zeeland-West-Brabant waarin Audax, kort gezegd, vordert dat Lector Capital de kapitaalinjectie aan haar ter beschikking stelt. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De gronden van de beslissing</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Verzoek tot enquête en tot het treffen van onmiddellijke voorzieningen</emphasis>
+      </para>
+    </parablock>
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Audax heeft aan haar verzoek ten grondslag gelegd dat er gegronde redenen zijn voor twijfel aan een juist beleid en een juiste gang van zaken van Audax en dat de toestand van de vennootschap nodig maakt dat onmiddellijke voorzieningen worden getroffen. Als toelichting heeft Audax – samengevat – het volgende naar voren gebracht:</para>
+      <para />
+      <parablock>
+        <para>i. Audax had na het vertrek van de raad van commissarissen tussen 16 januari 2026 en 16 september 2026, in strijd met de statuten en het toepasselijke (gemitigeerde) structuurregime, geen raad van commissarissen. Toen er wel een raad van commissarissen kwam en die [bestuurder van Lector Capital] schorste nadat onzakelijke transacties aan het licht kwamen, keerden de aandeelhouders van Lector Capital zich tegen de raad van commissarissen en [bestuurder van Audax] als beletbestuurder.</para>
+        <para>ii. Bij het aangaan van verschillende transacties hebben [bestuurder van Lector Capital] en [UBO van Bon Bida] hun eigen belang boven dat van Audax gesteld. Terwijl de door Lector Capital toegezegde financiering uitbleef en Audax voor haar werkkapitaal op leverancierskrediet teerde, werden middelen aan Audax onttrokken en verplichtingen aangegaan waarvan de zakelijke rechtvaardiging ontbreekt of ernstig ter discussie staat.</para>
+        <para>iii. Na de verkoop van het bedrijfsonderdeel Van Ditmar is zonder zakelijke grondslag en tegen het advies van de CFO van Audax in, een bedrag van € 200.000 (exclusief btw) via Lector aan de vennootschappen van [bestuurder van Lector Capital] en [UBO van Bon Bida] uitgekeerd.</para>
+        <para>iv. De partner van [bestuurder van Lector Capital] staat op de loonlijst als <emphasis role="italic">Senior Support Officer Juridische Zaken </emphasis>en ontvangt een maandsalaris van € 5.200 terwijl zij feitelijk als [bestuurder van Lector Capital]’ chauffeur werkte.</para>
+        <para>v. De dochter van [bestuurder van Lector Capital] is als oproepkracht in dienst tegen een nettovergoeding van  € 2.300 terwijl zij in werkelijkheid geen kenbare werkzaamheden verricht.</para>
+        <para>vi. [bestuurder van Lector Capital] zou een afspraak hebben gemaakt met een Maltese overheidsfunctionaris waarbij voor iedere € 100.000 aan ontvangen Maltese subsidies een bedrag van € 5.000 in privé zou moeten worden betaald aan een vertegenwoordiger van de Maltese toeristische autoriteiten.</para>
+        <para>vii. [UBO van Bon Bida] factureerde iedere vier weken circa € 20.000 aan <emphasis role="italic">management fee </emphasis>aan Audax zonder dat daaraan een getekende overeenkomst ten grondslag lag.</para>
+        <para>viii. Beatus B.V., een vennootschap behorend tot het Audax-concern, betaalde zonder kenbare grondslag € 34.099,36 ter voldoening van een schuld van de aan (familie van) [UBO van Bon Bida] gelieerde vennootschap [UBO van Bon Bida] Assets;</para>
+        <para>ix. Audax is een huurovereenkomst aangegaan met een totale huurverplichting van € 4,8 miljoen (gedurende de eerste vier jaren daarvan) voor een onroerende zaak die zij niet gebruikt en waarvoor geen zakelijke onderbouwing bestaat. De verhuurder is een vennootschap die gezamenlijk eigendom is van de zoon van [UBO van Bon Bida] en de zoon van Erwin Cok, die ook bestuurder van Devatrade is. </para>
+        <para>x. Lector Capital heeft in strijd met haar contractuele verplichtingen verzuimd om de Overbruggingsfinanciering en de kapitaalinjectie te verstrekken, waardoor Audax in financieel zwaar weer terecht is gekomen.</para>
+        <para>xi. Ondanks ernstige vermoedens van onzakelijke transacties hebben Lector Capital, [bestuurder van Lector Capital] en [UBO van Bon Bida] getracht de schorsing van [bestuurder van Lector Capital] ongedaan te maken en het huidige bestuur te vervangen, met als doel te beletten dat de rechter zich kan uitspreken over het door Audax gedane afkoelingsverzoek en over de vordering tot nakoming van de verplichting van Lector Capital om de kapitaalinjectie te verstrekken.</para>
+        <para>xii. Met de door Lector Capital beoogde machtsgreep tracht zij het op Audax toepasselijke structuurregime uit te hollen. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Gegronde redenen</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <parablock>
+        <para>Noch door Lector Capital, noch door enige andere partij in deze procedure is verweer gevoerd tegen het bestaan van de aangevoerde gegronde redenen om te twijfelen aan juist beleid en een juiste gang van zaken van Audax. Naar het oordeel van de Ondernemingskamer vinden de door Audax naar voren gebrachte bezwaren bovendien voldoende steun in de door Audax overgelegde stukken en in hetgeen ter zitting is besproken. De Ondernemingskamer is daarom van oordeel dat er gegronde redenen zijn om te twijfelen aan juist beleid en een juiste gang van zaken van Audax, die een onderzoek rechtvaardigen. Het onderzoek zal betrekking hebben op de periode vanaf 19 december 2025. De onderzoeker zal tot zijn onderzoeksterrein in ieder geval de volgende onderwerpen mogen rekenen:</para>
+        <para>a. de financieringsverplichtingen van Lector Capital voortvloeiend uit de koopovereenkomst en het addendum, de toezeggingen die hierover zijn gedaan en de acties van het bestuur van Audax om nakoming door Lector Capital te bewerkstelligen;</para>
+        <para>b. de totstandkoming, zakelijkheid, besluitvorming en gevolgen voor Audax van transacties met of rond bestuurders, commissarissen en (indirecte) aandeelhouders, waaronder Walsoorden, Van Ditmar, de aanstelling van familieleden van [bestuurder van Lector Capital], de door [UBO van Bon Bida] in rekening gebrachte management fees, het Malta-dossier en de betaling ten laste van een Audax-vennootschap voor een schuld van [UBO van Bon Bida] Assets;</para>
+        <para>c. de inrichting en het functioneren van de governance van Audax, waaronder het vertrek van de eerdere commissarissen, de periode zonder raad van commissarissen, de benoeming van de raad van commissarissen op 16 september 2026 en de naleving van regels over tegenstrijdig belang;</para>
+        <para>d. het beheer van liquiditeit, cashmanagement, leverancierskrediet en betaalgedrag jegens schuldeisers; en</para>
+        <para>e. de opstelling van de (indirecte) aandeelhouders van Audax, [bestuurder van Lector Capital] en [UBO van Bon Bida] na de schorsing van [bestuurder van Lector Capital] en de gevolgen daarvan voor Audax.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>De Ondernemingskamer zal de aanwijzing van een onderzoeker voorlopig aanhouden om te bezien of al door de te treffen onmiddellijke voorzieningen een oplossing kan worden bereikt. Ieder van partijen of de door de Ondernemingskamer benoemde bestuurder, commissaris of beheerder kan op elk moment de Ondernemingskamer verzoeken de onderzoeker aan te wijzen. Voor het geval het komt tot aanwijzing van een onderzoeker, zal de Ondernemingskamer de onderzoeker vragen om binnen zes weken een plan van aanpak en een begroting van de kosten van het onderzoek te maken en deze aan de Ondernemingskamer toe te sturen. De Ondernemingskamer zal partijen in dat geval in de gelegenheid stellen zich uit te laten over die begroting en vervolgens het onderzoeksbudget vaststellen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Onmiddellijke voorzieningen</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>De Ondernemingskamer is van oordeel dat de toestand van Audax, zoals die blijkt uit het voorgaande, het nodig maakt onmiddellijke voorzieningen te treffen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>Het is voor Audax van wezenlijk belang, zoals ook de Observator ter zitting heeft benadrukt, dat zij zo spoedig mogelijk over een bestuur kan beschikken waarvan de bevoegdheid om Audax te vertegenwoordigen niet ter discussie kan worden gesteld. De vertegenwoordigingsbevoegdheid van [bestuurder van Audax] wordt door Lector Capital en haar aandeelhouders betwist omdat zij menen dat de raad van commissarissen die haar als beletbestuurder heeft aangewezen niet rechtsgeldig is benoemd door de algemene vergadering van Audax. De onzekerheid die dit kan opleveren voor de bevoegdheid van [bestuurder van Audax] om een akkoord met de schuldeisers van Audax voor te bereiden en aan te bieden en een eventueel homologatieakkoord in te dienen, kan de totstandkoming van een WHOA-akkoord belemmeren. De Ondernemingskamer kan die onzekerheid slechts wegnemen door [bestuurder van Audax], voor zover zij niet reeds rechtsgeldig tot bestuurder zou zijn benoemd, alsnog tot bestuurder van Audax te benoemen. Het is immers niet aan de Ondernemingskamer maar aan de gewone civiele rechter om zich uit te spreken over de rechtsgeldigheid van besluiten van organen van de rechtspersoon. Er is geen aanleiding om een andere bestuurder dan [bestuurder van Audax] te benoemen. Er zijn geen aanwijzingen dat zij de bestuurstaak niet goed vervult. [bestuurder van Audax] geniet de steun van het directieteam van Audax, [commissaris 1] en [commissaris 2], de OR, franchiseverenigingen, personeelsleden en schuldeisers. De Observator heeft ter zitting verklaard dat hij ook geen signalen heeft ontvangen dat op dit moment voor het welslagen van het WHOA-traject een wijziging in het bestuur van Audax nuttig zou kunnen zijn. De Ondernemingskamer zal [bestuurder van Audax] gelet op het voorgaande benoemen als tijdelijk bestuurder van Audax totdat de algemene vergadering van Audax definitief in het bestuur van Audax heeft voorzien en bovendien voor ten hoogste de duur van deze procedure. De Ondernemingskamer gaat er daarbij vanuit dat de algemene vergadering in de nieuwe samenstelling (waarover 4.6) zo spoedig mogelijk een daartoe strekkende besluit zal nemen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>De Ondernemingskamer ziet aanleiding om de door Lector Capital gehouden aandelen in het kapitaal van Audax, met uitzondering van één aandeel, ten titel van beheer over te dragen aan een door haar te benoemen beheerder. Door Lector Capital is aangevoerd dat een dergelijke voorziening niet proportioneel is. Zij betoogt dat Lector Capital als aandeelhouder van Audax naast [bestuurder van Audax] kan functioneren en haar benoeming niet zal willen doorkruisen. Het is daarom niet nodig haar aandelen onder beheer te stellen. De Ondernemingskamer volgt Lector Capital niet in dit betoog. Als enig aandeelhouder van Audax kan Lector Capital te allen tijde overgaan tot ontslag of schorsing van [bestuurder van Audax]. Lector Capital heeft een vervanging van [bestuurder van Audax] ook actief nagestreefd, onder meer door te betogen dat zij niet rechtsgeldig is benoemd tot tijdelijk bestuurder. Daarnaast heeft Lector Capital meermaals te kennen gegeven, ook ter zitting nog, dat zij geen vertrouwen in [bestuurder van Audax] heeft. Daar komt bij dat Lector Capital en [bestuurder van Audax] (als bestuurder van Audax) op korte termijn opnieuw in een procedure tegenover elkaar zullen staan, waarbij [bestuurder van Audax] namens Audax aanspraak zal maken op nakoming van de volgens haar op Lector Capital rustende verplichting om de kapitaalinjectie aan Audax te verstrekken. Bij deze stand van zaken bestaat er onvoldoende basis voor een vruchtbare werkrelatie tussen het bestuur en de aandeelhouder van Audax terwijl stabiele interne verhoudingen – mede gezien de uiterst kwetsbare situatie waarin Audax zich thans bevindt – van cruciaal belang kunnen zijn voor het welslagen van het door Audax ingezette WHOA-traject. De Ondernemingskamer verwijst verder naar hetgeen hiervoor onder 4.1 en 4.2 is overwogen. Dit alles voert tot de conclusie dat het vereist is in verband met de toestand van Audax om de door Lector Capital gehouden aandelen (met uitzondering van één aandeel) over te dragen aan een door de Ondernemingskamer te benoemen beheerder. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>De Ondernemingskamer zal bovendien bij wijze van onmiddellijke voorziening een onafhankelijke derde als voorzitter van de raad van commissarissen van Audax benoemen en bepalen dat deze een beslissende stem in de raad van commissarissen heeft. Ook deze voorziening dient er onder meer toe eventuele twijfel over de rechtsgeldigheid van de benoeming van de huidige raad van commissarissen weg te nemen. Overigens heeft Lector Capital ter zitting verklaard het verzoek op dit punt te steunen. Ter zitting heeft de advocaat van Lector Capital verklaard dat [UBO van Bon Bida] hem tijdens de schorsing van de zitting telefonisch heeft laten weten per direct terug te treden als commissaris van Audax. Nu [UBO van Bon Bida] echter niet ter zitting is verschenen en niet is gebleken dat de advocaat van Lector Capital beschikt over een volmacht van [UBO van Bon Bida], zal de Ondernemingskamer [UBO van Bon Bida] zekerheidshalve, voor het geval hij niet of niet per direct is teruggetreden, schorsen als commissaris. Hetgeen hiervoor, in 4.1 en 4.2 is overwogen, geeft daartoe aanleiding. [UBO van Bon Bida] heeft bovendien, nadat zijn medecommissarissen bezwaren hebben geuit tegen zijn handelen en zijn tegenstrijdige belangen in zijn verschillende rollen, ook de rechtsgeldigheid van de benoeming van alle commissarissen betwist.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>De Ondernemingskamer zal de kosten van het onderzoek en de te benoemen bestuurder, commissaris en beheerder voor rekening brengen van Audax. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>De Ondernemingskamer ziet geen aanleiding om meer of andere onmiddellijke voorzieningen te treffen. Bij het gevraagde verbod tot het nemen van een besluit tot opheffing van de schorsing van [bestuurder van Lector Capital] bestaat geen belang meer omdat [bestuurder van Lector Capital] intussen is teruggetreden. Ook bij het buiten werking stellen van artikel 12 lid 4 van de statuten bestaat geen belang meer. Deze voorziening was door Audax verzocht omdat de bedoelde bepaling meebrengt dat de schorsing van [bestuurder van Lector Capital] op 9 januari 2027 zou eindigen en hij - hangende het onderzoek naar onder meer zijn handelen - weer actief zou worden als bestuurder van Audax. [bestuurder van Lector Capital] is intussen echter als bestuurder teruggetreden.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>De Ondernemingskamer zal Lector Capital, als de overwegend in het ongelijk gestelde partij, veroordelen in de kosten van de procedure als hierna te melden.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>a. beveelt een onderzoek naar het beleid en de gang van zaken van Audax Groep B.V. over de periode vanaf 19 december 2025 zoals omschreven onder 4.2. van deze beschikking;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>b. benoemt een nader aan te wijzen en aan partijen bekend te maken persoon om het onderzoek te verrichten;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>c. houdt in verband met hetgeen onder 4.3 is overwogen de aanwijzing van de onderzoeker en de vaststelling van het onderzoeksbudget aan;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>d. bepaalt dat de kosten van het onderzoek ten laste komen van Audax Groep B.V. en dat zij voor de betaling daarvan ten genoegen van de onderzoeker voor het begin van zijn of haar werkzaamheden zekerheid moet stellen;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>e. benoemt mr. A.P. Wessels tot raadsheer-commissaris, zoals bedoeld in artikel 2:350 lid 4 BW; </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>f. schorst, voor zover vereist, bij wijze van onmiddellijke voorziening met onmiddellijke ingang en vooralsnog voor de duur van de procedure, [[...]] [UBO van Bon Bida] als commissaris van Audax Groep B.V.;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>g. benoemt bij wijze van onmiddellijke voorziening met onmiddellijke ingang – voor zover nodig in afwijking van de statuten – [[...]] [bestuurder van Audax] tot bestuurder van Audax Groep B.V., totdat de algemene vergadering van Audax Groep B.V. definitief in het bestuur van Audax Groep B.V. heeft voorzien, en bovendien voor ten hoogste de duur van de procedure;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>h. benoemt bij wijze van onmiddellijke voorziening met onmiddellijke ingang en vooralsnog voor de duur van de procedure – voor zover nodig in afwijking van de statuten – mr. J.C. Jaakke te Amsterdam tot voorzitter van de raad van commissarissen van Audax Groep B.V. met beslissende stem;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>i. bepaalt bij wijze van onmiddellijke voorziening, met onmiddellijke ingang en vooralsnog voor de duur van de procedure, dat de aandelen die Lector Capital B.V. houdt in Audax Groep B.V. – met uitzondering van één aandeel – ten titel van beheer zijn overgedragen aan mr. B.M.A. van Hussen te Amsterdam;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>j. bepaalt dat het salaris en de kosten van de bestuurder, de commissaris en de beheerder van aandelen voor rekening komen van Audax Groep B.V. en bepaalt dat Audax Groep B.V. voor de betaling van het salaris en de kosten van de commissaris en de beheerder van aandelen ten genoegen van de commissaris en de beheerder zekerheid dient te stellen vóór de aanvang van hun werkzaamheden;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>k. veroordeelt Lector Capital B.V. in de kosten van de procedure tot op heden aan de kant van Audax Groep B.V. begroot op € 4.721, aan de kant [commissaris 1] en [commissaris 2] op € 4.232, aan de kant van mr. B.F. Louwerier op € 4.232, en aan de kant van de ondernemingsraad van Audax Groep B.V. op € 2.580; </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>l. verklaart deze beschikking uitvoerbaar bij voorraad;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>m. wijst af hetgeen meer of anders is verzocht.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. A.P. Wessels, voorzitter, mr. C.H. Rombouts, mr. M.J.R. Brons, raadsheren, en mr. D.E.M. Aleman MBA, drs. A.G. Thomassen RT RV, raden, in tegenwoordigheid van mr. S. IJntema, griffier, en in het openbaar uitgesproken door mr. C.H. Rombouts op 4 december 2026.</para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

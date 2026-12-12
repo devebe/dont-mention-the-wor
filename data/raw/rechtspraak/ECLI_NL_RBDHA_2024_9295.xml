@@ -1,0 +1,893 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBDHA:2024:9295</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T16:03:50</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-06-17</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Den_Haag" scheme="overheid.RechterlijkeMacht">Rechtbank Den Haag</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2024-03-05</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">10842787/23-50703</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Den Haag</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2024-0799</rdf:li>
+          <rdf:li>AR-Updates.nl 2024-0799</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBDHA:2024:9295">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBDHA:2024:9295</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-06-17T15:36:25</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-06-17</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBDHA:2024:9295 Rechtbank Den Haag , 05-03-2024 / 10842787/23-50703</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBDHA:2024:9295:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>arbeidsrecht, inspanningsverplichting werkgever</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBDHA:2024:9295:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold caps">Rechtbank DEN HAAG</bridgehead>
+    <para />
+    <parablock>
+      <para>Zittingsplaats ʹs-Gravenhage </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>esm/c</para>
+      <para>Zaaknr.: 10842787/23-50703</para>
+      <para>Uitspraakdatum: 5 maart 2024</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter in de zaak van:</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">de Stichting [verzoeker]</emphasis>, </para>
+      <para>gevestigd te Voorburg,</para>
+      <para>verzoekende partij,</para>
+      <para>verder te noemen: de werkgever,</para>
+      <para>gemachtigde: mr. C. de Bruin,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder]
+        </emphasis>, </para>
+      <para>wonende te [woonplaats] , </para>
+      <para>verwerende partij,</para>
+      <para>verder te noemen: de werknemer,</para>
+      <para>gemachtigde: mr. P.M. Bijl.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section role="procesverloop">
+    <title>
+      <nr>1</nr>Het procesverloop</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>De werkgever heeft de kantonrechter bij verzoekschrift, bij de griffie ingekomen op 14 december 2023 verzocht de arbeidsovereenkomst tussen partijen te ontbinden. De werknemer heeft een verweerschrift ingediend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 6 februari 2024 heeft de mondelinge behandeling van het verzoek plaatsgevonden. Verschenen zijn [naam 1] , conrector bedrijfsvoering, [naam 2] , leidinggevende van de werknemer, en [naam 3] , stafadviseur HR, namens de werkgever en de werknemer in persoon, bijgestaan door hun beider gemachtigden. Van het verhandelde ter zitting zijn door de griffier aantekeningen gemaakt die zich in het procesdossier bevinden. Voorafgaande aan de mondelinge behandeling hebben beide partijen nog diverse producties overgelegd.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>De werknemer is geboren op [geboortedatum] 1982 en sinds 1 oktober 2009 (in eerste instantie via een inleenovereenkomst) in dienst bij de werkgever, laatstelijk in de functie van conciërge tegen een salaris van € 2.961,00 bruto per maand, exclusief vakantietoeslag en verdere emolumenten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Op 15 januari 2021 is er een gesprek geweest tussen de leidinggevende van de werknemer, de heer [naam 2] , en de werknemer waarin de werknemer onder meer is aangesproken op te laat komen. Dit gesprek is door de werkgever aan de werknemer bevestigd per e-mail van gelijke datum. Daarin staat voor zover van belang het volgende:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“[…] We hebben afgesproken dat:</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- je meer richt op de positieve zaken die wel goed gaan,</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">-je een actieve rol neemt in de taken die worden uitgedeeld;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">-je pro actief opstelt richting de leiding ( [naam 4] ) door zaken uit jezelf uit te zoeken of uit te werken;</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- je gaat zelf nadenken over hoe de situatie kan worden verbeterd voor jezelf en bedenkt hoe je dat gaat doen. […]”</emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Op 18 maart 2021 heeft de werknemer een gesprek gehad met [naam 2] om afspraken te maken over het op tijd komen, het actief deelnemen in de groep en de houding van werknemer binnen de groep conciërges.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Bij brief van 6 oktober 2021 aan de werknemer - naar aanleiding van een beoordelingsgesprek met de werknemer - bericht de werkgever het volgende:</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“[…] Wij zien dat een aantal essentiële punten voor verbetering niet voldoende zijn ontwikkeld voor jouw functie en hier willen wij graag verbetering in zien. </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Graag maken wij samen met jou concrete afspraken over hoe wij verder gaan in dit verbetertraject.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Tijdens ons gesprek hebben wij het gehad over de volgende punten:</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <para>
+        <emphasis role="italic">1. Schriftelijke- en mondelinge communicatie;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">2. Feedback geven en krijgen;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">3. Naleven van de integratiecode;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">4. HR gerelateerde gesprekken zijn met minimaal drie personen, bv. [naam 5] , [naam 6] en [naam 7]</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic"> ;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">5. Feedback houden we positief en respectvol;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">6. Volgen van de lijn bij gesprekken;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">7. Oude afspraken blijven actief:</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">o Op tijd aanwezig en start op tijd;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">o Bij onenigheid spreek je de collega binnen 24 op een rustige manier aan;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">o Proactieve houding.</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">8. Praten met eigen huisarts en vragen om een verwijzing naar Sociaal Maatschappelijk</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">werker/Psycholoog.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">[…]</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Wat ons opviel tijdens het gesprek is dat jij aangeeft dat je vindt dat dingen niet goed gaan.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Je doet je beklacht over je collega’s en leidinggevende en geeft aan dat je het niet eens bent met hoe sommige dingen gaan. Hier kom je steeds op terug. Laten wij afspreken om het verleden te laten rusten en ons volledig te richten op de toekomst.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ik ben ervan overtuigd dat jij samen met onze hulp kunt verbeteren en het zo voor iedereen een prettige werkomgeving kan zijn. […]”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Op 2 juni 2022 heeft een gesprek plaatsgevonden tussen de werknemer, bijgestaan door een vaksbondsconsulent en de werkgever (de heren [naam 2] en [naam 3] ).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Bij brief van 21 juni 2022 biedt de werkgever de werknemer een tweede verbetertraject aan.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Op 17 oktober 2022 heeft de werkgever een verbeterplan voor de werknemer opgesteld. Hierin staat onder meer het volgende.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“Beste [naam 5] ,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Voor de zomervakantie hebben wij, in aanwezigheid van de heer [naam 8] van de FNV,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">gesproken over de noodzaak van een verbetering in je functioneren en je gedrag. We</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">hebben afgesproken dat we op papier zouden zetten op welke onderdelen we een</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">verbetering in je functioneren en gedrag willen zien en wat we daarbij concreet van jou</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">verwachten. Dat heeft geresulteerd in onderstaand verbeterplan. We verwachten dat je je</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">hieraan houdt en dat je onderstaande punten naar tevredenheid uitvoert.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">A Werktijden en pauzes</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Je komt niet meer te laat. Als dit toch gebeurt, geef je dit vooraf door aan [naam 4] en [naam 7]</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic"> door middel van een telefonisch, sms of Whatsappbericht</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Je start je dag om 8:00 uur in de conciërgekamer en na het overleg start je met jouw</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">werkzaamheden.</emphasis>
+      </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">B Omgangsvormen/ werkhouding en attitude</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="bold italic">1 Bij een conflict de juist lijn volgen</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Bij bijvoorbeeld een onenigheid met een collega blijf je kalm en probeer je eerst met die</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">betreffende collega dit rustig uit te praten en op te lossen. Als dat niet lukt, kun je dit met</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">
+            [naam 4] bespreken. Als dat niet lukt met [naam 7] . Pas daarna kunnen zo nodig [naam 9] en/of</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">HR worden betrokken.</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="bold italic">2 Een pro-actief houding aannemen</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Als er geen opdrachten gegeven worden, zelf kijken welke werkzaamheden je zelfstandig</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">kunt uitvoeren of anders vragen bij [naam 4] of hij werkzaamheden voor je heeft.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Buiten pauzes niet langer dan 10 minuten zitten achter computer (uitzondering is het</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">uitvoeren van administratieve werkzaamheden)</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold italic">3 Jij werkt volgens de integriteitscode</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- In de Integriteitscode die jou is overhandigd tijdens ons gesprek staan de kernwaarden</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">van waaruit jij werkt. Hierin staat onder meer dat we elkaar binnen de school en de</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">stichting eerlijk/integer, professioneel en respectvol bejegenen.</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Je laat een positieve instelling en werkhouding zien waarbij je positief vooruit blijft kijken.</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">Ook bij feedbackgesprekken houden we de gesprekken opbouwend en positief. We</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">luisteren naar elkaar en kijken vooruit.</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Als je het niet eens bent met bepaalde collega’s bespreek je dit volgens de juiste lijn (zie</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">boven) in eerste instantie met je collega(’s) zelf. Je houdt erover op te zeggen dat ze tegen</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">je samenzweren, dat ze tegen je liegen en/of dat je wordt buitengesloten.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">C Functioneren</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Pro actieve werkhouding.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Met betrekking tot onderstaande werkzaamheden verwachten we van je dat je hierbij (pro-)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">actiever optreedt en minder een afwachtende rol aanneemt. Dus dat je ook optreedt in</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">onderstaande situaties, indien de omstandigheden dat vereisen en dus niet alleen nadat je</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">hiervoor een opdracht van [naam 4] of mij krijgt.</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Het correct melden en noteren van klachten en storingen en deze doorgeven</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">(ticketsysteem, email, etc)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Het verhelpen en doen van voorstellen voor vervanging apparatuur en installaties</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">(aantoonbaar storingen verholpen, aantoonbaar voorstellen doen, etc)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Inschakelen van derden bij gebreken en storingen (duidelijk melden storing bij</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">leverancier, bijv lekkage, defect licht, hoge temperatuur, defect raam, etc)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Het toezien op de beveiliging binnen en buiten het gebouw (onveilige situaties</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">herkennen en verhelpen, bijvoorbeeld blootliggende elektra, geblokkeerde</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">nooduitgangen, openstaande deuren of hekken, gereedschap zonder begeleiding, etc)</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Melden vandalisme en het oplossen of aandragen van oplossingen voor aangebrachte</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">vernielingen (kapotte toiletten, gravity, etc)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Het beheren van het voorraden, het bestellen van goederen, het controleren van deze</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">bij binnenkomst en het zorgdragen voor de logistieke en administratieve handelingen</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(binnenkomende goederen controleren op aantallen, beschadigingen, afleverbon</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">tekenen en opslaan, etc</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Het signaleren van schoon te maken onderdelen</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Het begeleiden van en toezien op derden. Medewerkers van bedrijven begeleiden bij</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">het uitvoeren van werkzaamheden (noteren gegevens, werkorders geven, locatie</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">begeleiden, controle veilig werken, afmelden, controle uitgevoerde werk, goed</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">achterlaten van werkplaats, wijzen op en noteren restwerk, etc)</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Actieve rol nemen bij het verdelen van taken</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">Bij een overleg geef je aan welke taken je op je neemt.</emphasis>
+      </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">D Inhoudelijk</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Meer betrokken zijn bij het beheer van de gebouwen van de ISH</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Doorspoelen waterpunten</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Correct noteren van variabelen, bij opvallende zaken melden en voorstellen van</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">verbeterpunten</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Toegewezen werkzaamheden verwerken</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Aangewezen taken uitvoeren en bij restwerk overdragen aan leidinggevende, melden</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">collega of leverancier</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Verhelpen storingen</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Zelfstandig op te lossen storingen verhelpen</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Doen van gebouwrondes</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Tijdens rondlopen in of rond de gebouwen constant alert zijn op facilitaire zaken</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">(voorbeelden buiten: rond slingert afval, oud ijzer stapel niet netjes bij elkaar,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">openstaande deuren of hekken, rokende collega’s, fietsen die de doorgang blokkeren,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">stankoverlast, etc. Binnen: afval op de grond, storing printers, volle papierbakken,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">lekkages, camera defect, gravity, stankoverlast, temperatuur bijzonderheden,</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">openstaande deur bij Science, defecte lift, etc)</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Beheer van sleutels</emphasis>
+      </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">E Kennis en vaardigheden</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Het laten zien van kennis en vaardigheden waarbij je de volgende zaken zelfstandig kunt</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">uitvoeren:</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Een correcte administratie uitvoert en het administratieve proces daarin volgt</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Emails tijdig en correct beantwoordt;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Tickets afwerkt</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Werkdagen correct overdraagt en daarbij eventuele bijzonderheden aan de avondploeg</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">doorgeeft</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Eenvoudig kluswerk doet waarvoor praktische basiskennis van facilitaire</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">werkzaamheden een vereiste is. Hieronder vallen het kundig ophangen van zaken aan</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">de muur, schilderwerk, deurcilinder vervangen, het bijvullen CV’s, etc</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Het zorgvuldig uitvoeren van routinematige controlewerkzaamheden (werk derden,</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">spoelen tappunten of bijvoorbeeld facilitaire rondes)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Overtredingen van veiligheidsvoorschriften van het gebouw en installaties adequaat</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">kunt signaleert. Daarbij laat je zien dat de sluitrondes worden gedaan, dat je kennis hebt</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">van het “open en sluitplan”, technische ruimtes gesloten houdt, ruimtes met deuren</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(ook buiten) vrijhoudt, BMI in test zet, controleert of de alarminbraaksystemen goed</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">werken etc.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">F Communicatie</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Afspraak/Verwachtingen:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De communicatie en de wijze van communiceren heeft de afgelopen tijd te wensen</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">overgelaten. Ook hier wordt enige pro-activiteit van je verwacht om dit te verbeteren.</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Taalkundig</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Je rondt de basiscursus Communicatie af voor het eind van dit verbetertraject</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Relevante e-mails laat [naam 5] eerst lezen door derden voordat deze worden verstuurd</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Je vraag zo nodig [naam 6] (HR adviseur) om input</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Tussen collega’s</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Je zorgt voor een goede overdracht van werkzaamheden aan collega’s.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Bij onduidelijkheid of onenigheid spreek je eerst de collega’s zelf aan en in tweede</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">instantie [naam 4]</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Bij een conflict</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Als je ergens mee zit aangaande een collega, dan spreek je de betreffende collega</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">direct en op een rustige manier aan</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Je blijft rustig, professioneel en respectvol en spreekt zo spoedig mogelijk maar</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">binnen 24 uur de betreffende collega aan.</emphasis>
+      </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Monitoren van functioneren</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">We gaan de ontwikkelingen van je functioneren monitoren op de volgende manier.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Elke maand vindt er een voortgangsgesprek plaatst waarbij jij mij aangeeft aan welke</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">doelstellingen je gaat werken, en wat daarvan is gelukt. Van deze gesprekken wordt een</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">verslag gemaakt.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ik zal komende maanden drie keer met je meelopen om te beoordelen of je aan</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">bovenstaande competenties en verwachtingen voldoet, hiervan krijg jij een schriftelijke</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">terugkoppeling.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Collega’s uit jouw afdeling zal ik bevragen over de samenwerking.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Begeleiding</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Naast de maandelijkse voortgangsgesprekken die als doel hebben jou te ondersteunen bij</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">de door te voeren verbeteringen, bieden wij je trainingen en een psycholoog aan. Ik</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">adviseer je van dit aanbod gebruik te maken.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold italic">Eindbeoordeling</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Uiteindelijke doelstelling is dat jij goed functioneert op alle bovenstaande punten.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ten aanzien van de bovenstaande afspraken en verwachtingen geldt dat ik deze ga</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">beoordelen met een groene, oranje en rode vlakken. Aan het eind van het verbetertraject</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">wil ik dat je op geen van de punten nog op onvoldoendes scoort en dat 90% van de vlakken</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">groen is. Bijlage 1 wordt hiervoor gebruikt.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De eindbeoordeling vindt plaats in februari 2023.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Bij e-mail van 1 november 2022 gaat de werknemer akkoord met het verbetertraject.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>De werkgever heeft een verslag opgesteld van een tussentijdse beoordeling gehouden op 19 december 2022 van het verbetertraject van de werknemer.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>De werkgever heeft een verslag opgesteld van de eindbeoordeling op 9 februari 2023. Op 17 februari 2023 is de eindbeoordeling aan de werknemer toegestuurd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>In een e-mail van 23 mei 2023 aan de heer [naam 1] , conrector bedrijfsvoering, heeft de werknemer aangegeven dat hij oneerlijk wordt behandeld door [naam 2] , dat hij anders wordt behandeld vanwege zijn huidskleur en zijn achtergrond. Op 25 mei 2023 hebben partijen een gesprek gevoerd naar aanleiding van deze e-mail.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Op 30 mei 2023 heeft de werknemer zich ziekgemeld. De bedrijfsarts heeft geoordeeld dat de werknemer vanaf 26 juni 2023 weer in staat is zijn werkzaamheden te hervatten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Op 28 juni 2023 is er een gesprek geweest tussen partijen, waarna is besloten tot mediaton.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>Partijen zijn van 17 augustus tot 31 oktober 2023 in mediation geweest op advies van de bedrijfsarts. De mediation is zonder (positief) resultaat geëindigd.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>De werkgever verzoekt de arbeidsovereenkomst met de werknemer te ontbinden op grond van artikel 7:671b lid 1, onderdeel a, van het Burgerlijk Wetboek (BW), in verbinding met artikel 7:669 lid 3, onderdeel d (disfunctioneren) en subsidiair g (verstoorde verhouding), meer subsidiair i (cumulatie) BW, met toekenning van een transitievergoeding aan de werknemer.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Aan dit verzoek legt de werkgever ten grondslag dat sprake is van – kort gezegd –disfunctioneren, danwel een zodanig verstoorde arbeidsverhouding dat van de werkgever redelijkerwijs niet gevergd kan worden de arbeidsovereenkomst te laten voortduren. Ter onderbouwing daarvan heeft de werkgever de hiervoor onder het kopje feiten vermelde stellingen naar voren gebracht en het volgende. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <parablock>
+        <para>De werknemer is ongeschikt voor de bedongen arbeid, omdat hij enerzijds niet voldoet aan de gestelde functie-eisen en anderzijds door zijn karakter en gedrag op de werkvloer jegens zijn leidinggevende en zijn collega’s. De werknemer heeft voldoende gelegenheid gekregen zich te verbeteren gezien de geboden verbetertrajecten. Deze trajecten hebben echter niet tot een duurzame verbetering geleid. </para>
+        <para>Subsidiair is sprake van een vertrouwensbreuk, die niet kan worden hersteld, ondanks dat de werkgever zich tot het uiterste heeft ingespannen. De relatie tussen de werknemer en zijn leidinggevende de heer [naam 2] is vanaf het inzetten van verbetertrajecten steeds meer verstoord geraakt, de gesprekken liepen steeds stroever en de werknemer ging [naam 2] er van beschuldigen dat hij door [naam 2] onder druk werd gezet, dat [naam 2] hem oneerlijk zou behandelen en zelfs zou discrimineren, zonder enige onderbouwing. Ook heeft de werknemer de medezeggenschapsraad daarvan op de hoogte gesteld om [naam 2] daarmee in een kwaad daglicht te stellen. De werkgever heeft meerdere gesprekken met hem gevoerd, maar de werknemer was niet erg meewerkend en bleef zich herhalen. Partijen hebben ook een mediationtraject gevolgd maar helaas zonder succes.</para>
+        <para>Herplaatsing ligt niet in de rede gezien het disfunctioneren, maar er is ook geen passende functie binnen de werkgever aanwezig en ook niet binnen een redelijke termijn beschikbaar.</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Het verweer</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>De werknemer verweert zich tegen het verzoek en stelt dat de verzochte ontbinding moet worden afgewezen. Indien er wel een grond voor ontbinding is, verzoekt de werknemer om betaling van de transitievergoeding van € 17.070,59, een billijke vergoeding van             € 41.892,72 bruto en de aanvullende vergoeding ex artikel 7:671b lid 8 BW, te weten een bedrag ter hoogte van de helft van de transitievergoeding, al de voornoemde bedragen te vermeerderen met de wettelijke rente vanaf het tijdstip van opeisbaarheid van deze vergoedingen tot aan de dag der algehele voldoening, met veroordeling van de werkgever in de kosten van de procedure. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>De werknemer voert – kort gezegd – aan dat er geen sprake is van disfunctioneren, en op die grond het verzoek van de werkgever dus niet kan worden toegewezen. De werknemer kan zich er niet in vinden dat er sprake zou zijn van een verstoorde arbeidsverhouding, omdat de werkgever niet aannemelijk heeft gemaakt dat herstel van de relatie niet meer mogelijk is. De werkgever heeft onvoldoende gedaan om de onderlinge verhoudingen te verbeteren. Het is voor de werkgever voorts mogelijk om de werknemer te herplaatsen in een vergelijkbare functie, omdat zij meerdere locaties heeft.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>Beoordeeld dient te worden of de arbeidsovereenkomst tussen partijen moet worden ontbonden. De kantonrechter stelt vast dat onderhavig verzoek geen verband houdt met enig opzegverbod.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>De kantonrechter stelt voorop dat uit artikel 7:669 lid 1 BW volgt dat de arbeidsovereenkomst alleen kan worden ontbonden indien daar een redelijke grond voor is en herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt. In artikel 7:669 lid 3 BW is nader omschreven wat onder een redelijke grond moet worden verstaan. Bij regeling van de Minister van Sociale Zaken en Werkgelegenheid van 23 april 2015 (<emphasis role="italic">Stcrt.</emphasis> 2015/12685) zijn daarvoor nadere regels gesteld (Ontslagregeling). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <parablock>
+        <para>De werkgever voert aan dat de redelijke grond voor ontbinding is gelegen in disfunctioneren danwel een verstoorde verhouding. Dat er sprake is van disfunctioneren van de werknemer, is gemotiveerd weersproken door de werknemer. De kantonrechter laat in het midden of sprake is van disfunctioneren, nu er naar zijn oordeel gelet op de door partijen ingenomen stellingen en het verloop van de procedure op dit moment hoe dan ook sprake is van een ernstig verstoorde verhouding. Dit volgt uit het feit dat partijen al langere tijd bezig zijn met een verbetertraject en er over en weer overduidelijk geen vertrouwen meer is in een goede afloop daarvan. Dat de werknemer zijn leidinggevende beschuldigt van discriminatie - de kantonrechter kan dit op basis van het dossier overigens niet vaststellen - heeft de kans op verbetering van de situatie nog ingewikkelder gemaakt. Daarnaast heeft de bedrijfsarts deze verstoorde verhouding ook onderkend en mediation geadviseerd. Dit heeft evenmin tot een oplossing van de verstoorde verhouding geleid, wat door beide partijen wordt erkend. </para>
+        <para>Dat de verhoudingen inmiddels weer zijn verbeterd, zoals door de werknemer is aangevoerd, is door de werkgever gemotiveerd weersproken en is onvoldoende aannemelijk gemaakt door de werknemer. Hoewel vast staat dat hij (een deel van) zijn werkzaamheden weer heeft hervat na de mediation, staat eveneens vast dat dit een tijdelijke maatregel is, waarbij de werknemer iemand anders dan zijn leidinggevende als aanspreekpunt heeft en dat deze situatie niet permanent is of kan worden gemaakt.  </para>
+        <para>Naar het oordeel van de kantonrechter levert al hetgeen hiervoor overwogene een ernstig en duurzaam verstoorde arbeidsverhouding op en daarmee een redelijke grond voor ontbinding, zoals bedoeld in artikel 7:669 lid 3, onderdeel g BW. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Herplaatsing </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>De kantonrechter is verder van oordeel dat herplaatsing van de werknemer binnen een redelijke termijn niet in de rede ligt. Daarbij is van belang dat de werkgever onweersproken heeft aangevoerd dat er geen andere plekken open staan of op korte termijn openvallen. Daartoe heeft ze ook een vacatureoverzicht overgelegd. Dat zoals de werknemer heeft aangevoerd hij zich in een kwetsbare positie bevindt en verwijderd is van de arbeidsmarkt, ondanks dat hij al 15 jaar werkzaam is, heeft hij verder niet onderbouwd. Er ligt op de werkgever dan ook geen zwaardere inspanningsverplichting om tot een herplaatsingsmogelijkheid voor de werknemer te komen, zoals door de werknemer is aangevoerd. De werknemer heeft de afgelopen 15 jaar voltijds gewerkt als conciërge en zal normaliter op de huidige arbeidsmarkt op korte termijn weer aan het werk kunnen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Billijke vergoeding</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>De kantonrechter ziet geen aanleiding om aan de werknemer een billijke vergoeding toe te kennen. Gelet op artikel 7:671b lid 9, onderdeel c, BW is voor toekenning van een billijke vergoeding alleen plaats indien de ontbinding van de arbeidsovereenkomst het gevolg is van ernstig verwijtbaar handelen of nalaten van de werkgever. Uit de wetsgeschiedenis volgt dat ernstig verwijtbaar handelen of nalaten van een werkgever zich slechts zal voordoen in uitzonderlijke gevallen, bijvoorbeeld als een werkgever grovelijk de verplichtingen niet nakomt die voortvloeien uit de arbeidsovereenkomst en er als gevolg daarvan een verstoorde arbeidsverhouding ontstaat of als een werkgever een valse grond voor ontslag aanvoert met als enig oogmerk een onwerkbare situatie te creëren (zie: Kamerstukken II, 2013-2014, 33 818, nr. 3, pag. 34). Een dergelijke situatie doet zich hier niet voor. Daarover wordt het volgende overwogen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <parablock>
+        <para>Uit de door partijen ingenomen stellingen en het ter zitting besprokene is voldoende aannemelijk gemaakt dat de arbeidsverhouding tussen partijen ernstig verstoord is, zoals hiervoor onder 5.3. is overwogen. </para>
+        <para>Dat sinds de komst van de heer [naam 2] er door de werkgever met opzet een verstoorde verhouding is gecreëerd, zoals door de werknemer is betoogd, is gemotiveerd weersproken en volgt niet uit de door beide partijen overgelegde stukken. Dat een werknemer voor een langere periode in een verbetertraject zit, waarmee hij in ieder geval in 2022 heeft ingestemd, maakt niet dat er sprake is van opzettelijk verstoren van de arbeidsverhouding. Verder heeft de werknemer geen concrete feiten of omstandigheden gesteld waaruit deze opzet blijkt. Dit kan dan ook geen reden zijn voor het toekennen van een billijke vergoeding.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Aanvullende vergoeding</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>Met hetgeen is overwogen onder het kopje billijke vergoeding is er geen reden om de door de werknemer verzochte vergoeding op grond van artikel 7:671b lid 8 BW ten laste van de werkgever aan hem toe te kennen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <para>De conclusie is dat de kantonrechter het verzoek van de werkgever zal toewijzen en dat de arbeidsovereenkomst met toepassing van artikel 7:671b lid 9, onderdeel a, BW zal worden ontbonden met ingang van 1 mei 2024. Dat is de datum waarop de arbeidsovereenkomst bij regelmatige opzegging zou zijn geëindigd, verminderd met de duur van deze procedure. De kantonrechter ziet geen aanleiding om de duur van de procedure niet in mindering te laten strekken op de opzegtermijn van drie maanden, zoals door de werknemer is verzocht. Er is zoals hiervoor overwogen geen sprake van ernstig verwijtbaar handelen van de werkgever of andere omstandigheden die daartoe aanleiding geven.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.9.</nr>
+      <para>De werknemer heeft een verzoek gedaan om de werkgever te veroordelen een transitievergoeding te betalen. Volgens de werknemer is de werkgever op grond van artikel 7:673 lid 1 BW een transitievergoeding verschuldigd van € 17.070,59.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.10.</nr>
+      <para>Uit artikel 7:673 lid 1 BW volgt dat de werkgever aan de werknemer een transitie-vergoeding verschuldigd is indien de arbeidsovereenkomst op verzoek van de werkgever is ontbonden. Aan deze voorwaarde is voldaan en gelet op artikel 7:673 lid 2 BW heeft de werknemer aanspraak op een transitievergoeding van € 17.070,59 De werkgever zal daarom worden veroordeeld tot betaling daarvan. Met toepassing van artikel 7:686a lid 1 BW zal de gevorderde wettelijke rente over de transitievergoeding worden toegewezen, te rekenen vanaf een maand na de dag waarop de arbeidsovereenkomst is geëindigd, dus vanaf 1 juni 2024.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.11.</nr>
+      <para>De kantonrechter ziet in de omstandigheden van het geval geen aanleiding om een van de partijen in de kosten te veroordelen. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter:</para>
+    </parablock>
+    <para />
+    <para>- ontbindt de arbeidsovereenkomst tussen partijen met ingang van 1 mei 2024;</para>
+    <para />
+    <para>- veroordeelt de werkgever om aan de werknemer een transitievergoeding te betalen van € 17.070,59, te vermeerderen met de wettelijke rente over dat bedrag vanaf 1 juni 2024 tot aan de dag van de gehele betaling;</para>
+    <para />
+    <para>- bepaalt dat iedere partij de eigen proceskosten draagt;</para>
+    <para />
+    <para>- verklaart deze beschikking uitvoerbaar bij voorraad;</para>
+    <para />
+    <para>- wijst af het meer of anders verzochte.</para>
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. J.C. Sluymer, kantonrechter en op 5 maart 2024 in het openbaar uitgesproken in aanwezigheid van de griffier. </para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBNHO:2023:10837</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T15:58:40</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-10-30</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Holland" scheme="overheid.RechterlijkeMacht">Rechtbank Noord-Holland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2023-10-03</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">10597857 \ AO VERZ  23-83</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#bodemzaak">Bodemzaak</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Haarlem</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2023-1375</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2023-1375</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2023:10837">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2023:10837</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-11-10T16:05:03</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-11-10</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBNHO:2023:10837 Rechtbank Noord-Holland , 03-10-2023 / 10597857 \ AO VERZ  23-83</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBNHO:2023:10837:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>ontbindingsverzoek werkgever op g-grond toegewezen. Leidinggevende heeft  deelgenomen aan appgroep van ontevreden teamleden en acties van team tegen senior management (heimelijk) gefaciliteerd en gesteund. Geen van beide partijen heeft ernstig verwijtbaar gehandeld</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBNHO:2023:10837:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK NOORD-HOLLAND</bridgehead>
+    <para>Handel, Kanton en Insolventie</para>
+    <para>locatie Haarlem</para>
+    <para />
+    <parablock>
+      <para>Zaaknr./repnr.: 10597857 \ AO VERZ  23-83 (NK)</para>
+      <para>Uitspraakdatum: 3 oktober 2023</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter in de zaak van:</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GLI Europe B.V. </emphasis>
+      </para>
+      <para>gevestigd te Haarlem</para>
+      <para>verzoekende partij</para>
+      <para>verder te noemen: GLI</para>
+      <para>gemachtigde: mr. S.J. van der Velde</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder]
+        </emphasis>
+      </para>
+      <para>wonende te [plaats] </para>
+      <para>verwerende partij</para>
+      <para>verder te noemen: [verweerder]</para>
+      <para>gemachtigde: mr. drs. J.S. Siemensma </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">De zaak in het kort</emphasis>
+      </para>
+      <para>Het ontbindingsverzoek van de werkgever wordt toegewezen op de g-grond. De werkgever is door de handelwijze van de werknemer (manager) begrijpelijkerwijs het vertrouwen in de werknemer verloren. Partijen zijn er in gesprekken en mediation niet in geslaagd de vertrouwensbreuk te herstellen. De kantonrechter is van oordeel dat geen van beide partijen ernstig verwijtbaar heeft gehandeld. De werknemer kan daarom wel aanspraak maken op een transitievergoeding, maar niet op een billijke vergoeding.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section role="procesverloop">
+    <title>
+      <nr>1</nr>Het procesverloop</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>GLI heeft een verzoek gedaan om de arbeidsovereenkomst tussen partijen te ontbinden. [verweerder] heeft een verweerschrift ingediend, waarbij een zelfstandige tegenverzoek is ingesteld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 5 september 2023 heeft een zitting plaatsgevonden. Partijen hebben daar hun standpunten toegelicht en vragen beantwoord. De griffier heeft daarvan aantekeningen gemaakt. Partijen hebben ook pleitaantekeningen overgelegd. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [verweerder] is sinds 30 oktober 2017 bij GLI in dienst, thans voor onbepaalde tijd. Sinds 20 maart 2022 vervult [verweerder] de functie van Math Manager. Het salaris bedraagt € 5.250,- bruto per maand exclusief emolumenten. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [verweerder] is lid van de ondernemingsraad (hierna: OR) van GLI.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>GLI is onderdeel van Gaming Laboratories International en gespecialiseerd in het testen, certificeren en controleren van kansspelapparatuur en – systemen. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>In de functie van Math Manager is [verweerder] verantwoordelijk voor de aansturing en begeleiding van het Nederlandse Math Team, dat bestaat uit circa 26 teamleden.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Eind oktober 2022 heeft het senior management van GLI [verweerder] geïnformeerd dat was besloten de arbeidsovereenkomst voor bepaalde tijd van een teamlid van [verweerder], [betrokkene 1] (hierna: [betrokkene 1]), niet te verlengen (hierna: het Besluit). </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Bij e-mail van 28 oktober 2022 heeft [verweerder] tegen het Besluit bezwaar gemaakt bij het senior-management. Hij schrijft onder meer: ‘<emphasis role="italic">It is to be added that the employee is really performant (…). Losing such an employee would be a mistake, and it would be a huge one if the motivation behind this is not fulfilling the 3-2 working model, as the employee has followed a transparent procedure for requesting it.</emphasis> [verweerder] waarschuwt ook voor de gevolgen van die beslissing voor de motivatie in het team: ‘<emphasis role="italic">Considering the fact that this </emphasis>[het niet volgen van het hybrid working model, toevoeging ktr]<emphasis role="italic"> is used as motivation for not renewing [betrokkene 1]’s contract, I can really see some bad repercussions in terms on how the team sees not [betrokkene 1] but the company, knowing [betrokkene 1]’s skills and the quality of her work. There would be a huge jump in demotivation, possibly resulting even in resignations’</emphasis>. Het senior-management heeft in het bezwaar en de waarschuwing van [verweerder] geen aanleiding gezien het Besluit te herzien. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Op 7 november 2022 heeft S. Kamal, teamlid van [verweerder], namens het Math Team een e-mail gestuurd aan HR (met de OR in de CC) over het Besluit. In de e-mail staat: <emphasis role="italic">‘On Friday 4th Nov, we were informed about the non-renewal of the employment contract of one of our skilled mathematicians, [betrokkene 1] (…). We were also informed by our immediate management that this decision is not based on skill, potential, or performance. Since the moment this news was communicated to us, more and more math analysts in the team have been worried because we fear that this is going to happen also to other team members next. As a consequence, working with this mindset and this situation is becoming more difficult. </emphasis><?linebreak?><emphasis role="italic">For the sake of transparency and predictability in our employment, we ask how and why executive decisions such as this are made. (…)’</emphasis></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Op 9 november 2022 is namens het Math Team een e-mail verstuurd aan circa 1.000 medewerkers wereldwijd (GLI Global). Daarin staat: ‘<emphasis role="italic">It has come to our attention that the employment contract of one of our highly skilled mathematicians is not being renewed. We were also informed by our immediate management that this decision is not based on skill, potential, or performance. We have asked the Human Resources department for an explanation of the decision-making process in this and similar cases but have not yet received a reply. (…) Today, we protest in support of our colleague, who we will miss, and to ask for transparency and predictability in these decisions. We believe this case is relevant to all GLI employees, and we encourage you to express your disapproval and related concerns to senior management</emphasis>.’ In de e-mail staat een foto van 14 teamleden die, met de armen over elkaar, boos in de camera kijken. [verweerder] staat niet op deze foto en zijn naam staat niet onder de verzenders van de e-mail. De e-mail is kort na verzending uit de mailboxen van alle ontvangers verwijderd door GLI.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Naar aanleiding van laatstgenoemde e-mail is het senior-management op 11 november 2022 via Microsoft Teams in gesprek gegaan met het Math Team. GLI heeft daarin kenbaar gemaakt dat zij de wijze waarop het team haar zorgen en bezwaren heeft geuit, onacceptabel vindt. Verder heeft zij uitleg gegeven over de aard van een bepaalde tijdscontract en heeft zij toegezegd een niet-limitatieve lijst op te stellen met factoren die een rol kunnen spelen bij de besluitvorming over het (al dan niet) verlengen van een contract. GLI heeft [verweerder] gevraagd deze lijst met zijn team te delen en bespreken.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Diezelfde dag (11 november 2022) hebben de heer [betrokkene 2] (toenmalige COO) en mevrouw [betrokkene 3] (HR Director EMEA) met [verweerder] over het voorval gesproken. In het gesprek heeft [verweerder] desgevraagd aangegeven dat hij er niet van op de hoogte was dat het team een e-mail aan het Global Team zou sturen, en dat hij daarbij niet betrokken is geweest. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Op 23 januari 2023 heeft de heer [betrokkene 4] (Managing Director EMEA) een anonieme brief ontvangen, waarin staat: <emphasis role="italic">‘Here is the proof of Math Manager NL and Math Supervisor NL INITIATED &amp; (covertly) supported Math NL employees protest during last year’.</emphasis></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <parablock>
+        <para>Op 6 februari 2023 heeft [betrokkene 3] een anonieme brief met whatsapp screenshots uit de ‘Fight te demon’ appgroep ontvangen.</para>
+        <para>Bij de anonieme brieven is een selectie gevoegd van chatberichten uit een appgroep genaamd ‘Fight the demon’, aan welke appgroep meerdere (voormalig) leden van het Math Team, deelnemen. Ook [verweerder] en de Supervisor van het Math Team (A. Ilie) zitten in de appgroep. <?linebreak?>In de chatberichten staat onder meer:</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <section>
+    <title />
+    <paragroup>
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            <emphasis role="bold">{6x screenshot van telefoon}</emphasis>
+          </emphasis>
+        </para>
+        <para />
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Op 13 februari 2023 heeft ook een HR-manager in Nederland een anonieme brief met whatsappberichten uit de ‘Fight the demon’ appgroep ontvangen. De inhoud komt overeen met de eerdere anonieme brieven. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>In een gesprek op 15 februari 2023 is [verweerder] door het senior-management ([betrokkene 2] en [betrokkene 3]) geconfronteerd met de whatsappberichten. Aan het eind van het gesprek is [verweerder] tot nader order, met behoud van loon, geschorst en is het hem verboden om tijdens zijn schorsing contact te hebben met personeel, ‘contractors’ of klanten. Het gesprek en de schorsing zijn bij brief van 16 februari 2023 aan [verweerder] bevestigd. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>Op 23 februari 2023 heeft een vervolggesprek met [verweerder] plaatsgevonden. Bij brief van 3 maart 2023 is dit gesprek bevestigd en is [verweerder] uitgenodigd voor mediation. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>Bij e-mail van 24 februari 2023 heeft [verweerder] bezwaar gemaakt tegen de schorsing en heeft hij zich beschikbaar gehouden voor werkzaamheden.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>Vervolgens is een mediationtraject opgestart. De mediator heeft op 4 juli 2023 bevestigd dat de mediation zonder oplossing is beëindigd.  </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>In een (ongedateerde) e-mail van [betrokkene 5], werknemer bij GLI, schrijft [betrokkene 5] in reactie op een e-mail van collega [betrokkene 6] van 22 februari 2023: ‘<emphasis role="italic">Lorenzo has left the company’</emphasis>. [verweerder] en twee andere werknemers van GLI hebben een kopie van deze e-mail ontvangen.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Bij e-mail van 25 juli 2023 heeft de gemachtigde van GLI aan de gemachtigde van [verweerder] geschreven dat GLI heeft vernomen dat [verweerder] het in de schorsingsbrief opgelegde contactverbod heeft overtreden door contact te leggen met collega’s en met hen informatie te delen over de ontbindingsprocedure. [verweerder] wordt verzocht zich hiervan te onthouden, bij gebreke waarvan ontslag op staande voet kan volgen.</para>
+    </paragroup>
+    <para> Tekst </para>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek</title>
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>GLI verzoekt de arbeidsovereenkomst met [verweerder] te ontbinden, primair op grond van een verstoorde arbeidsrelatie (g-grond), danwel verwijtbaar handelen/nalaten (e-grond) en subsidiair op grond van een combinatie van genoemde gronden (i-grond). De arbeidsrelatie is ernstig en onherstelbaar verstoord geraakt, aangezien GLI het noodzakelijke vertrouwen in [verweerder] als manager door zijn handelwijze is kwijtgeraakt en gesprekken en mediation niet tot een oplossing hebben geleid. De handelwijze van [verweerder] kwalificeert ook als verwijtbaar handelen of nalaten in de zin van artikel 7:669 lid 3 onder e BW, althans (subsidiair, in combinatie met de verstoorde arbeidsrelatie) tot een voldragen i-grond. Herplaatsing ligt gelet op de omstandigheden niet in de rede. Het verzoek houdt geen verband met omstandigheden waarop een opzegverbod van toepassing is. </para>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Het verweer</title>
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>
+        [verweerder] verweert zich tegen het verzoek en verzoekt om afwijzing van het ontbindingsverzoek. [verweerder] voert daartoe aan dat hem niets te verwijten valt. Voor zover sprake is van een verstoorde arbeidsrelatie, is dat geheel en al aan GLI te wijten. GLI heeft met haar Besluit zelf onrust binnen het team veroorzaakt, waarvoor [verweerder] al had gewaarschuwd. [verweerder] heeft de acties van het team niet gefaciliteerd/aangemoedigd, maar is de-escalerend opgetreden. Het verwijt dat [verweerder] niet transparant was, is onterecht. [verweerder] kreeg niet de kans zijn verhaal te doen en GLI is zelf ook niet transparant geweest. Bovendien heerst bij GLI een angstcultuur. [verweerder] wijst er verder op dat GLI geen schade heeft geleden en dat hij nog alle vertrouwen van zijn team geniet. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Subsidiair, voor het geval de arbeidsovereenkomst wordt ontbonden, verzoekt [verweerder] bij wijze van <emphasis role="underline">tegenverzoek</emphasis>, zoveel mogelijk uitvoerbaar bij voorraad, GLI te veroordelen tot:<?linebreak?>A)	betaling van de transitievergoeding van € 12.214,87 bruto;<?linebreak?>B)	betaling van een billijke vergoeding van € 25.833,- bruto;<?linebreak?>C)	betaling van een vergoeding van € 11.340,- bruto op grond van artikel 7:672 lid 10 BW;<?linebreak?>D)	betaling van een vergoeding zoals bedoeld in artikel 7:641 BW;<?linebreak?>E)	overlegging van salarisspecificaties binnen vijf dagen na betekening van de beschikking, <?linebreak?>       op straffe van een dwangsom,<?linebreak?>met veroordeling van GLI in de proceskosten.</para>
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5</nr>De beoordeling</title>
+    <bridgehead role="underline">het verzoek en het tegenverzoek</bridgehead>
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>Het verzoek en het tegenverzoek lenen zich voor gezamenlijke behandeling. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <parablock>
+        <para>Het gaat in deze zaak om de vraag of de arbeidsovereenkomst tussen partijen moet worden ontbonden en zo ja, of GLI daarbij aan [verweerder] een transitievergoeding, billijke vergoeding, gefixeerde schadevergoeding en vergoeding voor openstaande vakantiedagen moet betalen. </para>
+        <para>
+          <emphasis role="italic">Opzegverbod staat niet aan ontbinding in de weg</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <parablock>
+        <para>De kantonrechter stelt voorop dat sprake is van een opzegverbod, omdat [verweerder] OR-lid is (artikel 7:670 lid 4 sub 1 BW).  Ondanks het bestaan van dit opzegverbod kan de kantonrechter de arbeidsovereenkomst toch ontbinden, als het verzoek geen verband houdt met omstandigheden waarop het opzegverbod betrekking heeft, of als de arbeidsovereenkomst moet eindigen in het belang van [verweerder] (artikel 7:671b lid 6 BW). De kantonrechter is van oordeel dat het ontbindingsverzoek van GLI geen verband houdt met het OR-lidmaatschap van [verweerder]. Het verzoek is gegrond op een verstoorde arbeidsverhouding en/of verwijtbaar handelen/nalaten door [verweerder]. De verwijten die [verweerder] in dat kader worden gemaakt houden geen verband met zijn OR-lidmaatschap maar met zijn functioneren/handelen als Math Manager. Het opzegverbod staat daarom niet aan ontbinding in de weg. </para>
+        <para>
+          <emphasis role="italic">Ontbinding op de g-grond</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is. In de wet, het Burgerlijk Wetboek (hierna: BW), is bepaald wat een redelijke grond is (artikel 7:669 lid 3 BW). GLI heeft primair een beroep gedaan op de g-grond. De arbeidsovereenkomst kan op die grond worden ontbonden, indien de arbeidsverhouding zodanig is verstoord dat van de werkgever in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren. Verder is voor ontbinding vereist dat herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt (artikel 7:669 lid 1 BW).</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>De kantonrechter is van oordeel dat de arbeidsovereenkomst moet worden ontbonden op de g-grond, omdat sprake is van een duurzaam en ernstig verstoorde arbeidsrelatie en herplaatsing niet in de rede ligt. Daartoe wordt het volgende overwogen. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>De kantonrechter vindt het begrijpelijk dat GLI  het vertrouwen in [verweerder] heeft verloren. Uit hoofde van zijn managementpositie heeft [verweerder] een voorbeeldfunctie en fungeert hij als verlengstuk van GLI. Dat betekent niet dat [verweerder] het eens hoeft te zijn met iedere beslissing van (het senior-management van) GLI en dat hij beslissingen niet ter discussie mag stellen. Het betekent echter wel dat [verweerder], als hij het met een beslissing niet eens is, maar het management niet van zijn zienswijze weet te overtuigen, zich naar die beslissing moet voegen en die, desnoods, tegenover ‘zijn troepen’ moet verdedigen. Het behoorde in dat kader ook tot [verweerder]’s taak en verantwoordelijkheid om (te trachten) de onrust die naar aanleiding van het Besluit binnen het team ontstond, weg te nemen. Dat heeft hij niet gedaan. [verweerder] is niet ‘rolvast’ gebleken. Toen duidelijk werd dat het management haar Besluit – ondanks de kritiek en waarschuwingen van [verweerder] - niet zou terugdraaien, heeft hij zich <emphasis role="italic">tegen </emphasis>zijn management gekeerd en zich <emphasis role="italic">achter</emphasis> zijn team geschaard. [verweerder] is hierover niet transparant geweest tegen GLI. Hij heeft nagelaten GLI uit zichzelf tijdig en volledig te informeren over de onrust en de op handen zijnde acties en ontkende, toen hem hiernaar gevraagd werd in het gesprek op 11 november 2022, dat hij van de acties op de hoogte was. Doordat ook zijn naam niet onder de e-mails stond, was voor GLI niet duidelijk welke (dubbel-)rol [verweerder] hierin speelde. Deze handelwijze van [verweerder] heeft in belangrijke mate bijgedragen aan de ontstane vertrouwensbreuk. Dat GLI de onrust binnen het team zelf heeft veroorzaakt of over zichzelf heeft afgeroepen, zoals door [verweerder] is aangevoerd, doet aan het voorgaande niet af. Ook in zo’n geval moet een manager zijn verantwoordelijkheid nemen. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>Anders dan [verweerder] heeft bepleit, blijkt uit de overgelegde whatsappberichten<footnote-ref linkend="_e9b98849-1447-424c-aa93-d2551b3d1ba3" /> wel degelijk dat hij de acties van zijn team ondersteunde, daarover meedacht en de acties ook aanmoedigde: ‘<emphasis role="italic">You have ignored completely my advice, it is now time you take responsibility’</emphasis>, ‘<emphasis role="italic">But please: go ahead in presenting me other possible scenarios so that I can study a reply </emphasis>’, ‘<emphasis role="italic">I would address the email to [betrokkene 7], [betrokkene 3], and [betrokkene 2] since they were the ones we had the meeting with’, ‘Remember tomorrow to take pictures so to post later’, ‘finding good nuisances for the company which doesn’t hurt the team nor the single employees, share the information. This is not a “math-only”topic’, ‘How to share the information on what happened to all other departments? People need to know’. </emphasis>Het verweer van [verweerder] dat hij juist de-escalerend is opgetreden, wordt dan ook gepasseerd. Andere whatsappberichten, door [verweerder] geciteerd in het verzoekschrift, werpen geen ander licht op de zaak. Daaruit blijkt weliswaar dat [verweerder] zijn team afraadde de kwestie <emphasis role="italic">nog verder</emphasis> te escaleren <emphasis role="italic">(‘a few sentences there are a bit too much, it is important to avoid the risk to escalate this even further, lets start with listenning’), </emphasis>maar dat laat onverlet dat hij de acties die wél zijn ondernomen, (heimelijk) heeft gesteund en aangemoedigd. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.8.</nr>
+      <parablock>
+        <para>Partijen hebben naar aanleiding van deze gebeurtenissen gesprekken gevoerd en mediation ingezet, maar dat heeft niet tot een herstel van de vertrouwensrelatie geleid. Het verweer van [verweerder] dat alle inspaninningen van GLI gericht waren op een einde aan het dienstverband, wordt als onvoldoende onderbouwd verworpen. Van belang in dat verband is dat [verweerder] ter zitting heeft bevestigd dat de inzet van de mediation was om het gerezen conflict op te lossen. Partijen zijn het erover eens dat zij daarin niet zijn geslaagd. Er is in feite een patstelling ontstaan, doordat GLI van [verweerder] verwacht dat hij inziet dat hij onjuist heeft gehandeld, terwijl [verweerder] vindt dat GLI zelf verantwoordelijk is voor de ontstane situatie en hem niets te verwijten valt. Gelet hierop staat vast dat de arbeidsverhoudingen duurzaam zijn verstoord zijn. De kantonrechter ziet dit ook bevestigd in het feit dat [verweerder] in zijn computer voorbeelden verzamelde van andere beslissingen van het management waarmee hij het niet eens was (opgeslagen onder een mapje genaamd ‘<emphasis role="italic">Merde che non siete altro’</emphasis> [toevoeging: vertaald naar het Nederlands betekent dat ‘<emphasis role="italic">Stukken stront die jullie zijn’</emphasis>]) en dat [verweerder] ter zitting heeft bevestigd dat de relatie met het senior management ‘complicated’ is. </para>
+        <para>
+          <emphasis role="italic">Geen ernstig verwijtbaar handelen/nalaten door [verweerder]</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.9.</nr>
+      <para>GLI heeft verzocht bij ontbinding van de arbeidsovereenkomst geen transitievergoeding aan [verweerder] toe te kennen vanwege ernstig verwijtbaar handelen/nalaten door [verweerder].<footnote-ref linkend="_a087b0c2-dd1f-4de7-a280-102c450b4cea" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>5.10.</nr>
+      <parablock>
+        <para>Hoewel, zoals hiervoor is overwogen, [verweerder] in belangrijke mate heeft bijgedragen aan het ontstaan van de verstoring in de arbeidsrelatie, is de kantonrechter van oordeel dat de hoge lat van ‘ernstige verwijtbaarheid’ niet wordt gehaald. Daarbij is in aanmerking genomen dat deze uitzonderingsgrond een beperkte reikwijdte heeft en terughoudend moet worden toegepast.<footnote-ref linkend="_ea44ecc9-2978-4825-b5f6-c44a1acdc64f" /> Uitsluitend in  uitzonderlijke gevallen kan hiervan sprake zijn, waarin evident is dat het tot beëindiging van de arbeidsovereenkomst leidende handelen of nalaten van de werknemer niet slechts als verwijtbaar, maar als ernstig verwijtbaar moet worden aangemerkt. Ernstig verwijtbaar handelen of nalaten van een werknemer kan zich bijvoorbeeld voordoen als een werknemer zich schuldig maakt aan diefstal of andere misdrijven.<footnote-ref linkend="_89d6ace5-c821-4507-a7d2-229d991f3051" /> Van een dergelijke situatie is hier geen sprake, te minder nu [verweerder] zich, als relatief onervaren manager, voor de lastige situatie geplaatst zag om tegenover zijn team een besluit te verdedigen waarmee hij het volstrekt oneens was en waarvan hij meende dat het (ook) juridisch ontoelaatbaar was. </para>
+        <para>
+          <emphasis role="italic">Geen ernstig verwijtbaar handelen/nalaten door GLI</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.11.</nr>
+      <para>
+        [verweerder] heeft in geval van ontbinding verzocht hem een billijke vergoeding toe te kennen wegens ernstig verwijtbaar gedrag/nalaten door GLI. [verweerder] verwijt GLI dat zij bewust heeft aangestuurd op een verstoorde arbeidsrelatie door hem zonder deugdelijke grond langdurig te schorsen en dat het nooit de intentie van GSI is geweest om [verweerder] te laten terugkeren. Dit kan volgens [verweerder] worden afgeleid uit de e-mail van [betrokkene 5] van  februari 2023, waarin wordt gemeld dat [verweerder] niet meer bij GLI werkt en uit de onterechte beschuldiging van GLI dat [verweerder] zich niet aan het opgelegde contactverbod hield.<footnote-ref linkend="_c7bbb6bd-ac42-49a7-8422-df16149cae62" /> Volgens [verweerder] heeft het er alle schijn van dat GLI hem enkel beschouwt als een lastige werknemer en hem om die reden wil ontslaan. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.12.</nr>
+      <para>De kantonrechter volgt [verweerder] hierin niet. Een billijke vergoeding kan worden toegekend als de ontbinding van de arbeidsovereenkomst het gevolg is van ernstig verwijtbaar handelen of nalaten van de werkgever.<footnote-ref linkend="_6e09b42d-d61b-4ad9-942b-06158c145a0f" /> Dat zal zich alleen voordoen in uitzonderlijke gevallen en als een werkgever de verplichtingen uit de arbeidsovereenkomst in ernstige mate schendt.<footnote-ref linkend="_9fae224a-8e0f-4047-a632-d404d766160f" /> In dit geval is geen sprake van dergelijk ernstig verwijtbaar handelen of nalaten door GLI als gevolg waarvan de arbeidsovereenkomst eindigt. Daarvoor is het volgende redengevend.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.13.</nr>
+      <parablock>
+        <para>Hiervoor is al overwogen dat de arbeidsovereenkomst wordt ontbonden wegens een verstoring in de arbeidsrelatie. In het ontstaan daarvan heeft [verweerder] een belangrijk aandeel gehad. Alleen daarom al is niet aannemelijk dat GLI bewust op deze verstoring heeft aangestuurd. GLI had goede gronden om [verweerder] te schorsen. Dat die schorsing lang heeft geduurd, komt door de lange duur van het mediationtraject. [verweerder] heeft ter zitting bevestigd dat de insteek van de mediation was om het conflict op te lossen en dat het dus geen ‘exit’ mediation betrof, zodat kan worden aangenomen dat er serieuze pogingen zijn ondernomen om de ontstane vertrouwensbreuk te herstellen. De kantonrechter is met [verweerder] eens dat de e-mail van [betrokkene 5] zeer kwalijk en ongelukkig is, maar dat is onvoldoende om te concluderen dat GLI vanaf het begin op ontslag uit is geweest. GLI heeft over de e-mail  toegelicht dat het een misverstand was; omdat [betrokkene 5] in het buitenland werkt, was hij niet goed van de situatie op de hoogte. De opstelling van GLI met betrekking tot het aan [verweerder] opgelegde contactverbod is weliswaar ‘kras’ te noemen, maar ook dit levert geen ernstige verwijtbaarheid op. Tot slot is niet gebleken dat GLI eigenlijk andere redenen had om [verweerder] te ontslaan. De conclusie is dat het verzoek van [verweerder] om een billijke vergoeding toe te kennen, wordt afgewezen. </para>
+        <para>
+          <emphasis role="italic">Conclusie: ontbinding met inachtneming opzegtermijn en transitievergoeding</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.14.</nr>
+      <para>De conclusie is dat de kantonrechter het verzoek van GLI zal toewijzen en dat de arbeidsovereenkomst wordt ontbonden. Het einde van de arbeidsovereenkomst wordt bepaald op 1 december 2023. Dat is de datum waarop de arbeidsovereenkomst bij regelmatige opzegging zou zijn geëindigd, verminderd met de duur van deze procedure (artikel 7:671b lid 9 BW).</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.15.</nr>
+      <para>Het verzoek van [verweerder] om GLI te veroordelen tot betaling van de transitievergoeding wordt toegewezen. Volgens GLI bedraagt de transitievergoeding bij een ontbinding per 1 november 2023 € 11.932,40 bruto. [verweerder] komt bij een ontbinding per 1 december 2023 uit op een bedrag van € 12.214,87 bruto. Aangezien GLI niet gemotiveerd heeft aangegeven waarom de (in het geding gebrachte) berekening van [verweerder] onjuist zou zijn, wordt van laatstgenoemd bedrag uitgegaan. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.16.</nr>
+      <parablock>
+        <para>Omdat aan de ontbinding geen billijke vergoeding wordt verbonden, hoeft GLI geen gelegenheid te krijgen het verzoek in te trekken.</para>
+        <para>
+          <emphasis role="italic">Overige tegenverzoeken [verweerder]</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.17.</nr>
+      <para>Het verzoek van [verweerder] om GLI te veroordelen een vergoeding wegens onregelmatige opzegging zoals bedoeld in artikel 7:672 lid 10 BW te betalen, wordt afgewezen. De arbeidsovereenkomst wordt immers niet door (onregelmatige) opzegging door GLI beëindigd, maar door ontbinding door de kantonrechter.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.18.</nr>
+      <para>Het verzoek om GLI op grond van artikel 7:641 BW te veroordelen de openstaande verlofdagen aan [verweerder] uit te betalen, wordt ook afgewezen. Het verzoek is onvoldoende bepaald en bovendien vloeit deze verplichting al uit de wet voort. GLI heeft ter zitting verklaard dat zij voor een deugdelijke eindafrekening zal zorgdragen, daarin is het verzoek van [verweerder] begrepen. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.19.</nr>
+      <parablock>
+        <para>Het verzoek om GLI te veroordelen deugdelijke salarisstroken te verstrekken, wordt wel toegewezen. Daaraan zal, anders dan verzocht, geen dwangsom wordt verbonden, aangezien de kantonrechter geen aanleiding heeft te veronderstellen dat GLI niet vrijwillig aan de veroordeling zal voldoen.</para>
+        <para>
+          <emphasis role="underline">Proceskosten</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.20.</nr>
+      <para>De kantonrechter zal bepalen dat partijen ieder hun eigen proceskosten moeten betalen, omdat geen sprake is van (ernstig) verwijtbaar handelen of nalaten van één van beide partijen. </para>
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter: </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">in het verzoek en het tegenverzoek</emphasis>
+      </para>
+    </parablock>
+    <paragroup>
+      <nr>6.1.</nr>
+      <para>ontbindt de arbeidsovereenkomst tussen partijen met ingang van 1 december 2023;</para>
+    </paragroup>
+    <paragroup>
+      <nr>6.2.</nr>
+      <para>veroordeelt GLI tot betaling aan [verweerder] van de transitievergoeding van € 12.214,87 bruto;</para>
+    </paragroup>
+    <paragroup>
+      <nr>6.3.</nr>
+      <para>veroordeelt GLI om binnen vijf dagen na betekening van deze beschikking een deugdelijke salarisspecificatie aan [verweerder] te verstrekken;</para>
+    </paragroup>
+    <paragroup>
+      <nr>6.4.</nr>
+      <para>bepaalt dat iedere partij de eigen proceskosten betaalt;</para>
+    </paragroup>
+    <paragroup>
+      <nr>6.5.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad;</para>
+    </paragroup>
+    <paragroup>
+      <nr>6.6.</nr>
+      <para>wijst het meer of anders verzochte af.</para>
+      <para />
+      <parablock>
+        <para>
+          <?linebreak?>Deze beschikking is gegeven door mr. W. Aardenburg en op bovengenoemde datum in het openbaar uitgesproken in aanwezigheid van de griffier.</para>
+      </parablock>
+      <para />
+      <para />
+      <parablock>
+        <para>De griffier																												De kantonrechter</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <footnote id="_e9b98849-1447-424c-aa93-d2551b3d1ba3" label="1">
+    <para> Zie 2.12 bij Feiten.</para>
+  </footnote>
+  <footnote id="_a087b0c2-dd1f-4de7-a280-102c450b4cea" label="2">
+    <para> Artikel 7:673 BW </para>
+  </footnote>
+  <footnote id="_ea44ecc9-2978-4825-b5f6-c44a1acdc64f" label="3">
+    <para> zie de uitspraak van de Hoge Raad van 8 februari 2019, gepubliceerd op www. rechtspraak.nl, onder nummer ECLI:NL:HR:2019:203 (Woondroomzorg)).</para>
+  </footnote>
+  <footnote id="_89d6ace5-c821-4507-a7d2-229d991f3051" label="4">
+    <para> Kamerstukken II, 2013-2014, 33 818, nr. 3, pag. 40</para>
+  </footnote>
+  <footnote id="_c7bbb6bd-ac42-49a7-8422-df16149cae62" label="5">
+    <para> Zie 2.18 en 2.19 bij Feiten</para>
+  </footnote>
+  <footnote id="_6e09b42d-d61b-4ad9-942b-06158c145a0f" label="6">
+    <para> artikel 7:671b lid 9 BW</para>
+  </footnote>
+  <footnote id="_9fae224a-8e0f-4047-a632-d404d766160f" label="7">
+    <para> Kamerstukken II, 2013-2014, 33 818, nr. 3, pag. 34)</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

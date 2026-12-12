@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2018:993</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T16:35:10</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2018-03-27</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2018-03-27</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.228.494/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>TRA 2018/62 met annotatie van I. Zaal</rdf:li>
+          <rdf:li>ARO 2018/76</rdf:li>
+          <rdf:li>JAR 2018/104</rdf:li>
+          <rdf:li>AR-Updates.nl 2018-0432</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2018-0432</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2018:993">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2018:993</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2018-04-04T15:52:39</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2018-04-04</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2018:993 Gerechtshof Amsterdam , 27-03-2018 / 200.228.494/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2018:993:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK; Adviesrecht ondernemingsraad; besluit tot outsourcing niet kennelijk onredelijk; art. 25 WOR</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2018:993:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>beschikking</para>
+    <para>_____________________________________________________________</para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.228.494/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 27 maart 2018</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DE ONDERNEMINGSRAAD VAN CANON EUROPA N.V.</emphasis>,</para>
+      <para>gevestigd te Amstelveen,</para>
+      <para>
+        <emphasis role="bold">VERZOEKER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. J.J.M. van Mierlo</emphasis>, kantoorhoudende te Tilburg,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de naamloze vennootschap</para>
+      <para>
+        <emphasis role="bold">CANON EUROPA N.V.</emphasis>,</para>
+      <para>gevestigd te Amstelveen,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. P.A. Nabben </emphasis>en <emphasis role="bold">mr. B. Vaandrager</emphasis>, beiden kantoorhoudende te Amsterdam.<emphasis role="bold">1.	Het verloop van het geding</emphasis></para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.1 In het vervolg zal verzoeker (ook) worden aangeduid met de ondernemingsraad en verweerster met Canon Europa.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.2 De ondernemingsraad heeft bij op 30 november 2017 ter griffie van de Ondernemingskamer ingekomen verzoekschrift met producties de Ondernemingskamer verzocht, uitvoerbaar bij voorraad, (i) te verklaren dat Canon Europa bij afweging van alle betrokken belangen in redelijkheid niet heeft kunnen komen tot het besluit van 2 november 2017 met betrekking tot “<emphasis role="italic">Outsourcing Utility Hosting” </emphasis>en (ii) bij wege van voorziening Canon Europa te verbieden het besluit uit te voeren, tenzij hij daarbij voorziet in de personele gevolgen overeenkomstig het sociaal plan van 27 september 2012 (hierna: het Sociaal Plan).</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.3 Canon Europa heeft bij op 22 januari 2018 ter griffie van de Ondernemingskamer ingekomen verweerschrift met producties geconcludeerd tot afwijzing van het verzoek.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>1.4 Het verzoek is behandeld ter openbare terechtzitting van de Ondernemingskamer van 8 februari 2018. Bij die gelegenheid hebben de advocaten de standpunten van de onderscheiden partijen toegelicht aan de hand van – aan de Ondernemingskamer en de wederpartij overgelegde – aantekeningen en wat mr. Van Mierlo betreft onder overlegging van op voorhand aan de Ondernemingskamer en de wederpartij gezonden nadere producties. Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt.</para>
+    </parablock>
+    <para />
+    <para />
+    <bridgehead role="bold">2 De vaststaande feiten </bridgehead>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Canon Europa maakt deel uit van een internationaal concern, met aan het hoofd Canon Inc., gevestigd in Japan. De belangrijkste activiteit van het Canon concern is de verkoop van beeldverwerkingsoplossingen aan bedrijven en consumenten. Dit betreft de ontwikkeling van producten en diensten voor kantoren en professionele printerafdelingen, de verkoop van breedformaatprinters en commerciële printers, inclusief aanverwante diensten, en de verkoop van (professionele) foto- en videoapparatuur, projectoren, netwerkcamera’s, broadcastoplossingen en digitale radiografie.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>Op 27 september 2012 zijn onder meer Canon Europa enerzijds en een aantal vakbonden anderzijds een Sociaal Plan overeengekomen. Het Sociaal Plan heeft een looptijd van 1 november 2012 tot en met 31 december 2014. Art. 4 lid 2 bepaalt dat het Sociaal Plan van toepassing is op werknemers met een arbeidsovereenkomst voor onbepaalde tijd met (onder meer) Canon Europa, “<emphasis role="italic">die als gevolg van een reorganisatie waarvoor een adviesaanvraag voor 1 januari 2015 bij de OR is ingediend hun arbeidsplaats verliezen, dan wel een andere functie of standplaats krijgen toegewezen</emphasis>.” Het Sociaal Plan voorziet in een afvloeiingsregeling op basis van de toenmalige kantonrechtersformule.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <parablock>
+        <para>Op 23 juni 2014 heeft Canon Europa de ondernemingsraad advies gevraagd over een voorgenomen reorganisatie van de IT-organisatie. Voorafgaand aan deze adviesaanvraag heeft Canon Europa The Boston Consulting Group (hierna: BCG) opdracht gegeven onderzoek te doen, gericht op een “<emphasis role="italic">Future Organisation Design</emphasis>”. Dit onderzoek heeft geresulteerd in een aantal aanbevelingen. Onder verwijzing naar artikel 25 lid 1 aanhef en onder d WOR heeft Canon Europa de ondernemingsraad advies gevraagd over:</para>
+        <para>	(p.1 ) “<emphasis role="italic">IT function organisation 2014-2016/2017:</emphasis></para>
+        <para> <emphasis role="italic">Organisation structure and restructure of resources</emphasis></para>
+        <para> <emphasis role="italic">Substantially changed and/or new capabilities</emphasis></para>
+        <para> <emphasis role="italic">Consolidation of capabilities</emphasis></para>
+        <para> <emphasis role="italic">Workforce reduction due to functional overlaps, synergies, redundancies</emphasis></para>
+        <para> <emphasis role="italic">New roles: definition of selection &amp; appointment process for new and/or</emphasis></para>
+        <para>
+          <emphasis role="italic">significantly changed positions/capabilities</emphasis>
+        </para>
+        <para> <emphasis role="italic">Change and implementation plan</emphasis>” </para>
+        <para>	Op grond van artikel 25 lid 1 aanhef en onder e WOR heeft Canon Europa de ondernemingsraad gevraagd advies uit te brengen over:</para>
+        <para>“<emphasis role="italic">Design principles and decisions for the envisioned target organisation of the IT function &gt; 2016/2017.</emphasis>”</para>
+        <para>Op p. 5 van de adviesaanvraag (in hoofdstuk 1.1. “<emphasis role="italic">Mid Term Plan – MTP – 2014-2016”</emphasis>) vermeldt Canon Europa (onderstreept): “<emphasis role="italic">This Request for Advice </emphasis>[hierna ook: RFA] <emphasis role="italic">is specifically requested for the Canon EMEA Amstelveen location. In order to provide the Works Council with a full understanding of the decisions taken by management the full picture is necessary.”</emphasis></para>
+        <para>	In hoofdstuk 2.1. “<emphasis role="italic">Fit for Future Project</emphasis>” staat (p. 8):</para>
+        <para>	“<emphasis role="italic">As the Unity rollout will be spread over several years, the IT-transformation journey needs to be staggered, the changes cannot be implemented simultaneously. Therefore, the intention is to at first create an Intermediate Organisation, that is a stepping stone towards the final, post Unity organisation design, being the Target State Organisation </emphasis>(Ondernemingskamer: hierna ook: Target Organisation).<emphasis role="italic"> The first phase has the objective to create a more efficient, reliable and stable organisation, while the final phase is to optimise the organisation to its full extent.</emphasis></para>
+        <para>
+          <emphasis role="italic">	As the journey encompasses several years, there may be internal and external elements requiring revisiting the End State Organisation later on. We count on the understanding of the Works Council an agile attitude and approach will be necessary to implement the Target State Design. Business environment is not static, over time further minor changes may be required which the provided advice should make acceptable.</emphasis>”</para>
+        <para>	In hoofdstuk 4.2 <emphasis role="italic">“Intermediate and Target State Organisation</emphasis>” staat:</para>
+        <para>	(p. 13/14) “<emphasis role="italic">BCG has recommended that Canon adopts the following two organisation designs for the Intermediate and the Target state.</emphasis> (…)</para>
+        <para>
+          <emphasis role="italic">The major part of the restructuring and consolidating of resources will take place during the implementation of the Intermediate Organisation. The focus of the Target State organisation will be optimalisation.</emphasis>” 	</para>
+        <para>	(p. 15) “<emphasis role="italic">According Chapter IV Article 25 1 e Canon Europa Management requests advice from the Works Council on the intended organisational design for both the Intermediate and the conceptual Target State organisation of IT.</emphasis></para>
+        <para>
+          <emphasis role="italic">The full roll-out of Unity being planned beyond 2016 the Target Organisation is to be seen as directional. In the coming years the external market and company strategy may require revisiting the structure. Works Council is therefore requested to advise on the envisaged Target Organisation.</emphasis>” </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <parablock>
+        <para>De ondernemingsraad heeft over dit voorgenomen besluit een negatief advies uitgebracht en daarin onder meer geadviseerd dat op personeel dat in het kader van Fase II (de implementatie van de Target Organisation) zou afvloeien het Sociaal Plan van toepassing is. Canon Europa heeft op 28 november 2014 haar definitieve besluit kenbaar gemaakt aan de ondernemingsraad. Dit besluit bevat onder meer de volgende passage: “<emphasis role="italic">Phase II of the reorganisation highlights the so called post Unity Organisation. The headcount needs/requirements will be defined at that moment of time, taking into account the evolution of Canon EMEA in the coming years, specifically the changed technological environment of our business. The impact of these business related changes is unknown at this very moment, we are not in a position to identify headcount three years beforehand.</emphasis></para>
+        <para>
+          <emphasis role="italic">	Should phase II result in a negative change in headcount plans, a new </emphasis>[Request for Advice]<emphasis role="italic"> will be submitted to the works council for evaluation.</emphasis></para>
+        <para>
+          <emphasis role="italic">	Management cannot agree on the applicability of the actual social plan for actions not foreseen in the actual request for advice.</emphasis>”</para>
+        <para>	De “<emphasis role="italic">management decision”</emphasis> luidt: “<emphasis role="italic">It is the decision of the management to execute the intended changes as described in the Request for Advice and the reply to the works council advice and recommendations.</emphasis>” </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <parablock>
+        <para>De ondernemingsraad heeft indertijd tegen dit besluit beroep ingesteld bij de Ondernemingskamer en in zijn (gewijzigd) verzoek de Ondernemingskamer verzocht: </para>
+        <para>	1. te verklaren dat de ondernemer bij afweging van alle betrokken belangen in redelijkheid niet heeft kunnen komen tot het besluit van 28 november 2014;</para>
+        <para> 	2. de ondernemer te verbieden het besluit, voor zover dat betrekking heeft op Fase II, uit te voeren, tenzij de ondernemer daarbij in de personele gevolgen voorziet overeenkomstig het Sociaal Plan van 27 september 2012.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <parablock>
+        <para>De Ondernemingskamer heeft bij beschikking van 21 april 2015 het beroep gegrond geacht en:</para>
+        <para>(i) verklaard dat Canon Europa in redelijkheid niet heeft kunnen komen tot het besluit van 28 november 2014, en </para>
+        <para>(ii) Canon Europa een verbod opgelegd dat besluit, voor zover dat betrekking heeft op Fase II (de invoering van de Target Organisation), uit te voeren, tenzij Canon Europa daarbij in de personele gevolgen voorziet overeenkomstig het Sociaal Plan van 27 september 2012. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>De Ondernemingskamer heeft aan haar oordeel onder meer ten grondslag gelegd dat de adviesaanvraag betrekking heeft op zowel de invoering van de Intermediate Organisation, als op de Target Organisation en dat het beroep van de ondernemingsraad dat inhoudt dat Canon Europa heeft nagelaten inzicht te geven in wijze waarop in de personele gevolgen van invoering (te zijner tijd) van de Target Organisation voorzien zal worden, gegrond is. Canon Europa is, zo overweegt de Ondernemingskamer, in haar besluit in het geheel niet ingegaan op te treffen maatregelen om eventuele personele gevolgen van de invoering van de Target Organisation te ondervangen en zij heeft evenmin gemotiveerd waarom – ondanks het bepaalde in art. 4 lid 2 – het Sociaal Plan hier niet van toepassing is. De Ondernemingskamer heeft daarbij nog voor de duidelijkheid opgemerkt dat de toewijzing van de clausulering van onderdeel 2 van het verzoek <emphasis role="italic">(“tenzij Canon Europa daarbij in de personele gevolgen voorziet overeenkomstig het Sociaal Plan van 27 september 2012”</emphasis>) geen oordeel van de Ondernemingskamer over de toepasselijkheid en betekenis van het Sociaal Plan impliceert. De clausulering is slechts een beperking van de reikwijdte van de door de ondernemingsraad verzochte voorziening en de Ondernemingskamer beoogt niet méér toe te wijzen dan verzocht, aldus de Ondernemingskamer in rechtsoverweging 3.10.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>Op 12 oktober 2015 heeft Canon Europa in een blog aan alle IT medewerkers laten weten dat Fase II (Target Organisation) niet zal worden uitgevoerd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Tijdens een overlegvergadering met de ondernemingsraad op 18 december 2015, heeft Canon Europa medegedeeld dat Fase I, de invoering van de Intermediate Organisation, is afgerond en dat het project Fit for Future daarmee is voltooid. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Op 25 januari 2016 heeft Canon Europa haar “<emphasis role="italic">IT community</emphasis>” laten weten dat het project Fit For Future is afgesloten en dat Canon Europa Fase II (Target Organisation) niet zal uitvoeren.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <parablock>
+        <para>Op 19 juli 2017 heeft Canon Europa een adviesaanvraag ingediend bij de ondernemingsraad met betrekking tot “<emphasis role="italic">Outsourcing Utility Hosting</emphasis>”. In de adviesaanvraag staat onder meer het volgende onder het kopje “<emphasis role="italic">Background</emphasis>”: “<emphasis role="italic">The current landscape of ‘on-premise utility computing’ is evolving rapidly, and the move towards the cloud already begun. It is expected the transition will not only increase in volume but also the pace will increase. (…) The business environment in which Canon is operating remains extremely challenging. Over the past years both turnover and profit have been in decline and the growth expected over the coming years is limited. This situation in general requires strict cost control and to take any possible action that allows reduction of costs in our operation. Given the above situation it is felt additional action in the IT service model are required.</emphasis>”</para>
+        <para>Onder het kopje “<emphasis role="italic">Current Situation</emphasis>” staat onder meer:</para>
+        <para>
+          <emphasis role="italic">“Evaluation after being in operation for several years has shown that the relation between cost and value add in the Utility Hosting tower is out of balance and no longer justifiable. We have an internal team that has indeed a high level of experience, but this level at the same time results in a significant – too high – labour cost. The expertise required for this activity is available with several IT service providers, who are able to provide service at a significant lower cost than our internal cost. The savings that can be realised are of course in an offshoring structure</emphasis>.”</para>
+        <para>Onder het kopje “<emphasis role="italic">Proposed changes to the organisation structure</emphasis>” staat onder meer dat “<emphasis role="italic">the offshore option provides the most important financial benefit. (…) Offshore Outsourcing will make all staff in the Utility Hosting tower redundant, this impacts seven permanent staff members. For two temporary staff members the contract will not be extended.</emphasis>”</para>
+        <para>Onder het kopje “<emphasis role="italic">Impact Related to the Proposed Changes” </emphasis>staan de gevolgen voor het betrokken personeel genoemd, waaronder voor het personeel in vaste dienst een de wettelijke transitievergoeding x 1,4 per persoon en een budget voor <emphasis role="italic">outplacement</emphasis> van € 3.000 en een budget voor training van € 3.000 per persoon.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <para>In de periode tussen 4 augustus 2017 en 10 oktober 2017 heeft de ondernemingsraad vragen gesteld aan Canon Europa en nadere documentatie met betrekking tot de adviesaanvraag opgevraagd. Canon Europa heeft op deze verzoeken gereageerd en informatie verstrekt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12</nr>
+      <parablock>
+        <para>Op 10 oktober 2017 heeft de ondernemingsraad een negatief advies uitgebracht. In het advies staat onder meer en voor zover relevant:</para>
+        <para>
+          <emphasis role="italic">“As Works Council believes that there are similarities between the Fit For Future Request for Advice of 2014 and this Request for Advice, therefore the same terms and conditions of the Fit For Future social plan must be applied to the affected employees. This is in line with the decision (…) of the Enterprise Section (Ondernemingskamer (…)) </emphasis>[van 21 april 2015]<emphasis role="italic">. The reasons are:</emphasis></para>
+        <para> <emphasis role="italic">The department is within ICT</emphasis></para>
+        <para> <emphasis role="italic">Within timespan of Fit for Future Phase 2 (Post Unity)</emphasis></para>
+        <para> <emphasis role="italic">ICT must be cost effective</emphasis></para>
+        <para> <emphasis role="italic">Outsourcing strategy</emphasis>.”</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Ter toelichting op deze punten staat in het advies onder meer: <emphasis role="italic">“The department is within ICT and within the scope of the Fit For Future RFA, in which the Works Council has been asked to advice on ‘the envisaged Target Organization’. (…) The Target Organization is to be seen as directional. This RFA is, in the opinion of the Works Council, in line with this statement.” </emphasis>Ten aanzien van het laatste bullit heeft hij gewezen op het advies dat BCG in het kader van het project Fit For Future heeft uitgebracht: “<emphasis role="italic">As part of their investigation and Advice for the Infrastructure and Operations team their rationale for sourcing is that 90% of architects and admins can be outsourced, remaining 10% necessary for in-house knowledge.”</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13</nr>
+      <para>Op 2 november 2017 heeft Canon Europa het bestreden besluit genomen en aan de ondernemingsraad kenbaar gemaakt. In reactie op het advies van de ondernemingsraad staat dat (i) het Fit For Future Plan ten aanzien van de Target Organisation niet voorzag in een wijziging van de Enterprise Operations &amp; Infrastructure delivery, waaronder de Utility Hosting activiteiten vallen, (ii) dat de door de ondernemingsraad gemaakte vergelijkingen (<emphasis role="italic">“similarities”</emphasis>) tussen de adviesaanvraag van 23 juni 2014 en de adviesaanvraag van 19 juli 2017 niet opgaan, (iii) in de organisatie kenbaar is gemaakt dat Fase II niet zal worden uitgevoerd, en (iv) het Sociaal Plan niet van toepassing is op het besluit. “<emphasis role="italic">In management’s opinion works council hasn’t brought forward any argument that evidences the RFA FFF 2014 foresaw the envisaged outsourcing of this RFA. Management does not follow the reasoning of works council (…) and consequently cannot agree on the request to apply the social plan of Fit For Future. Also, the social plan of 27 September 2012 is only applicable to reorganisations for which an RFA has been filed before 1 January 2015. The social plan 2012 is therefore not applicable to this RFA dated 16th July 2017</emphasis>.” </para>
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </uitspraak.info>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>De ondernemingsraad heeft aan zijn verzoek ten grondslag gelegd dat Canon Europa bij afweging van alle betrokken belangen niet in redelijkheid heeft kunnen komen tot het besluit van 2 november 2017 met betrekking tot “<emphasis role="italic">Outsourcing Utility Hosting</emphasis>”. Hij heeft daartoe in de kern gesteld dat dit besluit onderdeel is van het project Fit For Future, omdat het betrekking heeft op de optimalisatie van de Intermediate Organisation en deel uitmaakt van de invoering van de Fase II (Target Organisation). Met de outsourcing van “<emphasis role="italic">Utility Hosting</emphasis>” wordt het project Fit For Future (materieel gezien) feitelijk uitgevoerd. De ondernemingsraad heeft in dit verband gewezen op overeenkomsten tussen de onderhavige adviesaanvraag (onder andere ten aanzien van het begrip kostenefficiency) en de adviesaanvraag van 23 juni 2014 en op het advies van BCG waarin outsourcing wordt aanbevolen (zie hierboven onder 2.12). Dit betekent volgens de ondernemingsraad, dat het, op grond van artikel 4.2 van het Sociaal Plan van 27 september 2012 en in lijn met de beschikking van de Ondernemingskamer van 21 april 2015, Canon Europa niet vrij staat om in de personele gevolgen van de outsourcing te voorzien, anders dan overeenkomstig het Sociaal Plan. Canon Europa heeft volgens de ondernemingsraad niet toereikend gemotiveerd waarom zij van het advies van de ondernemingsraad is afgeweken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>Canon Europa heeft in haar verweer gesteld dat zij niet verplicht is om in de personele gevolgen van het bestreden besluit te voorzien door middel van het toepassen van het Sociaal Plan van 27 september 2012 omdat de adviesaanvraag van 19 juli 2017 op een latere datum is ingediend dan de in artikel 4 lid 2 van het Sociaal Plan genoemde datum van 1 januari 2015. Daarnaast heeft zij zich op het standpunt gesteld dat het onderhavige besluit niet ziet op de Target Organisation zoals die in de adviesaanvraag van 23 juni 2014 werd voorgesteld, dat die adviesaanvraag niet zag op uitbesteding van <emphasis role="italic">Utility Hosting</emphasis> maar zich met name richtte op Fase I (de Intermediate State Organisation), te weten de integratie van de toenmalige drie IT-organisaties (Unity, Canon IT en Océ IT) en de gevolgen daarvan voor de locatie Amstelveen en dat het doel van Fase II (de Target State Organisation) een verdere optimalisatie van de IT-organisatie na beëindiging van het Unity programma behelsde, dat aan het onderhavige besluit een andere beweegreden ten grondslag ligt (te weten een snelle evolutie naar de “<emphasis role="italic">cloud”</emphasis>, het op dat gebied niet beschikbaar zijn van interne kennis en kunde, flexibiliteit en kostenefficiency) dan aan het project Fit for Future, dat de adviezen van de BCG dienden als achtergrondinformatie bij de adviesaanvraag van 23 juni 2014, maar daarvan geen onderdeel uitmaakten en dat Fase II (de Target Organisation) van het project Fit for Future niet wordt uitgevoerd, zoals in eind 2015 en begin 2016 binnen Canon Europa bekend is gemaakt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>Met betrekking tot de stelling van de ondernemingsraad dat het Canon Europa niet vrij staat om in de personele gevolgen van de outsourcing te voorzien, anders dan overeenkomstig het Sociaal Plan van 27 september 2012 overweegt de Ondernemingskamer als volgt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Artikel 4 lid 2 van het Sociaal Plan (zie hierboven onder 2.2) vereist een concreet verband tussen een reorganisatie waarvoor een adviesaanvraag is ingediend voor 1 januari 2015 en het verlies van een arbeidsplaats of de toewijzing van een andere functie of standplaats. De vraag die in dit geval rijst is of de personele gevolgen (het verlies van arbeidsplaatsen) van de reorganisatie waarover op 19 juli 2017 advies is gevraagd en waartoe op 2 november 2017 is besloten in een zodanig concreet verband staan met de reorganisatie waarop de adviesaanvraag van 23 juni 2014 zag, dat dit verlies aan arbeidsplaatsen in wezen het gevolg is van de reorganisatie waarop de adviesaanvraag van 23 juni 2014 zag en het Sociaal Plan om die reden op die gevolgen van toepassing is. In het kader van deze procedure heeft de Ondernemingskamer te beoordelen of de ontkennende beantwoording van deze vraag door Canon Europa meebrengt dat zij niet in redelijkheid tot haar besluit van 2 november 2017 heeft kunnen komen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>De Ondernemingskamer is van oordeel dat de ondernemingsraad haar stelling dat de adviesaanvraag van 19 juli 2017 materieel gezien ziet op invoering van Fase II (Target Organisation) niet aannemelijk heeft gemaakt. De adviesaanvraag van 23 juni 2014 had voor wat betreft de Target Organisation slechts betrekking op de “<emphasis role="italic">design principles and decisions</emphasis>” en de personele gevolgen van invoering van de Target Organisation waren daarom indertijd nog niet bekend. De ondernemingsraad heeft niet duidelijk kunnen maken dat de adviesaanvraag van 23 juni 2014 voor zover deze betrekking had op de Target Organisation mede zag op outsourcing van Utility Hosting en hij heeft evenmin kunnen aanwijzen welke plaats Utility Hosting in de destijds beoogde Fase II (Target Organisation) zou krijgen. Nog daargelaten dat Canon Europa nadien op verschillende momenten eind 2015 en begin 2016 kenbaar heeft gemaakt dat Fase II niet zal worden uitgevoerd en dat het project Fit For Future was afgerond (zie hierboven onder 2.7, 2.8 en 2.9), heeft zij zich ook inhoudelijk in redelijkheid op het standpunt kunnen stellen dat de onderhavige adviesaanvraag los staat van de invoering van Fase II (Target Organisation). Tegenover hetgeen Canon Europa in dat verband heeft aangevoerd (zie hierboven onder 3.2) missen de door de ondernemingsraad aangevoerde argumenten – die in wezen slechts berusten op enkele algemene punten van overeenstemming tussen beide adviesaanvragen –overtuigende kracht. Dit leidt tot de conclusie dat een voldoende concreet verband tussen de reorganisatie waar de adviesaanvraag van 23 juni 2014 betrekking op had en het bestreden besluit ontbreekt en dat Canon Europa reeds daarom in redelijkheid het Sociaal Plan van 27 september 2012 buiten toepassing heeft kunnen laten op de personele gevolgen van dat besluit. Zij heeft dit tevens afdoende gemotiveerd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Terzijde overweegt de Ondernemingskamer nog het volgende. Het standpunt van de ondernemingsraad dat de beschikking van de Ondernemingskamer van 21 april 2015 inhoudt dat het Sociaal Plan van toepassing is op de invoering van de Target Organisation, berust op een onjuiste lezing van die beschikking. In het dictum van die beschikking heeft de Ondernemingskamer Canon Europa verboden het besluit van 28 november 2014 uit te voeren, voor zover dat besluit betrekking heeft op de invoering van de Target Organisation, “<emphasis role="italic">tenzij Canon Europa daarbij in de personele gevolgen voorziet overeenkomstig het Sociaal Plan van 17 september 2012.”</emphasis> Zoals de Ondernemingskamer in rechtsoverweging 3.10 van die beschikking tot uitdrukking heeft gebracht impliceert het gecursiveerde gedeelte van het dictum geen oordeel van de Ondernemingskamer over de toepasselijkheid en betekenis van het Sociaal Plan, maar is het slechts de consequentie van de door de ondernemingsraad gekozen beperking van de reikwijdte van haar verzoek. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>De slotsom luidt dat de stellingen van de ondernemingsraad niet kunnen leiden tot het oordeel dat Canon Europa niet in redelijkheid tot het bestreden besluit heeft kunnen komen. Het verzoek zal worden afgewezen. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>	wijst het verzoek af.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. G.C. Makkink, voorzitter, mr. A.M.L. Broekhuijsen-Molenaar, en mr. M.M.M. Tillema, raadsheren, en drs. J.S.T. Tiemstra RA, en drs. C. Smits-Nusteling RC, raden, in tegenwoordigheid van mr. S.C. Prins en M.G. van de Bunt, griffiers, en uitgesproken ter openbare terechtzitting van de Ondernemingskamer van 27 maart 2018. </para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <para />
+    <para />
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>

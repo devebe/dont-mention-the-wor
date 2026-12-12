@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBGEL:2019:4606</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T15:08:49</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-10-16</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Gelderland" scheme="overheid.RechterlijkeMacht">Rechtbank Gelderland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2019-01-23</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">7107080 CV EXPL 18-3211</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Apeldoorn</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2019-1104</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2019-1104</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBGEL:2019:4606">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBGEL:2019:4606</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2019-10-16T15:06:41</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-10-16</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBGEL:2019:4606 Rechtbank Gelderland , 23-01-2019 / 7107080 CV EXPL 18-3211</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBGEL:2019:4606:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>uitleg CAO Uitvaartbranche. Geen aanspraak op beschikbaarheidstoeslag</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBGEL:2019:4606:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>vonnis</para>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">RECHTBANK GELDERLAND</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Team kanton en handelsrecht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Apeldoorn</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaakgegevens 7107080 CV EXPL 18-3211</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Grosse aan: mr. Van Wijk<?linebreak?>Afschrift aan: mr. Conijn<?linebreak?>verzonden d.d.:	<?linebreak?></para>
+      <para>
+        <emphasis role="bold">vonnis van de kantonrechter van 23 januari 2019</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [eiser] , </emphasis>
+      </para>
+      <para>wonende te [woonplaats] ,<?linebreak?>eisende partij,</para>
+      <para>gemachtigde: mr. I.L. Conijn,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">de naamloze vennootschap Monuta Uitvaartverzorging N.V.,</emphasis>
+        <?linebreak?>gevestigd te Apeldoorn,<?linebreak?>gedaagde partij,<?linebreak?>gemachtigde: mr. F. van Wijk.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen worden hierna [eiser] en Monuta genoemd. <?linebreak?></para>
+    </parablock>
+  </uitspraak.info>
+  <section role="procesverloop">
+    <title>
+      <nr>1</nr>Het procesverloop<?linebreak?></title>
+    <parablock>
+      <para>Het verloop blijkt uit:<?linebreak?>- de dagvaarding van 24 juli 2018,<?linebreak?>- de conclusie van antwoord,<?linebreak?>- het tussenvonnis van 3 oktober 2018, waarbij een comparitie is bepaald,<?linebreak?>- de brieven met producties 11 tot en met 14 van 27 december 2018 en 28 december 2018 van de zijde van [eiser] .</para>
+      <para>De comparitie is gehouden op 7 januari 2019, waarvan aantekeningen zijn gemaakt door de griffier.</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten <?linebreak?></title>
+    <paragroup>
+      <nr>2.1</nr>
+      <para>
+        [eiser] is van 15 juli 2016 tot 1 juni 2018 in dienst geweest van Monuta in de functie van Medewerker Uitvaartcentrum, op de locatie Winterswijk. De arbeidsomvang was 15 uur per week. Het (full-time) salaris bedroeg € 2.126,00, te vermeerderen met vakantietoeslag en emolumenten. Op de arbeidsovereenkomst is de CAO Uitvaartbranche van toepassing (hierna: de CAO).</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <parablock>
+        <para>In de CAO met looptijd van 1 januari 2016 tot 1 januari 2018 is het volgende opgenomen:<?linebreak?>“<emphasis role="bold italic">Artikel 1.4	Definities</emphasis><?linebreak?><emphasis role="italic">Deze overeenkomst verstaat onder:</emphasis><?linebreak?><emphasis role="italic">1. Beschikbaarheid dienst: de tijdruimte tussen ingeroosterde diensten, waarin de werknemer verplicht is om beschikbaar te zijn om ingeval van oproep de bedongen arbeid zo spoedig mogelijk te verrichten.</emphasis><?linebreak?><emphasis role="italic">2. Dienstrooster: een werktijdregeling die aangeeft op welke tijdstippen werknemers hun werkzaamheden dienen aan te vangen, te onderbreken en te beëindigen.</emphasis><?linebreak?><emphasis role="italic">3. (…)</emphasis><?linebreak?><emphasis role="italic">4. Maandsalaris: het tussen werkgever en werknemer overeengekomen vaste bruto maandbedrag, inclusief toeslagen voor zover over die toeslagen vakantiegeld en eventueel een structurele eindejaarsuitkering wordt opgebouwd.</emphasis><?linebreak?><emphasis role="italic">5. (…)</emphasis></para>
+        <para>
+          <?linebreak?>
+          <emphasis role="bold italic">Artikel 3.3.	Binnendienst</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">Tot de categorie Binnendienst behoren de werknemers die uitsluitend of in hoofdzaak werkzaam zijn op:</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">- een uitvaartcentrum, of</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">- een crematorium, of</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">- kantoorpersoneel (…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">Op de werknemers in de categorie Binnendienst zijn de navolgende bepalingen met betrekking tot arbeidstijden van toepassing.</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">a. De door de werkgever te hanteren arbeidstijden (het dagvenster) zijn gelegen:</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">   - op maandag t/m vrijdag tussen 8.00 en 21.00 uur,</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">   - op zaterdag tussen 8.30 en 18.00 uur.</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">b. Voor zover uitvaart-gebonden werkzaamheden (opbaren, verzorgen en rouwbezoek) alsmede call center-gebonden (meldingen) activiteiten, plannings- c.q. bedrijfsbureau en/of drukkerij (DTP) activiteiten buiten de in lid a. genoemde tijdstippen worden verricht, worden deze geacht deel uit te maken van het normale rooster/dagvenster. (…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">c. (…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">(…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">k. Per crematorium respectievelijk uitvaartcentrum maakt de werkgever met inachtneming van het in dit artikel bepaalde zo tijdig mogelijk, en slechts in overleg met betrokken werknemers, een rooster en legt dit schriftelijk vast. Dit betekent dat minstens één maand van te voren een voorlopig rooster bekend wordt gemaakt, dat vervolgens per dag wordt vastgesteld zodra de op die dag te verzorgen plechtigheden, c.q. crematies definitief zijn ingedeeld. Indien deze plechtigheden korter dan drie dagen tevoren definitief vaststaan, kan een bijstelling van het rooster op de gewenste situatie slechts in overleg met betrokken werknemers worden gerealiseerd, tenzij bij de werkgever een beschikbaarheidsregeling geldt. </emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">l. Iedere werknemer ontvangt van de werkgever mededeling van het dienstrooster waarin hij zijn werkzaamheden verricht.</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">m. (…)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">n. De werknemer die zich volgens een beschikbaarheid rooster beschikbaar moet houden en salaris ontvangt op grond van de A-schalen zoals opgenomen in bijlage II, ontvangt voor ieder uur beschikbaarheid een vergoeding per uur. Deze bruto vergoeding bedraagt per 1 april 2016 € 1,97 per uur en per 1 januari 2017 € 2,00 per uur. De uit te keren beschikbaarheid toeslag wordt expliciet op de loonstrook van de werknemer vermeld.</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">o. Het bedrag genoemd bij lid n wordt ook uitgekeerd als er tijdens deze dienst feitelijk arbeid is verricht.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">p. Het bedrag genoemd bij lid n telt niet mee voor vakantiegeld, pensioen en andere grondslagen.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">q. Het gestelde in lid n, o en p is uitsluitend van toepassing op de A-schalen (zie bijlage II).</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">r. De werknemer die zich volgens een beschikbaarheid rooster beschikbaar moet houden en salaris ontvangt op grond van de B-schalen zoals opgenomen in bijlage II, ontvangt geen vergoeding voor beschikbaarheid. </emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">s. (…)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">t. Binnen een onderneming kunnen bepalingen betreffende arbeidstijd worden gehanteerd die afwijken van de bepalingen in artikel 3.3. lid b, c, d, h, k, l en m mits:</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">- deze zijn overeengekomen met de Ondernemingsraad of Personeelsvertegenwoordiging;</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">- deze niet strijdig zijn met bepalingen ter zake in de Arbeidstijdenwet;</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">- en, bij een overeenkomst met een personeelsvertegenwoordiging, de betreffende vertegenwoordiging adequate training ter zake heeft genoten of betreffende expertise aantoonbaar beschikbaar is.</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">(…)</emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>
+        <emphasis role="bold italic">Buitendienst</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">Tot de categorie Buitendienst behoren alle werknemers die niet onder de definitie van werknemers Binnendienst vallen. Op hen zijn de navolgende bepalingen van toepassing.</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">a.	De werkgever draagt er zorg voor dat de werknemer in beginsel twee aaneengesloten vrije dagen per week heeft. Als dit niet mogelijk is, wordt de vrije tijd door de werkgever in overleg met de werknemer ingeroosterd. Er wordt gewerkt met één of meer roosters:</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">-	een dienstrooster.</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">Hierop wordt aangegeven op welke tijdstippen de werknemer daadwerkelijk werkzaamheden dient te verrichten. Het dienstrooster kan - afhankelijk van het actuele werkaanbod - minimaal 24 uur van tevoren in overleg met de werknemer worden gewijzigd.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ter compensatie van opgebouwde plus-uren, kan de werkgever, na overleg met de werknemer, tot 24 uur van tevoren het dienstrooster aanpassen opdat compensatieverlof wordt genoten. Dit compensatieverlof dient te worden ingeroosterd in blokken van minimaal 2 uur, welke aan het begin dan wel het einde van de betreffende werkdag vallen.</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">- een beschikbaarheid rooster.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Hierop wordt aangegeven op welke momenten een werknemer zich beschikbaar moet houden voor het verrichten van werkzaamheden die, door de aard van de activiteit, niet vooruit kunnen worden ingepland. Beschikbaarheid rooster(s) worden zoveel mogelijk per maand vastgesteld. De werkgever geeft de begin- en eindtijd van de beschikbaarheid dienst aan.</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <para>
+        <emphasis role="italic">b.	De werknemer zal per kalenderjaar minimaal 26 weekenden (zaterdag en zondag) geen werkzaamheden verrichten.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">c.	Rusttijden.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">Werknemers kunnen op basis van het dienst- en/of beschikbaarheid rooster worden ingepland volgens de regeling 10 dagen werken met aansluitend 4 dagen vrij.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">d.	Beschikbaarheid dienst.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">I.	De werkgever organiseert de arbeid zodanig dat de werknemer:</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- in elke aaneengesloten periode van 28 maal 24 uren ten minste;</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">a. 14 maal een periode van 24 aaneengesloten uren geen beschikbaarheid dienst wordt opgelegd, en </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">b. 2 maal een aaneengesloten periode van 48 uren noch arbeid verricht noch een beschikbaarheid dienst wordt opgelegd;</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- geen beschikbaarheid dient wordt opgelegd gedurende:</emphasis>
+        <?linebreak?>
+        <emphasis role="italic"> 	a. 	11 aaneengesloten uren voor elke nachtdienst, en</emphasis>
+        <?linebreak?>
+        <emphasis role="italic"> 	b. 14 aaneengesloten uren na elke nachtdienst;</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">- aan wie een beschikbaarheid dienst is opgelegd ten nhoogste 13 uren per 24 uren arbeid verricht;</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">- (…)</emphasis>
+        <?linebreak?>
+        <emphasis role="italic">II.	Bij 16 of meer beschikbaarheid diensten in een aaneengesloten periode van 16 weken, die geheel of gedeeltelijk tussen 00.00 en 06.00 uur plaatsvinden, organiseert de werkgever, in afwijking van het bepaalde in artikel 3.4 lid d. I , de arbeid zodanig dat de werknemer:</emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">III. (…)</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">e. De werknemer die zich volgens een beschikbaarheid rooster beschikbaar moet houden en salaris ontvangt op grond van de A-schalen (zie bijlage II), ontvangt voor ieder uur beschikbaarheid een vergoeding per uur. De bruto vergoeding bedraagt per 1 april 2016 € 1,97 per uur en per 1 januari 2017 € 2,00 per uur. De uit te keren beschikbaarheid toeslag wordt expliciet op de loonstrook van de werknemer vermeld.</emphasis>
+          <?linebreak?>
+          <emphasis role="italic">f. Het bedrag genoemd bij lid e wordt ook uitgekeerd als er tijdens deze dienst feitelijk arbeid is verricht.</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">g. Het bedrag genoemd bij lid e telt niet mee voor vakantiegeld, pensioen en andere grondslagen.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">h. Het gestelde in lid e, f en g is uitsluitend van toepassing op de A-schalen zoals opgenomen in bijlage II.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">i. De werknemer die zich volgens een beschikbaarheid rooster beschikbaar moet houden en salaris ontvangt op grond van de B-schalen zoals opgenomen in bijlage II, ontvangt geen vergoeding voor beschikbaarheid zoals opgenomen bij lid e.</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">j. (…) </emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">k. Binnen een onderneming kunnen bepalingen betreffende arbeidstijd worden gehanteerd die afwijken van de bepalingen in artikel 3.4 lid a, b, c en d mits:</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">-	deze zijn overeengekomen met de Ondernemingsraad of Personeelsvertegenwoordiging;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">-	deze niet strijdig zijn met bepalingen ter zake in de Arbeidstijdenwet;</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">-	en, bij een overeenkomst met een personeelsvertegenwoordiging, de betreffende vertegenwoordiging adequate training ter zake heeft genoten of betreffende expertise aantoonbaar beschikbaar is.</emphasis>”. <?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>In de bij de CAO behorende bijlage I is een functieniveaumatrix opgenomen en in bijlage II zijn salarisschalen opgenomen. Op beide bijlagen is ook vermeld dat een werkgever op ondernemingsniveau in overleg met Ondernemingsraad of Personeelsvertegenwoordiging een bedrijfsspecifieke regeling voor functie-indeling (bijlage I)/ bedrijfsspecifiek loongebouw (bijlage II) kan overeenkomen en dat dit systeem onverminderd toegepast kan blijven.<?linebreak?>Monuta kent een eigen functie-indelings- en salarissysteem, dat met de Ondernemingsraad is overeengekomen.<?linebreak?></para>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>De vordering en het verweer</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>
+        [eiser] vordert dat de kantonrechter bij vonnis, uitvoerbaar bij voorraad, Monuta zal veroordelen tot betaling van € 4.216,00 in hoofdsom en € 546,60 aan buitengerechtelijke incassokosten, allebei te vermeerderen met de wettelijke rente daarover vanaf de dag van opeisbaarheid en de proceskosten, waaronder nakosten, met wettelijke rente.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>
+        [eiser] voert daarvoor aan dat zij vanaf gedurende haar dienstverband steeds was ingedeeld volgens de regeling 10 dagen werk, 4 dagen vrij, zodat alle uren beschouwd moeten worden als beschikbaarheidsdiensten. Volgens de CAO heeft zij daarom recht op een vergoeding over die uren. Monuta heeft die vergoeding over de periode van 15 juli 2016 tot <?linebreak?>1 januari 2018 alleen betaald over 5 uren per doordeweekse werkdag en 14 uren per weekenddag, zodat [eiser] recht heeft op nabetaling. Omdat Monuta niet vrijwillig tot betaling over gaat, moest [eiser] de vordering ter incasso uit handen geven. De kosten hiervoor kunnen gesteld worden op € 546,60 en dienen voor rekening van Monuta te komen, aldus steeds [eiser] .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Monuta voert verweer tegen de vordering. Zij stelt dat geen verdere vergoeding verschuldigd is dan hetgeen door haar betaald is. Zij stelt zich primair op het standpunt dat op doordeweekse uren van 08.00 tot 17.00 uur geen aanspraak op beschikbaarheidstoeslag kan bestaan. Voor zover dat wel zo zou zijn, komt [eiser] niet voor die vergoeding in aanmerking, omdat zij niet valt in de categorie 3A van de CAO, nu Monuta een eigen loongebouw kent en [eiser] overigens een salaris ontving dat boven salarisschaal 3A van de CAO uit ging en zelfs, wanneer de eindejaarsuitkering meegeteld wordt, boven salarisschaal 3B van de CAO lag.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Het geschil van partijen betreft de uitleg en toepassing van bepalingen uit de CAO. <?linebreak?>Uitleg van een bepaling van een cao dient te geschieden aan de hand van de zogenaamde cao-norm. Deze cao-norm houdt - met verwijzing naar Hoge Raad 25 november 2016, ECLI:NL:HR:2016:2687 en Hoge Raad 4 mei 2018, ECLI:NL:HR:2018:678 - in dat aan een bepaling van een cao een uitleg naar objectieve maatstaven moet worden gegeven, waarbij in beginsel de bewoordingen van die bepaling, gelezen in het licht van de gehele tekst van de cao, van doorslaggevende betekenis zijn. Het komt niet aan op de bedoelingen van de partijen die de cao tot stand hebben gebracht, voor zover deze niet uit de daarin opgenomen bepalingen kenbaar zijn, maar op de betekenis die naar objectieve maatstaven volgt uit de bewoordingen waarin de cao is gesteld. Indien de bedoeling van de partijen bij de cao naar objectieve maatstaven volgt uit de cao-bepalingen en de eventueel daarbij behorende schriftelijke toelichting, en dus voor de individuele werknemers en werkgevers die niet bij de totstandkoming van de overeenkomst betrokken zijn geweest, kenbaar is, kan ook daaraan bij de uitleg betekenis worden toegekend. Verder kan bij deze uitleg onder meer acht worden geslagen op de elders in de cao gebruikte formuleringen en op de aannemelijkheid van de rechtsgevolgen waartoe de onderscheiden, op zichzelf mogelijke tekstinterpretaties zouden leiden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Partijen hebben zich er niet expliciet over uitgelaten tot welke categorie medewerkers [eiser] behoort. Gelet op het door Monuta overgelegde schema ‘Functiestructuur’ behoort de functie tot de buitendienst. Partijen zijn het er over eens dat voor [eiser] geen dienstrooster werd opgesteld op de wijze als in de CAO omschreven. Zij maakte zelf, in overleg met collega’s (voor zover aanwezig) een weekrooster, wat zij wekelijks op maandag ook aan Monuta stuurde. Naast de op maandag voorziene en ingeplande werkzaamheden heeft zij ook andere werkzaamheden verricht, die steeds pas in de loop van de dag/week noodzakelijk bleken te zijn, zoals het ophalen van drukwerk, sleuteloverdracht aan nabestaanden, rouwbezoeken en het doen van aangiftes van overlijden. Achteraf gaf zij per week een overzicht van de door haar gewerkte uren door aan Monuta, aldus [eiser] . Monuta heeft deze gang van zaken niet betwist. Evenmin is betwist dat [eiser] , vanwege langdurige ziektes van collega’s, regelmatig de enige uitvaartmedewerkster in Winterswijk was en dus de enige die voor voorkomende werkzaamheden ingeschakeld kon worden.<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <parablock>
+        <para>De eerste vraag, die aan de orde is, is de vraag of de uren van een beschikbaarheidsdienst kunnen samenvallen met vaste werkuren. Volgens de CAO betreft een beschikbaarheidsdienst de periode tussen ingeroosterde diensten. Monuta stelt dat beschikbaarheidsdienst altijd buiten de normale werkuren van 8.00 tot 17.00 uur valt, zodat zij terecht alleen de uren tussen 17.00 en 22.00 uur als beschikbaarheidsdienst beschouwt. Dit standpunt kan niet worden gevolgd. </para>
+        <para>Vast staat dat [eiser] ook buiten de 15 uur per week, waarvoor zij een dienstverband had en ingeroosterd kon worden, een diensttelefoon bij zich had en bereikbaar moest zijn, in beginsel steeds tien dagen achtereen van 08.00 tot 22.00 uur (dus in totaal 140 uur in tien dagen). Waar haar ingeroosterde diensturen in tien dagen tijd maximaal 30 uur kunnen betreffen, moet worden aangenomen dat de overige 110 uren beschikbaarheidsdiensten geweest zijn, ook als die uren zouden vallen op werkdagen tussen 8.00 en 17.00 uur. <?linebreak?></para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>De volgende vraag is dan, of [eiser] valt onder degenen aan wie artikel 3.4 onder e (dan wel artikel 3.3. onder n) van de CAO een vergoeding voor beschikbaarheidsdienst toekent. Dit is toegekend aan ‘<emphasis role="italic">De werknemer die zich volgens een beschikbaarheid rooster beschikbaar moet houden en salaris ontvangt op grond van de A-schalen zoals opgenomen in bijlage II</emphasis>’.<?linebreak?>Indien de functie van [eiser] op basis van de bijlagen I en II zou moeten worden beoordeeld, zou zij – volgens haar stellingen – ingedeeld worden in functiegroep 3A, met een salaris dat bij een volledig dienstverband € 1.891,00 bruto per maand zou bedragen. <?linebreak?>Monuta heeft een eigen loon- en functiegebouw, waarbij is afgeweken van het in de bijlagen I en II van de CAO opgenomen functiesysteem en salarisschalen. Feitelijk heeft Monuta geen ‘A-schalen zoals opgenomen in bijlage II’. <?linebreak?>De partijen bij de CAO hebben deze mogelijkheid voorzien. Immers, op de bijlagen is de opmerking opgenomen dat onder voorwaarden een eigen bedrijfsspecifiek loongebouw gehanteerd mag worden in plaats van de in de CAO opgenomen functiematrix en salarisschalen. Daarbij is een voorwaarde gesteld voor de opleiding en expertise van de personeelsvertegenwoordiging/ Ondernemingsraad (OR) met wie de eigen regeling is overeengekomen. Monuta stelt dat haar OR aan die kwaliteitseisen voldoet. [eiser] heeft daar ongemotiveerde vraagtekens bij gesteld, maar daarmee is haar verweer op dit onderdeel onvoldoende onderbouwd. <?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>Doordat sprake is van een eigen loon- en functiegebouw, dat is overeengekomen met een daartoe bekwame OR, zijn de in de CAO opgenomen bijlagen niet van toepassing op medewerkers van Monuta. [eiser] ontving haar salaris dan ook niet op grond van de A-schalen van de CAO, zodat niet wordt voldaan aan de voorwaarden voor toekenning van de vergoeding voor beschikbaarheidsdiensten van artikel 3.4 onder e van de CAO. Volgens artikel 3.4. onder i betekent dit, dat geen recht op vergoeding bestaat.<?linebreak?>[eiser] stelt dat Monuta ondanks de afwezigheid van A-schalen in het eigen loongebouw toch gehouden is haar de vergoeding te betalen, nu haar salaris weliswaar hoger is dan het salaris in de schaal 3A van de CAO, maar minder hoog dan het salaris in de schaal 3B van de CAO. Dit standpunt kan niet worden gevolgd. De mogelijkheid om onder voorwaarden een eigen bedrijfsspecifiek loongebouw te (blijven) hanteren is voorzien in de CAO, in de in de bijlage genoemde situaties, waarbij kwaliteitseisen worden gesteld aan de personeelsvertegenwoordiging/OR. Hoewel niet expliciet in de CAO verwoord, kan het niet anders dan dat het de bedoeling van de CAO-partijen is geweest dat daarmee wordt geborgd dat bij het tot stand komen van het eigen loongebouw ook de gevolgen daarvan voor de overige CAO-bepalingen, door de OR kunnen worden onderkend en een rol kunnen spelen in de onderhandelingen met de werkgever over het geheel van het loongebouw. Tot die gevolgen behoort het niet van toepassing zijn van de A- (en B-) schalen en daarmee het niet van toepassing zijn van de vergoeding voor beschikbaarheidsdiensten. Dat ondanks de afwezigheid van A-schalen het rechtsgevolg van het wel toepassen van de vergoeding voor beschikbaarheidsdienst zou zijn gewenst door de CAO-partijen is niet aannemelijk, alleen al vanwege de onduidelijkheid over de vraag voor welke salarisschaal/trede deze vergoeding dan zou moeten gelden. <?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>
+        [eiser] stelt dat Monuta, onder meer in de door [eiser] overgelegde memo van 22 juli 2013, er voor gekozen heeft om al haar medewerkers in aanmerking te laten komen voor een beschikbaarheidsvergoeding, ongeacht functie-indeling en salarisschaal. Monuta betwist dit. <?linebreak?>In de memo is te lezen “<emphasis role="italic">(…) CAO Uitvaartzorg Artikel 9 Arbeidstijd (samengevat)</emphasis><?linebreak?><emphasis role="italic">Lid:</emphasis><?linebreak?><emphasis role="italic">(…)</emphasis><?linebreak?><emphasis role="italic">4a 	Vergoeding beschikbaarheidsdienst € 1,89 bruto per uur (niveau 01-04-2013), telt niet mee voor vakantiegeld, pensioen en andere grondslagen.) Monuta werkt niet met A- en B- schalen; beschikbaarheid wordt betaald op basis van de vergoeding conform CAO.</emphasis><?linebreak?><emphasis role="italic">4b	Vergoeding beschikbaarheidsdienst wordt ook uitgekeerd als arbeid wordt verricht tijdens beschikbaarheidsdienst.</emphasis><?linebreak?><emphasis role="italic">(…)</emphasis>”. <?linebreak?>Uit de tekst van de memo blijkt, dat het een uitleg bedoelt te zijn van bepalingen uit de op dat moment, in 2013, geldende CAO Uitvaartzorg. Deze CAO is door partijen niet in het geding gebracht. <?linebreak?>Uit deze memo over de in 2013 geldende bepalingen kan echter niet worden afgeleid dat Monuta er voor heeft gekozen om (ook) in 2016 een beschikbaarheidsvergoeding aan medewerkers als [eiser] te betalen. Voor zover Monuta dat gedaan heeft voor de uren tussen 17.00 en 22.00 uur op werkdagen en in de weekenden, kan daaruit evenmin worden geconcludeerd dat voor Monuta voor andere uren een plicht daartoe bestond.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Het voorgaande leidt tot de conclusie dat de vordering van [eiser] moet worden afgewezen. [eiser] zal als de in het ongelijk gestelde partij worden veroordeeld in de proceskosten, die aan de zijde van Monuta tot op heden worden vastgesteld op € 400,00 aan salaris van de gemachtigde. Het nasalaris wordt begroot op € 100,00, te vermeerderen met de kosten van het exploot als betekening van het vonnis heeft plaatsgevonden. De door Monuta gevorderde toekenning van wettelijke rente is toewijsbaar.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter:</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>wijst de vordering af,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt [eiser] in de proceskosten, die aan de zijde van Monuta tot op heden worden vastgesteld op € 400,00 aan salaris van de gemachtigde. Het nasalaris wordt begroot op € 100,00, te vermeerderen met de kosten van het exploot als betekening van het vonnis heeft plaatsgevonden. Een en ander te vermeerderen met de wettelijke rente over genoemde bedragen indien betaling niet binnen veertien dagen na betekening van het vonnis heeft plaatsgevonden,<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>verklaart dit vonnis uitvoerbaar bij voorraad.</para>
+      <para />
+      <para />
+      <parablock>
+        <para>Dit vonnis is gewezen door mr. M. Engelbert-Clarenbeek en in het openbaar uitgesproken op </para>
+        <para>23 januari 2019 in tegenwoordigheid van de griffier. </para>
+      </parablock>
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

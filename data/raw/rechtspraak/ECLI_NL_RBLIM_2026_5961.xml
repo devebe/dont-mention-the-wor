@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBLIM:2026:5961</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-10-06T11:23:37</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-06-22</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Limburg" scheme="overheid.RechterlijkeMacht">Rechtbank Limburg</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-07-22</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">12061518 \ CV EXPL 26-323</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#bodemzaak">Bodemzaak</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Maastricht</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-1535</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBLIM:2026:5961">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBLIM:2026:5961</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-08-11T16:09:05</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-09-29</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBLIM:2026:5961 Rechtbank Limburg , 22-07-2026 / 12061518 \ CV EXPL 26-323</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBLIM:2026:5961:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>De werkneemster vordert om de werkgever te veroordelen haar functie met terugwerkende kracht in te delen in schaal 15.  De kantonrechter wijst die vordering af omdat de werkgever in redelijkheid heeft kunnen besluiten om de functie in schaal 14 in te delen.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBLIM:2026:5961:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">LIMBURG</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Maastricht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer: 12061518 \ CV EXPL  26-323</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Vonnis van 22 juli 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [werknemer]
+        </emphasis>, </para>
+      <para>te [woonplaats] ,</para>
+      <para>eisende partij,</para>
+      <para>hierna te noemen: [werknemer] ,</para>
+      <para>gemachtigde: mr. M.J.O.F. Rutten,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">METRO CASH &amp; CARRY NEDERLAND B.V. T.H.O.D.N. MAKRO [plaats 1]</emphasis>, </para>
+      <para>te Amsterdam-Duivendrecht,</para>
+      <para>gedaagde partij,</para>
+      <para>hierna te noemen: Makro,</para>
+      <para>gemachtigde: mr. J.W.A. Ringeling.</para>
+    </parablock>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <para>- de dagvaarding<?linebreak?>- de conclusie van antwoord<?linebreak?>- de brief waarin is meegedeeld dat een mondelinge behandeling is bepaald</para>
+      <para>- de mondelinge behandeling van 22 mei 2026, waarbij beide partijen pleitnota’s hebben overgelegd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Ten slotte is vonnis bepaald.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [werknemer] is op 1 september 2011 op grond van een arbeidsovereenkomst in dienst getreden bij Makro. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [werknemer] heeft enige tijd binnen Makro de functie van Manager Preparations vervuld. Sinds 1 maart 2022 vervult [werknemer] de functie Manager Services. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>
+        [werknemer] is werkzaam in de vestiging van Makro te [plaats 1] . Zij is in die vestiging lid van het managementteam. Van dat team maken (onder anderen) ook de Manager Sales en de Manager Preparations onderdeel uit. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De drie managementfuncties (Services, Sales en Preparations) zijn zogenoemde “boven-cao functies”. Dat houdt in dat de regels en de procedures die in de toepasselijke cao zijn opgenomen voor wat betreft de inschaling niet van toepassing zijn op deze functies. De drie managementfuncties zijn tot 2024 op basis van het ORBA-systeem op dezelfde schaal gewaardeerd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>In 2023 heeft het moederbedrijf van Makro besloten om wereldwijd het functiewaarderingssysteem volgens de Korn Ferry Hay-methode (hierna: KFH-methode) te gaan gebruiken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Na instemming van de ondernemingsraad van Makro heeft de directie van Makro op 12 augustus 2023 besloten om met ingang van 1 oktober 2023 de KFH-methode toe te passen bij het wegen van alle boven-cao functies. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Per 1 januari 2024 is de functie Manager Services van [werknemer] op basis van de KFH-methode ingedeeld in schaal 14.  De functies Manager Sales en Manager Preparations zijn op basis van die methode ingedeeld in schaal 15.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>
+        [werknemer] heeft door de inschaling van haar functie in de nieuwe KFH-schaal 14 meer groeiperspectief dan zij had in de ORBA-schaal. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>Bij e-mail van 23 januari 2024 heeft [werknemer] namens alle Manager Services in Nederland bezwaar gemaakt tegen de indeling van hun functie in schaal 14. Zij heeft (hebben) daarbij het standpunt ingenomen dat deze functie gelijk gewaardeerd moet worden aan de functies Manager Sales en Manager Preparations.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Op 14 februari 2024 hebben de Storemanagers van Makro in Nederland aan hun Managers Services een toelichting gegeven over de weging van hun functie. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Met uitzondering van [werknemer] hebben daarna de Managers Services hun bezwaar ingetrokken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Bij e-mail van 5 maart 2024 heeft [werknemer] aan Makro medegedeeld dat en waarom zij haar bezwaar handhaaft.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Op 26 maart 2024 heeft Makro aan [werknemer] opnieuw een toelichting gegeven op de weging van haar functie. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>In een telefonisch gesprek in mei 2024 heeft [persoon 1] (People en Culture Manager Operations van Makro) aan [werknemer] voorgesteld dat [werknemer] zelf de positie van een Manager Services aan een KFH-wegingsspecialist kan toelichten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>Bij e-mail van 24 mei 2024 heeft [werknemer] aan [persoon 1] medegedeeld dat zij dat geen goed idee vindt. Ze verzoekt in deze e-mail aan [persoon 1] om te laten zien welke taken zijn meegewogen, zodat zij aan de hand daarvan kan aangeven wat zij mist. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>Op 6 september 2024 heeft [werknemer] bij Makro te [plaats 2] gesproken met [persoon 1] en met [persoon 2] (Head of Labour Relations van Makro). Daarbij is het KFH rapport besproken en is aan [werknemer] de rapportage van de weging van de functie Manager Services overhandigd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>Bij e-mail van 6 september 2024 heeft de gemachtigde van [werknemer] aan Makro medegedeeld dat [werknemer] tot dat moment geen bevredigende reactie op haar bezwaar ontvangen heeft. De gemachtigde van [werknemer] heeft Makro verzocht om een gedegen reactie en om duidelijk inzicht te geven in het voorliggende proces.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>Bij e-mail van 18 oktober 2024 heeft de gemachtigde van Makro aan (de gemachtigde van) [werknemer] uitgelegd hoe Makro tot de weging van de functie Manager Services is gekomen. Daarbij is tevens als bijlage een overzicht meegestuurd waaruit blijkt dat de weging van de functie Manager Services 1 punt te laag is voor KFH-schaal 15. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Bij e-mail van 3 december 2024 heeft de gemachtigde van [werknemer] daarop gereageerd met het verwijt dat Makro het functieprofiel niet aan [werknemer] voorgelegd heeft met de vraag of en nog op- of aanmerkingen zijn. In deze mail worden een aantal taken van [werknemer] genoemd die volgens haar niet of onvoldoende zijn meegewogen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20.</nr>
+      <para>Op 14 maart 2025 heeft [werknemer] (met haar partner) gesproken met [persoon 1] , [leidinggevende] (haar leidinggevende) en met [persoon 2] . Onderwerp van dit gesprek waren de taken van de Manager Services. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21.</nr>
+      <para>Op 20 maart 2025 heeft [persoon 1] de inhoud van voornoemd gesprek aan [werknemer] bevestigd. [werknemer] heeft daar op 27 maart 2025 op gereageerd met een aantal aanvullingen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22.</nr>
+      <para>Makro heeft de bevindingen van het gesprek van 14 maart 2025 voorgelegd aan [persoon 3] die als Head of Operational Support verantwoordelijk is voor het omschrijven van alle operationele processen en de verantwoordelijkheden hierin.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23.</nr>
+      <para>Bij brief van 25 juni 2025 heeft Makro aan [werknemer] medegedeeld dat er geen nieuwe inzichten zijn die de weging van de Manager Services kunnen beïnvloeden en dat de weging daarom onveranderd schaal 14 oplevert. De brief vermeldt (samengevat) dat de Manager Services volgens de procedures van Makro geen “accountability” heeft voor de voorraad en dat de procedure op dat onderdeel in de vestiging [plaats 1] niet afwijkt van die in de andere vestigingen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.24.</nr>
+      <para>Bij e-mail van 7 juli 2025 heeft de gemachtigde van [werknemer] aan de gemachtigde van Makro medegedeeld dat en waarom Makro niet aannemelijk heeft gemaakt dat zij in redelijkheid tot deze inschaling heeft kunnen komen. [werknemer] gemachtigde vraagt in deze brief om tot een passende oplossing te komen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.25.</nr>
+      <para>Bij e-mail van 14 juli 2025 heeft Makro aan [werknemer] medegedeeld dat Makro eventueel een second opinion van de weging kan laten verrichten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.26.</nr>
+      <parablock>
+        <para>Makro heeft vervolgens door Korn Ferry de functieweging laten toetsen. De bevindingen daarvan zijn vastgelegd in een “Evaluatierapport Manager Services” dat Makro op 12 augustus 2025 aan [werknemer] doorgestuurd heeft. De conclusie van dat rapport luidt:</para>
+        <para>
+          <emphasis role="italic">“Op basis van de aangeleverde informatie en de additionele toelichting is de conclusie van Korn Ferry dat de evaluatie zoals uitgevoerd door MAKRO leidt tot een correcte uitkomst in KFHL 14 en dat het verschil met de functies Manager Sales en Manager Preparation die zijn ingedeeld in KFHL 15 vanuit functieklassificatie-technisch oogpunt te verklaren is. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">De technische evaluatie van Korn Ferry wijkt enigszins af van de evaluatie zoals door MAKRO uitgevoerd maar leidt tot dezelfde indeling in KFHL 14.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.27.</nr>
+      <parablock>
+        <para>De in voornoemd citaat vermelde afwijking komt erop neer dat Korn Ferry bij de waardering van de functie van Manager Sales op een lager puntenaantal is uitgekomen dan</para>
+        <para>Makro.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.28.</nr>
+      <para>Partijen hebben daarna nog gecorrespondeerd, maar dit heeft niet geleid tot een wijziging van hun standpunten.  </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het geschil</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <parablock>
+        <para>
+          [werknemer] vordert:</para>
+        <para>I. voor recht te verklaren dat zij op grond van haar functie, werkzaamheden en toepasselijke rechtspositie recht heeft op indeling in salarisschaal 15 conform de geldende cao/ rechtspositieregeling;</para>
+        <para>II. Makro te veroordelen om haar met terugwerkende kracht per 8 januari 2024 in salarisschaal 15 te plaatsen en het daarbij behorende loon en emolumenten te betalen, te vermeerderen met de wettelijke rente en de wettelijke verhoging over de nabetaling,</para>
+        <para>III. Makro te veroordelen tot betaling van € 462,50 (incl. btw) aan buitengerechtelijke kosten,</para>
+        <para>IV. Makro te veroordelen tot betaling van de proceskosten</para>
+        <para>V. Makro te veroordelen tot betaling van de nakosten, te vermeerderen met de wettelijke rente.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Makro voert aan dat de vordering van [werknemer] afgewezen moet worden omdat de functie Manager Services terecht in schaal 14 is ingedeeld.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>De kantonrechter zal de vordering van [werknemer] afwijzen. Hoe zij tot dit oordeel is gekomen zal zij hierna uitleggen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Het is vaste rechtspraak dat een werkgever bij de waardering van een functie ruime beoordelingsvrijheid toekomt. De rechterlijke toets van die waardering dient dan ook terughoudend te zijn. Het gaat er daarbij om of de werkgever in redelijkheid tot zijn besluit heeft kunnen komen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Bij het waarderen van de functie Manager Services heeft Makro gebruik gemaakt van de KFH-methode. Tegen het gebruik van deze methode heeft [werknemer] op zichzelf geen bezwaar. Wel stelt zij dat Makro op allerlei momenten heeft verzuimd haar duidelijkheid te verschaffen over de wijze waarop de functie is gewaardeerd. De kantonrechter is van oordeel dat dit verwijt van [werknemer] in wezen niet relevant is voor de beoordeling van de vordering van [werknemer] . Bij de vraag of Makro in redelijkheid heeft kunnen besluiten om de functie Manager Services in KFH-schaal 14 in te delen, is namelijk niet relevant of Makro in dat proces steken heeft laten vallen in de wijze waarop zij [werknemer] geïnformeerd heeft. Uiteraard moet wel in deze procedure vastgesteld kunnen worden dat Makro van de juiste relevante informatie omtrent de functie-inhoud van de Manager Services is uitgegaan bij de weging van die functie en dat zij via de KFH-methode in redelijkheid heeft kunnen besluiten de functie met KFH-schaal 14 te waarderen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>Makro is bij de weging van de functie Manager Sales uitgegaan van de functie-omschrijving. Deze functie-omschrijving maakt (als bijlage) onderdeel uit van het Evaluatierapport Manager Services. Het standpunt van [werknemer] dat het haar tot op heden niet duidelijk is welke “basisgegevens, dus de functieomschrijving” door Makro is ingevoerd, kan de kantonrechter dan ook niet volgen. [werknemer] stelt dat, als alleen naar haar functieomschrijving wordt gekeken, daarmee onvoldoende recht is gedaan aan de taken die zij daadwerkelijk heeft. In dat verband voert zij aan dat zij, anders dan Makro veronderstelt, wel degelijk verantwoordelijk is voor de omzet van het tankstation waarover zij het beheer voert. De omzet van het tankstation is volgens [werknemer] 15% van de totale omzet van Makro’s vestiging te [plaats 1] . Dit argument kan [werknemer] niet baten. Het enkele feit dat het tankstation een omzet van 15% genereert, maakt namelijk nog niet dat [werknemer] voor die omzet (eind)verantwoordelijkheid draagt. [werknemer] wijst er verder op dat zij verantwoordelijk is, althans invloed heeft op deze omzet omdat zij bij de leverancier moet bestellen. Makro heeft dit onderdeel van [werknemer] betoog betwist. Volgens haar draagt [werknemer] binnen de afgesproken processen van Makro geen verantwoordelijkheid voor de omzet. Makro stelt dat de leverancier op basis van de standen in de tanks automatisch een seintje krijgt dat er moet worden bijgevuld. Volgens Makro is [werknemer] daarom niet verantwoordelijk voor het bestellen van de brandstoffen. [werknemer] heeft vervolgens beaamd dat dit de normale en afgesproken gang van zaken is, maar dat dit ongeveer één keer per maand mis gaat en dat zij dan moet (laten) bellen met de leverancier omdat de stand in de tank te laag is. De kantonrechter is het met Makro eens dat dit gegeven geen – voor de weging van de functie – relevante extra eindverantwoordelijkheid impliceert. [werknemer] voelt zich weliswaar verantwoordelijk voor het op peil houden van de standen in de tanks, maar die verantwoordelijkheid ligt feitelijk en contractueel bij de leverancier en gesteld noch gebleken is dat Makro bij te lage standen de Manager Services daarop kan aanspreken. Het is dus niet zo dat de Manager Services financieel verantwoordelijk is voor 15% van de omzet van de Makro vestiging te [plaats 1] . In de woorden van Makro is hier namelijk geen sprake van “accountability”. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>Een vergelijkbaar betoog heeft [werknemer] gehouden over de voorraad in de winkel. Dit betoog komt er in de kern op neer dat, wanneer de Manager Sales en de [functie] niet aanwezig zijn, [werknemer] in haar functie van Manager Services de verantwoordelijkheid voor de voorraad draagt omdat zij in die situatie ervoor moet zorgen dat de schappen gevuld blijven. Ook dit betoog kan haar niet baten, want daaruit blijkt niet dat de Manager Services (eind)verantwoordelijkheid draagt voor de voorraad. Hieruit blijkt immers hooguit dat de [werknemer] bij afwezigheid van de andere twee managers ervoor moet zorgen dat (bijna) lege schappen in de winkel aangevuld worden. Dit moet dan gebeuren vanuit de aanwezige voorraad. Dat de Manager Services in die situatie (eind)verantwoordelijk is voor de aanwezigheid van voldoende van die voorraad, kan de kantonrechter niet uit het betoog van [werknemer] afleiden. Hieruit volgt dat niet gebleken is dat Makro bij de weging is uitgegaan van een te laag verantwoordelijkheidsniveau van de Manager Services op dit onderdeel.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <parablock>
+        <para>
+          [werknemer] stelt verder dat zij lid is van het managementteam en dat zij voorheen de functie [functie] vervuld heeft. Volgens haar hadden deze twee aspecten intenser beoordeeld moeten worden. Het is opmerkelijk dat [werknemer] deze twee punten naar voren brengt op grond van het volgende. In het Evaluatierapport Manager Services staat dat [werknemer] (onder meer) deze twee punten als bezwaar opgeworpen had. Daarop is in dat rapport als volgt gereageerd:</para>
+        <para>
+          <emphasis role="italic">“Vanuit klassificatie technisch oogpunt kunnen de volgende conclusies worden getrokken:</emphasis>
+        </para>
+      </parablock>
+      <parablock>
+        <para> <emphasis role="italic">(…)</emphasis></para>
+        <para> <emphasis role="italic">(…)</emphasis></para>
+        <para> <emphasis role="italic">Het is niet vanzelfsprekend dat alle functies die onderdeel van een managementteam uitmaken op hetzelfde niveau worden geëvalueerd. De functieinhoud is bepalend, niet de hiërarchische positie.</emphasis></para>
+        <para> <emphasis role="italic">Dat voorheen de functie [functie] werd vervuld is niet relevant voor de evaluatie van de functie van Manager Services. Dat is een persoonsgebonden element en geen functiegebonden element.”</emphasis></para>
+      </parablock>
+      <parablock>
+        <para>In reactie hierop heeft de gemachtigde van [werknemer] destijds in haar e-mail van 18 september 2025 aan Makro’s gemachtigde medegedeeld dat deze twee punten nooit argumenten geweest zijn op basis waarvan [werknemer] de weging ter discussie heeft gesteld.</para>
+        <para>In dat licht bezien is het opmerkelijk dat [werknemer] nu kennelijk in deze procedure voor de kantonrechter die twee punten alsnog ter discussie stelt. De kantonrechter is hierover van oordeel dat [werknemer] hiermee niet heeft kunnen aantonen dat Makro in alle redelijkheid niet heeft kunnen beslissen om de door haar vervulde functie van Manager Services in te delen in KFH-schaal 14. Uit het hiervoor aangehaalde citaat uit het Evaluatierapport blijkt immers waarom de twee door [werknemer] aangehaalde punten niet relevant bevonden zijn voor de weging van haar functie. Die motivering is goed te volgen. Bij een functiewaardering gaat het immers om de inhoud van de functie zelf en niet om de persoon die de functie vervult en evenmin om diens (persoonlijke) taakopvatting. [werknemer] heeft ook geen argumenten aangevoerd op grond waarvan Makro’s motivering voor onjuist gehouden zou moeten worden. Dat Makro op grond van de KFH-methode wel betekenis had moeten hechten aan de hiervoor besproken twee punten die [werknemer] aanvoert, is dus niet gebleken. </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>Ook het feit dat de drie managementfuncties onder het ORBA-systeem gelijkwaardig waren gewaardeerd, kan [werknemer] niet baten. Binnen de KFH-systematiek is de functie van Manager Services één schaal lager gewaardeerd dan de twee andere managementfuncties. Waardoor dat verschil in waardering wordt veroorzaakt, wordt (onder meer) in het KFH-rapport uitgelegd in de paragraaf “Beoordeling huidige evaluaties”. Zo staat in die paragraaf in het onderdeel kennis en kunde dat de functies Manager Sales en Preparations een HBO-opleiding vereisen terwijl de functie Manager Services met een MBO+ opleiding alsmede met kennis van en ervaring met Makroprocessen en -procedures ingevuld kan worden omdat deze rol veel meer ingekaderd is. Verder staat in die paragraaf uitgelegd waarom de functie Manager Services lager scoort dan de beide andere managementfuncties op het onderdeel probleembehandeling. [werknemer] heeft ten aanzien van beide onderdelen geen inhoudelijke bezwaren opgeworpen. Wel heeft ze bezwaren opgeworpen tegen het derde onderdeel: de verantwoordelijkheidscomponent. Die bezwaren heeft de kantonrechter hiervoor reeds beoordeeld in 4.4. en 4.5. Het feit dat de andere twee managementfuncties één schaal hoger gewaardeerd zijn in de KFH-methode is dus goed verklaarbaar. Dat verschil in waardering is dan ook geen grond om tot het oordeel te komen dat Makro in alle redelijkheid de functie Manager Services niet op KFH-schaal 14 had mogen waarderen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Op grond van hetgeen hiervoor is overwogen, zal de door [werknemer] gevorderde verklaring voor recht dat zij recht heeft op indeling in salarisschaal 15 afgewezen worden. Hieruit volgt dat ook [werknemer] vordering om Makro te veroordelen haar met terugwerkende kracht per 8 januari 2024 in loonschaal 15 te plaatsen en Makro te veroordelen tot (na)betaling van het daarbij behorende loon, de wettelijke rente en de wettelijke verhoging, afgewezen zal worden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Omdat op grond van voorgaande overwegingen Makro aan [werknemer] geen achterstallig loon, wettelijke rente en wettelijke verhoging verschuldigd is, is er geen grond om Makro te veroordelen tot betaling aan [werknemer] van buitengerechtelijke incassokosten. Ook dat onderdeel van de vordering van [werknemer] zal dus afgewezen worden </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>
+        [werknemer] is in het ongelijk gesteld en moet daarom de proceskosten (inclusief nakosten) betalen. De proceskosten van Makro worden begroot op:</para>
+      <informaltable>
+        <tgroup cols="4">
+          <colspec colname="colA" />
+          <colspec colname="colB" />
+          <colspec colname="colC" />
+          <colspec colname="colD" />
+          <tbody>
+            <row>
+              <entry>
+                <para>- salaris gemachtigde</para>
+              </entry>
+              <entry>
+                <para>€</para>
+              </entry>
+              <entry>
+                <para>720,00</para>
+              </entry>
+              <entry>
+                <para>(2 punten × € 360,00)</para>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para>- nakosten</para>
+              </entry>
+              <entry>
+                <para>€</para>
+              </entry>
+              <entry>
+                <para>144,00</para>
+              </entry>
+              <entry>
+                <para>(plus de kosten van betekening zoals vermeld in de beslissing)</para>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <para>Totaal</para>
+              </entry>
+              <entry>
+                <para>€</para>
+              </entry>
+              <entry>
+                <para>864,00</para>
+              </entry>
+              <entry>
+                <para />
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>wijst de vorderingen van [werknemer] af,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt [werknemer] in de proceskosten van € 864,00, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met de kosten van betekening als [werknemer] niet tijdig aan de veroordelingen voldoet en het vonnis daarna wordt betekend,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>verklaart dit vonnis wat betreft de proceskostenveroordeling uitvoerbaar bij voorraad.</para>
+      <para />
+      <parablock>
+        <para>Dit vonnis is gewezen door mr. Bisscheroux en in het openbaar uitgesproken op 22 juli 2026.</para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBNHO:2025:2681</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-04-10T15:33:46</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2025-03-13</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Holland" scheme="overheid.RechterlijkeMacht">Rechtbank Noord-Holland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2025-03-13</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">361768 HA RK 25-18</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Alkmaar</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2025:2681">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2025:2681</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-04-10T15:33:16</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2025-04-10</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBNHO:2025:2681 Rechtbank Noord-Holland , 13-03-2025 / 361768 HA RK 25-18</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBNHO:2025:2681:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Verzoek omzetting rechtspersoon stichting NRG Pallas in een besloten vennootschap. Toewijzing.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBNHO:2025:2681:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold caps">RECHTBANK Noord-Holland</bridgehead>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Alkmaar</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: C/15/361768 / HA RK 25-18</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 13 maart 2025 (bij vervroeging)</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de stichting</para>
+      <para>
+        <emphasis role="bold">STICHTING NRG PALLAS</emphasis>, </para>
+      <para>gevestigd in Petten, gemeente Schagen,</para>
+      <para>verzoekende partij,</para>
+      <para>hierna te noemen: verzoekster,</para>
+      <para>advocaat: mr. F.G.K. Overkleeft.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Op 7 februari 2025 heeft de rechtbank het verzoekschrift met bijlagen 1 tot en met 23 van verzoekster ontvangen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De rechtbank heeft vervolgens – gelet op de inhoud van het verzoekschrift – besloten om zonder mondelinge behandeling uitspraak te doen. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>2</nr>De beoordeling</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>Het verzoek strekt tot het verkrijgen van een machtiging tot omzetting van verzoekster, de stichting NRG Pallas (hierna: de stichting), in een besloten vennootschap als bedoeld in artikel 2:18 lid 4 van het Burgerlijk Wetboek (hierna: BW). Aan het verzoek heeft verzoekster ten grondslag gelegd dat de omzetting wordt gedaan in verband met de voorgenomen verwerving van verzoekster door het Ministerie van VWS. De omzetting maakt het mogelijk dat deze verwerving haar beslag zal kunnen krijgen via uitgiften van aandelen in een besloten vennootschap, genaamd NRG Pallas B.V., welke vennootschap een staatsdeelneming gaat vormen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Bij het verzoekschrift zijn, onder andere, afschriften overgelegd van:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>de akte van oprichting van NRG d.d. 6 juli 1955,</para>
+        </listitem>
+        <listitem>
+          <para>de akte van fusie Stichting NRG Pallas d.d. 30 december 2024, inclusief afschrift van de thans geldende statuten van de stichting,</para>
+        </listitem>
+        <listitem>
+          <para>een uittreksel d.d. 5 februari 2025 uit het handelsregister van de Kamer van Koophandel van de stichting;</para>
+        </listitem>
+        <listitem>
+          <para>het schriftelijk besluit RvB aanvraag omzetting met oog op rechterlijke machtiging van 29 januari 2025,</para>
+        </listitem>
+        <listitem>
+          <para>het schriftelijke besluit RvT tot omzetting en statutenwijziging en goedkeuring voor RvB van aanvraag d.d. 29 januari 2025, </para>
+        </listitem>
+        <listitem>
+          <para>het notariële ontwerp “akte van omzetting en statutenwijziging van de stichting (na omzetting en statutenwijziging geheten NRG Pallas B.V.)” d.d. 16 januari 2025,</para>
+        </listitem>
+        <listitem>
+          <para>een brief van de Minister van VWS d.d. 14 januari 2025, inhoudende goedkeuring besluit omzetting en statutenwijziging van de stichting,</para>
+        </listitem>
+        <listitem>
+          <para>een brief inhoudende positief advies OR NRG tot omzetting (en fusie) </para>
+        </listitem>
+      </itemizedlist>
+      <para>d.d. 20 maart 2024,</para>
+      <para>- een brief inhoudende positief advies OR Pallas tot omzetting (en fusie) </para>
+      <para>d.d. 21 maart 2024,</para>
+      <para>- brieven van de stichting en van belanghebbenden aan de rechtbank. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Uit de stukken blijkt dat met inachtneming van de toepasselijke wettelijke en statutaire regels tot omzetting en statutenwijziging is besloten en dat het verzoek aan de wettelijke vereisten voldoet. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Zo heeft zowel het voltallige bestuur als de voltallige RvT op 29 januari 2025 unaniem de besluiten tot omzetting respectievelijk wijziging van de statuten genomen, in overeenstemming met haar statuten. Ook de Minister van VWS heeft haar goedkeuring gegeven aan het besluit omzetting en wijziging van de statuten van verzoekster. <?linebreak?>De wijziging zal worden vastgelegd in een notariële akte. Aan de vereisten van artikel 2:18 lid 2 BW is dan ook voldaan. Tot slot zijn de ondernemingsraden van zowel de Stichting NRG als de Stichting Pallas in de gelegenheid gesteld een advies uit te brengen over de omzetting en statutenwijziging van verzoekster en hebben zij allebei ter zake een positief advies uitgebracht. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Van enige aanleiding om de machtiging te weigeren is niet gebleken. Het verzochte zal worden toegewezen. Evenmin is gebleken dat tegen de genoemde besluiten een rechtsvordering tot vernietiging aanhangig is gemaakt. Van tegenstemmers is geen sprake. Voorts is niet gebleken dat zich iemand tot de rechtbank heeft gewend met betrekking tot de besluiten. Geen van de weigeringsgronden van artikel 2:18 lid 5 BW doet zich dan ook voor.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Verder is, in overeenstemming met artikel 2:18 lid 6 BW, in artikel 26.1 van het notariële ontwerp “akte van omzetting en statutenwijziging” van de stichting opgenomen dat het vermogen dat de stichting bij omzetting heeft en de vruchten daarvan na de omzetting in een besloten vennootschap slechts met toestemming van de rechter anders mogen worden besteed dan voor de omzetting was voorgeschreven. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Gelet op het voorgaande zal het verzoek aan de rechtbank om de op grond van artikel 2:18 lid 4 BW vereiste machtiging te verlenen, worden toegewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Verzoekster dient zorg te dragen voor de omzetting in de registers. De rechtbank zal zoals verzocht deze beschikking uitvoerbaar bij voorraad verklaren.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De rechtbank</para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>verleent <emphasis role="bold">Stichting NRG Pallas</emphasis>, gevestigd in Petten, gemeente Schagen, machtiging tot omzetting van haarzelf in een besloten vennootschap, die de naam <emphasis role="bold">NRG Pallas B.V.</emphasis> zal dragen en gevestigd zal zijn in Petten, gemeente Schagen, overeenkomstig het als bijlage 5 overgelegde notariële ontwerp “akte van omzetting en statutenwijziging van Stichting NRG Pallas in NRG Pallas B.V.”, van 16 januari 2025;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. D.D.M. Hazeu en in het openbaar uitgesproken op </para>
+        <para>13 maart 2025.</para>
+      </parablock>
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBOVE:2017:2321</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T13:37:51</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2017-06-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Overijssel" scheme="overheid.RechterlijkeMacht">Rechtbank Overijssel</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2017-06-06</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">5865445 \ EJ VERZ  17-101</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Almelo</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2017-0697</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2017-0697</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBOVE:2017:2321">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBOVE:2017:2321</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2017-06-08T10:55:53</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2017-06-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBOVE:2017:2321 Rechtbank Overijssel , 06-06-2017 / 5865445 \ EJ VERZ  17-101</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBOVE:2017:2321:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Verzoek tot ontbinding arbeidsovereenkomst afgewezen. Geen sprake van verwijtbaar handelen.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBOVE:2017:2321:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK OVERIJSSEL</bridgehead>
+    <para>Team kanton en handelsrecht</para>
+    <para>Zittingsplaats Almelo</para>
+    <para />
+    <parablock>
+      <para>Zaaknummer	: 5865445 \ EJ VERZ  17-101 </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter van 6 juni 2017 </emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de coöperatie <emphasis role="bold">COÖPERATIEVE AANKOOPVERENIGING "DEN HAM" U.A.</emphasis>,<?linebreak?>gevestigd en kantoorhoudende te Den Ham,</para>
+      <para>verzoekende partij, verwerende partij in het tegenverzoek van [X] , hierna te noemen CAV,</para>
+      <para>gemachtigde: mr. A.J.C. van Gurp, advocaat te Hengelo,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [X]
+        </emphasis>,<?linebreak?>wonende te [woonplaats] ,</para>
+      <para>verwerende partij, verzoekende partij in het tegenverzoek, hierna te noemen [X] ,</para>
+      <para>gemachtigde: mr. J.P.J. Wessels, advocaat te Hardenberg.</para>
+    </parablock>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>CAV heeft een verzoek ingediend om de arbeidsovereenkomst tussen partijen te ontbinden. [X] heeft een verweerschrift en een tegenverzoek ingediend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De mondelinge behandeling heeft op 15 mei 2017 plaatsgevonden. De griffier heeft aantekeningen gemaakt van wat partijen ter toelichting van hun standpunten naar voren hebben gebracht. Voorafgaand aan de zitting hebben partijen nog stukken toegezonden. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [X] , geboren [1964] , is op 26 mei 1980 in dienst getreden bij CAV. De laatste functie die [X] vervulde, is die van in/verkoper, tegen een salaris van € 5.591,54 bruto per maand exclusief emolumenten.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het geschil </title>
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>
+        <emphasis role="bold">Het verzoek van CAV</emphasis>
+      </para>
+      <para />
+      <paragroup>
+        <nr>3.1.1.</nr>
+        <parablock>
+          <para>CAV verzoekt ingevolge artikel 7:671b lid 1, onderdeel a, van het Burgerlijk Wetboek (BW) de arbeidsovereenkomst met [X] te ontbinden primair op grond van artikel 7:669 lid 3, onderdeel e BW (verwijtbaar handelen) en subsidiair op grond van artikel 7:669 lid 3, onderdeel g BW (verstoorde arbeidsverhouding). </para>
+          <para>CAV verzoekt de arbeidsovereenkomst met [X] te ontbinden, per direct, althans op een zo kort mogelijke termijn, met veroordeling van [X] in de kosten van de procedure, met daarbij het verzoek in de uitspraak tot uitdrukking te brengen dat de ontbinding het gevolg is van ernstig verwijtbaar handelen van [X] .</para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.2.</nr>
+        <para>Aan dit verzoek legt CAV primair ten grondslag dat sprake is van verwijtbaar handelen van [X] en subsidiair een verstoorde arbeidsverhouding zodanig dat van CAV redelijkerwijs niet gevergd kan worden de arbeidsovereenkomst te laten voortduren. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.3.</nr>
+        <para>Ter onderbouwing daarvan heeft CAV het volgende naar voren gebracht. </para>
+        <para />
+        <parablock>
+          <para>De concrete voor CAV zichtbare aanleiding voor het onderhavige geschil ving aan op maandag 28 november 2016. Toen nam de heer [A] namens de groep van 6 om 08.30 uur contact op met de voorzitter van de Raad van Commissarissen, de heer [B] . Dit gebeurde buiten medeweten van de directeur bestuurder, de heer [C] .</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>Tot grote ontsteltenis van de voorzitter van de Raad van Commissarissen eiste [A] namens de groep onmiddellijk een gesprek. [A] eiste ook dat dat gesprek diezelfde dag maandag 28 november 2016 nog diende plaats te vinden en daarbij wilde de groep per se dat hun advocaat aanwezig was. De eis om onder die condities dezelfde dag nog een gesprek te laten plaatsvinden, werd kracht bijgezet met de mededeling dat zou dit niet zo gebeuren, deze groep van 6 de leden van de coöperatie zouden informeren. In welke zin was op dat moment voor de Raad van Commissarissen onduidelijk. Een en ander was overduidelijk een vooropgezet plan van de groep nu andere leden van de groep tegelijkertijd de andere leden van de Raad van Commissarissen hebben benaderd. Eerst die middag hadden [A] en [B] opnieuw telefonisch contact in welk telefoongesprek [A] namens de groep eiste in voornoemd gesprek te willen spreken over de positie van [C] .</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>
+            [C] raakte bekend met het door de groep van 6 gestelde ultimatum en de wijze waarop een en ander heeft plaats gehad en heeft nadat hij met de individuele groepsleden op vrijdag 2 december 2016 wilde spreken maar zij dat zelf niet wilden, de individuele groepsleden vrijgesteld van het verrichten van werkzaamheden, met als doel de rust binnen de organisatie te laten wederkeren en onderzoek te doen naar de situatie die inmiddels was ontstaan en de redenen die daar mogelijk aan ten grondslag lagen. In dat gesprek is ook direct aangegeven dat er een vervolggesprek zou komen in het begin van de week erop volgend.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>De groep van 6 nam vervolgens, kennelijk als wraakactie in reactie op het niet op non actief</para>
+          <para>stellen van [C] en het niet ontslaan van [C] , het heft in eigen handen en besloot eigener beweging alle leden van CAV op 2 december 2016, na hun vrijstelling, een brief te doen toekomen, waarmee CAV en haar directeur bestuurder grote schade is toegebracht.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>Dit handelen valt in de optiek van CAV [X] ernstig te verwijten, zodat ook herplaatsing niet in de rede ligt. Herplaatsing binnen de onderneming van CAV is feitelijk onmogelijk, gelet ook op de schade die [X] heeft aangebracht met betrekking tot de relatie met zijn collega medewerkers, alsook de leden en klanten. </para>
+        </parablock>
+        <para />
+        <para />
+        <para />
+        <parablock>
+          <para>Voor zover de kantonrechter oordeelt dat de arbeidsovereenkomst tussen partijen niet wegens verwijtbaar handelen van [X] dient te worden ontbonden, grondt CAV haar verzoek op een verstoorde arbeidsverhouding, die zodanig is dat in redelijkheid van haar niet kan worden gevergd de arbeidsovereenkomst te laten voortduren.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>Het handelen van [X] kwalificeert niet alleen als (ernstig) verwijtbaar handelen, maar heeft ook inmiddels geleid tot een ernstig verstoorde arbeidsverhouding, die ook niet middels</para>
+          <para>mediation kan worden beslecht. De arbeidsverhouding is zodanig verstoord, dat van CAV in redelijkheid niet kan worden gevergd de arbeidsovereenkomst te laten voortduren. Het stellen van ultimatums met volstrekt onredelijke en onrealistische eisen aangaande de op non-actief stelling en ontslag van een directeur-bestuurder, het feitelijk zich willen gedragen als de Raad van Commissarissen, het verstrekken van onjuiste vertrouwelijke informatie aan leden van de coöperatie, en het bewust accepteren van het risico dat informatie wordt gelekt naar de media, dit alles raakt de kern van de arbeidsrelatie. Temeer nu hierdoor grote schade is veroorzaakt bij CAV en haar directeur-bestuurder. [X] heeft zijn integriteit in de waagschaal gelegd en het vertrouwen van CAV verloren, temeer nu hij vastberaden blijft ten aanzien van alle acties zoals door hem verricht. Dit maakt ook, gelet op het niet slagen van een mediationtraject, dat er geen herstel van vertrouwen mogelijk is.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>Het voormelde op zichzelf leidt tot een ernstige verstoorde arbeidsverhouding, waarvan herstel niet meer mogelijk is. De ernst van datgene wat geschetst is, is zodanig groot dat het niet reëel is te verwachten dat de arbeidsrelatie nog kan worden hersteld. Van CAV mag dit thans ook niet meer verwacht worden. CAV heeft daartoe alles geprobeerd, maar dat heeft niet geleid tot een werkbare oplossing. </para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>C.A.V. meent dat de verstoorde arbeidsverhouding het gevolg is van ernstig verwijtbaar</para>
+          <para>handelen van [X] , zodat ook herplaatsing niet in de rede ligt. Omdat sprake is van ernstig</para>
+          <para>verwijtbaar handelen, verzoekt CAV de arbeidsovereenkomst op zo kort mogelijke termijn te</para>
+          <para>ontbinden en in afwijking van artikel 7:671 b lid 8 sub a de opzegtermijn niet te overbruggen</para>
+          <para>(op grond van artikel 7:671 b lid 8 sub b).</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>CAV stelt dat [X] geen transitievergoeding toekomt, vanwege het feit dat de verzochte ontbinding van de arbeidsovereenkomst het gevolg is van ernstig verwijtbaar handelen (of nalaten) van [X] .</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>Er is geen opzegverbod van toepassing dat aan de ontbinding van de arbeidsovereenkomst in</para>
+          <para>de weg staat.</para>
+        </parablock>
+        <para />
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>
+        <emphasis role="bold">Het verweer en het tegenverzoek van [X]</emphasis>
+      </para>
+      <para />
+      <paragroup>
+        <nr>3.2.1.</nr>
+        <para> verweert zich tegen het verzoek en stelt dat de verzochte ontbinding moet worden afgewezen. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.2.2.</nr>
+        <para>Hij voert daartoe – samengevat – het volgende aan. </para>
+        <para />
+        <parablock>
+          <para>Het doel van de werknemers was niet om de directeur-bestuurder schade te willen toebrengen. Het gaat om werknemers die zich zorgen maken: over hoe collega’s worden behandeld, hoe ze zelf worden behandeld en over hoe het met CAV zakelijk gezien gaat.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>Er was destijds geen medezeggenschapsorgaan binnen CAV. Er was geen</para>
+          <para>personeelsvertegenwoordiging, noch een andere informeel kanaal via welk kanaal de werknemers hun visie op de bedrijfsvoering konden geven. Het voorgaande heeft er toe geleid dat een groep van zes werknemers zich heeft verenigd. Zij hebben hun nek uitgestoken en fungeerden als spreekbuis voor het overgrote deel van het</para>
+          <para>personeel richting [C] en/of de RvC. Het is belangrijk om te constateren dat voornoemde zes werknemers een afvaardiging van alle afdelingen binnen de CAV zijn én dat er zich daaronder drie (voormalig) hoofden van afdelingen bevonden.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>CAV stelt terecht dat de groep werknemers bewust een gesprek met de voltallige RvC heeft aangevraagd buiten medeweten van [C] . De werknemers hebben dit op deze manier proberen te arrangeren, vanwege hun geestelijke nood én indachtig de gebruikelijke wijze van opereren door [C] . De werknemers hadden immers de ervaring dat het je als werknemer spreekwoordelijk duur komt te staan, als je hem feedback geeft. Ook hebben</para>
+          <para>de werknemers dit gedaan, omdat artikel 15 van het RvC-reglement een (verplichting tot het</para>
+          <para>opstellen van een) klokkenluidersregeling bevat. Hetzelfde artikel schrijft voor dat</para>
+          <para>werknemers zonder gevaar voor hun rechtspositie de mogelijkheid hebben om klokkenluider te zijn:</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>‘<emphasis role="italic">ARTIKEL 15— GEDRAGSCODE</emphasis></para>
+        </parablock>
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>15.1</nr>
+      <parablock>
+        <para>
+          <emphasis role="italic">De RvC ziet er op toe dat de Directie een klokkenluidersregeling vaststelt, die er toe</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">dient dat werknemers zonder gevaar voor hun rechtspositie de mogelijkheid hebben te</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">rapporteren over vermeende onregelmatigheden van algemene, operationele en financiële</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">aard binnen Coöperatie aan de voorzitter van de Directie of een door hem/haar aangewezen</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">functionaris, dan wel indien het een bevinding betreft aangaande de Directie zelf, aan de</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">voorzitter van de RvC</emphasis>.’</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op initiatief van de RvC is er vervolgens een vervolggesprek gepland tussen de RvC en de zes werknemers, op woensdag 7 december 2016.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          [X] betwist dat de vrijstelling van werkzaamheden mede werd veroorzaakt door de weigering van de individuele werknemers om op 2 december 2016 met [C] in gesprek te gaan. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          [X] betwist voorts dat hij informatie naar buiten heeft gebracht. Het enige dat de werknemers hebben gedaan, is de eigenaren van de CAV (de leden) op de hoogte brengen van interne organisatieperikelen binnen hun eigen onderneming.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Het onderzoek van [D] en [E] is niet onafhankelijk en objectief uitgevoerd.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          [X] betwist uitdrukkelijk dat zijn handelen als (ernstig) verwijtbaar valt te kwalificeren. Ook is geen sprake van, zoals CAV stelt, een ‘negatief vastberaden houding’. Er waren gegronde redenen voor [X] om, na diverse gesprekken daarover met [C] en de RvC te hebben gevoerd, de brief op 2 december 2016 aan de leden van de CAV toe te zenden. Dit mede vanwege het ontbreken van een pvt (die eerst is ingesteld enkele weken na 2 december 2016. Er is geen enkele sprake van een situatie waarin van werkgever niet gevergd zou kunnen worden de arbeidsovereenkomst met werknemer te laten voortduren. </para>
+      </parablock>
+      <para />
+      <para />
+      <parablock>
+        <para>Het gesprek met de RvC van 29 november 2016 alsook het verzenden van de brief van 2 december 2016 zijn de enige acties die werknemer, in het belang van de CAV, heeft uitgevoerd. Die acties waren geen welbewust en overwogen aanval op werkgever, maar zijn juist uitgevoerd in het belang van (de leden van) de CAV. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Naar de mening van [X] is dit volstrekt onvoldoende om tot ontbinding op basis van enige (voldragen) opzeggingsgrond van artikel 7:669 BW (en dus ook niet op één van de door CAV aangevoerde gronden) te kunnen komen en dient het ontbindingsverzoek dan ook te worden afgewezen.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          [X] wenst te benadrukken dat de nood onder een grote groep van werknemers hoog was,</para>
+        <para>er waren grote zorgen over de interne organisatie en de toekomst van de CAV. Een gebrek aan regie vanuit werkgever, maar ook een gebrek aan communicatie en het ontbreken van een medezeggenschapsorgaan liggen aan de basis van de huidige ontstane situatie.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          [X] betwist het standpunt van CAV dat herplaatsing niet in de rede ligt.</para>
+      </parablock>
+      <para />
+      <paragroup>
+        <nr>3.2.2.</nr>
+        <para>Voor zover de arbeidsovereenkomst wordt ontbonden, verzoekt [X] subsidiair om toekenning van een transitievergoeding en billijke vergoeding. </para>
+        <para />
+        <parablock>
+          <para>
+            [X] voert daarbij aan dat indien de arbeidsovereenkomst wordt ontbonden, de ontbindingsdatum 8 september 2017 dient te zijn. Gelet op de datum van indienen van het verzoekschrift en artikel 2.2.2. van de cao voor de Graan be- en verwerkende Bedrijven.</para>
+        </parablock>
+        <para />
+        <parablock>
+          <para>CAV heeft daartegen verweer gevoerd.</para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.2.3.</nr>
+        <para>In de zaak van het tegenverzoek wordt door [X] (ook) verzocht om wedertewerkstelling onder oplegging van een dwangsom van € 1.000,00 per dag of gedeelte van een dag, indien het tegenverzoek wordt toegewezen en CAV nalaat hieraan gevolg te geven. </para>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>
+        <emphasis role="bold">	De reactie op het tegenverzoek </emphasis>
+      </para>
+      <para />
+      <parablock>
+        <para>Werkgever heeft (ook) daartegen verweer gevoerd.</para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <bridgehead role="underline">van het verzoek </bridgehead>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Het gaat in deze zaak om de vraag of de tussen partijen bestaande arbeidsovereenkomst moet worden ontbonden. In geval van ontbinding moet ook worden beoordeeld of aan [X] een transitievergoeding en/of billijke vergoeding moet worden toegekend. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Gesteld noch gebleken is dat een opzegverbod van toepassing is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>De kantonrechter stelt voorop dat uit artikel 7:669 lid 1 BW volgt dat de arbeidsovereenkomst alleen kan worden ontbonden indien daar een redelijke grond voor is en herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt. In artikel 7:669 lid 3 BW is nader omschreven wat onder een redelijke grond moet worden verstaan. Bij regeling van de Minister van Sociale Zaken en Werkgelegenheid van 23 april 2015 (<emphasis role="italic">Stcrt.</emphasis> 2015/12685) zijn daarvoor nadere regels gesteld (Ontslagregeling). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>Naar het oordeel van de kantonrechter leveren de door CAV naar voren gebrachte feiten en omstandigheden geen redelijke grond voor ontbinding op, zoals bedoeld in artikel 7:669 lid 3, onderdeel e of g, BW. Daartoe wordt het volgende overwogen.</para>
+      <para />
+      <parablock>
+        <para>De kantonrechter overweegt dat uit het verhandelde ter zitting alsmede uit de overgelegde stukken naar voren komt dat een groep van zes werknemers uit oprechte bezorgdheid over vermeende onregelmatigheden zich hebben gewend tot de voorzitter van de Raad van Commissarissen. Zij hebben een gesprek aangevraagd als ook een brief gestuurd.</para>
+        <para>Nu hun bezorgdheid betrekking had op het functioneren van de directie hebben de werknemers door zich te wenden tot de voorzitter van de RvC gehandeld conform artikel 15 van het RvC-reglement (klokkenluidersregeling). CAV heeft zich aan dit reglement gecommitteerd. Aldus moet het ervoor worden gehouden dat werknemers van CAV veilig moeten kunnen rapporteren over vermeende onregelmatigheden. Niet is aannemelijk geworden dat deze werknemers hierbij zodanig verwijtbaar hebben gehandeld dan wel dat de arbeidsverhouding zodanig is verstoord dat dit tot ontbinding van de arbeidsovereenkomst zou moeten leiden.</para>
+        <para>Wellicht hebben de werknemers niet steeds de juiste toon gebezigd maar aannemelijk is geworden naar het oordeel van de kantonrechter dat het belang van CAV bij deze werknemers voorop stond. Ook is geen sprake van de situatie dat zij het ontslag van de directeur hebben gevraagd. Zij vroegen hem vrij te stellen van werkzaamheden teneinde de rust te doen weerkeren en een deugdelijk onderzoek mogelijk te maken.</para>
+        <para>Hoewel thans sprake is van een verstoorde arbeidsverhouding is niet sprake van de situatie dat herstel niet meer is te verwachten, mede gelet op het lange dienstverband van [X] en de omstandigheid dat aannemelijk is dat bij [X] het belang van CAV voorop stond.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>CAV heeft naar aanleiding van de geuite zorgen de werknemers op 2 december 2016 vrijgesteld van werkzaamheden. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>De werknemers hebben vervolgens een brief gestuurd naar de leden van de CAV hetgeen CAV deze werknemers kwalijk neemt. Echter niet is gebleken dat de werknemers informatie met derden hebben gedeeld dan wel dat CAV schade heeft geleden door de handelwijze van de werknemers. Ter zitting heeft CAV verklaard dat van de ongeveer 180 leden slechts circa vier leden van de CAV hebben aangegeven hun lidmaatschap te willen beëindigen. Ook overigens is door CAV niet aannemelijk gemaakt dat zij schade heeft geleden.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Nu [X] 37 jaar in dienst is van CAV en aannemelijk is dat sprake is van oprechte bezorgdheid omtrent het reilen en zeilen binnen CAV is naar het oordeel van de kantonrechter ontbinding van de arbeidsovereenkomst niet geëigend. Aannemelijk is dat hij het algemene belang heeft willen dienen, dat van CAV en de werknemers van CAV, en niet zijn eigen belang voorop stond. Hij wenste een onderzoek en heeft niet het ontslag van de directeur geëist.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>De conclusie is dat de kantonrechter het verzoek van werkgever zal afwijzen en dat de arbeidsovereenkomst dus niet zal worden ontbonden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>De proceskosten komen voor rekening van CAV, omdat zij ongelijk krijgt. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">van het tegenverzoek  </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>Nu het verzoek wordt afgewezen bestaat aanleiding het voorwaardelijk tegenverzoek toe te wijzen en CAV te veroordelen om [X] weder te werk te stellen in zijn eigen functie dan wel een andere (passende) functie en wel binnen vier weken na betekening van deze beschikking, op straffe van een dwangsom van € 250,00 per dag of gedeelte daarvan dat CAV hiermee in gebreke blijft tot een maximum van € 75.000,00.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>De proceskosten komen voor rekening van CAV, omdat zij ongelijk krijgt. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <bridgehead role="underline">De kantonrechter beslist op het verzoek van CAV:</bridgehead>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>wijst de verzochte ontbinding af;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>veroordeelt CAV tot betaling van de proceskosten, die de kantonrechter aan de kant van [X] tot en met vandaag vaststelt op € 400,00; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">De kantonrechter beslist op het tegenverzoek van [X] :</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4.</nr>
+      <para>veroordeelt CAV om [X] weder te werk te stellen in zijn eigen functie dan wel een andere (passende) functie en wel binnen vier weken na betekening van deze beschikking, op straffe van een dwangsom van € 250,00 per dag of gedeelte daarvan dat CAV hiermee in gebreke blijft tot een maximum van € 75.000,00; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5.</nr>
+      <para>veroordeelt CAV tot betaling van de proceskosten, die de kantonrechter aan de kant van [X] tot en met vandaag vaststelt op € 200,00;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7.</nr>
+      <para>Wijst af het meer of anders verzochte.</para>
+      <para />
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven te Almelo door mr. G. van Eerden, kantonrechter, en in het openbaar uitgesproken op 6 juni 2017.</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

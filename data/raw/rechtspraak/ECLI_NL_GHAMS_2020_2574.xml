@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2020:2574</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T14:07:43</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-10-06</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2020-10-02</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.276.551/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>ARO 2020/196</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2020:2574">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2020:2574</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2020-11-06T14:51:26</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-11-06</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2020:2574 Gerechtshof Amsterdam , 02-10-2020 / 200.276.551/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2020:2574:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK; enquêterecht; beëindiging van het bevolen onderzoek en opheffing van de getroffen onmiddellijke voorziening</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2020:2574:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <mediaobject>
+      <imageobject>
+        <imagedata align="center" scale="100" fileref="560b4afe-ac62-4369-b4f3-d2c91b128878" depth="166" width="250" format="image/png" />
+      </imageobject>
+    </mediaobject>
+    <parablock>
+      <para>beschikking</para>
+      <para>___________________________________________________________________ </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.276.551/01 OK	</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 2 oktober 2020</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de stichting</para>
+      <para>
+        <emphasis role="bold">STICHTING MEANDER-PROKINO </emphasis>(vertegenwoordigd door de Raad van Toezicht),</para>
+      <para>gevestigd te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">VERZOEKSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. M.E.C. Lok </emphasis>en<emphasis role="bold"> mr. F.J. Haasjes</emphasis>, beiden kantoorhoudende te Den Haag,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de stichting</para>
+      <para>
+        <emphasis role="bold">STICHTING MEANDER-PROKINO</emphasis>,</para>
+      <para>gevestigd te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. F.D. Stibbe</emphasis>, kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr> [A] ,</title>
+    <parablock>
+      <para>wonende te [....] ,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr> [B] ,</title>
+    <parablock>
+      <para>wonende te [....] ,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>de CENTRALE CLIËNTENRAAD van Stichting Meander-Prokino,</title>
+    <parablock>
+      <para>gevestigd te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">(MOGELIJK) BELANGHEBBENDE</emphasis>,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>de GEMEENSCHAPPELIJKE ONDERNEMINGSRAAD van Stichting Meander-Prokino,</title>
+    <parablock>
+      <para>gevestigd te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. C.J. de Jager </emphasis>en<emphasis role="bold"> mr. T.A. Janse</emphasis>, beiden kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>5</nr> [C] ,</title>
+    <parablock>
+      <para>wonende te [....] ,</para>
+      <para>
+        <emphasis role="bold">(MOGELIJK) BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. R.M. Leeuwenburgh </emphasis>en<emphasis role="bold"> mr. T.F.B. Jansen</emphasis>, beiden kantoorhoudende te Rotterdam.</para>
+    </parablock>
+  </section>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>In het vervolg zullen partijen, belanghebbenden en andere (rechts)personen (ook) als volgt worden aangeduid:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>verzoekster met:	de Raad van Toezicht;</para>
+        </listitem>
+        <listitem>
+          <para>verweerster met:			de Stichting;</para>
+        </listitem>
+        <listitem>
+          <para>belanghebbende 1 met:		[A] ;</para>
+        </listitem>
+        <listitem>
+          <para>(mogelijk) belanghebbende 3 met:  	de cliëntenraad;</para>
+        </listitem>
+        <listitem>
+          <para>belanghebbende 4 met:		de ondernemingsraad;</para>
+        </listitem>
+        <listitem>
+          <para>(mogelijk) belanghebbende 5 met:	[C] .</para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>Voor het verloop van het geding verwijst de Ondernemingskamer naar haar beschikking van 22 april 2020.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>Bij die beschikking heeft de Ondernemingskamer een onderzoek bevolen naar het beleid en de gang van zaken van de Stichting over de periode vanaf 17 december 2019 tot en met 26 maart 2020 en is bij wijze van onmiddellijke voorziening met onmiddellijke ingang en vooralsnog voor de duur van het geding – voor zover nodig in afwijking van de statuten – mr. W.K. Bischot te Amsterdam (hierna: Bischot) benoemd tot voorzitter van de Raad van Toezicht met een doorslaggevende stem.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>Bischot heeft op 29 september 2020 namens de Raad van Toezicht en het bestuur van de Stichting verzocht het onderzoek en de onmiddellijke voorziening te beëindigen. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>2</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Ter toelichting op het verzoek tot beëindiging heeft Bischot aangevoerd dat het geschil dat aan de enquêteprocedure ten grondslag ligt is opgelost door wijzigingen in de samenstelling van het bestuur en de Raad van Toezicht. Volgens de bijlagen bij het verzoek stemmen de cliëntenraad, de ondernemingsraad en de voormalige leden van de Raad van Toezicht [A] en [D] hiermee in. Uit een e-mail van Bischot van 29 september 2020 blijkt van de instemming van [E] , tevens voormalig lid van de Raad van Toezicht. Phillippens heeft bij e-mail van 1 oktober 2020 aan Bischot, met cc aan de Ondernemingskamer, ook ingestemd met het verzoek.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>Nu het bestuur en de Raad van Toezicht van de Stichting hebben verzocht het bevolen onderzoek te beëindigen en de getroffen onmiddellijke voorziening op te heffen en de overige partijen in deze procedure daarmee instemmen, terwijl niet is gebleken van enig belang dat zich daartegen verzet, zal de Ondernemingskamer dienovereenkomstig beslissen. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beëindigt, met ingang van heden, het bij beschikking van 22 april 2020 bevolen onderzoek naar het beleid en de gang van zaken van Stichting Meander-Prokino; </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>heft op, met ingang van heden, de bij beschikking van 22 april 2020 getroffen onmiddellijke voorziening;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. G.C. Makkink, voorzitter, mr. A.J. Wolfs en mr. J.M. de Jongh, raadsheren, en drs. M.A. Scheltema en drs. V. Moolenaar, raden, in tegenwoordigheid van mr. F.L.A. Straathof, griffier, en in het openbaar uitgesproken op 2 oktober 2020.</para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2022:1234</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-09-07T10:03:15</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-04-22</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2022-04-20</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.291.171/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>ARO 2022/74</rdf:li>
+          <rdf:li>JONDR 2022/338</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2022:1234">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2022:1234</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2022-04-26T15:37:08</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-04-26</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2022:1234 Gerechtshof Amsterdam , 20-04-2022 / 200.291.171/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2022:1234:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK; Enquête; Verhoging onderzoeksbudget</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2022:1234:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <mediaobject>
+      <imageobject>
+        <imagedata align="center" scale="100" fileref="7955c83b-af61-4b25-bfa5-39750fb4e652" depth="48" width="119" format="image/png" />
+      </imageobject>
+    </mediaobject>
+    <parablock>
+      <para>beschikking	</para>
+      <para>___________________________________________________________________ </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.291.171/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 20 april 2022</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de stichting</para>
+      <para>
+        <emphasis role="bold">STICHTING OMROEP LIMBURG</emphasis>,</para>
+      <para>gevestigd te Maastricht,</para>
+      <para>
+        <emphasis role="bold">VERZOEKSTER</emphasis>,</para>
+      <para>advocaat: thans zonder advocaat, voorheen mr. R.A.J.C. Huijs en mr. M.J. Huisman, beiden kantoorhoudende te Eindhoven,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para>1. de stichting</para>
+    <para>
+      <emphasis role="bold">STICHTING OMROEP LIMBURG</emphasis>,</para>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <para>
+      <emphasis role="bold">TELEVISIEBEDRIJF LIMBURG B.V.</emphasis>,</para>
+    <para>3. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <para>
+      <emphasis role="bold">OMROEPBEDRIJF LIMBURG B.V.</emphasis>,</para>
+    <para>4. de vennootschap onder firma</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">RECLAMEMAATSCHAPPIJ L1 V.O.F.</emphasis>,</para>
+      <para>alle gevestigd te Maastricht,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTERS</emphasis>,	</para>
+      <para>advocaat: thans zonder advocaat, voorheen mr. E. Jansberg, kantoorhoudende te Eindhoven,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>deONDERNEMINGSRAAD L1,</title>
+    <parablock>
+      <para>gevestigd te Maastricht,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. L.C.J. Sprengers</emphasis>, kantoorhoudende te Utrecht,</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr> [A] ,</title>
+    <parablock>
+      <para>wonende te [....] ,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. E. Jansberg</emphasis>, kantoorhoudende te Eindhoven,</para>
+    </parablock>
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>3</nr> [B] ,</title>
+    <parablock>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>in persoon verschenen,</para>
+    </parablock>
+    <para />
+    <para>4. <emphasis role="bold">J.M. BLANCO FERNÁNDEZ</emphasis> in zijn hoedanigheid van door de Ondernemingskamer benoemde onderzoeker,</para>
+    <parablock>
+      <para>kantoorhoudende te Amsterdam, </para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE,</emphasis>
+      </para>
+      <para>advocaat: <emphasis role="bold">mr. P.D. Olden</emphasis>, kantoorhoudende te Amsterdam, </para>
+    </parablock>
+    <para />
+    <para>5. <emphasis role="bold">J.A. VAN DER HAVE</emphasis> in zijn hoedanigheid van door de Ondernemingskamer benoemde tijdelijk bestuurder van Stichting Omroep Limburg,</para>
+    <para>kantoorhoudende te Breda, </para>
+    <para>6. <emphasis role="bold">B.M.A. VAN HUSSEN</emphasis> in haar hoedanigheid van door de Ondernemingskamer benoemde tijdelijk commissaris van Stichting Omroep Limburg,</para>
+    <parablock>
+      <para>kantoorhoudende te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDEN</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. D.J. Rutgers</emphasis>, kantoorhoudende te Amsterdam. </para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>Partijen worden in deze beschikking ook als volgt aangeduid:</para>
+    </parablock>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>Stichting Omroep Limburg	als SOL;</para>
+      </listitem>
+      <listitem>
+        <para>Televisiebedrijf Limburg B.V.	als Televisiebedrijf;</para>
+      </listitem>
+      <listitem>
+        <para>Omroepbedrijf Limburg B.V.	als Omroepbedrijf;</para>
+      </listitem>
+      <listitem>
+        <para>Reclamemaatschappij L1 v.o.f.	als Reclamemaatschappij;</para>
+      </listitem>
+      <listitem>
+        <para>SOL, Televisiebedrijf, Omroepbedrijf en</para>
+      </listitem>
+    </itemizedlist>
+    <para>	Reclamemaatschappij samen	als L1;</para>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>Ondernemingsraad L1	als de ondernemingsraad;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [A]	als [A] ; </para>
+      </listitem>
+      <listitem>
+        <para>J.M. Blanco Fernández	als de onderzoeker; 	 </para>
+      </listitem>
+      <listitem>
+        <para>J.A. van der Have	als de OK-bestuurder;</para>
+      </listitem>
+      <listitem>
+        <para>B.M.A. van Hussen	als de OK-commissaris;</para>
+      </listitem>
+      <listitem>
+        <para>De OK-bestuurder en de OK-commissaris</para>
+      </listitem>
+    </itemizedlist>
+    <para>gezamenlijk ook 			      als de OK-functionarissen. </para>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>Voor het verloop van het geding verwijst de Ondernemingskamer naar haar beschikkingen in deze zaak van 26 en 28 april 2021, 28 mei 2021, 2 maart 2022 en 6 april 2022, de beschikkingen van de raadsheer-commissaris in deze zaak van 15 november 2021, 11 januari 2022, 9 maart 2022 en 6 april 2022 en de beschikking van de voorzitter van de Ondernemingskamer in deze zaak van 11 januari 2022.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>Bij de beschikkingen van 26 en 28 april 2021 en 28 mei 2021 heeft de Ondernemingskamer een onderzoek bevolen naar het beleid en de gang van zaken van SOL, Televisiebedrijf en Omroepbedrijf over de periode vanaf 1 juli 2019 en de onderzoeker benoemd teneinde het onderzoek te verrichten en het bedrag dat het onderzoek ten hoogste mag kosten vastgesteld op € 70.000, de verschuldigde omzetbelasting daarin niet begrepen. Ook heeft de Ondernemingskamer bij die beschikkingen, bij wijze van onmiddellijke voorzieningen met onmiddellijke ingang en vooralsnog voor de duur van het geding, voor zover nodig in afwijking van de statuten van SOL, de OK-bestuurder en de OK-commissaris benoemd als bestuurder respectievelijk commissaris van SOL. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>Bij de beschikking van 15 november 2021 heeft de raadsheer-commissaris de onderzoeker op diens verzoek een aanwijzing gegeven met betrekking tot het inzien van de e-mailboxen van drie medewerkers van L1. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>Bij de beschikking van 11 januari 2022 heeft de voorzitter van de Ondernemingskamer het verzoek van mr. Jansberg namens [A] om hem machtiging te verlenen mededelingen te mogen doen uit de inhoud van het conceptverslag van het onderzoek afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.5</nr>
+      <para>Bij de beschikking van eveneens 11 januari 2022 heeft de raadsheer-commissaris het verzoek van mr. Jansberg namens [A] om aan de onderzoeker een aanwijzing te geven het onderzoek op te schorten afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.6</nr>
+      <para>Bij de beschikking van 8 maart 2022 heeft de Ondernemingskamer de beloning van de OK-functionarissen ten laste van SOL vastgesteld op € 275 per uur exclusief btw. Bij diezelfde beschikking heeft de Ondernemingskamer het bedrag dat het bevolen onderzoek ten hoogste mag kosten verhoogd tot € 115.606 exclusief btw. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.7</nr>
+      <para>Bij beschikking van de raadsheer-commissaris van de Ondernemingskamer van 9 maart 2022 heeft de raadsheer-commissaris de onderzoeker de aanwijzing gegeven niet tot toezending van het eindverslag aan de Ondernemingskamer over te gaan totdat de raadsheer-commissaris (definitief) op het namens [A] gedane verzoek op de voet van artikel 2:350 lid 4 BW zal hebben beslist.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.8</nr>
+      <para>Bij beschikking van 6 april 2022 heeft de Ondernemingskamer het verzoek van [A] om de onderzoeker uit zijn functie te ontheffen en een andere onderzoeker te benoemen afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.9</nr>
+      <para>Bij beschikking van de raadsheer-commissaris van de Ondernemingskamer van eveneens 6 april 2022 heeft de raadsheer-commissaris het verzoek van [A] om op de voet van artikel 2:350 lid 4 BW een aanwijzing te geven aan de onderzoeker afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.10</nr>
+      <para>Bij e-mail van 7 april 2022 heeft de onderzoeker de Ondernemingskamer verzocht op de voet van artikel 2:350 lid 3 BW het bedrag dat het onderzoek ten hoogste mag kosten te verhogen tot € 130.606 exclusief btw. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.11</nr>
+      <para>De secretaris van de Ondernemingskamer heeft partijen bij e-mail van 11 april 2022 in de gelegenheid gesteld zich uit te laten over het in 1.10 genoemde verzoek van de onderzoeker. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.12</nr>
+      <para>Bij e-mail van 11 april 2022 heeft mr. Rutgers zich namens de OK-functionarissen gerefereerd aan het oordeel van de Ondernemingskamer op dit punt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.13</nr>
+      <para>Bij e-mail van 12 april 2022 heeft mr. Huijs zich namens de inmiddels teruggetreden raad van commissarissen van L1 gerefereerd aan het oordeel van de Ondernemingskamer op dit punt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.14</nr>
+      <para>Bij e-mail van 13 april 2022 heeft mr. Sprengers de Ondernemingskamer namens de ondernemingsraad verzocht het verzoek tot verhoging van het onderzoeksbudget af te wijzen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.15</nr>
+      <para>Bij e-mail van 19 april 2022 heeft mr. Jansberg zich – onder het maken van een kanttekening – namens [A] gerefereerd aan het oordeel van de Ondernemingskamer. </para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>2</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>De onderzoeker heeft aan zijn verzoek het volgende ten grondslag gelegd. [A] heeft op 8 maart 2022 een verzoek ingediend om de onderzoeker uit zijn functie te ontheffen en een andere onderzoeker te benoemen. De Ondernemingskamer heeft dit verzoek bij beschikking van 6 april 2022 afgewezen (zie 1.8). In verband met het verzoek van [A] heeft de onderzoeker zich genoodzaakt gezien rechtsbijstand van een gespecialiseerd kantoor in te schakelen. De kosten die daarmee gepaard gingen waren nodig om het onderzoek tot een einde te kunnen brengen en moeten als onderzoekskosten worden beschouwd. Een deel van deze kosten kan ten laste van het reeds toegekende budget worden gebracht. Het verzoek strekt tot verhoging van de kosten van het onderzoek voor het resterende deel, namelijk € 15.000, exclusief btw. De onderzoeker heeft declaraties voor de door hem ingeschakelde rechtsbijstand overgelegd. Naast de kosten van rechtsbijstand heeft het verzoek van [A] tot een extra tijdsbelasting bij de onderzoeker geleid. De onderzoeker heeft de afronding van het onderzoek aangehouden totdat zeker was dat hij als onderzoeker het onderzoek zou kunnen afronden. Dit heeft meegebracht dat de afronding van het onderzoek meer tijd vergt. Daarnaast heeft de onderzoeker tijd aan zijn verdediging besteed. De tijd die de onderzoeker aan deze extra werkzaamheden heeft besteed brengt hij niet in rekening. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>De ondernemingsraad heeft gesteld dat het middel van enquête door de toenmalige raad van commissarissen te lichtvaardig is ingezet en dat L1, grotendeels gefinancierd met publieke middelen, daardoor onverantwoord zwaar financieel wordt belast. De ondernemingsraad benadrukt dat dit een principieel punt is dat niet wordt ingegeven door de wijze waarop de onderzoeker uitvoering geeft aan het onderzoek. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>
+        [A] heeft zich gerefereerd aan het oordeel van de Ondernemingskamer, maar plaatst de volgende kanttekening bij het verzoek van de onderzoeker. In haar beschikking van 6 april 2022, waarin de Ondernemingskamer het verzoek van [A] tot ontheffing van de onderzoeker uit functie heeft afgewezen, heeft de Ondernemingskamer geoordeeld dat geen aanleiding bestaat om een proceskostenveroordeling uit te spreken. Het verzoek van de onderzoeker, waarmee hij tracht de door hem gemaakte kosten alsnog vergoed te krijgen, verhoudt zich daar niet mee. De keuze rechtsbijstand in te schakelen behoort tot het ondernemersrisico van de onderzoeker en verondersteld mag worden dat dergelijke kosten in de tarifering zijn verdisconteerd. </para>
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>De Ondernemingskamer oordeelt als volgt. De redelijke en in redelijkheid gemaakte kosten die de onderzoeker heeft gemaakt om zijn standpunten kenbaar te maken in het kader van het verzoek van [A] tot ontheffing van de onderzoeker uit zijn functie moeten, gelet op hun aard en gelet op de aard van de benoemingen in het kader van een enquêteprocedure, aangemerkt worden als kosten verbonden aan het uitoefenen van de functie van onderzoeker die in beginsel ten laste van de onderneming behoren te komen. De redelijkheid van de aard en omvang van de door de onderzoeker opgegeven kosten zijn op zichzelf niet betwist. In de beschikking van 8 maart 2022 (r.0. 2.11) heeft de Ondernemingskamer met betrekking tot een eerder verzoek van de onderzoeker tot verhoging van het onderzoeksbudget geoordeeld dat zij in het bezwaar van de ondernemingsraad dat de onderzoekskosten zwaar drukken op de financiële situatie van L1 per saldo onvoldoende grond ziet het verzoek van de onderzoeker af te wijzen. Dit oordeel geldt onverkort. Dat de Ondernemingskamer in haar beschikking van 6 april 2022 heeft geoordeeld dat geen aanleiding bestaat om, zoals door de onderzoeker was verzocht, ten laste van [A] een proceskostenveroordeling uit te spreken, laat onverlet dat de door de onderzoeker ter zake van het verzoek tot ontheffing gemaakte redelijke en in redelijkheid gemaakte kosten ten laste van de onderneming gebracht dienen te worden, dit naar analogie met het bepaalde in artikel 2:350 lid 3 BW. Nu tegen het verzoek voor het overige geen bezwaren zijn aangevoerd en het verzoek van de onderzoeker de Ondernemingskamer ook overigens niet onredelijk voorkomt, zal zij het onderzoeksbudget verhogen tot het door de onderzoeker verzochte bedrag.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verhoogt het bedrag dat het bij beschikking van 26 april 2021 bevolen onderzoek ten hoogste mag kosten tot € 130.606, exclusief btw;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. A.W.H. Vink, voorzitter, mr. M.M.M. Tillema en mr. C.C. Meijer, raadsheren, en drs. V.G. Moolenaar en prof. dr. A.J.C.C.M. Loonen, raden, in tegenwoordigheid van mr. B.J. Blok, griffier, en in het openbaar uitgesproken op 20 april 2022.</para>
+    </parablock>
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>

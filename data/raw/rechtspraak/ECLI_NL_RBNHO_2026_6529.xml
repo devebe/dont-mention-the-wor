@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBNHO:2026:6529</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-06-29T17:23:27</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-06-04</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Holland" scheme="overheid.RechterlijkeMacht">Rechtbank Noord-Holland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-06-08</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">K/4102/12168657</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Alkmaar</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-0996</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2026-0996</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:6529">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:6529</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-06-18T10:04:37</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-06-18</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBNHO:2026:6529 Rechtbank Noord-Holland , 08-06-2026 / K/4102/12168657</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBNHO:2026:6529:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>In deze zaak verzoekt een softwarebedrijf om ontbinding van de arbeidsovereenkomst met een developer. De kantonrechter wijst het verzoek toe, omdat sprake is van een voldragen g-grond. Gedurende een periode van anderhalf jaar heeft de werknemer niets gedaan met de feedback op zijn werkhouding. De relatie met zijn direct leidinggevende en diens leidinggevende is daardoor duurzaam en onherstelbaar verstoord. Mediation heeft geen oplossing geboden.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBNHO:2026:6529:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">NOORD-HOLLAND</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht</para>
+      <para>Kantonrechter </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zittingsplaats Alkmaar</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: 12168657 \ AO VERZ  26-33</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 8 juni 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DOCTOLIB B.V., MEDE HANDELEND ONDER DE NAAM SIILO</emphasis>, </para>
+      <para>te Amsterdam,</para>
+      <para>verzoekende partij,</para>
+      <para>verwerende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: Doctolib,</para>
+      <para>gemachtigde: mr. T. van Nieuwstadt,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder]
+        </emphasis>, </para>
+      <para>te [plaats] ,</para>
+      <para>verwerende partij,</para>
+      <para>verzoekende partij in het tegenverzoek,</para>
+      <para>hierna te noemen: [verweerder] ,</para>
+      <para>gemachtigde: mr. A. Hartland.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">De zaak in het kort</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>In deze zaak verzoekt een softwarebedrijf om ontbinding van de arbeidsovereenkomst met een developer. De kantonrechter wijst het verzoek toe, omdat sprake is van een voldragen g-grond. Gedurende een periode van anderhalf jaar heeft de werknemer niets gedaan met de feedback op zijn werkhouding. De relatie met zijn direct leidinggevende en diens leidinggevende is daardoor duurzaam en onherstelbaar verstoord. Mediation heeft geen oplossing geboden.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het verloop van de procedure blijkt uit:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het verzoekschrift van Doctolib van 1 april 2026 met 37 producties;</para>
+        </listitem>
+        <listitem>
+          <para>het verweerschrift van [verweerder] van 13 mei 2026 met zelfstandig tegenverzoek met 16 producties;</para>
+        </listitem>
+        <listitem>
+          <para>aanvullende stukken van [verweerder] van 21 mei 2026 met productie 17-18;</para>
+        </listitem>
+        <listitem>
+          <para>aanvullende stukken van Doctolib van 22 mei 2026 met productie 38;</para>
+        </listitem>
+        <listitem>
+          <para>de mondelinge behandeling van 28 mei 2026, waarvan door de griffier aantekeningen zijn gemaakt en waar door beide gemachtigden pleitaantekeningen zijn overgelegd.<?linebreak?></para>
+        </listitem>
+      </itemizedlist>
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>De beschikking is bepaald op vandaag.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [verweerder] (geboren [geboortedatum] 1988) is sinds 1 november 2023 voor onbepaalde tijd in dienst als Android Developer. Zijn maandsalaris bedraagt € 6.041,67 + 8% bruto voor 40 uur per week. [verweerder] is vanuit Roemenië naar Nederland verhuisd voor deze baan.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>Doctolib produceert en beheert een online afsprakenplatform waar patiënten direct bij een arts een afspraak kunnen boeken. [verweerder] rapporteert rechtstreeks aan de heer [betrokkene 1] (Engineering Manager) die op zijn beurt weer rapporteert aan de heer [betrokkene 2] (Senior Engineering Manager).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Elk kwartaal zijn er beoordelingen. Die gaan over het functioneren (WHAT) en de onderlinge samenwerking (HOW). Naast deze beoordelingen vinden het hele jaar wekelijks 1:1-gesprekken plaats tussen werknemers en hun directe manager. Daar worden de voortgang (en eventuele bijstelling) van afgesproken doelen besproken en andere relevante zaken. De kernwaarden van Doctolib staan in het ‘Doctolib Playbook’. Deze normen en waarden (Code of Conduct) spelen een rol in evaluaties en kwartaalbeoordelingen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Op 10 oktober 2024 nam [verweerder] een gesprek op tussen hem en [betrokkene 1] . [betrokkene 1] was hiervan niet op de hoogte.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Vanaf 2025 werd het salaris van [verweerder] verhoogd met + 3,57%. In de daarop volgende 1:1 met [betrokkene 1] noemde [verweerder] deze verhoging ‘<emphasis role="italic">laughable</emphasis>’. Ook kwam [verweerder] naar kantoor met een T-shirt waarop ‘3,57%’ stond gedrukt en stuurde hij hiervan een foto naar de zakelijke teamchat.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>De beoordeling van Q4 2024 was ‘<emphasis role="italic">meets expectations’</emphasis>, maar er was ook sprake van ‘<emphasis role="italic">major misalignment with doctolib playbook’</emphasis>. Er werd verwezen naar de reactie van [verweerder] inzake zijn loonsverhoging: ‘<emphasis role="italic">The way you chose to react was detrimental to the trust between us’</emphasis>. In de beoordeling stond verder: ‘<emphasis role="italic">I had multiple 1:1 discussions throughout Q4 2024 with you where I experienced a massive sign of distrust about the whole engineering organization. You repeatedly told me in our 1:1’s and also in Slack channels that you don't trust leadership. I requested concrete examples from you, but you did not manage to share any with me.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>In Q1 2025 was de beoordeling ‘<emphasis role="italic">partially meets expectations’</emphasis>. Hierin stond: <emphasis role="italic">‘I’m pleased to see the positive trajectory in the second half of the quarter, particularly in your technical contributions, learning initiatives, and participation in team rituals’ (…) ‘You are on the right track.’ (…) ‘What could be better: Public complaints about compensation review in a non-constructive manner affected team dynamics. As an L6 engineer, your influence on team culture is significant.’ (…) ‘The positioning as "defender of the team" against "management" created an unnecessary division that doesn't align with our one-team approach.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>
+        [verweerder] zond op 3 maart 2025 een mail naar mevrouw [betrokkene 3] (HR Advisory Partner) om bezwaar te maken tegen zijn beoordeling. In haar reactie van 7 maart 2025 staat: <emphasis role="italic">‘I understand you disagree with much of the feedback from your management’ (…) ‘Using a T-shirt to protest your compensation is unlikely to build the trust needed for meaningful conversations about your role and pay.’ (…) ‘Reading through your email, 1 see there is a disconnect between you and your management.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>In Q2 2025 was de beoordeling ‘<emphasis role="italic">partially meets expectations’</emphasis>. Hierin staat: <emphasis role="italic">‘ [verweerder] 's contribution to the Search filters and related analytics work is commendable.’ (…) ‘ [verweerder] struggles to respect the proper communication channel while dealing with conflict. He brought a topic discussed with him in a 1:1 to a public forum; this approach of handling conflicts impacts the bigger team, creates confusion, and additional work for the wider team.’ (…) ‘I have noticed that when feedback is provided, the response after focuses on challenging the input rather than reflecting on it, which can slow personal growth. Similar behavior in Q4 2024 and Q1 2025.’ (…) ‘In one of the meetings where we discussed a potential conflict, his approach in the meeting, including interruptions and a raised voice, was disruptive to the discussion.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>
+        [betrokkene 1] wilde naar aanleiding van de Q2 2025 beoordeling een PIP/verbetertraject opstarten. De reactie van [verweerder] hierop was: ‘<emphasis role="italic">Considering all of the above it is clear that this PIP is as biased against me as previous performance assessments, and designed to have me fail. Thus I request that someone else other than the current management oversee the PIP.’ </emphasis>Ook deelde hij zijn Q2 beoordeling met het gehele team met de navolgende tekst: <emphasis role="italic">‘ [betrokkene 1] 's gonna put me on a Performance lmprovement Plan.’ </emphasis>Uiteindelijk werd geen PIP/verbetertraject opgestart. Doctolib liet daarover aan [verweerder] weten: ‘<emphasis role="italic">After reviewing your feedback and Consulting the people team, I assess that there is no trust from your end in the company and the management. For the PIP to start, both parties need to be engaged and trust each other.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>In juli 2025 werd een ondernemingsraad (OR) binnen Doctolib opgericht en [verweerder] werd voorzitter. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>In Q3 2025 was de beoordeling ‘<emphasis role="italic">below expectations’</emphasis>. Hierin staat: <emphasis role="italic">‘Failure to work on the improvement areas suggested in the Q2 2025 assessment.’ (…) ‘His continuous struggle to have basic trust in the company values and ways of working.’ (…) ‘Failure to provide concrete examples while sharing feedback with me over Slack.’ (…) ‘He lost some quality time in Q3 in debating over the feedback he received in Q2 and the PIP process that he did not agree with.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>Doctolib heeft een mediationtraject geïnitieerd. Dit is in september 2025 gestart. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>In Q4 2025 was de beoordeling ‘<emphasis role="italic">partially meets expectations’</emphasis>. Hierin staat: <emphasis role="italic">‘On-time delivery of regular product features.’ (…) ‘Proactive debugging for customer support questions, for example, where he suggested to request the customer send a specific hardware which may help in debugging the reported issue.’ (…) ‘I did not see improvement from the misalignments he has with the overall Company values, which have been recurring throughout 2025. One examples is his message regarding the NEO policy rollout, encouraging other employees to discuss this official matter on the Doctolib Connect app instead of official communication and collaboration platforms like Slack and Email.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>OR-leden hebben in januari 2026 een klacht ingediend bij de bestuurder van Doctolib wegens het gedrag van [verweerder] , waarin staat: ‘<emphasis role="italic">There is a growing fatigue amongst the WoCo members the longer these difficulties continue. We have had personal conversations with [verweerder] to tell him of our concerns, but these conversations have gone nowhere. We are all frustrated because we feel that we cannot properly collaborate.’ (…) ‘There is a deep sense of distrust, dread and even, in some cases, hostility towards working with him’. </emphasis>De betreffende OR-leden hebben aan de hand van meerdere incidenten (in de periode vanaf de oprichting van de OR tot en met januari 2026) met [verweerder] beschreven waarop de gestelde problemen gebaseerd zijn. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>Op 20 januari 2026 nam [verweerder] een gesprek op met [betrokkene 2] . [betrokkene 2] was hiervan niet op de hoogte.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>Op 18 februari 2026 zond [verweerder] een mail naar mevrouw [betrokkene 4] (Senior HR Manager) met een klacht over [betrokkene 1] die de doelen voor Q1 2026 wilde vastleggen. [betrokkene 4] reageerde op 18 februari 2026: <emphasis role="italic">‘It is important to be clear on this point: a manager has the authority to evolve how goals are set and measured from one period to the next. This is not a departure from an agreement, it is a normal and legitimate exercise of managerial responsibility. (…) ‘As we have discussed on previous occasions, I want to encourage a constructive and collaborative approach in all interactions with your manager.’ (…) ‘decisions about who is involved in HR matters rest with HR and leadership, not with the employee. I will ensure the right people are involved if and when that becomes relevant.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>De mediator informeerde partijen op 2 maart 2026 dat zij de mediation afbrak zonder acceptabele oplossing. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Op 3 maart 2026 werd [verweerder] vrijgesteld van werk. Gedurende de vrijstelling werd [verweerder] in de gelegenheid gesteld zijn OR-werkzaamheden voort te zetten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20.</nr>
+      <para>
+        [betrokkene 1] heeft op 31 maart 2026 een verklaring opgesteld over zijn ervaringen met [verweerder] , waarin staat: ‘<emphasis role="italic">This pattern of behavior created unnecessary tension, eroded team morale, and undermined confidence in management decisions across the organization.’ (…) ‘In the two to three months prior to his release from duties, [verweerder] 's behavior became increasingly confrontational and disrespectful - and this despite the ongoing mediation process and my own deliberate efforts to de-escalate the situation.’(…) ‘This pattern of behavior had a measurable impact on my wellbeing as a manager and on the psychological safety of the broader team.’</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21.</nr>
+      <para>
+        [betrokkene 2] heeft eveneens op 31 maart 2026 een verklaring opgesteld over zijn ervaringen met [verweerder] , waarin staat: <emphasis role="italic">‘A large part of my concern about [verweerder] 's behavior has to do with the disruptive nature of the way that he interacts with his management team and others. He constantly acts in a manner that does not allow anyone to be productive at work, and does not create a space for psychological safety for others. (…) A normal pay increase, which in the case of those Meeting Expectations, would be a 3-5% increase.’ (…) ‘These public displays were not only very distracting to the team and the work that we do, but have continued to erode the trust that I have with the team. A large part of a manager's strength is in how much the team trusts him, and [verweerder] continued to erode that confidence.’ (..) ‘For quite some time, I put time and effort into helping [verweerder] align with myself, my leadership team, HR, and Doctolib. Unfortunately those efforts were unsuccessful and it made it more clear to me that [verweerder] was likely not a fit for our team, both in his performance and in his culture and behaviors.’</emphasis><?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.22.</nr>
+      <para>Op 1 april 2026 heeft Doctolib een ontbindingsverzoek ingediend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23.</nr>
+      <parablock>
+        <para>In een verklaring die [verweerder] heeft opgesteld voor deze procedure geeft hij aan dat hij steeds heeft gehandeld ten behoeve van alle werknemers en concludeert hij aldus: </para>
+        <para>
+          <emphasis role="italic">‘I believe that the outcome of these proceedings will either show the company that [betrokkene 2] has indeed crossed a line and that an internal investigation is warranted on his and [betrokkene 1] 's behaviors (and that perhaps some fail safes must be put in place to prevent this type of abuse in the future), or it will make the company double down on backing [betrokkene 2] and will only serve as another example he'll use as intimidation against my colleagues.’</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek, het verweer en het tegenverzoek</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Doctolib verzoekt de arbeidsovereenkomst met [verweerder] te ontbinden vanwege disfunctioneren (d-grond), dan wel vanwege een verstoorde arbeidsverhouding (g-grond) en anders via de cumulatie van beide gronden (i-grond). Doctolib heeft aan het verzoek ten grondslag gelegd - kort weergegeven - dat [verweerder] sinds Q4 2024 in de gelegenheid is gesteld om de concrete zorg- en verbeterpunten ter zake zijn functioneren en (werk)houding aan te pakken. [verweerder] heeft echter de weg van de weerstand, en zelfs van de aanval, gekozen. Zelfs met hulp van een mediator is het niet gelukt om [verweerder] tot het vereiste zelfinzicht te laten komen en voldoende draagvlak te creëren voor een zinvol verbetertraject. Het is primair aan de werkgever om te bepalen hoe een functie dient te worden ingevuld en welke normen en doelen bij die functie horen. Inmiddels is een onwerkbare situatie ontstaan tussen [verweerder] en zijn leidinggevenden en herplaatsing ligt daardoor niet in de rede. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>
+        [verweerder] verweert zich tegen het verzoek en stelt dat de verzochte ontbinding moet worden afgewezen. [verweerder] voert - samengevat - aan dat hij inhoudelijk altijd goed heeft gefunctioneerd en dat de kritiek alleen ziet op zijn houding en zijn communicatie. Er is geen sprake van een onherstelbare verstoring, maar van een verschil van inzicht tussen hem en zijn leidinggevenden over de wijze waarop binnen de organisatie moet worden omgegaan met kritiek, transparantie en werknemersrechten. [verweerder] heeft tegenverzoeken gedaan. Als voorlopige voorziening verzoekt [verweerder] wedertewerkstelling binnen 24 uur op straffe van een dwangsom. Voor het geval de arbeidsovereenkomst toch wordt ontbonden, verzoekt [verweerder] om een billijke vergoeding ter hoogte van € 450.000,00 bruto, een transitievergoeding van € 5.981,25 bruto, eventueel een extra i-vergoeding en vernietiging dan wel beperking van het concurrentie- en relatiebeding.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling van het verzoek</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>Omdat in deze beschikking wordt beslist in de hoofdzaak, bestaat geen reden meer om met toepassing van artikel 223 Rv een voorlopige voorziening te treffen. Een dergelijke voorlopige voorziening kan namelijk alleen worden getroffen voor de duur van het geding. Het verzoek tot het treffen van een voorlopige voorziening wordt daarom afgewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Het gaat in deze zaak om de vraag of de arbeidsovereenkomst tussen partijen moet worden ontbonden. Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is. In de wet is bepaald wat een redelijke grond is.<footnote-ref linkend="_b3b1978e-4a0e-4264-8fb3-ec98ee0cd21d" /> Ook is voor ontbinding vereist dat herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt.<footnote-ref linkend="_39e9ca23-b70d-45ed-8c00-ce66ecafe11e" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Het verzoek van Doctolib is in beginsel gebaseerd op de d-grond, vervolgens op de g-grond en tot slot op de cumulatie van beide gronden. De onderbouwing van de gronden ligt in elkaars verlengde, zodat deze onderbouwing gelijktijdig wordt beoordeeld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>De kantonrechter is het met [verweerder] eens dat een werknemer in principe kritisch mag zijn op de werkgever en dat medezeggenschap een groot goed is. Voor een goede invulling van de functie van [verweerder] is het echter noodzakelijk dat hij met zijn leidinggevende(n) op één lijn zit en dat wederzijds vertrouwen de basis is van de samenwerking. Op basis van hetgeen door partijen naar voren is gebracht, concludeert de kantonrechter dat het wederzijds vertrouwen en een goede basis voor een verdere vruchtbare samenwerking ontbreekt en dat inmiddels sprake is van een duurzaam verstoorde arbeidsverhouding. De kantonrechter oordeelt dat dit een redelijke grond oplevert voor ontbinding. Dat wordt als volgt toegelicht.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>Uit de stukken die Doctolib heeft overgelegd en hetgeen tijdens de mondelinge behandeling is toegelicht, volgt een beeld dat [verweerder] zijn werk als engineer inhoudelijk naar tevredenheid deed. Het liep vooral spaak op zijn (werk)houding. De zogenaamde <emphasis role="italic">‘soft skills’</emphasis>. [verweerder] is hier iedere kwartaalbeoordeling vanaf Q4 2024 op aangesproken en verzocht hieraan te werken. Hij werd keer op keer aangemoedigd anders te reageren op feedback, bepaalde zaken niet meer publiekelijk te delen en een andere houding aan te nemen richting zijn managers, te weten [betrokkene 1] en [betrokkene 2] . Ook volgt uit de stukken dat [verweerder] zijn gedrag gedurende geheel 2025 niet heeft aangepast. Dit heeft gevolgen gehad in de relatief kleine organisatie. Het is veelzeggend als een leidinggevende hieronder te lijden heeft. [betrokkene 1] verklaart immers: <emphasis role="italic">‘This pattern of behavior had a measurable impact on my wellbeing as a manager.’ </emphasis>Ook vanuit HR is tijdens de mondelinge behandeling benadrukt hoeveel tijd de managers kwijt waren aan conflicten met [verweerder] , in plaats van hun gebruikelijke, dagelijkse werkzaamheden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>Uit het verweerschrift en de bijbehorende stukken alsmede uit hetgeen [verweerder] zelf ter zitting heeft toegelicht, volgt eigenlijk hetzelfde beeld. Technisch inhoudelijk ging het goed, maar hij bleef kritiek krijgen op zijn houding en gedrag. [verweerder] is echter van mening dat sprake was van een gerechtvaardigde houding. Hij mocht zich, in het kader van medezeggenschap en arbeidsvoorwaarden, kritisch uitlaten en die kritiek ook breed in de organisatie delen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>Anders dan [verweerder] heeft gesteld, is naar het oordeel van de kantonrechter niet komen vast te staan dat zijn werkzaamheden inzake medezeggenschap enige invloed hebben gehad op de ontstane situatie. Ter zitting is door zowel [betrokkene 1] als [betrokkene 2] bevestigd dat zij blij zijn met de OR en dat het bestaan ervan ook in hun belang is, omdat zij ook werknemers van Doctolib zijn. De kantonrechter zal met enkele concrete voorbeelden toelichten wat wél invloed heeft gehad op de ontstane situatie. </para>
+      <para />
+      <parablock>
+        <para>Een terugkerend discussiepunt betrof de mogelijkheid tot thuiswerken en de binnen Doctolib geldende NEO-policy. Uit dit beleid volgt dat nieuwe collega’s drie dagen per week op kantoor worden verwacht. [verweerder] valt hier niet onder en mag gewoon hybride werken. Een verzoek van [betrokkene 2] in november 2024 om in ieder geval op donderdagen aanwezig te zijn voor een vergadering met gehele team werd door [verweerder] niet goed ontvangen, waarbij hij veelal publiekelijk uiting gaf aan zijn ongenoegen. Dit ondanks meerdere verzekeringen vanuit [betrokkene 2] dat alle contractuele afspraken inzake thuiswerken werden gerespecteerd. Het feit dat [verweerder] tot aan zijn vrijstelling in maart 2026 publiekelijk de NEO-policy is blijven aanvallen, onder andere via het verspreiden van survey’s, duidt niet op gerechtvaardigde kritiek van een werknemer op een werkgever, maar eerder op het bewust willen genereren van onrust.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Een ander opvallend voorbeeld is het T-shirt incident. In zijn verweer stelde [verweerder] dat hem een salarisverhoging van + 10% was beloofd en dat hij daarom op deze manier reageerde op de gegeven + 3,57%. Doctolib heeft tijdens de mondelinge behandeling gemotiveerd weersproken dat sprake is geweest van een toezegging van + 10%. [verweerder] heeft zijn bewering evenmin nader onderbouwd met stukken en tijdens de zitting ook min of meer erkend dat hij vooral op basis van algemene mededelingen verwachtte dat hij ook die loonsverhoging zou krijgen. Het is opnieuw een voorbeeld van ontevreden zijn met een beslissing van een leidinggevende, dit publiekelijk bekend maken in een teamchat - die nota bene voor professionele berichten is bedoeld - en onrust veroorzaken op de werkvloer. Het ondermijnt ook de samenwerking.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Een derde voorbeeld zijn de heimelijke geluidsopnames die [verweerder] heeft gemeend te moeten te maken van gesprekken die tussen hem en [betrokkene 1] en [betrokkene 2] zijn gevoerd. Doctolib spreekt meermaals van een diepgeworteld wantrouwen tussen partijen. [verweerder] ontkent stellig dat hiervan sprake is. De kantonrechter is van oordeel dat het maken van heimelijke geluidsopnames sinds oktober 2024 tot in ieder geval januari 2026 een zwaarwegende aanwijzing is voor een duurzame vertrouwensbreuk tussen een werknemer en werkgever. Tijdens de mondelinge behandeling is gebleken dat [verweerder] vooraf heeft opgezocht of hij juridisch gezien opnames mocht maken. Hij heeft ook erkend dat hij het expliciet niet tegen zijn managers heeft willen zeggen. De kantonrechter is het met Doctolib eens dat, wanneer een werknemer iets voor eigen gebruik wil opnemen om later nog eens rustig terug te luisteren, dit gewoon open op tafel kan gebeuren. Het heimelijke aspect maakt het anders. Daardoor wordt vertrouwen onherstelbaar beschadigd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>De kern is dat sprake is van blijvende problematiek in de houding van [verweerder] in zijn positie als werknemer jegens zowel [betrokkene 1] als [betrokkene 2] en management in algemene zin (zie hiervoor ook de verklaring van [verweerder] zelf, r.o. 2.23), alsook het blijven delen van zijn wantrouwen met het team en in sommige gevallen zelfs met voltallige personeel. Slotsom is dan ook dat alles bij elkaar genomen sprake is van een ernstige en duurzame verstoring van de arbeidsrelatie. Pogingen om hierin verandering aan te brengen door mediation, zijn mislukt. Dit levert een duidelijke en voldragen g-grond op. Om die reden bestaat geen noodzaak nog separaat in te gaan op de verzochte d-grond (en beantwoording van de vraag of een ontbrekend verbetertraject daarop van invloed is) dan wel de i-grond.</para>
+      <para />
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Herplaatsing </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>Tijdens de mondelinge behandeling is door Doctolib voldoende gemotiveerd dat herplaatsing blijvend onmogelijk is. Er is immers geen andere plek binnen Doctolib waar [verweerder] niet met het management te maken heeft. Doctolib heeft ook onweersproken aangevoerd dat er geen beschikbare functies zijn die passen bij het profiel van [verweerder] . </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Ontbinding per 1 augustus 2026 en transitievergoeding</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>De conclusie is dat de arbeidsovereenkomst zal worden ontbonden. Het einde van de arbeidsovereenkomst zal worden bepaald op <emphasis role="bold">1 augustus 2026</emphasis>. Dat is de datum waarop de arbeidsovereenkomst bij regelmatige opzegging zou zijn geëindigd.<footnote-ref linkend="_8ebbf23e-4419-4255-ab47-6b081e11acfd" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <para>Partijen zijn het erover eens dat [verweerder] recht heeft op een transitievergoeding en dat die vergoeding <emphasis role="bold">€ 5.981,25 bruto</emphasis> is. Het verzoek om Doctolib te veroordelen tot betaling van die transitievergoeding wordt daarom toegewezen. De gevorderde wettelijke rente over de transitievergoeding wordt ook toegewezen, te rekenen vanaf een maand na de dag waarop de arbeidsovereenkomst is geëindigd, dus vanaf 1 september 2026.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Geen billijke vergoeding</emphasis>
+          <?linebreak?>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>
+        [verweerder] heeft een billijke vergoeding van € 450.000,00 gevorderd. Hij heeft hierbij aangegeven dat de arbeidsovereenkomst nog vijf jaar had kunnen voortduren en dat hij inkomsten misloopt door het wegvallen van de 30%-regeling aan belastingvoordeel. Hij verwijt Doctolib dat zij een situatie heeft gecreëerd waarin niet langer het functioneren, maar het gedrag van [verweerder] centraal werd gesteld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <para>De kantonrechter ziet geen aanleiding om aan [verweerder] een billijke vergoeding toe te kennen. Een billijke vergoeding kan worden toegekend als de ontbinding van de arbeidsovereenkomst het gevolg is van ernstig verwijtbaar handelen of nalaten van de werkgever.<footnote-ref linkend="_6fbbd1ae-6a6f-42cc-a637-d4727d551353" /> Dat zal zich alleen voordoen in uitzonderlijke gevallen en als een werkgever de verplichtingen uit de arbeidsovereenkomst in ernstige mate schendt. Bij de beoordeling of de ontbinding het gevolg is van ernstig verwijtbaar handelen of nalaten van de werkgever, moeten alle omstandigheden van het geval, in onderling verband en samenhang, in aanmerking worden genomen.<footnote-ref linkend="_98e6ca4f-d225-4d10-9d4b-4d6503da5a04" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16.</nr>
+      <para>In dit geval is geen sprake van dergelijk ernstig verwijtbaar handelen of nalaten. Dat wordt als volgt toegelicht. De kantonrechter oordeelt dat Doctolib genoeg heeft geprobeerd om de verhoudingen te verbeteren. Niet alleen is ieder kwartaal een duidelijke, schriftelijke beoordeling opgesteld, er zijn ook wekelijks 1:1-gesprekken gevoerd. Er is mediation geïnitieerd, welk traject enkele maanden heeft geduurd. Tevens is vanuit HR tweemaal een duidelijk signaal richting [verweerder] gekomen om ook naar het eigen handelen te kijken. [verweerder] heeft ervoor gekozen zijn handelwijze/houding, ondanks al deze signalen en pogingen om de verhouding te normaliseren, niet aan te passen. Er is gedurende anderhalf jaar getracht om met elkaar in gesprek te blijven. Dat duidt niet op een werkgever die een werknemer geen kans heeft gegeven. De hoge lat van ernstige verwijtbaarheid wordt hierdoor niet gehaald.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17.</nr>
+      <para>Doctolib hoeft geen gelegenheid te krijgen het verzoek in te trekken, omdat aan de ontbinding geen billijke vergoeding wordt verbonden.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Proceskosten </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18.</nr>
+      <para>De kantonrechter zal bepalen dat partijen ieder hun eigen proceskosten moeten betalen, omdat de aard van de zaak daartoe aanleiding geeft.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5</nr>De beoordeling van het tegenverzoek</title>
+    <para />
+    <paragroup>
+      <nr>5.1.</nr>
+      <para>Over de andere verzoeken van [verweerder] wordt het volgende overwogen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2.</nr>
+      <para>Ter zitting heeft Doctolib aangegeven dat [verweerder] niet zal worden gehouden aan het overeengekomen concurrentiebeding. Het staat hem vrij om bij een concurrent in dienst te treden. Hierover hoeft de kantonrechter derhalve niet te oordelen. Ten aanzien van het relatie- en anti-ronselbeding geldt dat deze bedingen [verweerder] alleen weerhouden om proactief klanten/werknemers te bewegen Doctolib te verlaten. De kantonrechter oordeelt dat onvoldoende door [verweerder] is gesteld op welke manier hij daardoor wordt benadeeld. De bedingen zullen niet worden aangetast.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3.</nr>
+      <para>De kantonrechter zal ook hier bepalen dat partijen ieder hun eigen proceskosten moeten betalen, omdat de aard van de zaak daartoe aanleiding geeft.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">op de voorlopige voorziening</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>6.1.</nr>
+      <para>wijst het verzoek tot wedertewerkstelling af;</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">op het verzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.2.</nr>
+      <para>ontbindt de arbeidsovereenkomst tussen partijen met ingang van <emphasis role="bold">1 augustus 2026</emphasis>,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.3.</nr>
+      <para>veroordeelt Doctolib om aan [verweerder] een transitievergoeding te betalen van <emphasis role="bold">€ 5.981,25 bruto</emphasis>, te vermeerderen met de wettelijke rente vanaf 1 september 2026, tot aan de dag van de gehele betaling,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.4.</nr>
+      <para>bepaalt dat iedere partij de eigen proceskosten draagt,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.5.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad,<footnote-ref linkend="_9dd0f68c-9fd6-4cc1-bfd5-26088771a7fd" /></para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">op het tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.6.</nr>
+      <para>wijst de tegenverzoeken van [verweerder] af,</para>
+    </paragroup>
+    <paragroup>
+      <nr>6.7.</nr>
+      <para>bepaalt dat iedere partij de eigen proceskosten draagt,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.8.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad,</para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. J.J. Dijk en in het openbaar uitgesproken op 8 juni 2026.</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <footnote id="_b3b1978e-4a0e-4264-8fb3-ec98ee0cd21d" label="1">
+    <para> Artikel 7:669 lid 3 van het Burgerlijk Wetboek (hierna: BW).</para>
+  </footnote>
+  <footnote id="_39e9ca23-b70d-45ed-8c00-ce66ecafe11e" label="2">
+    <para> Artikel 7:669 lid 1 BW.</para>
+  </footnote>
+  <footnote id="_8ebbf23e-4419-4255-ab47-6b081e11acfd" label="3">
+    <para> Artikel 7:671b lid 9, onder a, BW.</para>
+  </footnote>
+  <footnote id="_6fbbd1ae-6a6f-42cc-a637-d4727d551353" label="4">
+    <para> Artikel 7:671b lid 9, onder c, BW.</para>
+  </footnote>
+  <footnote id="_98e6ca4f-d225-4d10-9d4b-4d6503da5a04" label="5">
+    <para> Zie de uitspraak van de Hoge Raad van 21 januari 2022, te vinden op www.rechtspraak.nl, met nummer ECLI:NL:HR:2022:63 (<emphasis role="italic">Juridisch secretaresse</emphasis>).</para>
+  </footnote>
+  <footnote id="_9dd0f68c-9fd6-4cc1-bfd5-26088771a7fd" label="6">
+    <para> Uitvoerbaar bij voorraad betekent dat de veroordelingen in de beschikking uitgevoerd moeten worden, ook als eventueel in hoger beroep wordt gegaan.</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

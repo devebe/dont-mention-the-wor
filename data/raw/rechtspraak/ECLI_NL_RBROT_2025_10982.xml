@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2025:10982</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-09-23T11:23:52</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2025-09-16</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2025-09-16</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11705400 HA VERZ 25-22</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2025-1192</rdf:li>
+          <rdf:li>AR-Updates.nl 2025-1192</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2025:10982">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2025:10982</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-09-16T15:33:34</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2025-09-17</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2025:10982 Rechtbank Rotterdam , 16-09-2025 / 11705400 HA VERZ 25-22</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2025:10982:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ontbindingsverzoek vanwege bedrijfseconomische omstandigheden na weigering toetsemming UWV.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2025:10982:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>locatie Dordrecht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zaaknummer: 11705400 HA VERZ 25-22</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>datum uitspraak: 16 september 2025</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verzoekster] B.V.</emphasis>,</para>
+      <para>vestigingsplaats: [plaats 1] ,</para>
+      <para>verzoekster en verweerster in het zelfstandig tegenverzoek, </para>
+      <para>gemachtigde: mr. F.M.A. Rooijakkers, </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder]
+        </emphasis>, </para>
+      <para>woonplaats: [plaats 2] ,</para>
+      <para>verweerder en zelfstandig verzoeker,</para>
+      <para>gemachtigde: mr. M. Voogt.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De partijen worden hierna ‘ [verzoekster] ’ en ‘ [verweerder] ’ genoemd.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het dossier bestaat uit de volgende processtukken:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het verzoekschrift van [verzoekster] (ontvangen op 16 mei 2025), met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>het verweerschrift van [verweerder] met zelfstandig tegenverzoek (ontvangen op 23 juli 2025), met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>de brief van 13 augustus van [verzoekster] , met bijlagen. </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 19 augustus 2025 is de zaak tijdens een zitting met partijen en hun gemachtigden besproken. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>2</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Waar gaat deze zaak over? </emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [verweerder] is vanaf 1 februari 2019 bij [verzoekster] in dienst. De functie van [verweerder] is Global Sales Segment Specialist in het internationale sales team van [verzoekster] . Op 14 november 2024 heeft [verzoekster] aan [verweerder] medegedeeld dat zijn functie komt te vervallen. Sindsdien heeft [verweerder] niet meer gewerkt. [verzoekster] heeft vervolgens toestemming gevraagd aan het UWV om de arbeidsovereenkomst van [verweerder] op te zeggen op grond van bedrijfseconomische omstandigheden. Het UWV heeft de toestemming geweigerd. [verzoekster] is het daar niet mee eens en verzoekt in deze procedure om de arbeidsovereenkomst van [verweerder] te ontbinden vanwege bedrijfseconomische omstandigheden. [verweerder] voert verweer tegen het ontbindingsverzoek en vordert zelf wedertewerkstelling en doorbetaling van zijn gemiddelde bonus vanaf 1 januari 2025. De kantonrechter wijst het ontbindingsverzoek af. De vorderingen van [verweerder] wijst zij grotendeels toe. Hierna wordt uitgelegd waarom dit de uitkomst is. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De arbeidsovereenkomst wordt niet ontbonden</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>De arbeidsovereenkomst wordt niet ontbonden. Een arbeidsovereenkomst kan namelijk alleen worden ontbonden als aan de voorwaarden voor opzegging is voldaan (artikel 7:671b lid 2 BW). Dat is hier niet het geval. Hierna wordt uitgelegd waarom. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Er is geen redelijke grond </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Een voorwaarde voor ontbinding van een arbeidsovereenkomst is dat daar een redelijke grond voor is (artikel 7:669 lid 1 BW). Volgens [verzoekster] is daarvan sprake, omdat de functie van [verweerder] noodzakelijkerwijs is komen te vervallen als gevolg van het wegens bedrijfseconomische omstandigheden treffen van maatregelen voor een doelmatige bedrijfsvoering (artikel 7:669 lid 3 onder a BW). [verzoekster] stelt daarnaast dat sprake is van een slechter wordende financiële situatie en werkvermindering. De kantonrechter volgt [verzoekster] hierin niet. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Geen noodzaak tot het treffen van maatregelen voor een doelmatige bedrijfsvoering </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>
+        [verzoekster] heeft niet aannemelijk gemaakt dat de functie van [verzoekster] moet komen te vervallen voor een doelmatige bedrijfsvoering. [verzoekster] legt aan haar verzoek ten grondslag dat zij heeft besloten om de internationale verkoopafdeling te centraliseren in Duitsland, waardoor (alleen) de functie van [verweerder] moet komen te vervallen. De centralisatie heeft volgens [verzoekster] een aantal voordelen, onder andere omdat zij dan beter kan inspelen op de veranderende marktomstandigheden, schaalvoordelen kan behalen en omdat een centraal internationaal verkoopteam beter gebruik kan maken van de gezamenlijke middelen. De kantonrechter overweegt dat [verzoekster] in zekere mate vrij is om haar organisatie in te richten zoals zij dat wil, maar in dit geval geldt dat het onvoldoende aannemelijk is geworden dat het vervallen van de functie van [verweerder] noodzakelijk is om de hiervoor beschreven voordelen te behalen. Vast staat dat de functie van [verweerder] vanaf 14 november 2024 niet is gecentraliseerd in Duitsland, maar versplinterd is geraakt over andere werknemers van (het concern waartoe) [verzoekster] behoort in Australië, Zweden en Nederland. [verweerder] heeft ook onweersproken aangevoerd dat maar twee van de in totaal zes leden van het internationale sales team werken vanuit het kantoor van [verzoekster] in Duitsland. Alleen al daaruit blijkt dat er geen noodzaak bestaat om de internationale verkoopafdeling te centraliseren en de functie van [verweerder] in Nederland te laten vervallen. [verweerder] heeft ook heel uitgebreid weersproken dat de centralisering nodig is om de door [verzoekster] gestelde voordelen te behalen. Bovendien wijst [verweerder] erop dat [verzoekster] geen (directie)besluit of advies van de ondernemingsraad heeft overgelegd over de herstructurering van de internationale verkoopafdeling. [verzoekster] heeft vervolgens haar stellingen niet nader toegelicht, wat wel op haar weg had gelegen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Geen slechter wordende financiële situatie of werkvermindering </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Inmiddels is er volgens [verzoekster] ook sprake van een slechter wordende financiële situatie en werkvermindering, maar dit betwist [verweerder] en [verzoekster] heeft haar stellingen niet voldoende onderbouwd. Dat de afgelopen kwartalen de omzet zou zijn teruggelopen, is onvoldoende om een slechter wordende financiële situatie aan te nemen. Het had op de weg van [verzoekster] gelegen om inzicht te geven in haar financiële situatie en de door haar gestelde werkvermindering door de stukken over te leggen die staan in paragraaf 1.2.2. en 1.2.3. van de Uitvoeringsregels ontslag om bedrijfseconomische redenen van het UWV. Dat heeft zij niet gedaan. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Niet van belang of [verzoekster] heeft voldaan aan haar herplaatsingsverplichting </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Omdat geen sprake is van een redelijke grond, hoeft de kantonrechter niet te beoordelen of [verzoekster] zich voldoende heeft ingespannen om [verweerder] te herplaatsen in een passende functie. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [verzoekster] moet [verweerder] weer toelaten tot het werk </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>
+        [verweerder] eist dat [verzoekster] hem weer toelaat tot de overeengekomen werkzaamheden. Dit verzoek wordt toegewezen, omdat de arbeidsovereenkomst blijft bestaan. Het uitgangspunt is dat [verweerder] weer zijn eigen functie moet kunnen uitvoeren. Partijen zijn het eens over de taken die [verweerder] had (punt 2.12 van het verzoekschrift). Wel zal van beide partijen enige flexibiliteit worden verlangd ten aanzien van het klantenbestand, omdat de klanten die [verweerder] bediende vanaf 14 november 2024 zijn ondergebracht bij verschillende collega’s. Weliswaar heeft [verzoekster] dit probleem zelf veroorzaakt, maar het is goed voor te stellen dat zij tijd nodig heeft om dit probleem op een klantvriendelijke manier op te lossen. [verzoekster] heeft toegezegd dit te zullen doen en [verweerder] heeft toegezegd zich flexibel op te stellen. Dit vloeit ook voort uit het goed werkgever- en werknemerschap dat van partijen mag worden verlangd (artikel 7:611 BW). De kantonrechter gaat er daarom van uit dat partijen zich zullen inspannen om de terugkeer van [verweerder] voor hemzelf en voor zijn klanten goed te laten verlopen. De kantonrechter ziet gelet hierop geen aanleiding om een dwangsom te koppelen aan de veroordeling, ook om eventuele executieproblemen te voorkomen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [verzoekster] moet de gemiddelde bonus aan [verweerder] betalen </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>
+        [verweerder] eist dat [verzoekster] zijn gemiddelde bonus per maand betaalt vanaf 1 januari 2025 tot het moment dat hij weer aan het werk is. Dit verzoek wordt toegewezen. Dat [verweerder] vanaf 1 januari 2025 niet heeft gewerkt, ligt niet in zijn risicosfeer (artikel 7:628 lid 1 BW). [verweerder] heeft zich namelijk beschikbaar gesteld, maar [verzoekster] heeft [verweerder] niet toegelaten om werk te verrichten. Daarom moet [verzoekster] ook het loon betalen dat niet naar tijdruimte is vastgesteld (artikel 7:628 lid 3 BW). Daaronder valt de gemiddelde bonus waarop [verweerder] aanspraak kan maken, omdat tijdens de zitting is komen vast te staan dat de bonus zowel afhankelijk is van collectieve winst- en omzetdoelstellingen als van individuele doelstellingen van [verweerder] .<footnote-ref linkend="_5defccc5-5697-4e78-a2d4-edfd309874f8" /> Partijen zijn het tijdens de zitting eens geworden dat het gemiddelde bonusbedrag waarop [verweerder] aanspraak kan maken, moet worden berekend over het bonusbedrag dat [verweerder] in 2024 heeft ontvangen. De kantonrechter sluit daarbij aan en zal daarom een bedrag van € 959,99 bruto per maand toewijzen (€ 11.519,86 ÷ 12). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>De wettelijke verhoging wordt toegewezen, maar de kantonrechter ziet aanleiding om het percentage vast te stellen op 15%. De wettelijke rente wordt toegewezen zoals hierna onder de beslissing staat. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [verzoekster] moet de proceskosten betalen</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>De proceskosten komen voor rekening van [verzoekster] , omdat haar verzoek wordt afgewezen en het verzoek van [verweerder] wordt toegewezen. De kantonrechter begroot de kosten die [verzoekster] aan [verweerder] moet betalen op € 814,- aan salaris voor de gemachtigde en € 135,- aan nakosten. Dat is in totaal € 949,-. Hier kan nog een bedrag bij komen als deze beschikking wordt betekend. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De beschikking is uitvoerbaar bij voorraad</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Deze beschikking wordt uitvoerbaar bij voorraad verklaard (artikel 288 Rv). Dat betekent dat de beschikking meteen mag worden uitgevoerd, ook als één van de partijen aan een hogere rechter vraagt om de zaak opnieuw te beoordelen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para>De kantonrechter:</para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline">het verzoek van [verzoekster]</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>wijst het verzoek van [verzoekster] af; </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">het verzoek van [verweerder]</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>veroordeelt [verzoekster] om [verweerder] binnen vijf dagen na de datum van deze beschikking toe te laten tot de overeengekomen werkzaamheden; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>veroordeelt [verzoekster] om aan [verweerder] een bedrag van € 959,99 bruto per maand te betalen vanaf 1 januari 2025 tot het moment waarop [verzoekster] [verweerder] weer volledig heeft toegelaten tot de overeengekomen werkzaamheden, met de wettelijke verhoging van artikel 7:625 BW van 15% over de achterstallige bonus en de wettelijke rente van artikel 6:119 BW over het aldus verhoogde bedrag vanaf het tijdstip van opeisbaarheid tot de dag dat volledig is betaald;</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline">in beide verzoeken</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>veroordeelt [verzoekster] in de proceskosten, die aan de kant van [verweerder] worden begroot op € 949,-</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6.</nr>
+      <para>wijst al het andere af. </para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. W.P.M. Jurgens en in het openbaar uitgesproken.</para>
+        <para>49039</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <footnote id="_5defccc5-5697-4e78-a2d4-edfd309874f8" label="1">
+    <para> Hof Amsterdam 27 april 2010, ECLI:NL:GHAMS2010:BM2034. </para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

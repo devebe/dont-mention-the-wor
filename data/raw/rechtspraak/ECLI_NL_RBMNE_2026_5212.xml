@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBMNE:2026:5212</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-10T15:45:50</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-08-07</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Midden-Nederland" scheme="overheid.RechterlijkeMacht">Rechtbank Midden-Nederland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-07-27</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">12194977 \ UE VERZ  26-163</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Utrecht</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-1238</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2026-1238</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:5212">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBMNE:2026:5212</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-08-07T09:59:11</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-08-07</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBMNE:2026:5212 Rechtbank Midden-Nederland , 27-07-2026 / 12194977 \ UE VERZ  26-163</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBMNE:2026:5212:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>A-grond ontinbinding arbeidsovereenkomst afgewezen, omdat afspiegeling onjuist is toegepast, toekomstig verval arbeidsplaats niet vaststaat, en onvoldoende aan herplaatsing is gedaan.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBMNE:2026:5212:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <emphasis role="bold caps">RECHTBANK </emphasis>
+      <emphasis role="bold">MIDDEN-NEDERLAND</emphasis>
+    </para>
+    <para />
+    <parablock>
+      <para>Civiel recht, kantonrechter </para>
+      <para>Zittingsplaats Utrecht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Zaaknummer / rekestnummer: 12194977 \ UE VERZ  26-163</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van 27 juli 2026</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verzoeker]
+        </emphasis>, </para>
+      <para>gevestigd in [vestigingsplaats] ,</para>
+      <para>verzoekende partij in het verzoek,</para>
+      <para>verwerende partij in het voorwaardelijk tegenverzoek</para>
+      <para>hierna te noemen: [verzoeker] ,</para>
+      <para>gemachtigde: mr. L.V. Claassens,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerder]
+        </emphasis>, </para>
+      <para>wonend in [woonplaats] ,</para>
+      <para>verwerende partij in het verzoek,</para>
+      <para>verzoekende partij in het voorwaardelijk tegenverzoek,</para>
+      <para>hierna te noemen: [verweerder] ,</para>
+      <para>gemachtigde: mr. J.P. Volk.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>
+        [verzoeker] heeft op 17 april 2026 een verzoekschrift ingediend. Op 22 juni 2026 heeft [verweerder] een verweerschrift ingediend. Op 24 juni 2026 heeft [verzoeker] aanvullende producties ingediend. De mondelinge behandeling vond plaats op 29 juni 2026. De griffier heeft aantekeningen gemaakt tijdens de zitting. Namens [verzoeker] zijn bij de zitting verschenen de heer [A] , financieel directeur, en mevrouw [B] , Lead Labor Employee Relations. Zij werden bijgestaan door mr. Claassens. [verweerder] is samen met mr. Volk bij de zitting verschenen. Aan het eind van de zitting heeft de kantonrechter bepaald dat beschikking zal worden gewezen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De kern van de zaak</title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>
+        [verzoeker] is een groot afvalverwerkingsbedrijf. [verweerder] is op 1 april 2019 in dienst gekomen bij [verzoeker] als Regio Controller voor de regio Randstad. Na een reorganisatie in 2022 is hij de functie van Business Line Controller voor de Business Unit Organics gaan vervullen. Op 1 december 2023 heeft [verzoeker] [verweerder] boventallig verklaard bij een (volgende) reorganisatie. Kort daarna heeft [verweerder] zich op 15 december 2023 ziekgemeld. Sinds 8 oktober 2025 is hij weer volledig hersteld. De ontslagaanvraag die [verzoeker] op 12 december 2025 bij het UWV heeft ingediend is afgewezen. [verzoeker] verzoekt de kantonrechter om de arbeidsovereenkomst tussen partijen te ontbinden. [verweerder] verzet zich daartegen en heeft een voorwaardelijk tegenverzoek ingediend tot toekenning van een billijke vergoeding. Het verzoek van [verzoeker] wordt afgewezen en het tegenverzoek blijft onbesproken. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>3</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="underline italic">De maatstaf voor ontbinding vanwege bedrijfseconomische omstandigheden</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>Het gaat in deze zaak om de vraag of de arbeidsovereenkomst tussen partijen moet worden ontbonden. Een arbeidsovereenkomst kan alleen worden ontbonden als daar een redelijke grond voor is. In de wet is bepaald wat een redelijke grond is.<footnote-ref linkend="_6c0fc5c6-e9a7-44ea-ba16-ec2d8a362cff" /> [verzoeker] baseert haar verzoek aan de kantonrechter op het noodzakelijkerwijs vervallen van arbeidsplaatsen als gevolg van bedrijfseconomische omstandigheden.<footnote-ref linkend="_49d22da4-94b3-402f-bcc6-22deb5619d64" /> Dat verzoek kan alleen worden toegewezen als sprake is van een reorganisatie waarbij de functie van [verweerder] noodzakelijkerwijs is komen te vervallen en over een toekomstige periode van tenminste 26 weken vervallen zal blijven.<footnote-ref linkend="_b598b505-2247-4f3a-93da-cd04af1c113d" /> Ook is voor ontbinding vereist dat [verzoeker] bij de reorganisatie het afspiegelingsbeginsel correct heeft toegepast<footnote-ref linkend="_63562fbf-fba1-4c52-a479-2b26d7d5d5b2" /> en dat herplaatsing van [verweerder] binnen een redelijke termijn niet mogelijk is of niet in de rede ligt.<footnote-ref linkend="_35d87cab-0319-48b3-a57a-a7b8ed999927" /> Het is aan [verzoeker] om feiten te stellen, onderbouwen en zo nodig te bewijzen die tot de conclusie leiden dat sprake is van een voldragen ontslaggrond.<footnote-ref linkend="_396fa1c6-4f15-4005-b078-7ce8d4c4b90d" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <parablock>
+        <para>De kantonrechter zal het verzoek afwijzen, omdat [verzoeker] :</para>
+        <para>i. onvoldoende heeft onderbouwd dat de functie van [verweerder] over een toekomstige periode van 26 weken vervallen zal blijven;</para>
+        <para>ii. het afspiegelingsbeginsel heeft toegepast op een te beperkt aantal functies; </para>
+        <para>iii. onvoldoende aannemelijk heeft gemaakt dat er geen passende functies voor [verweerder] waren;</para>
+        <para>iv. zich onvoldoende heeft ingespannen om [verweerder] te herplaatsen.</para>
+        <para>Dat wordt hierna uitgelegd.</para>
+      </parablock>
+      <para />
+      <para>i. <emphasis role="underline italic">[verzoeker] heeft onvoldoende onderbouwd dat de functie vervallen zal blijven</emphasis></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <parablock>
+        <para>Om de arbeidsovereenkomst met [verweerder] te kunnen ontbinden, moet [verzoeker] onderbouwen dat zijn functie noodzakelijkerwijs is komen te vervallen en vervallen zal blijven over een toekomstige periode van 26 weken. [verzoeker] zegt dat dat het geval is, omdat de functie van [verweerder] sinds 1 januari 2024 niet meer bestaat. Op die datum heeft [verzoeker] een reorganisatie doorgevoerd die intern ‘Simplify’ werd genoemd (hierna: de Simplify-reorganisatie). [verzoeker] zag zich in die periode geconfronteerd met tegenvallende resultaten en besloot daarom om een van de managementlagen in haar financiële afdeling op te heffen. De functie van Business Line Controller Organics die [verweerder] vervulde, viel binnen die managementlaag (hieronder in oranje weergegeven). Daarom heeft [verzoeker] hem op 1 december 2023 boventallig verklaard. </para>
+        <para>
+          <inlinemediaobject>
+            <imageobject>
+              <imagedata align="center" scale="100" fileref="5768f79d-b1bd-4ea2-b02a-454ec50fe9e5" depth="184" width="515" format="image/png" />
+            </imageobject>
+          </inlinemediaobject>
+          <emphasis role="italic">Figuur 1: organogram van de financiële afdeling </emphasis>
+          <emphasis role="underline italic">voor</emphasis>
+          <emphasis role="italic"> Simplify-reorganisatie</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <paragroup>
+        <nr>3.3.1</nr>
+        <para>
+          [verzoeker] zegt dat naar dat moment moet worden gekeken om te beoordelen of de functie van [verweerder] noodzakelijkerwijs is komen te vervallen, ondanks dat er inmiddels tweeëneenhalf jaar is verstreken. Zij wijst erop dat zij op 1 januari 2024 ook een ontslagaanvraag bij het UWV heeft ingediend, maar die uiteindelijk niet kon doorzetten vanwege de ziekmelding van [verweerder] . Dat verandert volgens haar niets aan het feit dat zijn functie in 2024 is komen te vervallen en al meer dan twee jaar niet meer bestaat. Bovendien volgt daaruit volgens [verzoeker] logischerwijs ook dat de functie in de komende 26 weken niet zal terugkeren. In haar ontslagaanvraag bij het UWV van 12 december 2025 heeft zij daarom telkens verwezen naar de datum van die eerdere ontslagaanvraag als peildatum. Bij de vragen in de ontslagaanvraag die gaan over de ontwikkeling van de personeelsopbouw en de omvang van de relevante werkzaamheden heeft zij steeds aangegeven dat die vragen niet van toepassing zijn door het tijdsverloop sinds de Simplify-reorganisatie. Dat standpunt heeft zij in deze procedure herhaald. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.2</nr>
+        <para>De kantonrechter oordeelt dat [verzoeker] voldoende heeft onderbouwd dat de functie van [verweerder] in 2024 noodzakelijkerwijs is komen te vervallen. Anders dan [verweerder] heeft betoogd, brengt een redelijke uitleg van de wettekst en tekst in de Ontslagregeling niet met zich dat [verzoeker] moet onderbouwen dat er op dit moment (nog steeds) bedrijfseconomische redenen zijn die het verval van zijn functie noodzakelijk maken. Het feit dat [verzoeker] inmiddels weer in een betere financiële situatie verkeert, verandert namelijk niets aan de vraag of de functie van [verweerder] destijds noodzakelijkerwijs is komen te vervallen als gevolg van bedrijfseconomische omstandigheden. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.3</nr>
+        <para>Als een werkgever zich op dergelijke omstandigheden uit het verleden beroept, moet uiteraard wel sprake zijn van omstandigheden die maken dat het gerechtvaardigd is om die situatie uit het verleden op het heden te betrekken. Die rechtvaardiging volgt in dit geval uit de langdurige periode waarin [verweerder] door zijn ziekte was uitgevallen en die kort na zijn boventalligverklaring, maar voor het indienen van de eerste ontslagaanvraag begon. Het daardoor geldende opzegverbod<footnote-ref linkend="_0c56d2e4-4d06-49a4-adb1-f102392edbca" /> dwong [verzoeker] om haar ontslagaanvraag in 2024 in te trekken, waardoor pas na het herstel van [verweerder] voor het eerst door het UWV kon worden beoordeeld of [verweerder] terecht boventallig was verklaard. Voor een onderbouwing van de noodzaak van het verval van de functie kan en kon [verzoeker] daarom niet anders dan naar het verleden verwijzen. De kantonrechter kijkt daarom naar de bedrijfseconomische omstandigheden ten tijde van de Simplify-reorganisatie om te beoordelen of de functie van [verweerder] noodzakelijkerwijs is komen te vervallen. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.4</nr>
+        <para>Net als het UWV oordeelt de kantonrechter dat uit het door [verzoeker] overgelegde advies van haar centrale ondernemingsraad van 21 november 2023 en de onderliggende documenten bij de adviesaanvraag voldoende blijkt dat de functie van [verweerder] is komen te vervallen door de Simplify-reorganisatie en dat daartoe de noodzaak bestond vanwege de financiële situatie van [verzoeker] toentertijd. [verweerder] heeft het bestaan van die financiële noodzaak niet gemotiveerd betwist. Evenmin heeft hij betwist dat de werkzaamheden die bij zijn functie hoorden na de Simplify-reorganisatie bij verschillende andere functies zijn ondergebracht, zoals [verzoeker] tijdens de zitting heeft verklaard. Aangezien hij als enige die specifieke functie vervulde, duidt dat op het volledige verval van die functie. Het feit dat het UWV om andere redenen geen toestemming heeft gegeven voor de ontslagaanvraag, maakt dat niet anders. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.3.5</nr>
+        <para>
+          [verzoeker] heeft daarentegen onvoldoende onderbouwd dat de functie ook over de aankomende 26 weken vervallen zal blijven. Anders dan zij heeft betoogd, volgt uit de conclusie dat de functie in 2024 is vervallen niet als vanzelfsprekend ook dat dat nog steeds het geval is. Uit hetgeen tijdens de zitting is besproken begrijpt de kantonrechter dat de werkzaamheden die bij de functie van [verweerder] horen, nog steeds worden uitgevoerd binnen de organisatie. Als er sinds de Simplify-reorganisatie andere wijzingen hebben plaatsgevonden in de organisatie, kan het dus zijn dat de functie in praktijk onder een andere naam is teruggekeerd of zal terugkeren. [verzoeker] ontkent weliswaar dat dat het geval is, maar [verweerder] heeft erop gewezen dat er sinds de Simplify-reorganisatie nog een andere reorganisatie heeft plaatsgevonden en er sinds zijn boventalligverklaring vijftien nieuwe medewerkers in verschillende functies op de financiële afdeling zijn aangenomen. Het had daarom op de weg van [verzoeker] gelegen om inzichtelijk te maken hoe de financiële afdeling er na die latere reorganisatie uitzag, of en welke functies sindsdien zijn gecreëerd waarvoor de vijftien nieuwe medewerkers zijn aangetrokken, en hoe de werkzaamheden die bij de functie van [verweerder] hoorden nu zijn ondergebracht binnen de organisatie. Doordat zij dat niet heeft gedaan, kan de kantonrechter niet beoordelen of de functie nu of binnen 26 weken vervallen is en zal blijven binnen [verzoeker] . Dat gebrek aan informatie kan [verzoeker] worden aangerekend en staat in de weg aan toewijzing van het verzoek.</para>
+        <para />
+        <parablock>
+          <para>ii. <emphasis role="underline italic">[verzoeker] heeft het afspiegelingsbeginsel te beperkt toegepast</emphasis></para>
+        </parablock>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Daar komt bij dat [verzoeker] het afspiegelingsbeginsel te nauw heeft toegepast op een te beperkt aantal functies. Voor een correcte toepassing van het afspiegelingsbeginsel is het nodig dat de werkgever vaststelt welk bedrijfssegment door gedwongen ontslagen wordt geraakt, welke functies daarbinnen worden geschrapt, en welke functies met de geschrapte functies uitwisselbaar zijn. Om te bepalen welke functies uitwisselbaar zijn moet worden gekeken naar de vergelijkbaarheid daarvan als het gaat om de inhoud, de vereiste kennis, vaardigheden en competenties, en de tijdelijke of structurele aard van de functie, als ook de gelijkwaardigheid van het niveau en de bij de functie behorende beloning.<footnote-ref linkend="_538b1478-29fd-4f75-b240-897c70c8b8a0" /> Het gaat daarbij om objectieve criteria, die moeten worden gekoppeld aan de functie en niet aan (het functioneren van) de specifieke werknemer.<footnote-ref linkend="_bb089f48-1915-4ed6-b4a1-d2d47a5b7e7a" /> Als er uitwisselbare functies zijn, moeten de werknemers in de geschrapte en de uitwisselbare functies gezamenlijk worden afgespiegeld om vast te stellen welke van de werknemers worden geraakt door de gedwongen ontslagen. </para>
+      <para />
+      <paragroup>
+        <nr>3.4.1</nr>
+        <para>
+          [verzoeker] heeft uitgelegd dat zij bij de uitvoering van de Simplify-reorganisatie heeft bepaald dat de drie functies die onder Business Line Controller AP&amp;S vielen – oftewel de Business Line Controller Organics, CCD’s / (Destra) en OHD – alleen onderling uitwisselbaar waren. Omdat juist die drie functies kort voor en tijdens de Simplify-reorganisatie werden geschrapt, hoefde er volgens haar daarom niet afgespiegeld te worden toen [verweerder] boventallig werd verklaard in december 2023. Evenmin hoeft dat volgens haar nu alsnog te gebeuren, omdat zij ook voor de afspiegeling uitgaat van 1 januari 2024 als peildatum. [verweerder] verzet zich daartegen. Volgens hem moet [verzoeker] afspiegelen tegen haar huidige personeelsbestand en heeft [verzoeker] daar bij de UWV-procedure en in deze procedure onvoldoende inzicht in gegeven. Hij betwist daarom bij gebrek aan wetenschap dat er geen andere uitwisselbare functies zijn. In de UWV-procedure heeft hij daarnaast gewezen op vier bestaande functies binnen de financiële afdeling die volgens hem uitwisselbaar zijn en waarin werknemers werken die op basis van anciënniteit eerder zouden moeten vertrekken dan hij.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.4.2</nr>
+        <para>In tegenstelling tot wat [verweerder] vindt, mocht [verzoeker] wel uitgaan van 1 januari 2024 als peildatum en hoeft zij niet nu alsnog af te spiegelen op basis van haar huidige personeels- en functiebestand. De Ontslagregeling biedt werkgevers de mogelijkheid om bij de toepassing van het afspiegelingsbeginsel uit te gaan van een eerder, objectief vast te stellen moment dan het moment waarop het ontslagverzoek wordt ingediend.<footnote-ref linkend="_3995a2f3-383f-4626-9b80-bf97d9681db7" /> Het volgt uit het systeem van de wet dat die bepaling ook bij het verzoek tot ontbinding van de arbeidsovereenkomst van toepassing is. Er moet wel een redelijke grond zijn om van zo een ander moment uit te gaan en het moment mag niet gelegen zijn voor het moment waarop de werknemer te kennen is gegeven dat zijn arbeidsplaats zou vervallen. De aangehouden peildatum voldoet aan die criteria, waarbij de redelijke grond ook hier volgt uit de onmogelijkheid voor [verzoeker] om eerder een inhoudelijk oordeel van het UWV te krijgen over de boventalligverklaring vanwege de langdurige ziekte van [verweerder] . De door [verweerder] aangehaalde functies en werknemers staan daarom niet zonder meer in de weg aan zijn boventalligverklaring met als peildatum 1 januari 2024. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.4.3</nr>
+        <para>De kantonrechter stelt echter vast dat [verzoeker] op 1 januari 2024 naast de Bussiness Line Controllers Organics, CCD’s / (Destra) en OHD nog vier andere Business Line Controller functies had, die ook na de Simplify-reorganisatie bleven bestaan (zie onderstaand in blauw). Tijdens de zitting heeft [verweerder] uitgelegd dat die functies volgens hem in ieder geval uitwisselbaar waren met zijn functie, omdat het inhoudelijk ging om vrijwel identieke functies als leidinggevende businesscontroller. Het enige onderscheid lag volgens hem in de business line waarop de financiële controle werd uitgevoerd. Waar hij toezag op de financiële staat van de business line voor verwerking van organisch afval, zagen de andere Business Line Controllers toe op andersoortige afvalverwerking. Dat werk vereiste volgens hem enige inhoudelijke kennis van de onderliggende processen, maar geen specifieke vakinhoudelijke kennis op financieel gebied. Daardoor kon volgens hem onder andere de Business Line Controller OHD (vrijwel) zonder omscholing aan de slag als Business Line Controller PM&amp;I en heeft hij die overstap ook gemaakt. Bovendien zaten die functies vrijwel allemaal in dezelfde functieschaal, intern bekend als RG15, of zelfs een stap daaronder. </para>
+        <para />
+        <mediaobject>
+          <imageobject>
+            <imagedata align="center" scale="100" fileref="0d5491f5-7dc1-46ab-8263-f7691225f540" depth="246" width="545" format="image/png" />
+          </imageobject>
+        </mediaobject>
+        <parablock>
+          <para>
+            <emphasis role="italic">Figuur 2: organogram van de financiële afdeling </emphasis>
+            <emphasis role="underline italic">na</emphasis>
+            <emphasis role="italic"> Simplify-reorganisatie</emphasis>
+          </para>
+        </parablock>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.4.4</nr>
+        <para>
+          [verzoeker] heeft dat alles niet weersproken, maar alleen betoogd dat zij zich bij het bepalen van de uitwisselbaarheid van functies mocht beperken tot de Business Line Controller functies die onder de Business Line Controller AP&amp;S vielen. Zij heeft niet uitgelegd waarom zij vindt dat zij zich mocht beperken tot een zo nauw afgebakend bedrijfssegment. Gelet op de grote overeenkomsten tussen de functie van [verweerder] en de genoemde functies en het feit dat zij allemaal binnen dezelfde, landelijk opererende financiële afdeling vielen, ziet de kantonrechter daar geen rechtvaardiging voor. Naar het oordeel van de kantonrechter waren die functies uitwisselbaar met de functie van [verweerder] en had [verzoeker] dus wel moeten afspiegelen. Of dat er ook toe had geleid dat iemand anders dan [verweerder] had moeten vertrekken door de Simplify-reorganisatie, kan de kantonrechter niet vaststellen. Daarvoor heeft [verzoeker] te weinig informatie verschaft over de relevante medewerkers. Ook dat gebrek aan informatie kan [verzoeker] worden aangerekend en staat in de weg aan toewijzing van het verzoek.</para>
+        <para />
+        <parablock>
+          <para>iii. <emphasis role="underline italic">Het is onvoldoende aannemelijk geworden dat er geen passende functies waren</emphasis></para>
+        </parablock>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>Daarnaast oordeelt de kantonrechter dat [verzoeker] onvoldoende aannemelijk heeft gemaakt dat er geen passende functies voor [verweerder] waren. Partijen zijn het erover eens dat ten tijde van de Simplify-reorganisatie en daarna een sociaal plan van kracht en op [verweerder] van toepassing was. Daarin is vastgelegd dat een boventallig verklaarde werknemer direct in een interne vacature moet worden geplaatst als het gaat om een passende functie.<footnote-ref linkend="_61e4a643-a816-4316-8aea-2c75981e4561" /> Het sociaal plan geeft een aantal criteria om vast te stellen wat een passende functie is. De voor deze zaak relevante criteria zijn dat het moet gaan om een functie:</para>
+      <orderedlist numeration="loweralpha">
+        <listitem>
+          <para>
+            <emphasis role="italic">“waarvoor de Werknemer geschikt is op basis van de functie-eisen, opleiding, ervaring (in de taken die behoren bij de functie), kennis en competenties, dan wel waarvoor de Werknemer binnen drie maanden daarvoor geschikt te maken is en inzetbaar zal zijn naar het onderdeel van der Werkgever;”</emphasis> en</para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">“die een maximale afwijking van één functieniveau kent ten opzichte van het functieniveau van de laatst vervulde functie bij plaatsing binnen dezelfde cao,</emphasis>
+          </para>
+        </listitem>
+      </orderedlist>
+      <para>
+        <emphasis role="italic">dan wel een maximum verschil van 7,5% ten opzichte van het voor de Werknemer geldende maandsalaris bij plaatsing in een andere CAO of als de functie niet is ingedeeld in een CAO- schaal;”</emphasis>.</para>
+      <para />
+      <paragroup>
+        <nr>3.5.1</nr>
+        <para>
+          [verweerder] heeft na zijn boventalligverklaring tot zeven keer toe zijn interesse kenbaar gemaakt voor verschillende vacatures binnen [verzoeker] , waarbij het initiatief telkens van zijn kant kwam. Zoals blijkt uit de uitspraak van de interne bezwarencommissie van 8 december 2025, heeft [verzoeker] het daarbij in sommige gevallen laten aankomen op een bezwaarprocedure voordat zij op die berichten reageerde. In alle gevallen heeft [verzoeker] aangegeven dat er volgens haar geen sprake was van een passende functie in de zin van het sociaal plan, omdat het salaris daarvan te veel zou verschillen of omdat [verweerder] daarvoor niet geschikt zou zijn. [verzoeker] heeft tijdens de zitting betoogd dat dat met name komt omdat de functie van [verweerder] niet is ingedeeld in een cao-schaal. Daardoor moest altijd worden gekeken naar het salarisverschil tussen de nieuwe en oude functie, en werd het aantal functies dat aan de vereisten voldeed heel klein. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.5.2</nr>
+        <para>De kantonrechter stelt vast dat [verzoeker] onvoldoende informatie heeft aangeleverd om vast te kunnen stellen of haar stellingen over al die zeven functies kloppen. Daarnaast ziet de kantonrechter van een van die functies in ieder geval niet in waarom die functie geen passende functie was, namelijk de functie van Group FP&amp;A Manager/Controller. [verweerder] heeft gesteld dat die functie in dezelfde salarisschaal is ingeschaald als zijn oude functie, hij ervaring heeft in precies dezelfde leidinggevende rol en functie bij zijn vorige werkgever, en hij ook aan alle overige vereisten in de functieomschrijving voldeed. Tijdens de zitting heeft [verzoeker] dat in algemene zin weersproken, maar niet duidelijk kunnen maken aan welke eisen uit de functieomschrijving hij niet voldeed, anders dan dat [verweerder] naar haar mening een bepaalde senioriteit miste. Die eis komt niet terug in de betreffende functieomschrijving. Dat [verweerder] deze senioriteit zou missen volgt volgens [verzoeker] uit de beoordeling van zijn sterke en zwakke kanten door zijn toenmalige manager. Dit is echter verder niet onderbouwd met bijvoorbeeld functionerings- /beoordelingsgesprekken uit die tijd, nog daargelaten of het sociaal plan wel ruimte biedt voor zo een volledig subjectieve, individuele geschiktheidsbeoordeling. Evenmin heeft [verzoeker] verder uitgelegd waarom [verweerder] met de juiste begeleiding niet binnen drie maanden geschikt gemaakt kon worden voor de functie, terwijl de functie volgens het sociaal plan ook in dat geval een passende functie was. Op basis van de beschikbare informatie ziet de kantonrechter daarom niet in waarom [verweerder] volgens [verzoeker] niet in de Group FP&amp;A Manager/Controller functie hoefde te worden geplaatst.</para>
+        <para />
+        <para />
+        <para />
+        <parablock>
+          <para>iv. <emphasis role="underline italic">[verzoeker] heeft zich onvoldoende ingespannen om [verweerder] te herplaatsen</emphasis></para>
+        </parablock>
+        <para />
+      </paragroup>
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Ten slotte oordeelt de kantonrechter dat [verzoeker] zich ook in meer algemene zin onvoldoende heeft ingespannen om [verweerder] te herplaatsen. [verweerder] zegt dat er na zijn boventalligverklaring nooit herplaatsingsgesprekken hebben plaatsgevonden, ook niet toen hij weer volledig was hersteld. [verzoeker] heeft dat in de UWV-procedure en in deze procedure weersproken, maar daar geen onderbouwing van overgelegd. Dat mocht wel van haar worden verwacht. De kantonrechter gaat er daarom vanuit dat die gesprekken niet hebben plaatsgevonden. Dat is kwalijk, temeer nu [verweerder] terecht wijst op een uitgebreid CV, waaruit blijkt dat hij in het verleden een breed scala aan financiële functies heeft verricht. [verzoeker] is wettelijk verplicht om te kijken naar de mogelijkheden voor herplaatsing en daarvoor de benodigde informatie te verzamelen. Zij kon zich daarbij niet blindstaren op het gebrek dat er volgens haar was aan passende functies in de zin van het sociaal plan. Het had op haar weg gelegen om [verweerder] ook vacatures voor te leggen van functies die binnen zijn kennisveld lagen of anderszins aansloten bij zijn ervaring, kennis en competenties, maar bijvoorbeeld net hoger of lager waren ingeschaald. Daartoe was zij op grond van het sociaal plan ook verplicht.<footnote-ref linkend="_24e97d7a-15b5-406a-9ee1-7135e03799dd" /> Nergens blijkt uit dat zij dat heeft gedaan. Het betoog van [verzoeker] dat dat komt omdat [verweerder] alleen interesse had in functies in de RG15-schaal, gaat niet op. Waarom [verzoeker] daarvan uit mocht gaan zonder         herplaatsingsgesprekken te voeren met [verweerder] heeft zij namelijk niet uitgelegd en bovendien heeft [verzoeker] tijdens de zitting erkend dat [verweerder] ook op een functie in de RG13-schaal heeft gesolliciteerd na zijn boventalligverklaring.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline italic">Conclusie: het ontbindingsverzoek van [verzoeker] wordt afgewezen</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>Uit de onderlinge samenhang van de hiervoor besproken redenen volgt dat er geen redelijke grond is voor ontbinding. Het ontbindingsverzoek van [verzoeker] wordt daarom afgewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="underline italic">
+            [verzoeker] moet de proceskosten van [verweerder] betalen</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>De proceskosten komen voor rekening van [verzoeker] , omdat [verzoeker] ongelijk krijgt. De proceskosten aan de zijde van [verweerder] worden begroot op € 1.009,00 (€ 865,00 aan salaris gemachtigde en € 144,00 aan nakosten), plus de kosten van betekening zoals vermeld in de beslissing.</para>
+      <para />
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">in het tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9</nr>
+      <para>
+        [verweerder] heeft een tegenverzoek ingediend tot toekenning van een billijke vergoeding voor het geval dat het verzoek van [verzoeker] tot ontbinding van de arbeidsovereenkomst wordt toegewezen. Aangezien het verzoek van [verzoeker] wordt afgewezen, is die voorwaarde niet vervuld. Het voorwaardelijke tegenverzoek wordt daarom niet beoordeeld. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">in het verzoek</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <para>wijst het verzoek tot ontbinding van de arbeidsovereenkomst af,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>veroordeelt [verzoeker] in de proceskosten van € 1.009,00, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met de kosten van betekening als [verzoeker] niet tijdig aan de veroordelingen voldoet en de beschikking daarna wordt betekend,</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>verklaart deze beschikking wat betreft de proceskostenveroordeling uitvoerbaar bij voorraad<footnote-ref linkend="_a9f304f3-dc30-4bf6-9f3e-2bdf0d29f7cd" />.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">in het voorwaardelijk tegenverzoek</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>verstaat dat het verzoek niet hoeft te worden beoordeeld. </para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. E.F.A. van Buitenen en in het openbaar uitgesproken door mr. Y.M. Vanwersch op 27 juli 2026.</para>
+        <para />
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <footnote id="_6c0fc5c6-e9a7-44ea-ba16-ec2d8a362cff" label="1">
+    <para> Artikel 7:669 lid 3 van het Burgerlijk Wetboek (hierna: BW).</para>
+  </footnote>
+  <footnote id="_49d22da4-94b3-402f-bcc6-22deb5619d64" label="2">
+    <para> Artikel 7:669 lid 3 onder a BW.</para>
+  </footnote>
+  <footnote id="_b598b505-2247-4f3a-93da-cd04af1c113d" label="3">
+    <para> Artikel 8 Ontslagregeling (hierna: Or).</para>
+  </footnote>
+  <footnote id="_63562fbf-fba1-4c52-a479-2b26d7d5d5b2" label="4">
+    <para> Artikel 11 en verder Or.</para>
+  </footnote>
+  <footnote id="_35d87cab-0319-48b3-a57a-a7b8ed999927" label="5">
+    <para> Artikel 7:669 lid 1 BW.</para>
+  </footnote>
+  <footnote id="_396fa1c6-4f15-4005-b078-7ce8d4c4b90d" label="6">
+    <para> Artikel 150 van het Wetboek van Burgerlijke Rechtsvordering.</para>
+  </footnote>
+  <footnote id="_0c56d2e4-4d06-49a4-adb1-f102392edbca" label="7">
+    <para> Zie artikel 7:670 lid 1 in samenhang met 7:671a lid 11 BW.</para>
+  </footnote>
+  <footnote id="_538b1478-29fd-4f75-b240-897c70c8b8a0" label="8">
+    <para> Artikel 13 Or. </para>
+  </footnote>
+  <footnote id="_bb089f48-1915-4ed6-b4a1-d2d47a5b7e7a" label="9">
+    <para> Hoge Raad 15 februari 2019, ECLI:NL:2019:229.</para>
+  </footnote>
+  <footnote id="_3995a2f3-383f-4626-9b80-bf97d9681db7" label="10">
+    <para> Artikel 12 lid 2 Or.</para>
+  </footnote>
+  <footnote id="_61e4a643-a816-4316-8aea-2c75981e4561" label="11">
+    <para> Artikel 4.1.1. van het sociaal plan.</para>
+  </footnote>
+  <footnote id="_24e97d7a-15b5-406a-9ee1-7135e03799dd" label="12">
+    <para> Artikel 4.4. van het sociaal plan.</para>
+  </footnote>
+  <footnote id="_a9f304f3-dc30-4bf6-9f3e-2bdf0d29f7cd" label="13">
+    <para> Uitvoerbaar bij voorraad betekent dat de veroordelingen in de beschikking uitgevoerd moeten worden, ook als eventueel in hoger beroep wordt gegaan.</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

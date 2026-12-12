@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:PHR:2023:92</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-06-06T16:33:36</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-01-20</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Parket_bij_de_Hoge_Raad" scheme="overheid.RechterlijkeMacht">Parket bij de Hoge Raad</dcterms:creator>
+      <dcterms:date rdfs:label="Datum genomen">2023-01-20</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">22/02862</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/conclusie">Conclusie</dcterms:type>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:HR:2023:559" psi:type="http://psi.rechtspraak.nl/conclusie" psi:aanleg="http://psi.rechtspraak.nl/latereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#gevolgd">Arrest Hoge Raad: ECLI:NL:HR:2023:559, Gevolgd</dcterms:relation>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>JAR 2023/128</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:PHR:2023:92">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:PHR:2023:92</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-02-10T10:47:57</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-02-10</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:PHR:2023:92 Parket bij de Hoge Raad , 20-01-2023 / 22/02862</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:PHR:2023:92:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Arbeidsrecht. Maatstaf uitzondering opzegverbod tijdens ziekte art. 7:671b lid 6 onderdeel a BW, waarin is bepaald dat de arbeidsovereenkomst ondanks de aanwezigheid van een opzegverbod kan worden ontbonden indien het ontbindingsverzoek een verband houdt met omstandigheden waarop dit opzegverbod betrekking heeft. Omvang stelplicht.</para>
+    </inhoudsindicatie>
+  <conclusie id="ECLI:NL:PHR:2023:92:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <conclusie.info>
+    <para />
+    <parablock>
+      <para>PROCUREUR-GENERAAL</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>BIJ DE</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>HOGE RAAD DER NEDERLANDEN</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Nummer	</emphasis>22/02862</para>
+      <para>
+        <emphasis role="bold">Zitting </emphasis>20 januari 2023</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>CONCLUSIE </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>R.H. de Bock</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>In de zaak</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        [werknemer]
+      </para>
+      <para>advocaat: mr. M.J. van Basten Batenburg</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Erasmus Universitair Medisch Centrum Rotterdam</para>
+      <para>advocaat: mr. S.F. Sagel</para>
+    </parablock>
+    <para />
+  </conclusie.info>
+  <section>
+    <title>
+      <nr>1</nr>Inleiding en samenvatting</title>
+    <parablock>
+      <para>Deze zaak gaat over de ontbinding van de arbeidsovereenkomst tussen een academisch ziekenhuis (hierna: werkgever) en een onderzoeker (hierna: werknemer). Enkele maanden nadat werknemer bij werkgever in dienst trad, zijn er tussen werknemer en werkgever conflicten ontstaan.</para>
+      <para>Werkgever heeft de kantonrechter verzocht de arbeidsovereenkomst te ontbinden op grond van een verstoorde arbeidsverhouding (art. 7:669 lid 3 onderdeel g BW). Ten tijde van het indienen van het ontbindingsverzoek was werknemer arbeidsongeschikt, zodat het opzegverbod tijdens ziekte (art. 7:670 lid 1 BW) in beginsel aan ontbinding van de arbeidsovereenkomst in de weg stond. De kantonrechter heeft de arbeidsovereenkomst desalniettemin ontbonden, omdat het ontbindingsverzoek naar het oordeel van de kantonrechter geen verband hield met de omstandigheden waarop dit opzegverbod betrekking heeft (art. 7:671b lid 6 onderdeel a BW). Het hof heeft de beschikking van de kantonrechter bekrachtigd. </para>
+      <para>In cassatie klaagt werknemer, in de kern genomen, dat het hof bij de toepassing van art. 7:671b lid 6 onderdeel a BW een onjuiste maatstaf heeft gehanteerd, die niet strookt met de ratio van deze bepaling, althans dat het hof zijn oordeel dat het ontbindingsverzoek geen verband houdt met de omstandigheden waarop het opzegverbod tijdens ziekte betrekking heeft, niet toereikend heeft gemotiveerd. </para>
+      <para>M.i. falen alle klachten. </para>
+    </parablock>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>Feiten</title>
+    <para>In cassatie kan van de volgende feiten worden uitgegaan, die grotendeels zijn ontleend aan rov. 6.1-6.28 van de beschikking van het hof Den Haag van 3 mei 2022.<footnote-ref linkend="_be687b7b-fab8-461f-aed1-f6fb5ad2f973" /></para>
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Werknemer, geboren in 1984, is per 1 november 2019 aangesteld bij werkgever in de functie van Wetenschappelijk Onderzoeker ten behoeve van het project “Evaluatie scenario onderwijs spoedzorg”. De aanstelling betrof een tijdelijke aanstelling voor de bepaalde tijd van drie jaar, dus tot en met 31 oktober 2022. De aanstelling van werknemer is met ingang van 1 januari 2020 omgezet in een arbeidsovereenkomst met werkgever, op grond van de Wet normalisering rechtspositie ambtenaren (WNRA). Op de aanstelling was de Cao UMC (hierna: de cao) van toepassing. Het salaris van werknemer bedroeg € 3.196,- bruto per maand plus € 489,25 netto per maand in het kader van “uitbetaling auto”.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>De functie van werknemer bestond uit het doen van onderzoek naar de effectiviteit van spoedzorgonderwijs aan huisartsen in opleiding (hierna: het onderzoek) met de bedoeling dat het onderzoek na drie jaar tot een promotie zou leiden. Het onderzoek vond plaats op basis van een samenwerkingsovereenkomst tussen de Huisartsenopleiding van werkgever en het onderwijscentrum Schola Medica. Schola Medica financierde het onderzoek.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>
+        [betrokkene 1] (hierna: [betrokkene 1] ) en [betrokkene 2] (hierna: [betrokkene 2] ) waren de projectleiders van het onderzoek. [betrokkene 1] was ook de direct leidinggevende van werknemer en [betrokkene 2] was de dagelijkse begeleider. [betrokkene 3] (hierna: [betrokkene 3] ) was de beoogd promotor van werknemer en [betrokkene 4] was de leidinggevende van [betrokkene 1] . Per 1 september 2020 is [betrokkene 1] niet meer werkzaam bij werkgever en heeft [betrokkene 5] (hierna: [betrokkene 5] ) de rol van projectleider van [betrokkene 1] overgenomen.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>Werknemer heeft bij aanvang van haar aanstelling een onderzoeksprotocol geschreven. Schola Medica en [betrokkene 2] hebben werknemer in februari 2020 verzocht het onderzoeksprotocol met Schola Medica te delen. Werknemer heeft dit geweigerd.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>Op 11 februari 2020 heeft werkgever het onderzoeksprotocol bij het NVMO Ethical Review Board (ERB) ingediend ter goedkeuring. Ook heeft werkgever het onderzoeksprotocol met Schola Medica gedeeld.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>Werknemer heeft in e-mails van 20 en 26 februari 2020 bij [betrokkene 4] haar bezwaren geuit tegen het gebruik van haar onderzoeksprotocol voor andere doeleinden, zoals het aanvragen van subsidie bij een innovatiefonds, en zij heeft geklaagd over [betrokkene 6] (hierna: [betrokkene 6] ), haar contactpersoon bij Schola Medica. Op enig moment heeft Schola Medica te kennen gegeven dat werknemer daar niet meer welkom was.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>Op 2 maart 2020 heeft werknemer aan [betrokkene 3] geschreven dat sprake was van schending van wetenschappelijke normen. Op 3 maart 2020 heeft een gesprek plaatsgevonden tussen werknemer, [betrokkene 3] en [betrokkene 1] over de door werknemer gestelde schendingen van de wetenschappelijke integriteit en het ontbreken van vertrouwen over en weer.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Op 31 maart 2020 heeft een gesprek plaatsgevonden tussen werknemer, [betrokkene 1] , [betrokkene 2] en [betrokkene 7] , de vertrouwenspersoon van werkgever, over het vertrouwen over en weer. Werknemer heeft naar aanleiding van dit gesprek de beschuldigingen van schending van de wetenschappelijke integriteit jegens werkgever ingetrokken. Ook heeft zij haar excuses aangeboden aan haar begeleiders, welke excuses zij hebben aanvaard.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <parablock>
+        <para>Op 9 april 2020 heeft werknemer [betrokkene 1] gemaild dat zij van [betrokkene 8] (P&amp;O adviseur, hierna: [betrokkene 8] ) heeft vernomen dat werkgever de arbeidsovereenkomst wilde ontbinden, ondanks de afspraak dat partijen zouden gaan werken aan herstel van het vertrouwen. Op 23 april 2020 vond hierover een gesprek plaats met werknemer, [betrokkene 1] , [betrokkene 4] en [betrokkene 8] . In het verslag van dit gesprek staat:</para>
+        <para>“[…] Uit een gesprek met [betrokkene 8] heeft [werknemer] vervolgens begrepen dat [betrokkene 3] , [betrokkene 4] en [betrokkene 1] het contract met haar wilden ontbinden. […] [betrokkene 4] vraagt aan [betrokkene 8] hier op te reageren. [betrokkene 8] antwoordt dat hij uitvoerig naar [werknemer] heeft geluisterd. Zijn rol is niet om op de inhoud van de werkzaamheden in te gaan, maar om te kijken hoe de situatie is, hoe de situatie moet worden en wat hiervoor nodig is. [betrokkene 8] heeft hierbij de mogelijkheden in volle breedte genoemd: van het hervatten van werkzaamheden of een andere functie tot het beëindigen van het dienstverband. [werknemer] heeft naar zijn mening hetgeen hij heeft gezegd uit zijn verband getrokken.</para>
+        <para>[…] De problemen begonnen in februari. [werknemer] verzocht om meer transparantie en hier werd naar haar mening geen gehoor aan gegeven. Hierdoor is bij [werknemer] een zelfbeschermingsmechanisme in werking getreden wat zich o.a. heeft geuit in het raadplegen van de Nederlandse gedragscodes integriteit. Dit heeft zich anders ontwikkeld dan zij had gedacht. Achteraf ziet zij in dat zij dit niet had moeten doen en hiermee het vertrouwen heeft geschaad. […]</para>
+        <para>
+          [werknemer] stelt zich open voor een onafhankelijke coach. […]”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>Vanaf 30 april 2020 hebben werknemer, [betrokkene 2] en [betrokkene 1] meermaals de voortgang van het onderzoek besproken. Op 26 mei 2020 heeft [betrokkene 1] aangekondigd dat hij werkgever ging verlaten.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <para>Werknemer heeft een werkdocument opgesteld voor het onderzoekstraject. [betrokkene 2] heeft zijn opmerkingen hierbij op 11 juni 2020 naar werknemer gestuurd, waarna werknemer op 11 juni 2020 weer op deze opmerkingen heeft gereageerd.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.12</nr>
+      <parablock>
+        <para>Op 4 juni 2020 heeft [betrokkene 1] een beoordelingsgesprek met werknemer gehouden. Werknemer heeft hiervoor een reflectieverslag geschreven waarin is vermeld:</para>
+        <para>“• Samenwerking: als ik terug blik dan kon ik problemen beter hebben aangepakt. Hiermee bedoel ik dat ik niet emotioneel moest hebben gereageerd maar in gesprek moest zijn gebleven met [betrokkene 1] . In het vervolg heb ik afgesproken om samen in gesprek te gaan met de begeleiders mocht ik weer tegen iets aanlopen en meer vertrouwen in hen te hebben.</para>
+        <para>• Vertrouwen: als ik terug blik merk ik op dat ik het vertrouwen heb geschaad in mijn begeleiders door hen te verwijten en te verwijzen naar de Nederlandse Gedragscode WI. Dit moest ik niet hebben gedaan en heb afgesproken om in het vervolg, mocht iets zich voordoen, met [betrokkene 1] en/of [betrokkene 4] in gesprek te gaan.</para>
+        <para>• Communicatie met begeleiders: als ik terug blik merk ik op dat ik impulsieve emails heb gestuurd. In het vervolg heb ik afgesproken met de begeleiders om dit niet meer te doen en om persoonlijk in gesprek te gaan i.p.v. per email. Ook heb ik een coach die mij op weg helpt met ‘effectief communiceren’. […]”</para>
+        <para>Het samenvattend eindoordeel was onvoldoende/matig. Werknemer heeft schriftelijk gereageerd op haar beoordeling.</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.13</nr>
+      <parablock>
+        <para>Op 25 juni 2020 heeft er een gesprek plaatsgevonden tussen werknemer, [betrokkene 1] , [betrokkene 4] en [betrokkene 8] . In het verslag van dit gesprek staat het volgende:</para>
+        <para>“Er zijn geleidelijk toch weer onprettige mailwisselingen ontstaan. Deze kosten veel tijd, zijn schadelijk voor de samenwerking en worden inhoudelijk soms als grensoverschrijdend ervaren. [betrokkene 2] wordt in de mailberichten op een onjuiste wijze aangesproken en [betrokkene 1] vindt dat deze situatie niet vol te houden en onwenselijk is. In de mailwisselingen valt [werknemer] [betrokkene 2] aan op zijn integriteit en wordt [betrokkene 2] door haar gediskwalificeerd als onderzoeksbegeleider en copromotor. Dit komt het onderzoek en de relatie niet ten goede. [betrokkene 2] vraagt zich nu af of hij door moet gaan met het onderzoek, omdat hij het zwaar vindt worden hoe [werknemer] op hem reageert. […]</para>
+        <para>[…]</para>
+        <para>Op de vraag van [betrokkene 8] of [werknemer] de situatie ervaart als een conflict tussen haar en [betrokkene 2] , antwoordt [werknemer] dat zij graag wil dat [betrokkene 2] vervangen wordt door een andere begeleider die de goede competenties heeft voor dit project.[…]”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.14</nr>
+      <parablock>
+        <para>Op 30 juni 2020 heeft een vervolgafspraak plaatsgevonden met werknemer, [betrokkene 1] , [betrokkene 2] , [betrokkene 4] en [betrokkene 8] . In het verslag hiervan staat het volgende:</para>
+        <para>“ [betrokkene 2] geeft aan vooruit te willen kijken en dat hij de wijze waarop [werknemer] hem aanspreekt niet meer accepteert, zijn grens is bereikt. [werknemer] benoemt de e-mail wisselingen met [betrokkene 2] en het feit dat zij niet op voorhand was ingelicht over het gesprek met Schola Medica. [betrokkene 2] wil hier graag op reageren, maar [werknemer] zegt dat het dan toch weer zelfverdediging wordt van [betrokkene 2] . [betrokkene 8] verzoekt [werknemer] dringend niet meer dit soort opmerkingen te maken. De ervaring van [betrokkene 2] is dat [werknemer] op de stoel van de begeleider gaat zitten en haar eigen gang gaat. In principe hoort een promovendus te doen wat een begeleider vraagt en indien nodig bij verschil van mening, kun je hierover in gesprek gaan met je begeleider. [betrokkene 2] vindt dat hij continue gediskwalificeerd wordt door werknemer. […] </para>
+        <para>
+          [betrokkene 2] noemt voor zichzelf een drietal voorwaarden om de samenwerking te kunnen continueren:</para>
+        <para>1. Er wordt niet meer respectloos en onprofessioneel gecommuniceerd (per e-mail).</para>
+        <para>2. Elke week is er overleg van een uur tussen [betrokkene 2] , [werknemer] en [betrokkene 1] . [werknemer] notuleert het gesprek en er worden afspraken gemaakt waarmee verder aan de slag wordt gegaan.</para>
+        <para>3. Het moet duidelijk zijn dat [betrokkene 2] de begeleider is en bepaalt hoe het onderzoek gaat. […]</para>
+        <para>[…] [werknemer] vraagt of [betrokkene 2] een time out opgelegd kan krijgen. [betrokkene 8] zegt dat [werknemer] dit niet bepaalt en vindt dit een kwalijke opmerking. [betrokkene 2] zegt dat voor hem nu écht de grens bereikt is en wil niet meer deelnemen aan het gesprek. […]”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.15</nr>
+      <para>Werknemer heeft zich op 1 juli 2020 ziek gemeld.<footnote-ref linkend="_1b74fa8e-fa72-4ec8-a3e3-2ddd09f2be14" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.16</nr>
+      <para>
+        [betrokkene 2] heeft het onderzoeksprotocol aangepast in overleg met Schola Medica. Werknemer heeft per e-mail van 30 juli 2020 bezwaren geuit tegen de aanpassingen en tegen de vermelding van [betrokkene 2] als projectbegeleider.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.17</nr>
+      <para>Op 14 september en 12 oktober 2020 hebben mediationgesprekken plaatsgevonden tussen werknemer en [betrokkene 2] .</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.18</nr>
+      <para>Op 15 oktober 2020 heeft werknemer aan [betrokkene 4] gemaild dat zij, na overleg met de Arboarts, wil beginnen met re-integratiewerkzaamheden waarbij zij nog geen contact hoeft te hebben met [betrokkene 2] . Ook heeft werknemer te kennen gegeven dat zij [betrokkene 2] niet wil als dagelijks begeleider. [betrokkene 4] heeft werknemer een aantal taken voorgesteld die zij alvast kan doen in overleg met de andere leden van het promotieteam/de projectgroep en heeft voorgesteld dat werknemer een afspraak maakt met [betrokkene 3] en [betrokkene 5] om verder te gaan met het onderzoek.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.19</nr>
+      <parablock>
+        <para>Werknemer heeft werkgever verzocht haar arbeidsovereenkomst aan te passen, in die zin dat de functie van werknemer die van Onderzoeker in Opleiding wordt, in plaats van Wetenschappelijk Onderzoeker. [betrokkene 4] heeft naar aanleiding van dit verzoek in zijn e-mail van 26 oktober 2020 geschreven:</para>
+        <para>“Ons uitgangspunt is in deze ook niet veranderd, in die zin dat wij [werknemer] altijd de mogelijkheid hebben willen bieden en welk bod nog steeds geldt, om met dit onderzoek te promoveren.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.20</nr>
+      <para>Op verzoek van werknemer heeft mediation plaatsgevonden over de door haar gewenste aanpassing van de arbeidsovereenkomst, maar dit mediationtraject heeft niet tot overeenstemming geleid.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.21</nr>
+      <para>
+        [betrokkene 4] heeft werknemer in e-mails van 2 en 5 november 2020 geschreven dat de mediation tussen haar en [betrokkene 2] zo snel mogelijk hervat moest worden en dat het van belang is dat het contact tussen werknemer en Schola Medica zou worden hersteld. [betrokkene 4] heeft werknemer aangeboden dat hij of [betrokkene 2] aanwezig zou zijn bij het eerste gesprek. Op 4 december 2020 heeft een gesprek plaatsgevonden tussen werknemer, [betrokkene 4] en de directeur van Schola Medica, waarbij werknemer en Schola Medica afspraken hebben gemaakt over de voorwaarden voor de herstart van de samenwerking.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.22</nr>
+      <para>Werknemer heeft in haar e-mail van 5 januari 2021 bij [betrokkene 4] bezwaren geuit over de wijzigingen die [betrokkene 2] heeft aangebracht aan het onderzoeksprotocol en over het feit dat [betrokkene 2] is opgenomen als projectleider. [betrokkene 2] stond niet in de cc van deze e-mail vermeld. [betrokkene 3] heeft werknemer in zijn e-mail van 9 januari 2021 geschreven dat hij haar wederom verzoekt [betrokkene 2] in de e-mails ‘mee te nemen’. In zijn e-mail van 11 januari 2021 heeft [betrokkene 4] aan werknemer te kennen gegeven dat hij wil dat de mediation met [betrokkene 2] op korte termijn wordt afgerond.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.23</nr>
+      <para>Werknemer heeft op 15 januari 2021 een brief gestuurd aan werkgever met als titel “Bezwaarschrift”. In deze brief heeft werknemer bezwaren geuit over de wijzigingen die [betrokkene 2] heeft aangebracht in het onderzoeksprotocol, die volgens haar incorrect zijn en in strijd met de VSNU-regelgeving. [betrokkene 2] heeft in zijn e-mail van 26 januari 2021 gereageerd op de brief van werknemer. Ook heeft op 26 januari 2021 een gesprek plaatsgevonden met werknemer, [betrokkene 3] , [betrokkene 4] en [betrokkene 2] , over de bezwaren van werknemer en de reactie van [betrokkene 2] daarop. Naar aanleiding van de (concept)notulen van werknemer heeft [betrokkene 3] in zijn e-mail aan werknemer van 14 februari 2021 geschreven dat veel zaken niet correct in de notulen zijn weergegeven en dat de wijze waarop werknemer de notulen heeft geschreven, inclusief de benadering van stafleden van de afdeling, hem zorgen baart voor de toekomstige samenwerking.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.24</nr>
+      <para>
+        [betrokkene 4] heeft werknemer per e-mail van 12 februari 2021 geschreven dat zij ondanks meerdere verzoeken nog niet had gereageerd op zijn verzoek een afspraak met [betrokkene 2] en de mediator te maken en dat hij dit een onwenselijke situatie vond. De mediator heeft de mediation tussen werknemer en [betrokkene 2] op 12 februari 2021 beëindigd.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.25</nr>
+      <para>Op 15 februari 2021 heeft werknemer zich ziek gemeld.<footnote-ref linkend="_afecfea2-b298-42e0-a00d-157c7dc095eb" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.26</nr>
+      <para>
+        [betrokkene 2] heeft op 16 februari 2021 een klacht ingediend over de manier waarop werknemer hem bejegende.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.27</nr>
+      <para>In hun brief van 23 februari 2021 aan werknemer hebben [betrokkene 4] en [betrokkene 3] aangekondigd dat werkgever de arbeidsovereenkomst met werknemer wenste te beëindigen en hebben zij werknemer op grond van artikel 7.3.9 van de cao per direct buitengewoon verlof verleend.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.28</nr>
+      <para>De kantonrechter van de rechtbank Rotterdam heeft bij vonnis van 9 juli 2021 geoordeeld over de vorderingen van werknemer, die (in de kern) waren gebaseerd op haar stelling dat werkgever haar opzettelijk een onjuiste aanstelling had gegeven. Volgens werknemer had zij vanaf datum indiensttreding recht op een OiO-arbeidsovereenkomst, omdat haar door werkgever was voorgespiegeld dat het zou gaan om een aanstelling als OiO. De vorderingen van werknemer zijn afgewezen. Er is geen hoger beroep ingesteld.<footnote-ref linkend="_16ab0917-ba75-44a6-b548-fccd307f8932" /></para>
+    </paragroup>
+  </section>
+  <section role="procesverloop">
+    <title>
+      <nr>3</nr>Procesverloop</title>
+    <paragroup>
+      <nr>3.1</nr>
+      <para>In eerste aanleg heeft werkgever verzocht de arbeidsovereenkomst met werknemer op de kortst mogelijke termijn te ontbinden op grond van een duurzaam verstoorde arbeidsverhouding en te bepalen dat de ontbinding het gevolg is van ernstig verwijtbaar handelen van werknemer.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>Werknemer heeft in haar (deels voorwaardelijke) tegenverzoek primair verzocht het ontbindingsverzoek af te wijzen en subsidiair om werkgever te veroordelen aan haar een transitievergoeding en een billijke vergoeding te betalen. Verder heeft werknemer diverse nevenverzoeken gedaan, die in hoger beroep en cassatie niet langer aan de orde zijn.<footnote-ref linkend="_e19afd7d-06a4-4784-9d03-c6e3f173f3cc" /> Tot slot heeft werknemer verzocht om werkgever te veroordelen in de proceskosten (inclusief nakosten) en buitengerechtelijke incassokosten, te vermeerderen met wettelijke rente.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>De kantonrechter van de rechtbank Rotterdam heeft bij beschikking van 6 juli 2021 de arbeidsovereenkomst met ingang van 1 september 2021 ontbonden op grond van een verstoorde arbeidsverhouding (art. 7:669 lid 3 sub g BW), werkgever veroordeeld een transitievergoeding van € 2.112,51 bruto aan werknemer te betalen en werknemer in de proceskosten veroordeeld.<footnote-ref linkend="_1b2e8d81-3218-49f0-a32c-032a7f262e4d" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>In hoger beroep heeft werknemer (samengevat) verzocht de bestreden beschikking te vernietigen en primair (i) de arbeidsovereenkomst te herstellen met ingang van 1 september 2021, (ii) werkgever te veroordelen tot betaling van loon c.a. met ingang van die datum, te verhogen met wettelijke rente en wettelijke verhoging, en onder verstrekking van correcte salarisstroken, subsidiair (iii) werkgever te veroordelen tot betaling van een billijke vergoeding en primair en subsidiair (iv) werkgever te veroordelen in de proceskosten (inclusief nakosten) en buitengerechtelijke incassokosten, te vermeerderen met wettelijke rente. Werknemer heeft hiertoe mede aangevoerd dat het opzegverbod tijdens ziekte van art. 7:670 lid 1 BW van toepassing is en aan ontbinding van de arbeidsovereenkomst in de weg staat. Voorts betoogde werknemer in hoger beroep dat geen sprake was van een zodanig verstoorde arbeidsverhouding dat van werkgever in redelijkheid niet kan worden gevergd deze te laten voortduren en dat herplaatsing van werknemer wel degelijk in de rede lag.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>Werkgever heeft in hoger beroep (samengevat) verzocht om primair het verzoek tot herstel van de arbeidsovereenkomst af te wijzen, en indien dit verzoek wordt toegewezen daaraan een aantal voorwaarden te verbinden. Subsidiair heeft werkgever verzocht om een billijke vergoeding af te wijzen, dan wel de verzochte vergoeding te matigen en primair en subsidiair werknemer te veroordelen in de proceskosten van het hoger beroep.</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Bij beschikking van 3 mei 2022 heeft het hof Den Haag de beschikking van de kantonrechter bekrachtigd. Het hof heeft daartoe – kort samengevat en voor zover in cassatie relevant – overwogen dat het opzegverbod tijdens ziekte vanwege het bepaalde in art. 7:671b lid 6 onderdeel a BW, niet van toepassing is (rov. 13-16).<footnote-ref linkend="_01e764ae-01c8-4423-9e93-a0229507e28e" /> Het hof is met de kantonrechter van oordeel dat sprake is van een zodanig verstoorde arbeidsverhouding dat van werkgever in redelijkheid niet kan worden gevergd om de arbeidsovereenkomst te laten voortduren (rov. 17-24)<footnote-ref linkend="_20c9091a-11fd-4a0f-b995-0bead1d51ed8" /> en dat herplaatsing van werknemer niet in de rede ligt (rov. 25-29).</para>
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>Werknemer heeft tijdig cassatieberoep ingesteld.<footnote-ref linkend="_c614db4b-c6a8-44b7-be2c-15d504fc8e4c" /> Werkgever heeft een verweerschrift ingediend waarin is geconcludeerd tot verwerping van het cassatieberoep. </para>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Juridisch kader</title>
+    <paragroup>
+      <nr>4.1</nr>
+      <parablock>
+        <para>De voorliggende procedure draait in de kern om de vraag of het hof terecht heeft geoordeeld dat het opzegverbod tijdens ziekte niet van toepassing is, omdat het ontbindingsverzoek van werkgever geen verband houdt met de omstandigheden waarop het opzegverbod tijdens ziekte betrekking heeft. In dit kader is het volgende van belang. </para>
+        <para>
+          <emphasis role="italic">Inleiding: opzegverboden in de ontbindingsprocedure  </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>Art. 7:671b lid 2 BW bepaalt dat de kantonrechter een verzoek tot ontbinding van de arbeidsovereenkomst slechts kan inwilligen wanneer er geen opzegverboden gelden als bedoeld in art. 7:670 BW, of met deze opzegverboden naar aard en strekking vergelijkbare opzegverboden in een ander wettelijk voorschrift. Is dit wel het geval, dan is ontbinding van de arbeidsovereenkomst op grond van art. 7:671b lid 6 onderdeel a BW alsnog mogelijk indien het ontbindingsverzoek geen verband houdt met de omstandigheden waarop het betreffende opzegverbod betrekking heeft. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>In de huidige wettelijke regeling werken de opzegverboden derhalve door in de ontbindingsprocedure. Daarmee zijn de opzegverboden feitelijk ook ‘ontbindingsverboden’.<footnote-ref linkend="_aa01031b-7d7c-4703-b564-ac18c2de8df2" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>Vóór de inwerkingtreding van de Wwz was dat anders. De opzegverboden hadden toen slechts ‘reflexwerking’ in de ontbindingsprocedure; sinds de inwerkingtreding van de Wet Flexibiliteit en Zekerheid (Wfz) in 1999 moest de rechter ‘zich ervan vergewissen’ of het ontbindingsverzoek verband houdt met het bestaan van een opzegverbod (art. 7:685 lid 1 BW (oud), zie verder hierna onder 4.11). </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <parablock>
+        <para>Maar ook voor de invoering van de vergewisplicht in de Wfz waren de opzegverboden niet zonder betekenis voor de ontbindingsprocedure. Zo is bij de invoering van het in 1954 ingevoerde opzegverbod tijdens ziekte (art. 1639h lid 2 BW (oud)<footnote-ref linkend="_09d0c715-3b1e-4aff-9eca-59e02dd817d3" />) in de parlementaire geschiedenis opgemerkt dat ontbinding van de arbeidsovereenkomst ondanks de aanwezigheid van dit opzegverbod weliswaar mogelijk was, maar dat:<footnote-ref linkend="_14a5d01f-b0c9-4338-9042-af85df4cd612" /></para>
+        <para>“ (…) het niet zeer waarschijnlijk te achten [is] dat, wanneer de wet uitdrukkelijk voorschrijft dat aan een arbeider tijdens zijn ziekte gedurende een bepaalde termijn geen ontslag mag worden verleend, de rechter diezelfde ziekte zou beschouwen als een gewichtige reden tot ontbinding. En het opnemen van ziekte onder de voorbeelden der gewichtige redenen die tot ontslag mogen leiden, terwijl dezelfde wet een ontslagverbod ingeval van ziekte inhoudt, acht de ondergetekende een weinig fraaie methode van wetgeven. Dan is de bescherming die aan de zieke arbeider wordt verleend te vergelijken met een dode mus.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <parablock>
+        <para>Al bij de invoering van het opzegverbod tijdens ziekte werd er dus vanuit gegaan dat de rechter daarmee in de ontbindingsprocedure rekening moest houden.<footnote-ref linkend="_c2c1da13-1ea8-4d47-b13a-68a9bacaf387" /></para>
+        <para>
+          <emphasis role="italic">De eerste wettelijke vergewisplicht: art. 21 lid 5 WOR (oud)</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <parablock>
+        <para>De eerste wettelijke vergewisplicht zag alleen op het opzegverbod voor (kandidaat-)leden van de ondernemingsraad. Sinds 1982 was in de Wet op de Ondernemingsraden (WOR) opgenomen (mijn onderstreping):<footnote-ref linkend="_9c29f2ee-8985-42e3-ac39-9f7717df7511" /></para>
+        <para>
+          <emphasis role="bold">“Art. 21 lid 5 WOR (oud):</emphasis>
+        </para>
+        <para>Het tweede tot en met vierde lid laten onverlet de bevoegdheid van de ondernemer om de kantonrechter te verzoeken de arbeidsovereenkomst wegens gewichtige redenen te ontbinden. De Kantonrechter kan dit verzoek slechts inwilligen, <emphasis role="underline">indien het hem aannemelijk voorkomt dat het verzoek geen verband houdt met</emphasis> de plaatsing van de betrokkene op de kandidatenlijst of met het lidmaatschap van de betrokkene van de ondernemingsraad of van een commissie van die raad.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <parablock>
+        <para>In de memorie van antwoord is over deze vergewisplicht opgemerkt dat de kantonrechter de arbeidsovereenkomst met een OR-lid ondanks het opzegverbod kan ontbinden, maar dat dit opzegverbod en de daaraan verbonden bescherming in de ontbindingsprocedure niet zonder betekenis zal zijn (mijn onderstrepingen):<footnote-ref linkend="_6ca29953-4f6a-44b1-887c-16c4f07175a7" /></para>
+        <para>“Juist gezien het ontslagverbod, zal de kantonrechter naar onze mening <emphasis role="underline">uiterst terughoudend</emphasis> zijn bij het op verzoek van de ondernemer ontbonden verklaren van de arbeidsovereenkomst met een ondernemingsraadslid. Aan de gewichtige redenen zullen daarom <emphasis role="underline">extra zware eisen</emphasis> gesteld moeten worden, ten einde te voorkomen dat deze procedure het ontslagverbod zou ontkrachten. Wij gaan er derhalve van uit dat de kantonrechter in zo'n geval de arbeidsovereenkomst op verzoek van de ondernemer niet ontbonden zal kunnen verklaren op grond van veranderingen in de omstandigheden als deze veranderde omstandigheden verband houden met het ondernemingsraadlidmaatschap van de betrokken werknemer.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.9</nr>
+      <parablock>
+        <para>Om te voorkomen dat het OR-opzegverbod aan betekenis zou verliezen, moest de kantonrechter bij het toekennen van een ontbindingsverzoek dus <emphasis role="italic">‘uiterst terughoudend’</emphasis> zijn en <emphasis role="italic">‘extra zware eisen’</emphasis> aan de gewichtige redenen voor ontbinding stellen. Ontbinding van de arbeidsovereenkomst op grond van veranderingen in de omstandigheden werd in elk geval niet mogelijk geacht wanneer die veranderde omstandigheden <emphasis role="italic">verband</emphasis> hielden met het OR-lidmaatschap van de betrokken werknemer.<footnote-ref linkend="_4a928271-0b06-416b-942c-b5dae2b4976a" /> Indien het OR-lid zou stellen dat dit verband wel aanwezig was, dan was het aan de werkgever om aannemelijk te maken dat dit <emphasis role="italic">niet</emphasis> het geval was:<footnote-ref linkend="_e59255c0-1c36-41ec-8b7e-0f67adc7b937" /></para>
+        <para>“Wanneer het betrokken ondernemingsraadlid zich erop beroept dat het verzoek van de ondernemer wèl verband houdt met zijn ondernemingsraadlidmaatschap, zal de ondernemer- naar analogie van artikel 21, derde lid - de kantonrechter aannemelijk moeten maken dat dit niet het geval is. Slaagt hij daarin niet, dan zal de kantonrechter ons inziens het verzoek van de ondernemer afwijzen.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.10</nr>
+      <parablock>
+        <para>Bij de parlementaire behandeling van deze bepaling is niet uitdrukkelijk stilgestaan bij de vraag of <emphasis role="italic">ieder </emphasis>verband tussen het ontbindingsverzoek en het opzegverbod zonder meer meebracht dat de kantonrechter niet aan ontbinding van de arbeidsovereenkomst kon toekomen.<footnote-ref linkend="_2a99e8f8-f853-4ac2-915c-13b799018454" /></para>
+        <para>
+          <emphasis role="italic">De vergewisplicht in art. 7:685 lid 1 BW (oud) </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.11</nr>
+      <parablock>
+        <para>De vergewisplicht van art. 21 lid 5 WOR is in 1999 komen te vervallen. Met de inwerkingtreding van de Wfz is deze namelijk vervangen door een wettelijke vergewisplicht voor álle opzegverboden (mijn onderstrepingen):<footnote-ref linkend="_ec926341-2175-4de9-b699-0bcda683bb09" /></para>
+        <para>
+          <emphasis role="bold">“Art. 7:685 lid 1 BW (oud):</emphasis>
+        </para>
+        <para>Ieder der partijen is te allen tijde bevoegd zich tot de kantonrechter te wenden met het verzoek de arbeidsovereenkomst wegens gewichtige redenen te ontbinden. Elk beding waarbij deze bevoegdheid wordt uitgesloten of beperkt, is nietig. <emphasis role="underline">De kantonrechter kan het verzoek slechts inwilligen indien hij zich ervan heeft vergewist of het verzoek verband houdt met het bestaan van een opzegverbod als bedoeld in de artikelen</emphasis> 647, 648, 670 en 670a of enig ander verbod tot opzegging van de arbeidsovereenkomst.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.12</nr>
+      <parablock>
+        <para>Deze vergewisplicht is geïntroduceerd bij amendement van kamerlid Wolffensperger, die het amendement als volgt toelichtte (mijn onderstreping):<footnote-ref linkend="_4b2a6083-ce40-414e-8789-a4b1c1e7c12d" /></para>
+        <para>“Het is wenselijk te bepalen dat de kantonrechter, bij het beoordelen van een verzoek van een werkgever tot ontbinding van de arbeidsovereenkomst wegens gewichtige redenen, <emphasis role="underline">rekening houdt met de strekking van de opzegverboden</emphasis>.”</para>
+        <para>In de memorie van toelichting van de Wfz is onder verwijzing naar het amendement van Wolffensperger herhaald dat de vergewisplicht meebrengt dat de kantonrechter bij de beoordeling van het ontbindingsverzoek <emphasis role="italic">‘rekening houdt’ </emphasis>met de strekking van de opzegverboden.<footnote-ref linkend="_be9fdad1-37f8-45a6-903d-3adbe7223637" /></para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.13</nr>
+      <parablock>
+        <para>Verder is in de parlementaire geschiedenis te lezen dat de vergewisplicht de kantonrechter verplicht te onderzoeken of het ontbindingsverzoek verband houdt met een opzegverbod (mijn onderstrepingen):<footnote-ref linkend="_65b8e0c6-391f-46d8-92d1-5d7c953ac015" /></para>
+        <para>“De voorgestelde bepaling verplicht de kantonrechter te onderzoeken of het ontbindingsverzoek verband houdt met een opzegverbod. (…) Indien de kantonrechter verband aanwezig acht tussen het voorgenomen ontslag van een werknemer en diens lidmaatschap van de ondernemingsraad, zal hij zoals ook door de praktijk bevestigd wordt het verzoek terughoudend beoordelen. <emphasis role="underline">De door de werkgever als gewichtige redenen aangevoerde omstandigheden zullen zeer kritisch worden getoetst. Aan de gewichtige redenen zullen dan ook extra zware eisen gesteld moeten worden teneinde te voorkomen dat deze procedure het opzegverbod zou ontkrachten</emphasis>.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.14</nr>
+      <para>Uit deze toelichting blijkt dat een opzegverbod niet per definitie in de weg staat aan een ontslag wegens gewichtige redenen (zoals dat destijds in de wet was geregeld), maar dat de rechter zeer kritisch zal moeten toetsen of niet toch sprake is van een verband tussen het ontbindingsverzoek en het toepasselijke opzegverbod. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.15</nr>
+      <parablock>
+        <para>Ditzelfde komt ook naar voren in de volgende passage uit de nadere memorie van antwoord bij de Wfz:<footnote-ref linkend="_1be2fdb9-3ac6-46d8-a173-0a5210e34269" /></para>
+        <para>“Het voorstel van de PvdA-fractie houdt evenals de huidige formulering de opdracht aan de kantonrechter in om bij elk verzoek om ontbinding van een arbeidsovereenkomst zich ervan te vergewissen of het verzoek verband houdt met een opzegverbod. Is daarvan sprake, dan zal de kantonrechter onzes inziens het verzoek van de werkgever afwijzen tenzij er andere omstandigheden zich voordoen die gewichtige redenen vormen voor de ontbinding van de arbeidsovereenkomst.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.16</nr>
+      <parablock>
+        <para>Ook als er een opzegverbod gold, bleef ontbinding van de arbeidsovereenkomst door de kantonrechter wegens gewichtige redenen dus mogelijk.</para>
+        <para>
+          <emphasis role="italic">Kritiek op de vergewisplicht bij de parlementaire behandeling van art. 7:685 lid 1 BW (oud) </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.17</nr>
+      <parablock>
+        <para>De voorgestelde vergewisplicht is bij de parlementaire behandeling van de Wfz niet vrij van kritiek gebleven. Zo adviseerde de Raad van State tegen het opnemen van de vergewisplicht, onder meer omdat de voorgestelde bepaling de indruk zou wekken dat de kantonrechter in het geheel niet tot ontbinding van de arbeidsovereenkomst zou kunnen overgaan indien er een verband tussen het ontbindingsverzoek en het opzegverbod bestond.<footnote-ref linkend="_494e105f-2c83-40fd-882b-c6ccd48555d3" /> Dit paste niet bij de door de wetgever beoogde flexibilisering van het arbeidsrecht, aldus de Raad van State:<footnote-ref linkend="_b811b9d5-e094-4002-80e2-c67396f65cad" /></para>
+        <para>“Indien daartoe gronden zijn, is de kantonrechter vrij (en dient dit ook te zijn) om de verzochte ontbinding uit te spreken ondanks het bestaan van een opzegverbod. De Raad ziet voorts niet in hoe een verschuiving naar een systeem waarbij de werkgever in alle gevallen, dus ook wanneer de werknemer geen beroep op een opzegverbod doet, zal moeten aangeven dat het verzoek geen verband houdt met een opzegverbod, past in een systeem waarbij flexibilisering van het ontslagrecht uitgangspunt is.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.18</nr>
+      <para>Verder merkte de Raad van State op dat de voorgestelde vergewisplicht veel strikter was dan de tekst van het amendement van Wolffensperger. In de toelichting op dit amendement was immers vermeld dat de kantonrechter (slechts) <emphasis role="italic">‘rekening houdt’</emphasis> met de strekking van de opzegverboden, terwijl uit de voorgestelde wettekst volgde dat een ontbindingsverzoek <emphasis role="italic">enkel</emphasis> kan worden ingewilligd indien de kantonrechter zich ervan heeft vergewist of het verzoek verband houdt met een opzegverbod. Volgens de Raad van State moesten de tekst en toelichting op dit punt met elkaar in overeenstemming worden gebracht.<footnote-ref linkend="_068ea13f-e397-4552-a8c8-dd56eb7efafb" /> Ook leden van de PvdA-fractie waren kritisch op de <emphasis role="italic">‘vage formulering’</emphasis> die in art. 7:685 lid 1 BW (oud) werd gehanteerd met de zinsnede <emphasis role="italic">‘zich ervan vergewissen of’. </emphasis>Volgens de leden van de PvdA-fractie klonk de formulering, <emphasis role="italic">‘indien deze formulering al goed Nederlands is’, ‘rijkelijk vaag in de oren’.</emphasis><footnote-ref linkend="_ed9c8d4f-e866-4e4b-bcf1-18c634edb83f" /> Leden van de CDA-fractie vroegen zich af of de wetgever niet <emphasis role="italic">‘concreter en dus duidelijker dient te zijn, zulks ter wille van de praktijk’.</emphasis><footnote-ref linkend="_23a83d8b-87de-4b15-80bd-1147220b67e2" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.19</nr>
+      <parablock>
+        <para>Aan deze bezwaren is geen gehoor gegeven. Benadrukt werd dat de uitleg van art. 7:685 lid 1 BW (oud) aansluit bij de toelichting bij het amendement van Wolffensperger. De tekst van art. 7:685 lid 1 BW (oud) zou volgens de regering ook niet voor een striktere uitleg vatbaar zijn.<footnote-ref linkend="_5ac7cb0b-93c4-4a92-b18c-bdb14a734866" /></para>
+        <para>
+          <emphasis role="italic">Ambtshalve uitvoering vergewisplicht </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.20</nr>
+      <parablock>
+        <para>Uit de wetsgeschiedenis blijkt verder dat de vergewisplicht van art. 7:685 lid 1 BW (oud) vergt dat de rechter ambtshalve nagaat of er een ontslagverbod geldt:<footnote-ref linkend="_55b3c50c-8f4f-49b3-8dfe-3de490fc2d1b" /></para>
+        <para>“Het opnemen van de voorgestelde bepaling in artikel 685 is naar ons oordeel een opdracht aan de in beginsel lijdelijke kantonrechter om bij elk verzoek om ontbinding van een arbeidsovereenkomst zich eigener beweging ervan te vergewissen of voor de betrokken werknemer een ontslagverbod geldt. Of de werknemer hier al dan niet een beroep op doet is derhalve niet relevant. Wel zal de rechter het al dan niet beroep doen op een toepasselijk ontslagverbod in zijn beslissing kunnen laten meewegen.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.21</nr>
+      <parablock>
+        <para>In de Aanbevelingen van de Kring van Kantonrechters was opgenomen dat in ieder geval aan de vergewisplicht is voldaan wanneer beide partijen mededelen dat het verzoek geen verband houdt met het bestaan van enig opzegverbod. Wordt het verband door minstens één partij gesteld, dan is er in beginsel voldoende aanleiding om een mondelinge behandeling te houden en hier onderzoek naar te doen.<footnote-ref linkend="_d3f2952a-721b-4645-a73a-ea98869bf03a" /></para>
+        <para>
+          <emphasis role="italic">Ontbinding bij opzegverbod tijdens ziekte onder de Wwz</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.22</nr>
+      <parablock>
+        <para>De Wwz heeft een strakkere regeling gegeven van de opzegverboden. In de wet is gedetailleerd geregeld wanneer opzegging of ontbinding van de arbeidsovereenkomst (toch) mogelijk is, ook al geldt er een opzegverbod. Daarmee is sprake van een uitputtende regeling van de werking van de opzegverboden en de uitzonderingen die daarop gelden.</para>
+        <para>
+          <emphasis role="italic">Tijdens-opzegverboden en wegens-opzegverboden</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.23</nr>
+      <para>De Wwz kent een onderscheid tussen ‘tijdens’-verboden en ‘wegens’-opzegverboden.<footnote-ref linkend="_02b63716-8863-4d2b-b0f8-978460d9cb51" /> De leden 1 tot en met 4 en lid 10 van art. 7:670 BW bevatten de ‘tijdens’-opzegverboden: het opzegverbod tijdens (arbeids)ongeschiktheid wegens ziekte (lid 1), zwangerschap (lid 2), militaire dienst (lid 3) en het (kandidaat-)lidmaatschap van de ondernemingsraad (lid 4 en lid 10). De resterende opzegverboden van art. 7:670 BW (leden 5 tot en met 9) zijn ‘wegens’-opzegverboden, zoals het lidmaatschap van een vakbond of het gebruik maken van bepaalde verlofrechten.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.24</nr>
+      <parablock>
+        <para>Het verschil tussen de ‘tijdens’- en ‘wegens’-opzegverboden is dat bij een ‘tijdens’-verbod de arbeidsovereenkomst in beginsel ook niet kan worden opgezegd wegens een andere grond. Bij een ‘wegens’-verbod mag alleen niet vanwege de specifieke reden worden opgezegd, maar wel om een andere reden. De ‘tijdens-opzegverboden’ hebben dus een absoluut karakter, zo is in de memorie van toelichting te lezen.<footnote-ref linkend="_ee5f8113-a601-4c38-ba03-819eb5176d94" /></para>
+        <para>
+          <emphasis role="italic">Doorwerking opzegverboden in ontbindingsprocedure</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.25</nr>
+      <parablock>
+        <para>In art. 7:671b lid 2 BW is bepaald dat de kantonrechter een ontbindingsverzoek slechts kan inwilligen wanneer er geen opzegverboden gelden. Zoals gezegd, is daarmee feitelijk sprake van ‘ontbindingsverboden’. </para>
+        <para>
+          <emphasis role="italic">Uitzondering voor de tijdens-opzegverboden: geen verband</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.26</nr>
+      <parablock>
+        <para>In art. 7:671b lid 6 onderdeel a BW is bepaald dat de kantonrechter de arbeidsovereenkomst ondanks de aanwezigheid van een opzegverbod kan ontbinden, indien het verzoek geen verband houdt met de omstandigheden waarop dit opzegverbod betrekking heeft:</para>
+        <para>
+          <emphasis role="bold">“Art. 7:671b lid 6 onderdeel a BW</emphasis>
+        </para>
+        <para>Indien de werkgever de ontbinding verzoekt op grond van artikel 669, lid 3, onderdelen b tot en met i, en een opzegverbod als bedoeld in artikel 670, leden 1 tot en met 4 en 10, of een met deze opzegverboden naar aard en strekking vergelijkbaar opzegverbod in een ander wettelijk voorschrift geldt, kan de kantonrechter, in afwijking van lid 2, het verzoek om ontbinding inwilligen, indien:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>a. het verzoek geen verband houdt met omstandigheden waarop die opzegverboden betrekking hebben; (…).”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.27</nr>
+      <para>De uitzonderingsbepaling van art. 7:671b lid 6 BW geldt alleen voor de ‘tijdens’-opzegverboden, zo blijkt uit de verwijzing naar de leden 1 tot en met 4 en 10 en de met aard en strekking vergelijkbare opzegverboden uit andere wettelijke voorschriften. Deze beperking valt goed te begrijpen, want als zich een ‘wegens’-opzegverbod voordoet is beëindiging wegens andere omstandigheden reeds mogelijk en bestaat aan deze uitzondering dus geen behoefte. Bovendien geldt de uitzondering alleen als het ontbindingsverzoek gebaseerd is op de gronden b t/m i van art. 7:669 lid 3 BW. Een ontbindingsverzoek dat gebaseerd is op bedrijfseconomische omstandigheden (a-grond) valt daarmee buiten het bereik van de uitzonderingsbepaling. Die ontslaggrond is hier uitgezonderd, omdat dan de gedetailleerde uitzonderingsregeling geldt van art. 7:670a lid 2 sub d en lid 3 en 4 BW.<footnote-ref linkend="_6d38ce39-bebf-4149-a54a-4eb570ce1a00" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.28</nr>
+      <parablock>
+        <para>Over de uitleg en toepassing van het in art. 7:671b lid 6 onderdeel a BW genoemde <emphasis role="italic">‘verband’</emphasis> heeft de wetgever zich slechts in beperkte mate uitgelaten. In de memorie van toelichting is hierover het volgende te lezen:<footnote-ref linkend="_9eb2cefa-1e81-4c60-b409-8be9b72dd1d4" /></para>
+        <para>“(...) In de wet wordt aangegeven in welke gevallen, bij een redelijke grond voor ontslag, ondanks het bestaan van een opzegverbod de kantonrechter de arbeidsovereenkomst toch kan ontbinden. Dat is het geval als het ontbindingsverzoek geen verband houdt met de omstandigheid waar het opzegverbod op ziet. Indien er bijvoorbeeld sprake is van een verstoorde arbeidsverhouding tussen een werkgever en een werknemer die lid is van de ondernemingsraad, kan de arbeidsovereenkomst toch worden ontbonden, mits die verstoorde arbeidsverhouding geen verband houdt met het feit dat die werknemer ondernemingsraadslid is. Dat spreekt ook voor zich. Als het verzoek daar wel mee verband houdt en de rechter de arbeidsovereenkomst desondanks zou kunnen ontbinden, dan wordt het opzegverbod in feite een loze bepaling. (...)”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.29</nr>
+      <parablock>
+        <para>De parlementaire geschiedenis van de Wwz bevat geen verdere toelichting op de vraag wanneer het verzoek <emphasis role="italic">‘geen verband houdt met omstandigheden waarop die opzegverboden betrekking hebben’.</emphasis> Wel vermeldt de memorie van toelichting uitdrukkelijk dat art. 7:671b lid 6 onderdeel a BW de opvolger van art. 7:685 lid 1 BW (oud) is, dat de vergewisplicht bevatte.<footnote-ref linkend="_639ce77c-5942-4b58-95a7-b996b53f7ce2" /></para>
+        <para>
+          <emphasis role="italic">Kritiek op de vergewisplicht in de literatuur (pre-Wwz)</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.30</nr>
+      <para>Zoals hiervoor is besproken, bestond reeds bij de parlementaire behandeling van de Wfz kritiek op de vergewisplicht van art. 7:685 lid 1 BW (oud).<footnote-ref linkend="_2c700adf-d897-455c-8d6c-e6890fc60600" /> Ook in de literatuur was de bepaling onderwerp van kritiek.<footnote-ref linkend="_876122a0-8352-4381-a47d-e50b164c33df" /> Zo is door verschillende auteurs gesignaleerd dat de vergewisplicht in de feitenrechtspraak op verschillende manieren wordt uitgelegd. Ook bestaat er discussie over de vraag hoe het <emphasis role="italic">‘verband’-</emphasis>criterium in de vergewisplicht moet worden uitgelegd.<footnote-ref linkend="_443db38f-a6fb-4b8e-aff7-d86579ece8dc" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.31</nr>
+      <para>Hoewel uit de wetsgeschiedenis niet blijkt dat de wetgever met de introductie van art. 7:671b lid 6 onderdeel a BW een inhoudelijke wijziging ten opzichte van art. 7:685 lid 1 BW (oud) heeft beoogd, is het niettemin van belang een onderscheid te maken tussen de literatuur van vóór en van na de inwerkingtreding van de Wwz. Door verschillende ingrijpende wijzigingen in het ontslagrecht, gaat de argumentatie in de pre-Wwz literatuur namelijk op onderdelen niet volledig meer op. Zo is de keuzevrijheid voor werkgevers tussen de UWV-route en de ontbindingsprocedure afgeschaft en is er sprake van een wettelijke verankering van de uitzonderingen op de opzegverboden (zie hiervoor onder 4.22-4.24 en zie verder onder 4.33-4.34).</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.32</nr>
+      <para>Met betrekking tot de toepassing van het <emphasis role="italic">‘verband’-</emphasis>criterium in samenhang met het opzegverbod tijdens ziekte zijn er in de pre-Wwz literatuur grofweg twee stromingen te onderscheiden.<footnote-ref linkend="_d3124cd0-3b6d-4180-ada9-b4f087cdd81b" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.33</nr>
+      <para>Binnen de <emphasis role="underline">eerste stroming</emphasis> werd aangenomen dat het verband tussen een ontbindingsverzoek en het opzegverbod tijdens ziekte per definitie aanwezig is als de werkgever ontbinding van de arbeidsovereenkomst van een zieke werknemer verzoekt. Dit had te maken met het feit dat de werkgever onder het oude ontslagrecht de keuze had tussen opzegging en ontbinding, en beëindiging van de arbeidsovereenkomst met een zieke werknemer – vanwege het <emphasis role="italic">opzeg</emphasis>verbod – alleen mogelijk was door middel van ontbinding door de kantonrechter. Verzocht de werkgever om ontbinding van de arbeidsovereenkomst met een zieke werknemer, dan werd daarom door deze stroming per definitie aangenomen dat dit ontbindingsverzoek werd ingediend omdat opzegging niet mogelijk was. Onder het huidige ontslagrecht gaat deze redenering niet langer op: sinds de Wwz bepaalt de wet immers dwingend of de werkgever zich voor ontslag van de werknemer tot het UWV of tot de kantonrechter moet wenden, zodat de werkgever daarin geen keuze meer heeft. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.34</nr>
+      <para>Verder werd binnen deze stroming aangenomen dat ontbinding van de arbeidsovereenkomst met een arbeidsongeschikte werknemer slechts mogelijk was, indien sprake was van andere (bijzondere) omstandigheden die gewichtige redenen opleverden. Hier zij opgemerkt dat de vroegere ontbindingsgrond <emphasis role="italic">‘gewichtige redenen’ </emphasis>in het huidige ontslagrecht is vervangen door het semi-gesloten grondenstelsel van art. 7:669 lid 3 BW. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.35</nr>
+      <para>Voorstanders van deze benadering waren onder meer Van Kempen en Ridderbroek.<footnote-ref linkend="_131bf423-c627-4d5d-82df-e1d1cd9ecda9" /> Volgens de auteurs moest ontbinding van de arbeidsovereenkomst bij aanwezigheid van het opzegverbod tijdens ziekte slechts mogelijk zijn op grond van zeer bijzondere omstandigheden.<footnote-ref linkend="_6c5e8afe-760c-4fda-8f8b-15feacfa8aeb" /> Het opzegverbod tijdens ziekte behelst een sterke ontslagbescherming, die niet eenvoudig via de ontbindingsprocedure omzeild mocht worden. Dit betekende volgens hen dat de arbeidsovereenkomst tijdens ziekte niet kon worden ontbonden, tenzij sprake was van bijzondere omstandigheden. Deze bijzondere omstandigheden konden (blijkens de door de auteurs geanalyseerde rechtspraak) onder meer zijn gelegen in dusdanig verstoorde verhoudingen dat voortzetting van de arbeidsrelatie zinloos was.<footnote-ref linkend="_6eac83de-2463-4430-8351-32400a3d202c" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.36</nr>
+      <parablock>
+        <para>Van der Helm zat eveneens op deze lijn.<footnote-ref linkend="_0ccad3c6-c5ae-4b94-9201-b0e63724c3be" /> Ook Esveld vond dat de rechter niet snel tot ontbinding van de arbeidsovereenkomst met een zieke werknemer mocht overgaan:<footnote-ref linkend="_313d91ea-d170-47e4-b580-16a8965b1f5f" /></para>
+        <para>“Nederland kent immers een systeem waarbij het financiële risico van ziekte gedurende de eerste twee jaar arbeidsongeschiktheid in beginsel bij de werkgever ligt, waarbij de werkgever en de werknemer er alles aan moeten doen om een succesvolle re-integratie te bewerkstelligen en het dienstverband te behouden. Daarbij past een terughoudende rechter.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.37</nr>
+      <para>Volgens de andere, <emphasis role="underline">tweede stroming</emphasis> binnen de pre-Wwz literatuur werd het verband tussen het ontbindingsverzoek en de arbeidsongeschiktheid van de werknemer niet zonder meer aangenomen, maar werd onderzocht <emphasis role="italic">of</emphasis> het ontbindingsverzoek daadwerkelijk <emphasis role="italic">vanwege</emphasis> de ziekte van de werknemer was ingediend. Was dit niet het geval, dan kon het ontbindingsverzoek als een regulier ontbindingsverzoek in behandeling worden genomen.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.38</nr>
+      <para>Onder meer Frikkee stond deze benadering voor. Het enkele feit dat de werknemer ziek was, betekende volgens Frikkee nog niet per definitie dat het ontbindingsverzoek daarmee verband hield. Van een verband was volgens Frikkee pas sprake wanneer het verzoek daadwerkelijk met de ziekte samenhing: <emphasis role="italic">‘dat wil zeggen dat een van de redenen voor het ontbindingsverzoek dient te zijn gelegen in de ziekte van de werknemer.’ </emphasis>Voor de strikte benadering die door andere auteurs werd verdedigd, kon volgens Frikkee zowel in de wettekst als in de wetsgeschiedenis geen steun worden gevonden.<footnote-ref linkend="_4a2fbc5b-3923-4f05-bfd0-ddccd6a0e8c0" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.39</nr>
+      <para>Ook volgens Kruit was van een verband tussen ontbindingsverzoek en opzegverbod slechts sprake wanneer de reden voor het ontbindingsverzoek gelegen was in de ziekte van de werknemer.<footnote-ref linkend="_6a8e1a8b-de3c-472b-8635-9b59425cb5e0" /> Verder gingen ook Oberman en Hillebrandt ervan uit dat ontbinding van de arbeidsovereenkomst met een zieke werknemer mogelijk was, wanneer het ontbindingsverzoek om een andere reden was ingediend. Daarmee kreeg het opzegverbod tijdens ziekte meer het karakter van een ‘wegens’-verbod. Volgens de auteurs sloot deze uitleg ook beter aan bij de vergewisplicht van art. 21 lid 5 WOR (oud) waarop de vergewisplicht van art. 7:685 lid 1 BW (oud) was gebaseerd (zie tevens hiervoor onder 4.7-4.10).<footnote-ref linkend="_5b5b6e5c-b723-4198-a9ff-17b3a7bb8c61" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.40</nr>
+      <parablock>
+        <para>Het kan in het midden blijven welke benadering hier de voorkeur had, nu art. 7:685 lid 1 BW (oud) geen geldend recht meer is. Wel kan worden gesignaleerd dat in beide benaderingen het opzegverbod tijdens ziekte doorbroken kon worden, als er geen verband was tussen het ontbindingsverzoek en de arbeidsongeschiktheid van de werknemer. In de ene benadering was daarvoor vereist dat sprake was van bijzondere omstandigheden; in de andere benadering was het voldoende dat arbeidsongeschiktheid van de werknemer niet één van de redenen voor het ontbindingsverzoek was.</para>
+        <para>
+          <emphasis role="italic">Het ‘verband’ van art. 7:671b lid 6 onderdeel a BW in de literatuur (Wwz)</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.41</nr>
+      <para>Net als voor art. 7:685 lid 1 BW (oud) geldt ook voor art. 7:671b lid 6 onderdeel a BW dat discussie mogelijk is over de vraag hoe het daarin genoemde <emphasis role="italic">‘verband’ </emphasis>moet worden uitgelegd. Van Coevorden signaleerde reeds voor de inwerkingtreding van de Wwz dat uit de wetsgeschiedenis niet valt af te leiden of ook een<emphasis role="italic"> ‘ondergeschikt verband’ </emphasis>tussen het ontbindingsverzoek en de omstandigheden waarop het opzegverbod betrekking heeft aan ontbinding van de arbeidsovereenkomst in de weg staat. Hij wijst er daarbij op dat een ontslaggrond vaak een bundeling en cumulatie van verschillende omstandigheden omvat.<footnote-ref linkend="_8c17ae42-8179-40bf-912b-2723799c8463" /> Onder verwijzing naar Van Coevorden opperen ook Houweling e.a. dat men zich kan <emphasis role="italic">‘afvragen hoe strikt de voorwaarde ‘geen verband houden’ moet worden uitgelegd.</emphasis>’<footnote-ref linkend="_9b89683e-7e02-4bbb-9296-5d9e9bc3536e" /> Bij de Vaate signaleert eveneens dat de <emphasis role="italic">‘verband met-toets’</emphasis> niet door alle rechters even strikt wordt bezien.<footnote-ref linkend="_1c407ee6-707a-476a-9c76-007bf155fec7" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.42</nr>
+      <parablock>
+        <para>Chorus en Furstner constateren op basis van een analyse van 127 onder de Wwz gewezen uitspraken dat nog altijd geen duidelijkheid bestaat over de uitleg van het <emphasis role="italic">‘verband’</emphasis>-vereiste:<footnote-ref linkend="_74643448-1fc0-4e96-ad45-e754d44c2025" /></para>
+        <para>“De benaderingen die door de rechters worden gehanteerd lopen uiteen en een algemene (bestendige) lijn in de aanpak van deze toets is lastig te ontwaren. Ons viel op dat niet alle rechters menen dat reeds ieder verband tussen verzoek en omstandigheden omtrent het opzegverbod – ook al kan dat verband als klein of ondergeschikt worden beschouwd – zou moeten leiden tot afwijzing van het ontbindingsverzoek. Volgens meerdere rechters moet daarvoor sprake zijn van een “voldoende verband” of – in sommige gevallen zelfs – een “doorslaggevend verband”.”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.43</nr>
+      <parablock>
+        <para>De auteurs pleiten voor een striktere benadering van art. 7:671b lid 6 onderdeel a BW. Zij menen dat van een verband als bedoeld in art. 7:671b lid 6 onderdeel a BW pas <emphasis role="italic">geen </emphasis>sprake is, wanneer de feiten en gronden waarop het ontbindingsverzoek is gebaseerd <emphasis role="italic">volledig</emphasis> kunnen worden geabstraheerd van de arbeidsongeschiktheid van de werknemer. De auteurs illustreren dit met het volgende voorbeeld:<footnote-ref linkend="_36761899-b24a-49f1-825f-9c81a2c994d9" /></para>
+        <para>“Stel dat een werknemer verwijtbaar handelt, als gevolg waarvan de werkgever aangeeft hierdoor niet met hem of haar “verder te kunnen”. Hierdoor ontstaat een conflict als gevolg waarvan de werknemer arbeidsongeschikt wordt. Aangenomen dat de verwijtbare handeling in dit (rechttoe rechtaan) voorbeeld reeds op zichzelf voldoende grond biedt voor een ontbinding op de zgn. “e-grond”, is het ontbindingsverzoek <emphasis role="italic">volledig te </emphasis>abstraheren van de arbeidsongeschiktheid. Hoewel hier strikt genomen sprake is van een opzegverbod dat verband houdt met het ontbindingsverzoek, is in een dergelijke situatie volgens ons geen sprake van een verband in de zin van art. 7:671b lid 6 sub a BW tussen ontbindingsverzoek en opzegverbod dat tot afwijzing van het ontbindingsverzoek zou moeten leiden. In het gegeven voorbeeld is <emphasis role="italic">de arbeidsongeschiktheid </emphasis>namelijk weliswaar niet te abstraheren van <emphasis role="italic">de omstandigheden waarop het ontbindingsverzoek betrekking heeft, </emphasis>maar is <emphasis role="italic">het ontbindingsverzoek </emphasis>zelf wél te abstraheren van <emphasis role="italic">de omstandigheden waarop het opzegverbod betrekking heeft.</emphasis>”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.44</nr>
+      <para>Chorus en Furstner menen dat in het hier geschetste voorbeeld – waarin dus eerst een arbeidsconflict ontstaat en de werknemer als gevolg daarvan arbeidsongeschikt wordt – <emphasis role="italic">geen</emphasis> sprake is van een verband tussen het ontbindingsverzoek enerzijds en de omstandigheden waarop het opzegverbod betrekking heeft anderzijds. Deze benadering strookt volgens hen ook met de <emphasis role="italic">‘tekstuele volgorde’</emphasis> van art. 7:671b lid 6 sub a BW.<footnote-ref linkend="_108f0cec-2e82-467e-a90d-f6b6c6b7b9ed" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.45</nr>
+      <para>Maar als het ontbindingsverzoek zich níet laat abstraheren van de omstandigheden waarop het opzegverbod betrekking heeft (dat wil zeggen: van de arbeidsongeschiktheid van de werknemer), staat het opzegverbod tijdens ziekte wél in de weg aan ontbinding van de arbeidsovereenkomst. In die situatie is namelijk wél sprake van verband tussen het ontbindingsverzoek en de omstandigheden waarop het opzegverbod betrekking heeft. Er hoeft dan dus geen sprake te zijn van een <emphasis role="italic">voldoende</emphasis> of zelfs een <emphasis role="italic">overwegend</emphasis> verband tussen ontbindingsverzoek en de arbeidsongeschiktheid van de werknemer, zo begrijp ik Chorus en Furstner. Volgens de auteurs zou met een andere uitleg van art. 7:671b lid 6 onderdeel a BW onvoldoende recht worden gedaan aan de beschermende werking van het opzegverbod, die ook in de ontbindingsprocedure in beginsel volledig tot uiting zou moeten komen.<footnote-ref linkend="_d91175c0-5b6f-44c7-b428-e35b8c4d164c" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.46</nr>
+      <para>Concreet betekent dit bijvoorbeeld dat een ontbindingsverzoek dat is gebaseerd op een verstoorde arbeidsverhouding, die ontstaan is naar aanleiding van een discussie over de arbeidsongeschiktheid van de werknemer, niet toewijsbaar is vanwege het opzegverbod tijdens ziekte. De verstoorde arbeidsverhouding laat zich immers niet abstraheren van de arbeidsongeschiktheid van de werknemer.<footnote-ref linkend="_fada26c9-5918-4075-ba07-f17dd1517c14" /> Dit geldt ook als het gedrag van de werknemer dat geleid heeft tot de verstoorde arbeidsverhouding het gevolg is van arbeidsongeschiktheid van de werknemer.<footnote-ref linkend="_ee6fba33-fbc7-49e0-a85e-e4d87b6fdd01" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.47</nr>
+      <para>De benadering van Chorus en Furstner lijkt mij juist. Art. 7:671b lid 6 onderdeel BW biedt, ondanks dat er een opzegverbod tijdens ziekte geldt, weliswaar ruimte voor ontbinding van de arbeidsovereenkomst als er geen verband is tussen het ontbindingsverzoek en de omstandigheden waarop het opzegverbod betrekking heeft. Maar omdat het hier gaat om een <emphasis role="italic">uitzondering </emphasis>op de ‘tijdens-opzegverboden’ (die in beginsel absoluut zijn, zie onder 4.24), ligt het in de rede dat niet te gemakkelijk wordt aangenomen dat er <emphasis role="italic">geen</emphasis> verband is. Met dit uitgangspunt verdraagt zich niet goed om nadere eisen te stellen aan het verband tussen het ontbindingsverzoek en de omstandigheden waarop het opzegverbod betrekking heeft. Alleen als de omstandigheden die aan het ontbindingsverzoek ten grondslag zijn gelegd zich laten abstraheren van de omstandigheden waarop het opzegverbod tijdens ziekte betrekking heeft en díe omstandigheden op zichzelf voldoende zijn voor een voldragen ontslaggrond,<footnote-ref linkend="_ba58d7a0-4d02-4d55-83d5-022bf7c5b0d5" /> is voldaan aan de wettelijke voorwaarde dat er ‘geen verband’ is.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.48</nr>
+      <para>Een dergelijke benadering sluit m.i. ook het beste aan bij de ratio van het opzegverbod tijdens ziekte.<footnote-ref linkend="_40374094-2a48-4cb1-8335-3a48d4d2b646" /> Het opzegverbod tijdens ziekte beoogt de werknemer te beschermen tegen een ontslag wegens ziekte en tegen verkorting van de termijn voor het vinden van ander werk, en heeft mede ten doel de werknemer te vrijwaren van de psychische druk die een ontslagaanzegging tijdens zijn ziekte kan veroorzaken.<footnote-ref linkend="_c803c112-6616-4d5c-aff4-a242d09cd05c" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>4.49</nr>
+      <para>In het cassatieverweerschrift van mr. Sagel aan de zijde van werkgever wordt in par. 25 en 26 gesteld dat de opvatting dat <emphasis role="italic">nooit</emphasis> ontbinding kan worden uitgesproken als er ook maar <emphasis role="italic">enig verband</emphasis> is tussen de ontslaggrond en het opzegverbod, zich niet laat verenigen met een ontbindingsverzoek wegens schending van de reïntegratieverplichtingen door de werknemer. Uit art. 7:671b lid 5 BW volgt dat een dergelijk verzoek – onder voorwaarden – kan worden toegewezen, kennelijk ondanks het opzegverbod tijdens ziekte, terwijl er wel degelijk een verband is tussen het verzoek en de arbeidsongeschiktheid. </para>
+    </paragroup>
+    <paragroup>
+      <nr>4.50</nr>
+      <parablock>
+        <para>Dit hoeft mijns inziens niet te bijten met het voorgaande. Wellicht kan een antwoord worden gevonden door aan te nemen dat het niet gaat om de vraag of er een c.s.q.n.-verband tussen het ontbindingsverzoek en de arbeidsongeschiktheid bestaat (in het voorbeeld is dat onmiskenbaar aanwezig), maar of, de arbeidsongeschiktheid weggedacht (‘geabstraheerd van’), er een voldoende grondslag is voor het ontbindingsverzoek. Bij (kort gezegd) een zodanige schending van de reïntegratieverplichtingen door de werknemer dat de werkgever uiteindelijk de loonbetaling heeft mogen staken, zal daaraan kunnen zijn voldaan. In dat scenario is het overigens goed mogelijk dat het opzegverbod tijdens ziekte zijn werking in het geheel verliest, vanwege het bepaalde in art. 7:670a lid 1 BW.<footnote-ref linkend="_51252cca-5449-4e21-9445-889fb1a0535f" /></para>
+        <para>
+          <emphasis role="italic">Slotsom</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.51</nr>
+      <para>Sinds 1 juli 2015 geldt op grond van art. 7:671b lid 2 BW het opzegverbod tijdens ziekte ook bij ontbinding van de arbeidsovereenkomst op verzoek van de werkgever. De rechter kan het ontbindingsverzoek echter toch inwilligen indien dat verzoek <emphasis role="italic">geen verband houdt</emphasis> met omstandigheden waarop het opzegverbod betrekking heeft, zo volgt uit art. 7:671b lid 6, aanhef en onder a, BW.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.52</nr>
+      <para>De wetgever heeft zich over de uitleg van het <emphasis role="italic">‘verband’-</emphasis>criterium slechts in beperkte mate uitgelaten, zodat de wetsgeschiedenis hierover geen uitsluitsel biedt. Wel valt uit de wetsgeschiedenis (van het oude ontslagrecht) af te leiden dat de kantonrechter bij constatering van een verband tussen het ontbindingsverzoek en het opzegverbod zeer terughoudend moest zijn en dat ontbinding van de arbeidsovereenkomst in dat geval slechts mogelijk was wanneer sprake was van andere omstandigheden die gewichtige redenen voor ontbinding vormden (zie onder 4.13). Nu de wetgever met de introductie van de vergewisplicht van art. 7:671b lid 6 onderdeel a BW geen materiële wijziging lijkt te hebben beoogd, moet ervan uit worden gegaan dat voormelde uitgangspunten onder het huidige ontslagrecht overeind blijven. Dit betekent dat nog altijd moet worden uitgegaan van het in beginsel absolute karakter van het opzegverbod tijdens ziekte (zie hiervoor onder 4.24), zodat hieraan niet al te eenvoudig voorbij kan worden gegaan.</para>
+    </paragroup>
+    <paragroup>
+      <nr>4.53</nr>
+      <para>Dit brengt mee dat art. 7:671b lid 6 onderdeel a BW vergt dat onderzocht wordt of het ontbindingsverzoek volledig kan worden geabstraheerd van de feiten en omstandigheden waar het betreffende opzegverbod betrekking op heeft. Beoordeeld moet worden of de feiten en omstandigheden die aan het ontbindingsverzoek ten grondslag liggen (ook) een redelijke grond voor ontbinding vormen wanneer de arbeidsongeschiktheid wordt ‘weggedacht’. Deze benaderingswijze leidt ertoe dat aan het ‘<emphasis role="italic">verband’</emphasis>-criterium geen nadere eisen kunnen worden gesteld. M.i. gaat het er dus niet om of sprake is van – bijvoorbeeld – een ‘voldoende’ of ‘overwegend’ verband’, maar om de vraag of het ontbindingsverzoek kan worden geabstraheerd van de feiten en omstandigheden waarop het opzegverbod betrekking heeft. Luidt het antwoord op deze vraag ontkennend, dan is sprake van een <emphasis role="italic">‘verband’</emphasis> als bedoeld in art. 7:671 lid 6 onderdeel a BW en is ontbinding van de arbeidsovereenkomst (op die betreffende grond) niet mogelijk.   </para>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>5</nr>Bespreking van het cassatiemiddel</title>
+    <paragroup>
+      <nr>5.1</nr>
+      <parablock>
+        <para>Het cassatiemiddel bestaat uit drie onderdelen, waarvan één onderdeel is onderverdeeld in drie subonderdelen.</para>
+        <para>
+          <emphasis role="underline italic">Onderdeel 1</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.2</nr>
+      <para>Onderdeel 1 richt zich tegen rov. 12-16 van de bestreden beschikking en valt uiteen in drie subonderdelen.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.3</nr>
+      <para>
+        <emphasis role="italic">Subonderdeel 1.1</emphasis> betoogt dat het hof in rov 12-16 blijk heeft gegeven van een onjuiste rechtsopvatting ten aanzien van de werking van het opzegverbod ex art. 7:670 lid 1 BW, en daarmee tevens ten aanzien van de wettelijke uitzondering daarop in art. 7:671b lid 6 onderdeel a BW, althans dat het hof de beslissing over deze bepaling onvoldoende inzichtelijk heeft gemotiveerd. Met <emphasis role="italic">subonderdeel 1.2</emphasis> wordt gesteld dat het hof bij de toepassing van de uitzonderingsbepaling van art. 7:671b lid 6 onderdeel a BW een onjuiste (want te ruime) maatstaf heeft gehanteerd die niet strookt met de ratio van de uitzonderingsbepaling en het daaraan verbonden opzegverbod. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.4</nr>
+      <para>Subonderdelen 1.1 en 1.2 richten zich derhalve beide op de uitleg van art. 7:671b lid 6 onderdeel a BW in samenhang met art. 7:670 lid 1 BW, en lenen zich aldus voor gezamenlijke behandeling.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.5</nr>
+      <para>Art. 7:671b lid 6 onderdeel a BW bepaalt dat de kantonrechter de arbeidsovereenkomst ondanks de aanwezigheid van een opzegverbod kan ontbinden, indien het ontbindingsverzoek geen verband houdt met de omstandigheden waarop dat opzegverbod betrekking heeft. Zoals hiervoor is toegelicht, brengt een redelijke uitleg van deze bepaling mee dat alleen als de omstandigheden die aan het ontbindingsverzoek ten grondslag zijn gelegd zich laten abstraheren van de omstandigheden waarop het opzegverbod tijdens ziekte betrekking heeft en díe omstandigheden op zichzelf voldoende zijn voor een voldragen ontslaggrond, voldaan is aan de wettelijke voorwaarde dat er ‘geen verband’ is (zie onder 4.47). </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.6</nr>
+      <para>In deze zaak gaat het om een werknemer die kort na indiensttreding in conflict is geraakt met haar werkgever, op verschillende momenten (korte periodes) arbeidsongeschikt is geweest, en ook op het moment van het indienen van het ontbindingsverzoek arbeidsongeschikt was. Het hof heeft overwogen dat het ontbindingsverzoek geen verband houdt met de ziekte van werknemer, nu dit verzoek is gegrond op een verstoring van de arbeidsverhouding en nu genoegzaam is gebleken dat die verstoring reeds voorafgaand aan de ziekmelding van de werknemer aanwezig was (in rov. 14). Daarmee heeft het hof geen blijk gegeven van een onjuiste rechtsopvatting. Het hof is kennelijk van oordeel geweest dat de omstandigheden die aan het ontbindingsverzoek ten grondslag zijn gelegd, zich laten abstraheren van de ziekte van werknemer. Dit oordeel is voldoende gemotiveerd en aldus niet onbegrijpelijk. Overigens is tegen het oordeel dat tussen partijen sprake is van een verstoorde arbeidsrelatie in cassatie geen klacht gericht, zodat van de juistheid van dat oordeel moet worden uitgegaan. In dat licht bezien is het oordeel van het hof ook op dit punt niet onbegrijpelijk. De ratio van het opzegverbod tijdens ziekte (zie hiervoor onder 4.48) maakt het voorgaande niet anders.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.7</nr>
+      <para>Verder wordt geklaagd dat het hof ten onrechte geen verband tussen het ontbindingsverzoek en de arbeidsongeschiktheid van werknemer heeft willen aannemen, ondanks de door werknemer overgelegde verklaringen van haar huisarts, psycholoog en psychiater. Werknemer heeft aangevoerd dat hieruit blijkt dat de verstoring in de arbeidsverhouding is ontstaan als gevolg van haar (psychische) gezondheidsklachten, zodat volgens haar moet worden aangenomen dat er (toch) een verband bestaat tussen het verzoek en haar arbeidsongeschiktheid. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.8</nr>
+      <para>Het oordeel van het hof hierover is een feitelijk oordeel dat in cassatie slechts beperkt, namelijk op begrijpelijkheid, kan worden getoetst. Bezien in het licht van wat partijen hierover in feitelijke instanties hebben aangevoerd, is het oordeel van het hof dat niet aannemelijk is dat de houding en het gedrag van werknemer het gevolg is van haar arbeidsongeschiktheid (rov. 14), niet onbegrijpelijk.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.9</nr>
+      <para>Voor zover de klachten tot uitgangspunt nemen dat het hof heeft geoordeeld dat een verband tussen de arbeidsongeschiktheid en het ontstane conflict niet van belang is voor de toepassing van art. 7:671b lid 6 onderdeel a BW, berusten deze op een onjuiste lezing van de beschikking van het hof. Het hof overweegt in rov. 14 enkel dat <emphasis role="italic">niet aannemelijk</emphasis> is dat de houding en het gedrag van werknemer (mede) het gevolg zijn van haar arbeidsongeschiktheid. Daarmee zegt het hof niet dat een dergelijk verband niet relevant zou zijn.<footnote-ref linkend="_b4d10534-0b2a-4843-9c5a-c6396d6f78c8" /> In zoverre missen de klachten dus feitelijke grondslag.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.10</nr>
+      <para>Het voorgaande brengt mee dat subonderdelen 1.1 en 1.2 falen.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.11</nr>
+      <para>Volgens <emphasis role="italic">subonderdeel 1.3</emphasis> heeft het hof miskend dat het opzegverbod van art. 7:670 lid 1 BW in beginsel moet leiden tot afwijzing van het ontbindingsverzoek van werkgever en dat het hof daarom een te beperkte omvang van de stelplicht van de werkgever heeft gehanteerd in het kader van het beroep op de uitzonderingsbepaling van art. 7:671b lid 6 onder a BW. Gesteld wordt dat het aan de werkgever als verzoekende partij is om te stellen – en bij gemotiveerde betwisting te bewijzen – dat van enig verband tussen het ingediende verzoekschrift en de omstandigheid waarop het opzegverbod betrekking heeft geen sprake is. Volgens het subonderdeel kan uit de overwegingen van het hof worden afgeleid dat het volgens het hof werknemer is die moet bewijzen (althans aannemelijk maken) dat het verband <emphasis role="italic">wel </emphasis>aanwezig is. Het voorgaande brengt mee dat de beslissing van het hof zowel onjuist als onvoldoende inzichtelijk is, aldus het subonderdeel.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.12</nr>
+      <para>Voor zover met subonderdeel 1.3 wordt betoogd dat het hof ten onrechte niet tot uitgangspunt heeft genomen dat het opzegverbod van art. 7:670 lid 1 BW in beginsel moet leiden tot afwijzing van het ontbindingsverzoek, berust de daarin vervatte klacht op een onjuiste lezing van de beschikking en daarmee mist de klacht dus feitelijke grondslag.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.13</nr>
+      <para>Ook voor zover het subonderdeel betoogt dat het hof heeft geoordeeld dat het aan de werknemer is om te bewijzen althans aannemelijk te maken dat <emphasis role="italic">wel </emphasis>sprake is van een verband tussen het verzoek en haar arbeidsongeschiktheid, berust de klacht op een onjuiste lezing van de beschikking. Het hof laat zich immers niet uit over de verdeling van de bewijslast, maar overweegt (in rov. 14-16) enkel dat naar zijn oordeel niet aannemelijk is geworden dat van voormeld verband sprake is. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.14</nr>
+      <para>Het hof heeft ook voor het overige de omvang van de stelplicht van de werkgever niet miskend. Op zichzelf is juist dat bij een gesteld verband tussen het ontbindingsverzoek en de omstandigheden waarop het opzegverbod betrekking heeft, het aan de werkgever is om te bewijzen dat dit verband niet aanwezig is (zie onder 4.9).<footnote-ref linkend="_1f47b313-fd37-4b5c-94f4-306edfa4de47" /> In deze zaak geldt dat werkgever reeds in het inleidende verzoekschrift heeft aangevoerd dat het ontbindingsverzoek geen verband houdt met het opzegverbod tijdens ziekte. Daarbij is toegelicht dat de arbeidsverhouding al vóór de ziekmelding van werknemer duurzaam verstoord was, zodat de ontslaggrond (art. 7:669 lid 3 sub g BW) al voldragen was voordat werknemer zich ziek had gemeld. <footnote-ref linkend="_07a30db9-efd2-4ebf-b23c-81f143c928b4" /> In hoger beroep heeft werkgever deze stelling in het verweerschrift herhaald en nader onderbouwd. <footnote-ref linkend="_231842f6-90dd-4527-a1d9-c88b4e40539b" /></para>
+    </paragroup>
+    <paragroup>
+      <nr>5.15</nr>
+      <para>Kennelijk is naar het oordeel van het hof op basis hiervan genoegzaam gebleken dat van een verband als bedoeld in art. 7:671b lid 6 onderdeel a BW geen sprake was. Daartoe heeft werkgever onder meer toegelicht waaruit blijkt dat reeds voorafgaand aan de ziekmelding sprake was van een verstoorde arbeidsverhouding tussen partijen. Als gezegd, zijn in cassatie geen klachten gericht tegen het oordeel van het hof dat tussen partijen sprake was van een verstoorde arbeidsrelatie, zodat van de juistheid daarvan moet worden uitgegaan. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.16</nr>
+      <parablock>
+        <para>Het oordeel van het hof dat het ontbindingsverzoek geen verband houdt met de arbeidsongeschiktheid van werknemer, is noch onjuist noch onbegrijpelijk. Dit betekent dat ook subonderdeel 1.3 faalt. </para>
+        <para>
+          <emphasis role="underline italic">Onderdeel 2</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.17</nr>
+      <para>Onderdeel 2 klaagt dat de motivering van het hof in rov. 12-16 van de beschikking onjuist en onbegrijpelijk, althans onvoldoende inzichtelijk is, aangezien het hof in rov. 15 het intakeverslag van [de psycholoog] van 10 augustus 2020 niet toereikend acht om het noodzakelijke verband ingevolge art. 7:671b lid 6 onderdeel a BW aanwezig te achten. Volgens het onderdeel volgt uit de overwegingen van het hof wel degelijk dat het hof de anamnese van [de psycholoog] onderkent, waarin is opgenomen dat de psychische klachten het gevolg zijn van de ontstane conflicten op de werkvloer. Zonder nadere motivering is onvoldoende inzichtelijk waarom het hof het causaal verband tussen de arbeidsongeschiktheid van werknemer en het ontbindingsverzoek niet heeft kunnen vaststellen, zo betoogt het onderdeel. Het onderdeel betoogt verder dat daartoe niet voldoende is dat uit het verslag van [de psycholoog] niet volgt dat de conflicten het gevolg zijn van de psychische klachten van werknemer. De bepaling waarop werkgever zich beroept vergt immers niet dat op de werknemer in dat verband enige stelplicht rust, en zelfs niet dat er causaal verband is tussen arbeidsongeschiktheid en het arbeidsconflict, aldus het onderdeel.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.18</nr>
+      <para>Voor zover het onderdeel tot uitgangspunt neemt dat art. 7:671b lid 6 onderdeel a BW meebrengt dat de arbeidsovereenkomst niet kan worden ontbonden wanneer een verband bestaat tussen de arbeidsongeschiktheid en het ontbindingsverzoek, kan de klacht niet slagen. Zoals hiervoor is toegelicht, gaat het bij de toepassing van deze bepaling om de vraag of de omstandigheden die aan het ontbindingsverzoek ten grondslag zijn gelegd zich laten abstraheren van de omstandigheden waarop het opzegverbod tijdens ziekte betrekking heeft en díe omstandigheden op zichzelf voldoende zijn voor een voldragen ontslaggrond, (zie onder 4.47). Dat uit de anamnese volgt dat de psychische klachten van werknemer het gevolg zijn van de conflicten op de werkvloer moge zo zijn, maar dat betekent niet dat deze conflicten het gevolg zijn van de arbeidsongeschiktheid van werknemer (en de conflicten op de werkvloer zich dus niet laten abstraheren van de ziekte van werknemer). Pas in dat geval zou gesteld kunnen worden dat het verzoek verband houdt met de arbeidsongeschiktheid van de werknemer, omdat het conflict in dat geval uit die arbeidsongeschiktheid zou zijn ontstaan. Die situatie doet zich hier echter niet voor. Zoals ook bij de bespreking van onderdeel 1 is opgemerkt, is het oordeel van het hof dat niet aannemelijk is dat de houding en het gedrag van werknemer het gevolg zijn van haar arbeidsongeschiktheid, niet onbegrijpelijk. </para>
+    </paragroup>
+    <paragroup>
+      <nr>5.19</nr>
+      <para>Ten overvloede wordt hier nog opgemerkt dat een anamnese enkel iets zegt over wat een patiënt <emphasis role="italic">zelf </emphasis>kan vertellen over zijn of haar klachten.<footnote-ref linkend="_250c0014-5fb2-4d07-8392-d80cccd4fed8" /> Een anamnese bevat dus slechts een verslag van wat de patiënt aan de behandelaar heeft medegedeeld en behelst dan ook geen medisch <emphasis role="italic">oordeel</emphasis> van de behandelaar.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.20</nr>
+      <parablock>
+        <para>Het voorgaande brengt mee dat ook onderdeel 2 faalt. </para>
+        <para>
+          <emphasis role="underline italic">Onderdeel 3</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.21</nr>
+      <para>Onderdeel 3 bevat een voortbouwklacht en betoogt dat indien (één van) de voorgaande onderdelen (slaagt of) slagen, het dictum van de bestreden beschikking evenmin in stand kan blijven, nu dat voortbouwt op het oordeel in de door de klachtenonderdelen 1 en 2 aangevallen overwegingen.</para>
+    </paragroup>
+    <paragroup>
+      <nr>5.22</nr>
+      <para>Met het falen van de onderdelen 1 en 2 kan ook de voortbouwklacht van onderdeel 3 niet slagen. </para>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>6</nr>Conclusie</title>
+    <para>De conclusie strekt tot verwerping van het cassatieberoep.</para>
+    <para />
+    <para />
+    <parablock>
+      <para>De Procureur-Generaal bij de</para>
+      <para>Hoge Raad der Nederlanden</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>A-G</para>
+    </parablock>
+    <para />
+  </section>
+  <footnote id="_be687b7b-fab8-461f-aed1-f6fb5ad2f973" label="1">
+    <para> 	Hof Den Haag 3 mei 2022, ECLI:NL:GHDHA:2022:671, rov. 6.1-6.28.</para>
+  </footnote>
+  <footnote id="_1b74fa8e-fa72-4ec8-a3e3-2ddd09f2be14" label="2">
+    <para> 	Uit de ziekmelding (productie 34 bij verzoekschrift werkgever in eerste aanleg) blijkt niet wat de aard van de klachten van werknemer waren. In het verzoekschrift in eerste aanleg is verder vermeld dat werknemer met ingang van 31 augustus 2020 weer hersteld was gemeld. Dit is ook bevestigd door werknemer, zie de pleitaantekeningen van werknemer in hoger beroep d.d. 8 april 2022, p. 3.  </para>
+  </footnote>
+  <footnote id="_afecfea2-b298-42e0-a00d-157c7dc095eb" label="3">
+    <para> 	Werknemer heeft zich na de ziekmelding vermeld onder 2.15 nog op twee andere momenten ziek gemeld. Op 18 januari 2021 heeft werknemer zich (vlak na een mediationafspraak) ziek gemeld, waarna zij zich op 25 januari 2021 weer beter had gemeld (zie verzoekschrift in eerste aanleg, randnr. 2.59). Op 28 januari 2021 meldde werknemer zich ziek met corona-gerelateerde klachten; op 4 februari 2021 meldde zij zich weer beter (zie verzoekschrift in eerste aanleg, randnr. 2.62).</para>
+  </footnote>
+  <footnote id="_16ab0917-ba75-44a6-b548-fccd307f8932" label="4">
+    <para> 	Zo is vermeld in rov. 6.28 van de bestreden beschikking. Zie voor de uitspraak in de hier bedoelde procedure: Rb. Rotterdam 9 juli 2021, ECLI:NL:RBROT:2021:6087, zaaknummer 908577 CV EXPL 21-10037.</para>
+  </footnote>
+  <footnote id="_e19afd7d-06a4-4784-9d03-c6e3f173f3cc" label="5">
+    <para> 	Het betrof ten eerste verzoeken tot herplaatsing op een andere afdeling, waarbij zij haar toenmalige onderzoek voort zou kunnen zetten (met als doel alsnog te kunnen promoveren) dan wel herplaatsing op een ander promotieonderzoek; wijziging van de WO-arbeidsovereenkomst/arbeidsvoorwaarden in de OiO-arbeidsovereenkomst; verlenging van de duur arbeidsovereenkomst van 3 naar 4 jaar; behoud van haar toenmalige salaris. Voorts verzocht werknemer bij toewijzing van de primaire of subsidiaire nevenvordering, en indien werkgever een (voorwaardelijke) loonvordering vanwege het verschil WO-/OiO-loon zou instellen om haar niet te veroordelen tot terugbetaling van het loonverschil tussen het WO-salaris en het OiO salaris en toewijzing van een schadevergoeding ter hoogte van dit loonverschil/loonvordering, vanaf 1 november 2019 tot de datum van opeisbaarheid. Daarnaast verzocht werknemer meer subsidiair als de arbeidsovereenkomst zou worden ontbonden en de primaire en subsidiaire nevenverzoeken zouden worden afgewezen een schadevergoeding van € 300.000,- netto. Tot slot betrof het meest subsidiaire nevenverzoek indien de arbeidsovereenkomst werd ontbonden een positief getuigschrift en desgevraagd positieve referenties. Zie de beschikking in eerste aanleg: Rb. Rotterdam 6 juli 2021, ECLI:NL:RBROT:2021:6086, rov. 3.4.</para>
+  </footnote>
+  <footnote id="_1b2e8d81-3218-49f0-a32c-032a7f262e4d" label="6">
+    <para> 	Rb. Rotterdam 6 juli 2021, ECLI:NL:RBROT:2021:6086.</para>
+  </footnote>
+  <footnote id="_01e764ae-01c8-4423-9e93-a0229507e28e" label="7">
+    <para> 	In de op <emphasis role="underline">www.rechtspraak.nl</emphasis> gepubliceerde uitspraak loopt de nummering van de rechtsoverwegingen niet door, zodat alle genoemde rechtsoverwegen aldaar (per abuis) worden aangeduid als rov. 12.</para>
+  </footnote>
+  <footnote id="_20c9091a-11fd-4a0f-b995-0bead1d51ed8" label="8">
+    <para> 	In de op <emphasis role="underline">www.rechtspraak.nl</emphasis> gepubliceerde uitspraak: rov. 17-19.</para>
+  </footnote>
+  <footnote id="_c614db4b-c6a8-44b7-be2c-15d504fc8e4c" label="9">
+    <para> 	De procesinleiding is op 29 juli 2022 ingediend in het portaal van de Hoge Raad.</para>
+  </footnote>
+  <footnote id="_aa01031b-7d7c-4703-b564-ac18c2de8df2" label="10">
+    <para> 	A.R. Houweling (red.) e.a., <emphasis role="italic">Hoofdstukken ontslagrecht, </emphasis>Den Haag: Boom juridisch 2020, p. 259.</para>
+  </footnote>
+  <footnote id="_09d0c715-3b1e-4aff-9eca-59e02dd817d3" label="11">
+    <para> 	Wet van 17 december 1953, <emphasis role="italic">Stb</emphasis>. 1953, 619. Ook het verbod van ontslag tijdens militaire dienst werd toen ingevoerd.</para>
+  </footnote>
+  <footnote id="_14a5d01f-b0c9-4338-9042-af85df4cd612" label="12">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>1951/52, 881, nr. 6, p. 32.</para>
+  </footnote>
+  <footnote id="_c2c1da13-1ea8-4d47-b13a-68a9bacaf387" label="13">
+    <para> 	Idem S.T.W. Verhaagh, ‘Reflexwerking van de opzeggingsverboden’, <emphasis role="italic">SMA </emphasis>2000/3, p. 109-115, onder 3.</para>
+  </footnote>
+  <footnote id="_9c29f2ee-8985-42e3-ac39-9f7717df7511" label="14">
+    <para>
+      <emphasis role="italic">Stb. </emphasis>1981, 416. Sinds 1971 was in de WOR een bepaling opgenomen ter bescherming van werknemers die lid waren van (een commissie van) de ondernemingsraad of daarvoor op de kandidatenlijst stonden. Art. 21 lid 2 WOR (oud) bepaalde aanvankelijk dat de werkgever <emphasis role="italic">toestemming </emphasis>van de kantonrechter nodig had om de arbeidsovereenkomst met voormelde werknemers te kunnen opzeggen. Deze bepaling gold ook voor werknemers die korter dan twee jaar geleden lid waren geweest van (een commissie van) de ondernemingsraad. Zie hierover tevens <emphasis role="italic">Kamerstukken II </emphasis>1969/70, 10335, nr. 3, p. 21 (MvT). Later werd in lid 5 van art. 21 WOR (oud) opgenomen dat deze bepaling onverlet liet dat de ondernemer zich wegens gewichtige redenen tot de kantonrechter kon wenden met het schriftelijke verzoek om de arbeidsovereenkomst te ontbinden, zie <emphasis role="italic">Kamerstukken I</emphasis> 1978/79, 13954, nr. 8, p. 6-7, zie tevens <emphasis role="italic">Stb.</emphasis> 1979, 448. </para>
+  </footnote>
+  <footnote id="_6ca29953-4f6a-44b1-887c-16c4f07175a7" label="15">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 1980/81, 15893, nr. 5, p. 13 (MvA).</para>
+  </footnote>
+  <footnote id="_4a928271-0b06-416b-942c-b5dae2b4976a" label="16">
+    <para> 	Hier zij opgemerkt dat onder het oude ontslagrecht ontbinding van de arbeidsovereenkomst mogelijk was op grond van gewichtige redenen, waaronder werd verstaan de dringende reden (zoals thans geregeld in art. 7:677-7:679 BW) en de veranderingen in de omstandigheden die van dien aard zijn dat de arbeidsovereenkomst billijkheidshalve behoorde te eindigen (art. 7:685 lid 2 BW (oud)). Hieruit lijkt <emphasis role="italic">a contrario</emphasis> te volgen dat ontbinding wel mogelijk was wanneer het ontbindingsverzoek werd ingediend op grond van een dringende reden. Vgl. thans art. 7:670a lid 2 onderdeel c BW, waarin is geregeld dat de opzegverboden niet gelden indien sprake is van een ontslag op staande voet op grond van een dringende reden.</para>
+  </footnote>
+  <footnote id="_e59255c0-1c36-41ec-8b7e-0f67adc7b937" label="17">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 1980/81, 15893, nr. 5, p. 13 (MvA).</para>
+  </footnote>
+  <footnote id="_2a99e8f8-f853-4ac2-915c-13b799018454" label="18">
+    <para> 	Zie verder over de vergewisplicht van art. 21 lid 5 WOR (oud): J.J. Groen, <emphasis role="italic">Rechterlijke ontbinding van de arbeidsovereenkomst </emphasis>(diss. Nijmegen), Arnhem: Gouda Quint 1989, p. 99-101 en B. van Els, ‘Bescherming OR-leden tegen benadeling en ontslag – stand van zaken’, <emphasis role="italic">TvO </emphasis>2020/1.4.</para>
+  </footnote>
+  <footnote id="_ec926341-2175-4de9-b699-0bcda683bb09" label="19">
+    <para>
+      <emphasis role="italic">Stb. </emphasis>1998, 300.</para>
+  </footnote>
+  <footnote id="_4b2a6083-ce40-414e-8789-a4b1c1e7c12d" label="20">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>1991/92, 21479, nr. 30 (Amendement lid Wolffensperger). Dit amendement werd oorspronkelijk ingediend in het kader van het nadien ingetrokken wetsvoorstel ‘Herziening van het ontslagrecht’ (dossiernummer: 21479). Zie tevens: <emphasis role="italic">Kamerstukken II</emphasis> 1996/97, 25263, nr. 3, p. 32 (MvT). </para>
+  </footnote>
+  <footnote id="_be9fdad1-37f8-45a6-903d-3adbe7223637" label="21">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 1996/97, 25263, nr. 3, p. 32 (MvT).</para>
+  </footnote>
+  <footnote id="_65b8e0c6-391f-46d8-92d1-5d7c953ac015" label="22">
+    <para> 	Bijlage bij <emphasis role="italic">Kamerstukken II</emphasis> 1997/98, 25263, nr. 132b (MvA), p. 15.</para>
+  </footnote>
+  <footnote id="_1be2fdb9-3ac6-46d8-a173-0a5210e34269" label="23">
+    <para>
+      <emphasis role="italic">Kamerstukken I </emphasis>1996/97, 25263, nr. 132d, p. 15 (Nadere MvA).</para>
+  </footnote>
+  <footnote id="_494e105f-2c83-40fd-882b-c6ccd48555d3" label="24">
+    <para> 	Zie <emphasis role="italic">Kamerstukken II</emphasis> 1996/97, 25263, nr. B, p. 4 en p. 13 (Advies Raad van State en nader rapport). De Raad van State achtte het opnemen van de wettelijke vergewisplicht overbodig, aangezien al sprake was van reflexwerking van opzegverboden in de ontbindingsprocedure. Verder wees de Raad van State erop dat de voorgestelde vergwisplicht ten onrechte noodzakelijk werd geacht vanwege het vervallen van art. 21 lid 5 WOR (oud). De bescherming van OR-leden zou met de inwerkingtreding van de Wwz echter geregeld worden in art. 7:670a lid 2 BW (oud), zodat voor het opnemen van de vergewisplicht (om die reden) geen noodzaak bestond.</para>
+  </footnote>
+  <footnote id="_b811b9d5-e094-4002-80e2-c67396f65cad" label="25">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 1996/97, 25263, nr. B, p. 4 (Advies Raad van State en nader rapport).</para>
+  </footnote>
+  <footnote id="_068ea13f-e397-4552-a8c8-dd56eb7efafb" label="26">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 1996/97, 25263, nr. B, p. 13 (Advies Raad van State en nader rapport).</para>
+  </footnote>
+  <footnote id="_ed9c8d4f-e866-4e4b-bcf1-18c634edb83f" label="27">
+    <para> 	In plaats daarvan stelden de leden van de PvdA-fractie de volgende formulering voor: “De kantonrechter kan het verzoek slechts inwilligen indien hij zich ervan heeft vergewist <emphasis role="italic">dat</emphasis> het verzoek <emphasis role="italic">geen</emphasis> verband houdt met het bestaan van een opzegverbod.”<emphasis role="italic">, </emphasis>zie: <emphasis role="italic">Kamerstukken I</emphasis> 1997/98, 25263, nr. 132c, p. 9-10 (Nader voorlopig verslag van de vaste commissies voor Justitie en voor Sociale Zaken en Werkgelegenheid).</para>
+  </footnote>
+  <footnote id="_23a83d8b-87de-4b15-80bd-1147220b67e2" label="28">
+    <para>
+      <emphasis role="italic">Kamerstukken I</emphasis> 1997/98, 25263, nr. 132c, p. 9-10 (Nader voorlopig verslag van de vaste commissies voor Justitie en voor Sociale Zaken en Werkgelegenheid).</para>
+  </footnote>
+  <footnote id="_5ac7cb0b-93c4-4a92-b18c-bdb14a734866" label="29">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 1996/97, 25263, nr. B, p. 13 (Advies Raad van State en nader rapport).</para>
+  </footnote>
+  <footnote id="_55b3c50c-8f4f-49b3-8dfe-3de490fc2d1b" label="30">
+    <para> 	Bijlage bij <emphasis role="italic">Kamerstukken II</emphasis> 1997/98, 25263, nr. 132b (MvA), p. 15. Deze verduidelijking volgde naar aanleiding van een door Verhulp opgeworpen vraag in de literatuur, zie: E. Verhulp, ‘Flexibiliteit en Zekerheid: 17 wandeltochten zonder wegwijzers’, <emphasis role="italic">SR</emphasis> 1998-2, p. 40-47, onder 16.</para>
+  </footnote>
+  <footnote id="_d3f2952a-721b-4645-a73a-ea98869bf03a" label="31">
+    <para>
+      <emphasis role="italic">Aanbevelingen van de Kring van Kantonrechters naar aanleiding van de Wet Flexibiliteit en zekerheid, SR</emphasis> 1999-11, p. 290.</para>
+  </footnote>
+  <footnote id="_02b63716-8863-4d2b-b0f8-978460d9cb51" label="32">
+    <para>
+      <emphasis role="italic">Asser/Heerma van Voss 7-V</emphasis> 2020/368 e.v.; A.R. Houweling (red.) e.a., <emphasis role="italic">Hoofdstukken ontslagrecht, </emphasis>Den Haag: Boom juridisch 2020, p. 70 e.v. Overigens werd pre-Wwz ook al dit onderscheid gemaakt, zie bijv. <emphasis role="italic">Asser/Heerma van Voss 7-V</emphasis> 2012/345. </para>
+  </footnote>
+  <footnote id="_ee5f8113-a601-4c38-ba03-819eb5176d94" label="33">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 2013/14, 33818, nr. 3 (MvT), p. 107. Vgl. E. Verhulp<emphasis role="italic">, T&amp;C BW</emphasis>, aant. 3 bij art. 7:670a BW (actueel t/m 15 augustus 2022).</para>
+  </footnote>
+  <footnote id="_6d38ce39-bebf-4149-a54a-4eb570ce1a00" label="34">
+    <para> 	A.R. Houweling (red.) e.a., <emphasis role="italic">Hoofdstukken ontslagrecht, </emphasis>Den Haag: Boom juridisch 2020, p. 260. Zie over deze regeling nader mijn conclusie voor HR 18 februari 2022, ECLI:NL:PHR:2021:1014. onder 7.5 e.v.</para>
+  </footnote>
+  <footnote id="_9eb2cefa-1e81-4c60-b409-8be9b72dd1d4" label="35">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>2013/14, 33818, nr. 3, p. 32 (MvT).</para>
+  </footnote>
+  <footnote id="_639ce77c-5942-4b58-95a7-b996b53f7ce2" label="36">
+    <para> 	Zie: <emphasis role="italic">Kamerstukken II</emphasis> 33818, nr. 3, p. 108, waar is vermeld: “De eerste uitzonderingssituatie, genoemd in onderdeel a, is dat het verzoek geen verband houdt met omstandigheden waarop die opzegverboden betrekking hebben. Dat is de zogenaamde «vergewisplicht» zoals opgenomen in het huidige artikel 7:685, eerste lid, BW.”</para>
+  </footnote>
+  <footnote id="_2c700adf-d897-455c-8d6c-e6890fc60600" label="37">
+    <para> 	Zie kritisch gedurende het wetgevingsproces: E. Verhulp, ‘Flexibiliteit en Zekerheid: 17 wandeltochten zonder wegwijzers’, <emphasis role="italic">SR</emphasis> 1998-2, p. 40-47, onder 16 en S.W. Kuip &amp; E. Verhulp, ‘Flexibiliteit en zekerheid: negen problemen op de valreep’, <emphasis role="italic">SR</emphasis> 1998-4, p. 116-122, onder 5. </para>
+  </footnote>
+  <footnote id="_876122a0-8352-4381-a47d-e50b164c33df" label="38">
+    <para> 	Die kritiek zag niet alleen op de uitleg van het <emphasis role="italic">‘verband’</emphasis>-vereiste, maar ook op andere aspecten van de vergewisplicht, zoals het daaraan verbonden rechtsgevolg. Zie bijvoorbeeld: S.T.W. Verhaagh, ‘Reflexwerking van de opzeggingsverboden’, <emphasis role="italic">SMA </emphasis>2000/3, p. 109-115.</para>
+  </footnote>
+  <footnote id="_443db38f-a6fb-4b8e-aff7-d86579ece8dc" label="39">
+    <para> 	Zie onder meer: M.W.A.M. van Kempen &amp; L.R. Ridderbroek, ‘Reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">ArbeidsRecht </emphasis>2006/48, waarin de auteurs 35 uitspraken analyseerden, gepubliceerd sinds de inwerkingtreding van de Wfz tot 2006 (publicatiedatum artikel: 1 oktober 2006). Zie tevens: M.W.A.M. van Kempen &amp; K. Beijerman, ‘De reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">TAP </emphasis>2010/7, waarin de auteurs 63 gepubliceerde uitspraken analyseerden over de periode juli 2006 tot 30 juni 2010.</para>
+  </footnote>
+  <footnote id="_d3124cd0-3b6d-4180-ada9-b4f087cdd81b" label="40">
+    <para> 	Zie hierover onder meer: M.W.A.M. van Kempen &amp; L.R. Ridderbroek, ‘Reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">ArbeidsRecht </emphasis>2006/48; M.W.A.M. van Kempen &amp; K. Beijerman, ‘De reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">TAP</emphasis> 2010/7; I. van der Helm, 'De reflexwerking van het opzegverbod tijdens ziekte in de ontbindingsprocedure', <emphasis role="italic">TRA</emphasis> 2014/43.</para>
+  </footnote>
+  <footnote id="_131bf423-c627-4d5d-82df-e1d1cd9ecda9" label="41">
+    <para> 	M.W.A.M. van Kempen &amp; L.R. Ridderbroek, ‘Reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">ArbeidsRecht </emphasis>2006/48; M.W.A.M. van Kempen &amp; K. Beijerman, ‘De reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">TAP </emphasis>2010/7.</para>
+  </footnote>
+  <footnote id="_6c5e8afe-760c-4fda-8f8b-15feacfa8aeb" label="42">
+    <para> 	M.W.A.M. van Kempen &amp; L.R. Ridderbroek, ‘Reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">ArbeidsRecht </emphasis>2006/48.</para>
+  </footnote>
+  <footnote id="_6eac83de-2463-4430-8351-32400a3d202c" label="43">
+    <para> 	M.W.A.M. van Kempen &amp; K. Beijerman, ‘De reflexwerking van opzegverboden in de ontbindingsprocedure’, <emphasis role="italic">TAP</emphasis> 2010/7.</para>
+  </footnote>
+  <footnote id="_0ccad3c6-c5ae-4b94-9201-b0e63724c3be" label="44">
+    <para> 		I. van der Helm, 'De reflexwerking van het opzegverbod tijdens ziekte in de ontbindingsprocedure', <emphasis role="italic">TRA</emphasis> 2014/43. Voor deze bijdrage heeft de auteur 65 uitspraken geanalyseerd, gepubliceerd in de jaren 2009 tot 2013. In twee derde van de door de auteur onderzochte uitspraken wordt de <emphasis role="italic">‘tijdens’</emphasis>-benadering gehanteerd, terwijl de <emphasis role="italic">‘wegens’-</emphasis>benadering slechts in een derde van de geanalyseerde uitspaken terugkomt.</para>
+  </footnote>
+  <footnote id="_313d91ea-d170-47e4-b580-16a8965b1f5f" label="45">
+    <para> 	N.L.C. Esveld, ‘Ontslag bij langdurige of veelvuldige ziekte: reflexwerking over en weer’, <emphasis role="italic">ArbeidsRecht </emphasis>2010/30.</para>
+  </footnote>
+  <footnote id="_4a2fbc5b-3923-4f05-bfd0-ddccd6a0e8c0" label="46">
+    <para> 	C.J. Frikkee, ‘Ontbinding arbeidsovereenkomst zieke werknemer om bedrijfseconomische redenen’, <emphasis role="italic">TAP</emphasis> 2009/5.</para>
+  </footnote>
+  <footnote id="_6a8e1a8b-de3c-472b-8635-9b59425cb5e0" label="47">
+    <para> 	P. Kruit, annotatie bij HR 16 april 2010, <emphasis role="italic">JIN </emphasis>2010/420. </para>
+  </footnote>
+  <footnote id="_5b5b6e5c-b723-4198-a9ff-17b3a7bb8c61" label="48">
+    <para> 	C.C. Oberman &amp; K.J. Hillebrandt, ‘De afwijzing van het ontbindingsverzoek nader bestudeerd’, <emphasis role="italic">TRA </emphasis>2013/25. Overigens is ook na de inwerkingtreding van de Wwz het standpunt ingenomen dat de <emphasis role="italic">‘tijdens’</emphasis>-verboden met art. 7:671b lid 6 onderdeel a BW een <emphasis role="italic">‘wegens’</emphasis>-karakter kregen, zie: 'Wwz in praktijk, een voorspelling in open debat tussen rechterlijke macht en advocatuur', <emphasis role="italic">ArA</emphasis> 2015/1.1, p. 25-26.</para>
+  </footnote>
+  <footnote id="_8c17ae42-8179-40bf-912b-2723799c8463" label="49">
+    <para> 	R.S. van Coevorden, 'Bijzondere opzegverboden', <emphasis role="italic">TAP</emphasis> 2014/7.</para>
+  </footnote>
+  <footnote id="_9b89683e-7e02-4bbb-9296-5d9e9bc3536e" label="50">
+    <para> 	A.R. Houweling (red.) e.a., <emphasis role="italic">Hoofdstukken ontslagrecht, </emphasis>Den Haag: Boom juridisch 2020, p. 260, voetnoot 18; zie identiek: A.R. Houweling (red.) e.a., <emphasis role="italic">Loonstra &amp; Zondag. Arbeidsrechtelijke themata I,</emphasis> Den Haag: Boom juridisch 2020, p. 270, voetnoot 18. </para>
+  </footnote>
+  <footnote id="_1c407ee6-707a-476a-9c76-007bf155fec7" label="51">
+    <para>D.M.A. Bij de Vaate, <emphasis role="italic">Arbeidsovereenkomst</emphasis>, art. 7:671b BW, aant. 3 (actueel t/m 30 mei 2022). Zie verder over art. 7:671b lid 6 onderdeel a BW: E. Verhulp<emphasis role="italic">, T&amp;C BW</emphasis>, commentaar op art. 7:671b BW (actueel t/m 15 augustus 2022).</para>
+  </footnote>
+  <footnote id="_74643448-1fc0-4e96-ad45-e754d44c2025" label="52">
+    <para> 	F.A. Chorus &amp; B.P. Furstner, 'Vergewisplicht, uitkomst ongewis? Het verband tussen ontbinding en opzegverbod nader beschouwd', <emphasis role="italic">ArbeidsRecht</emphasis> 2021/40.</para>
+  </footnote>
+  <footnote id="_36761899-b24a-49f1-825f-9c81a2c994d9" label="53">
+    <para> 	F.A. Chorus &amp; B.P. Furstner, 'Vergewisplicht, uitkomst ongewis? Het verband tussen ontbinding en opzegverbod nader beschouwd', <emphasis role="italic">ArbeidsRecht</emphasis> 2021/40.</para>
+  </footnote>
+  <footnote id="_108f0cec-2e82-467e-a90d-f6b6c6b7b9ed" label="54">
+    <para> 	F.A. Chorus &amp; B.P. Furstner, 'Vergewisplicht, uitkomst ongewis? Het verband tussen ontbinding en opzegverbod nader beschouwd', <emphasis role="italic">ArbeidsRecht</emphasis> 2021/40.</para>
+  </footnote>
+  <footnote id="_d91175c0-5b6f-44c7-b428-e35b8c4d164c" label="55">
+    <para> 	F.A. Chorus &amp; B.P. Furstner, 'Vergewisplicht, uitkomst ongewis? Het verband tussen ontbinding en opzegverbod nader beschouwd', <emphasis role="italic">ArbeidsRecht</emphasis> 2021/40.</para>
+  </footnote>
+  <footnote id="_fada26c9-5918-4075-ba07-f17dd1517c14" label="56">
+    <para> 	Het voorbeeld wordt genoemd in het artikel van Chorus en Furstner, zie vorige noot. </para>
+  </footnote>
+  <footnote id="_ee6fba33-fbc7-49e0-a85e-e4d87b6fdd01" label="57">
+    <para> 	Zie voor voorbeelden uit de feitenrechtspraak het artikel van Chorus en Furstner.</para>
+  </footnote>
+  <footnote id="_ba58d7a0-4d02-4d55-83d5-022bf7c5b0d5" label="58">
+    <para> 	Voorstelbaar is immers ook dat hiernaast (eraan voorafgaand en/of tegelijkertijd) óók andere feiten en omstandigheden spelen die zich niet laten abstraheren van de arbeidsongeschiktheid van de werknemer<emphasis role="bold italic">. </emphasis></para>
+  </footnote>
+  <footnote id="_40374094-2a48-4cb1-8335-3a48d4d2b646" label="59">
+    <para> 	Zie daarover HR 24 oktober 1986, ECLI:NL:HR:1986:AC9536, <emphasis role="italic">NJ </emphasis>1987/292, m.nt. P.A. Stein (<emphasis role="italic">[…] / […]</emphasis>), rov. 3. Zie voorts mijn conclusie van 1 november 2021, ECLI:NL:PHR:2021:1014, onder 5.6 e.v.</para>
+  </footnote>
+  <footnote id="_c803c112-6616-4d5c-aff4-a242d09cd05c" label="60">
+    <para> 	Zie: HR 24 oktober 1986, ECLI:NL:HR:1986:AC9536, rov. 3, tevens herhaald in HR 18 februari 2022, ECLI:NL:HR:2022:276, rov. 3.3.1. </para>
+  </footnote>
+  <footnote id="_51252cca-5449-4e21-9445-889fb1a0535f" label="61">
+    <para> 	Dit artikel bepaalt dat art. 7:670a lid 1 onderdeel a BW niet van toepassing is indien de werknemer zonder deugdelijke grond de reïntegratieverplichtingen als bedoeld in art. 7:660a BW weigert na te komen, en de werkgever de werknemer schriftelijk heeft gemaand tot nakoming van deze verplichtingen, of om die reden met in achtneming van het bepaalde in art. 7:629 lid 7 BW de loonbetaling heeft gestaakt.</para>
+  </footnote>
+  <footnote id="_b4d10534-0b2a-4843-9c5a-c6396d6f78c8" label="62">
+    <para>In de rechtspraak zijn voorbeelden te vinden van gevallen waarin wél aannemelijk werd geacht dat de verstoring in de arbeidsrelatie was ontstaan als gevolg van de psychische klachten van de werknemer, zodat een verband tussen het ontbindingsverzoek en de arbeidsongeschiktheid wel werd aangenomen en dus niet aan ontbinding van de arbeidsovereenkomst werd toegekomen. Het ging daarbij bijvoorbeeld om een werknemer met een bipolaire stoornis (hof Den Haag 6 augustus 2019, ECLI:NL:GHDHA:2019:2034, rov. 17-21) en een werknemer met een paranoïde persoonlijkheidsstoornis (hof Arnhem-Leeuwarden 20 december 2021, ECLI:NL:GHARL:2021:11627, rov. 5.11-5.13). In beide gevallen gold dat mede op basis van medische oordelen aannemelijk werd geacht dat de specifieke klachten die bij deze ziektebeelden horen, (mede) hadden geleid tot de verstoring in de arbeidsverhouding. </para>
+  </footnote>
+  <footnote id="_1f47b313-fd37-4b5c-94f4-306edfa4de47" label="63">
+    <para> 	Dat is in elk geval uitdrukkelijk bevestigd in de wetsgeschiedenis van de eerste wettelijke vergewisplicht in art. 21 lid 5 WOR (oud) (zie onder 4.9). Ook zonder een dergelijke uitdrukkelijke vermelding in de wetsgeschiedenis geldt echter dat het aan de werkgever is om te bewijzen dat het verband als bedoeld in art. 7:671b lid 6 onderdeel a BW niet aanwezig is, nu het in dat geval de werkgever is die zich op het uit art. 7:671b lid 6 onderdeel a BW voortvloeiende rechtsgevolg beroept.”</para>
+  </footnote>
+  <footnote id="_07a30db9-efd2-4ebf-b23c-81f143c928b4" label="64">
+    <para> 	Zie het ontbindingsverzoek van werkgever d.d.16 maart 2021, randnr. 1.4, nader toegelicht in de pleitnota d.d. 25 mei 2021, randnrs. 2.6-2.7.</para>
+  </footnote>
+  <footnote id="_231842f6-90dd-4527-a1d9-c88b4e40539b" label="65">
+    <para> 	Zie het verweerschrift van werkgever d.d. 8 april 2022, randnrs. 2.3-2.14.</para>
+  </footnote>
+  <footnote id="_250c0014-5fb2-4d07-8392-d80cccd4fed8" label="66">
+    <para> 	Volgens het Van Dale woordenboek: “wat een patiënt mbt. de voorgeschiedenis van zijn ziekte kan vertellen.”</para>
+  </footnote>
+</conclusie>
+</open-rechtspraak>

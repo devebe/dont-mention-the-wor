@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2019:1474</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T20:04:37</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-04-24</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2019-04-11</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.253.773/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>JAR 2019/143</rdf:li>
+          <rdf:li>JONDR 2019/601</rdf:li>
+          <rdf:li>TRA 2019/72 met annotatie van R.H. van het Kaar</rdf:li>
+          <rdf:li>ARO 2019/116</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2019:1474">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2019:1474</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2019-04-26T14:30:10</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2019-04-26</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2019:1474 Gerechtshof Amsterdam , 11-04-2019 / 200.253.773/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2019:1474:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK; WOR; niet ontvankelijkheid; 26 lid 1 WOR</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2019:1474:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>beschikking</para>
+    <para>___________________________________________________________________ </para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer:200.253.773/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 11 april 2019</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DE ONDERNEMINGSRAAD VAN SITECH SERVICES B.V.</emphasis>,</para>
+      <para>gevestigd te Geleen,</para>
+      <para>
+        <emphasis role="bold">VERZOEKER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. H.T. ten Have</emphasis>, kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">SITECH SERVICES B.V., </emphasis>
+      </para>
+      <para>gevestigd te Geleen,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. S.M. Marges </emphasis>en <emphasis role="bold">mr. J. Wareman</emphasis>, beiden kantoorhoudende te Utrecht.</para>
+    </parablock>
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>In het vervolg zal verzoeker (ook) worden aangeduid met de Ondernemingsraad en verweerster  met  Sitech.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>De Ondernemingsraad heeft bij op 31 januari 2019 ter griffie van de Ondernemingskamer ingekomen verzoekschrift met producties de Ondernemingskamer verzocht voor recht te verklaren dat Sitech in redelijkheid niet heeft kunnen komen tot het besluit van 21 juli 2017 met betrekking tot herfinanciering van Sitech. De Ondernemingsraad heeft daarnaast verzocht bij wijze van voorzieningen (i) Sitech te gebieden voornoemd besluit in te trekken en de gevolgen daarvan voor zover mogelijk ongedaan te maken en (ii) Sitech te verbieden handelingen te verrichten of te doen verrichten ter uitvoering van het besluit. De Ondernemingsraad heeft verzocht de hiervoor onder (i) en (ii) genoemde voorzieningen, tevens bij wijze van voorlopige voorzieningen op te leggen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>Sitech heeft bij op 21 maart 2019 ter griffie van de Ondernemingskamer ingekomen verweerschrift met producties de Ondernemingskamer geconcludeerd tot niet ontvankelijkheid van de Ondernemingsraad in zijn verzoek dan wel tot afwijzing van het verzoek.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>De Ondernemingskamer heeft partijen op 10 april 2019 bericht dat Ondernemingskamer bij aanvang van de mondelinge behandeling van 11 april 2019 allereerst de ontvankelijkheid van de Ondernemingsraad aan de orde zal stellen en dat de Ondernemingskamer na een schorsing zal beslissen of zij al dan niet op dit punt ter zitting mondeling uitspraak doet, waarna de behandeling al dan niet zal worden voortgezet. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.5</nr>
+      <para>Het verzoek is behandeld ter openbare terechtzitting van de Ondernemingskamer van 11 april 2019. Bij die gelegenheid hebben de advocaten  de standpunten van de onderscheiden partijen met betrekking tot de ontvankelijkheid van het verzoek toegelicht  aan de hand van – aan de Ondernemingskamer en de wederpartij overgelegde – aantekeningen. Na schorsing van de behandeling heeft de Ondernemingskamer mondeling uitspraak gedaan, inhoudende dat de Ondernemingsraad niet ontvankelijk is in zijn verzoek. De Ondernemingskamer heeft daarbij medegedeeld dat de beslissing en de nadere uitwerking van de gronden van die beslissing zo spoedig mogelijk op schrift zullen worden gezet. De onderhavige beschikking bevat de schriftelijke uitwerking van de mondelinge uitspraak.</para>
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De vaststaande feiten </title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Sitech maakt onderdeel uit van een groep vennootschappen (de Sitech Groep), die zich bezig houdt met zogenaamde “onsite” dienstverlening op Chemelot, een industriecomplex voor chemische bedrijven. De werkgebieden van de Sitech Groep zijn onder meer ICT, mechanical, electrical, civiel en chemical. Er zijn bij Sitech ongeveer 730 fte werkzaam. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>De aandelen in Sitech worden als volgt gehouden: AnQore B.V. 46%, Fibrant B.V. 19%, OCI Nitrogen B.V. (hierna: OCI Nitrogen) 23%, Arlanxeo Netherlands B.V. (hierna: Arlanxeo) 7% en DSM Engineering Plastics B.V. 5%.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Op 1 juni 2017 heeft Sitech bij de Ondernemingsraad een adviesaanvraag ingediend ten aanzien van een voorgenomen herfinanciering waarmee een (dividend)uitkering aan de aandeelhouders werd beoogd. Deze adviesaanvraag is op 1 juni 2017 en op 22 juni 2017 nader aangevuld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <parablock>
+        <para>Op 6 juli 2017 heeft de Ondernemingsraad advies uitgebracht. In dit advies staat onder meer:</para>
+        <para>“<emphasis role="italic">Aangezien Sitech al geruime tijd voldoet aan de criteria van een structuurvennootschap en derhalve op korte termijn haar statuten in overeenstemming dient te brengen met de wet (…) adviseert de OR: uitvoering te geven aan de herfinanciering zoals aangegeven in de adviesaanvraag, mits de bestuurder voorafgaand aan de uitvoering van de herfinanciering schriftelijk aan de OR heeft bevestigd dat Sitech in 2017 uitvoering zal geven aan de wettelijke eisen van de structuurvennootschap. Ingeval Sitech niet (meer) aan de wettelijke eisen voldoet, dan nog zal Sitech in 2017 op vrijwillige basis invulling gaan geven aan de wettelijke bepalingen voor een structuurvennootschap</emphasis>.” </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <parablock>
+        <para>Op 21 juli 2017 heeft Sitech (bestuurder [A] ) het volgende besluit genomen en aan de Ondernemingsraad kenbaar gemaakt bij brief van die datum. In de brief staat onder meer:</para>
+        <para>“<emphasis role="italic">Wij bevestigen hierbij te besluiten overeenkomstig de adviesaanvragen van 1 juli 2017 en [22] juni 2017. </emphasis></para>
+        <para>
+          <emphasis role="italic">In goede orde ontvingen wij uw positieve advies (…) inzake de herfinanciering van [Sitech]. Aan uw positieve advies verbindt u de voorwaarde dat [Sitech] schriftelijk bevestigt in 2017 uitvoering te geven aan de wettelijke eisen omtrent de structuurvennootschap. (…) Wij begrijpen voorts dat de Ondernemingsraad de voorwaarde zo bedoelt dat zij graag ziet dat al in 2017 (al dan niet vrijwillig) het structuurregime van toepassing wordt. De algemene vergadering van aandeelhouders wil hier in meegaan zodat direct gestart wordt met de implementatie van het structuurregime om dit in principe per 1 januari 2019 vervroegd en vrijwillig te implementeren. In de aandeelhoudersvergadering van 13 juli 2017 heeft zij hiertoe unaniem besloten. Mede na een toelichting van Arlanxeo over haar proces om te komen tot toepassing van het structuurregime is gebleken dat eerder inzet, in 2017, praktisch niet mogelijk is, gezien alle stappen die hiervoor doorlopen moeten worden, bijvoorbeeld het wijzigen van de statuten, het selecteren van geschikte commissarissen, Ondernemingsraadverkiezingen, et cetera. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">In aanmerking nemende dat (i) [Sitech] in 2017 aan de voor haar geldende vereisten ten aanzien van het structuurregime heeft voldaan en (ii) de aandeelhouders schriftelijk hebben bevestigd het structuurregime vervroegd te implementeren verzoekt [Sitech] de Ondernemingsraad te bevestigen dat daarmee aan de door de Ondernemingsraad gestelde voorwaarde is voldaan. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…) De structuur van de herfinanciering is zodanig dat Sitech de komende paar jaar aan de wettelijke eisen van het (…) structuurregime zal blijven voldoen zodat ik verwacht dat in de toekomst (…) het structuurregime (ook verplicht) van toepassing zal worden.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Wij verzoeken de Ondernemingsraad daarom te bevestigen dat de opschortingstermijn van 30 dagen (ex artikel 25 lid 6 WOR) niet van toepassing is en dat [Sitech] onmiddellijk uitvoering mag geven aan het door haar voorgenomen besluit. Tevens verzoeken wij de Ondernemingsraad afstand te doen van enig beroepsrecht dat hij mocht hebben ten aanzien van het (…) besluit van [Sitech], (…), of de uitvoering daarvan. </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Graag ontvangen wij van de Ondernemingsraad een schriftelijke bevestiging dat zij akkoord is met bovenstaande.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <parablock>
+        <para>Bij brief van 21 juli 2017 heeft de Ondernemingsraad onder meer het volgende aan Sitech geschreven: “<emphasis role="italic">Met de datum 21 juli 2017 ontving de [Ondernemingsraad] uw brief (…). De Ondernemingsraad bevestigt bij dezen, conform uw verzoek, dat de opschortingstermijn van 30 dagen (ex artikel 25 lid 6 WOR) niet van toepassing is en dat [Sitech] onmiddellijk uitvoering mag geven aan het (…) besluit. Tevens zal de Ondernemingsraad afstand doen van enig beroepsrecht dat hij mocht hebben ten aanzien van het (…) besluit van [Sitech] zoals verwoord in bovengenoemde brief. </emphasis></para>
+        <para>
+          <emphasis role="italic">De [Ondernemingsraad] zal de onderneming natuurlijk houden aan de gedane toezeggingen in bovengenoemde brief (invoering structuurregime vóór 1-1-2019 (…))</emphasis>.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>In de loop van 2018 heeft de Ondernemingsraad zijn standpunt aan Sitech kenbaar gemaakt over de samenstelling van de raad van commissarissen (aantal, profielschets en kandidaatstelling, hierna: Raad van Commissarissen). Bij brief van 11 juni 2018 heeft de Ondernemingsraad aan Sitech geschreven dat de Ondernemingsraad een voorkeur heeft voor een Raad van Commissarissen, bestaande uit zes leden. Tevens heeft de Ondernemingsraad zich in die brief uitgesproken over deskundigheidsgebieden. Bij brief van 9 oktober 2018 heeft de Ondernemingsraad aan Sitech onder meer geschreven, zakelijk weergegeven, dat de Ondernemingsraad voorstellen heeft gedaan omtrent de samenstelling en de invulling van de nieuw in te richten Raad van Commissarissen. Aan Sitech wordt in de brief dringend verzocht haast te maken met de uitvoering van het besluit van 21 juli 2017. Bij e-mail van 12 oktober 2018 heeft de Ondernemingsraad aan Sitech bevestigd hetgeen eerder met Sitech is besproken “<emphasis role="italic">m.b.t de besluiten van de AVA</emphasis>” te weten onder meer dat de Raad van Commissarissen uit acht leden zal bestaan, dat de door de Ondernemingsraad voorgestelde profielen voor werving akkoord zijn en dat de Raad van Commissarissen op 31 december 2018 in functie zal zijn.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Bij brief van 14 december 2018 heeft de Ondernemingsraad aan Sitech onder meer bericht dat aan hem in het kader van de advisering met betrekking tot de herstructurering, de inrichting van een Raad van Commissarissen vóór 1 januari 2019 is toegezegd. De Ondernemingsraad heeft voorts geschreven akkoord te gaan met ontvangen conceptdocumenten die Sitech heeft laten opstellen. Deze documenten zien op onder meer concept statutenwijzigingen en concept “<emphasis role="italic">Supervisory Board Regulations</emphasis>”. De Ondernemingsraad wenst geen gebruik te maken van zijn adviesrecht in dezen, aldus de Ondernemingsraad in zijn brief.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Bij brief van 20 december 2018 heeft Sitech aan de Ondernemingsraad onder meer geschreven dat Sitech in 2017 de toezegging heeft gedaan om per 31 december 2018 een Raad van Commissarissen in te stellen conform het structuurregime, dat daarover in juli 2017 met de aandeelhouders een akkoord is bereikt en dat in juli 2018 met de aandeelhouders is gesproken over invulling hiervan, dat met de Ondernemingsraad is afgesproken dat er twee kandidaten namens de Ondernemingsraad gesteld dienden te worden, gebaseerd op een totaal van acht, en dat in oktober 2018 in een aandeelhoudersvergadering het akkoord is herbevestigd met de betrekking tot deze opzet van de Raad van Commissarissen. In de brief staat dat vervolgens statutenwijzigingen zijn opgesteld, die aan de aandeelhouders zijn gestuurd ter voorbereiding van een geplande vergadering met de aandeelhouders op 19 december 2018, maar dat op 12 december 2018 een schrijven is ontvangen van OCI N.V. (die, naar in de brief wordt verondersteld, op het punt van de Raad van Commissarissen waarschijnlijk nooit is geïnformeerd door OCI Nitrogen), waarin het structuurregime ter discussie is gesteld en waarin wordt gemeld dat OCI N.V. zich wil beraden inzake de Raad van Commissarissen. In de brief van Sitech staat voorts: “<emphasis role="italic">Als management betreuren wij het feit dat dat we door (voor ons totaal onverwachte) tegenstand bij een van onze aandeelhouders niet in staat zijn geweest de deadline van 31.12.2018 te halen</emphasis>.”</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>Bij brief van 20 december 2018 heeft de Ondernemingsraad naar aanleiding van de mededeling van Sitech in de overlegvergadering van die dag dat er geen Raad van Commissarissen zal zijn per 31 december 2018, aan Sitech geschreven dat hij de overlegvergadering heeft geschorst en dat verder overleg niet zinvol is. In de brief staat dat de toezegging dat er een Raad van Commissarissen zou zijn per 31 december 2018 voor de Ondernemingsraad zeer belangrijk is, dat de Ondernemingsraad heeft aangedrongen op tijdige actie en dat de Ondernemingsraad vasthoudt aan de afgesproken uiterste datum van 31 december 2018.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <para>Bij brief van 10 januari 2019 heeft de Ondernemingsraad een voordracht gedaan van twee kandidaten voor benoeming in de Raad van Commissarissen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12</nr>
+      <para>Bij brief van 15 januari 2019 heeft Sitech de Ondernemingsraad geschreven, zakelijk weergegeven, dat OCI Nitrogen inmiddels een positievere reactie heeft gestuurd en om een aanvullend afstemmingsgesprek tussen de aandeelhouders heeft verzocht om de invulling van het structuurregime in nader detail te bespreken en dat deze aandeelhouder dat gesprek op de aandeelhoudersvergadering van 23 januari 2019 wil laten plaatsvinden. Dit betekent, aldus Sitech, dat naar alle waarschijnlijkheid de goedkeuring van de documenten ter toepassing van het structuurregime, zoals de statutenwijziging en aanpassing van de aandeelhoudersovereenkomst, in een nadere aandeelhoudersvergadering zal moeten plaatsvinden. Volgens Sitech had al tot definitieve besluitvorming over de documenten kunnen worden gekomen. Zij is niet gelukkig met deze verdere vertraging, maar het heeft mede met het oog op de belangrijke wijzigingen binnen Sitech die zij met de aandeelhouders moet doorlopen haar voorkeur om de aandeelhouders deze nadere afstemming te bieden. Zij verzoekt de Ondernemingsraad hieraan medewerking te verlenen en laat weten de Ondernemingsraad te zullen berichten over het verloop van de vergadering.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13</nr>
+      <para>Het structuurregime is nog niet ingevoerd. Er zijn discussies gaande tussen de Ondernemingsraad, Sitech en de aandeelhouders over de wijze van implementatie van het structuurregime.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>De Ondernemingsraad heeft aan zijn verzoek ten grondslag gelegd dat Sitech bij afweging van alle betrokken belangen niet in redelijkheid heeft kunnen komen tot het besluit van 21 juli 2017 met betrekking tot de herfinanciering van Sitech, kort gezegd omdat Sitech haar toezegging om direct van start te gaan met de implementatie van het structuurregime (en de instelling van een Raad van Commissarissen) en dit uiterlijk per 1 januari 2019 gereed te hebben, niet is nagekomen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>Sitech heeft zich verweerd en daarbij primair gesteld dat de Ondernemingsraad niet ontvankelijk is in zijn verzoek. De Ondernemingskamer zal dit verweer, dat tevens een ambtshalve kwestie betreft, waar nodig bij haar overwegingen betrekken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>De Ondernemingsraad heeft samengevat met betrekking tot zijn ontvankelijkheid en voor zover relevant het volgende gesteld.</para>
+      <para>a. Een wezenlijk onderdeel van het consultatieproces en het advies van de Ondernemingsraad betrof de invoering van het structuurregime en de toezegging van Sitech dat dit regime per 1 januari 2019 zou zijn ingevoerd.  De Ondernemingsraad ging er van uit dat de implementatie van het structuurregime niet meer ter discussie stond. De door Sitech op 21 juli 2017 met de Ondernemingsraad als onderdeel van de herfinanciering uitgewisselde standpunten en informatie bevat de invoering van een Raad van Commissarissen conform het structuurregime, per 1 januari 2019. De uiterste datum van de instelling van een Raad van Commissarissen conform het structuurregime stond derhalve vast. Tot op heden is er nog geen Raad van Commissarissen conform een structuurregime ingesteld. De feiten en omstandigheden (waaronder de brief van 20 december 2018, zie hierboven onder 2.9) die zich na het besluit van 21 juli 2017 hebben voorgedaan zijn een inhoudelijke koerswijziging ten opzichte van een essentieel inhoudelijk onderdeel van hetgeen ter advisering aan de Ondernemingsraad is voorgelegd en – zo begrijpt de Ondernemingskamer deze stelling -  kwalificeren als een nieuw besluit dat niet in overeenstemming is met het advies van de Ondernemingsraad. </para>
+      <para>b. Sitech heeft, achteraf bezien, de Ondernemingsraad gevraagd te adviseren op basis van wezenlijk andere voorgenomen besluitvorming dan uiteindelijk is gerealiseerd. De zinsnede in het besluit van 21 juli 2017 dat “<emphasis role="italic">direct gestart wordt met de implementatie van het structuurregime</emphasis>” was – naar later bleek – niet in lijn met de waarheid. Het beeld dat door Sitech is geschetst dat de besluitvorming aan de zijde van de aandeelhouders reeds was afgerond en dat er direct met de invoering van het structuurregime zou worden gestart, blijkt achteraf onjuist te zijn. De feiten en omstandigheden die zich na het besluit van 21 juli 2017 hebben voorgedaan zouden voor de Ondernemingsraad aanleiding zijn geweest om het advies niet uit te brengen zoals het is uitgebracht.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>De Ondernemingskamer overweegt als volgt. Ingevolge artikel 26 lid 1 WOR kan de Ondernemingsraad bij de Ondernemingskamer beroep instellen tegen het besluit van Sitech van 21 juli 2017, hetzij </para>
+      <para>a. wanneer dat besluit niet in overeenstemming is met het advies van de Ondernemingsraad, hetzij </para>
+      <para>b. wanneer feiten of omstandigheden bekend zijn geworden, die, waren zij aan de Ondernemingsraad bekend geweest ten tijde van het uitbrengen van zijn advies, aanleiding zouden kunnen zijn geweest om dat advies niet uit te brengen zoals het is uitgebracht.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>Met betrekking tot hetgeen hierboven is weergegeven onder 3.4 sub a overweegt de Ondernemingskamer als volgt. Op 21 juli 2017 heeft Sitech bevestigd het besluit te nemen overeenkomstig de adviesaanvragen en zij heeft de Ondernemingsraad verzocht te bevestigen dat aan de door hem gestelde voorwaarde is voldaan. Zij heeft aan de Ondernemingsraad medegedeeld (zie hierboven onder 2.5) dat “<emphasis role="italic">direct gestart wordt met de implementatie van het structuurregime om dit in principe per 1 januari 2019 vervroegd en vrijwillig te implementeren.</emphasis>” Uit dit een en ander moet worden afgeleid, dat onderdeel van het besluit van 21 juli 2017 is dat Sitech een schriftelijke toezegging heeft gedaan aan de Ondernemingsraad, conform de gestelde voorwaarde, dat er een structuurregime (mede betreffende het instellen van een Raad van Commissarissen) zal komen. Het besluit (met daarin die toezegging) kan voorts in redelijkheid door de Ondernemingsraad niet anders zijn opgevat dan dat, nadat de positieve besluitvorming over de instelling van een structuurregime in de algemene vergadering van aandeelhouders had plaatsgevonden, nog met de feitelijke implementatie moest worden begonnen. De Ondernemingsraad heeft mede gelet op (i) de woorden “<emphasis role="italic">in principe</emphasis>”, (ii) de in het besluit aangekondigde stappen om tot implementatie te komen, zoals het opstellen van concepten met statutenwijzigingen en (iii) de aard van het proces van implementatie – waarop niet alleen het bestuur van de onderneming invloed heeft, maar ook de aandeelhouders – in redelijkheid moeten begrijpen dat de daarbij genoemde datum van 1 januari 2019 is bedoeld als een streefdatum voor de implementatie en dat Sitech zich zou inspannen om die datum te halen. Met het besluit van 21 juli 2017 was het adviestraject over de herfinanciering, inclusief de toezegging, afgerond. De feiten en omstandigheden die nadien hebben plaatsgevonden (zie hierboven onder 2.7 tot en met 2.13) moeten naar het oordeel van de Ondernemingskamer worden bezien in het licht van de uitvoering van het besluit van 21 juli 2017. De stelling van de Ondernemingsraad, dat uit die feiten en omstandigheden moet worden afgeleid dat er een besluit is genomen welke een koerswijziging inhoudt van (de gedane toezegging in) het besluit van 21 juli 2017, wordt door de Ondernemingskamer verworpen. Uit die feiten en omstandigheden blijkt niet dat Sitech een afwijkend besluit heeft genomen. Eerder komt daarin naar voren dat Sitech doende is geweest om, ter uitvoering van het besluit van 21 juli 2017, de benodigde documenten te laten opstellen met het oog op de implementatie van het structuurregime. De brief van 20 december 2018 bevat een mededeling, met een toelichting, dat de streefdatum van 1 januari 2019 niet kan worden gehaald omdat een van de aandeelhouders voor Sitech onverwachte tegenstand heeft geboden. In die brief kan niet worden gelezen dat Sitech heeft besloten af te zien van invoering van het structuurregime. In die brief kan ook overigens niet worden gelezen dat Sitech een ander besluit heeft genomen, laat staan dat een besluit is genomen met daarin een (beleidsmatige) koerswijziging die gevolgen zou moeten hebben voor het adviesrecht met betrekking tot het besluit van 21 juli 2017. De Ondernemingskamer laat overigens in het midden welke consequenties voor de medezeggenschap in dat geval aan een dergelijk nieuw besluit zouden zijn verbonden. De brief van 20 december 2018 moet naar het oordeel van de Ondernemingskamer worden gezien als een onderdeel van de uitvoering – die onverhoopt in een ander tempo is verlopen – van het besluit van 21 juli 2017. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>De conclusie uit de voorgaande overweging is dat het besluit van 21 juli 2017 overeenkomstig het advies van de Ondernemingsraad is genomen en dat gebeurtenissen die zich nadien hebben voorgedaan niet tot een andere conclusie kunnen leiden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>Uit overweging 3.5 volgt dat evenmin is voldaan aan hetgeen hierboven onder 3.4 sub b is weergegeven. De feiten en omstandigheden die zich na het besluit van 21  juli 2017 hebben voorgedaan, kunnen niet worden gekwalificeerd als feiten en omstandigheden die al aanwezig waren ten tijde van de advisering door de Ondernemingsraad. Voor de stelling van de Ondernemingsraad dat Sitech reeds ten tijde van het besluit een feitelijk onjuist beeld heeft geschetst van de besluitvorming met betrekking tot de invoering van het structuurregime en dat pas achteraf voor de Ondernemingsraad duidelijk is geworden dat dit beeld onjuist was, ziet de Ondernemingskamer, gelet op hetgeen hiervoor is overwogen, geen aanknopingspunt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>De conclusie luidt dat het door de Ondernemingsraad ingestelde beroep niet voldoet aan de vereisten, genoemd in artikel 26 lid 1 WOR. Dat brengt mee dat de Ondernemingsraad niet ontvankelijk is in zijn beroep. Bij die stand van zaken behoeven overige verweren met betrekking tot de ontvankelijkheid van de Ondernemingsraad geen bespreking.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart de Ondernemingsraad van Sitech niet ontvankelijk in zijn verzoek.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. A.M.L. Broekhuijsen-Molenaar, voorzitter, mr. M.M.M. Tillema en mr. A.J. Wolfs, raadsheren, en dr. P.M. Verboom en drs. C. Smits-Nusteling RC, raden, in tegenwoordigheid van mr. S.C. Prins, griffier, en uitgesproken ter openbare terechtzitting van de Ondernemingskamer van 11 april 2019 en op schrift gezet op 24 april 2019. </para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

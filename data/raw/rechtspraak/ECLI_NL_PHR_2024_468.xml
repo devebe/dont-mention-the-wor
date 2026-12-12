@@ -1,0 +1,999 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:PHR:2024:468</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-22T10:45:16</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-04-25</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Parket_bij_de_Hoge_Raad" scheme="overheid.RechterlijkeMacht">Parket bij de Hoge Raad</dcterms:creator>
+      <dcterms:date rdfs:label="Datum genomen">2024-04-26</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">23/02123</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/conclusie">Conclusie</dcterms:type>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:HR:2024:1303" psi:type="http://psi.rechtspraak.nl/conclusie" psi:aanleg="http://psi.rechtspraak.nl/latereAanleg">Arrest Hoge Raad: ECLI:NL:HR:2024:1303</dcterms:relation>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>JAR 2024/273</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:PHR:2024:468">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:PHR:2024:468</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-09-26T13:32:23</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2024-05-22</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:PHR:2024:468 Parket bij de Hoge Raad , 26-04-2024 / 23/02123</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:PHR:2024:468:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Arbeidsrecht. Unierecht. Gelijkstelling loon uitzendkracht met loon werknemers inlener; valt prestatie- en resultaatsafhankelijke vergoeding onder begrip ‘loon’? Art. 8 lid 1(a) Waadi en art. 5 lid 1 jo 3 lid 1 sub f (ii) Richtlijn 2008/104/EG.</para>
+    </inhoudsindicatie>
+  <conclusie id="ECLI:NL:PHR:2024:468:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <conclusie.info>
+    <para />
+    <parablock>
+      <para>PROCUREUR-GENERAAL</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>BIJ DE</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>HOGE RAAD DER NEDERLANDEN</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Nummer	</emphasis>23/02123</para>
+      <para>
+        <emphasis role="bold">Zitting </emphasis>26 april 2024</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>CONCLUSIE </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>B.J. Drijber</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>In de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [eiser]
+        </emphasis>,</para>
+      <para>eiser tot cassatie,</para>
+      <para>advocaat: mr. M.E. Bruning,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Dosign Staffing B.V.</emphasis>,</para>
+      <para>verweerster in cassatie,</para>
+      <para>advocaat: mr. F.M. Dekker.</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>Partijen worden hierna verkort aangeduid als <emphasis role="bold">[eiser]</emphasis> respectievelijk <emphasis role="bold">Dosign.</emphasis></para>
+    </parablock>
+    <para />
+  </conclusie.info>
+  <section>
+    <title>
+      <nr>1</nr>Inleiding en samenvatting</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>
+        [eiser] heeft op grond van een uitzendovereenkomst met Dosign werkzaamheden verricht voor AkzoNobel Projects &amp; Engineering. In deze procedure vordert [eiser] veroordeling van Dosign tot betaling van een bedrag ter zake van onder meer achterstallig loon, eenmalige uitkering, resultaatafhankelijke beloning, prestatieverhoging en bonus. Grondslag van deze vordering is art. 8 lid 1, onder a, van de Wet allocatie arbeidskrachten door intermediairs<footnote-ref linkend="_e80d7cd4-ef48-4fc7-acea-3a9b5954f2b8" /> (hierna: <emphasis role="bold">Waadi</emphasis>). Op grond van die bepaling heeft een uitzendkracht met betrekking tot ‘het loon en overige vergoedingen’ recht op ten minste dezelfde arbeidsvoorwaarden als werknemers in dienst van de onderneming waar de terbeschikkingstelling plaatsvindt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <para>De kantonrechter heeft de vorderingen van [eiser] integraal toegewezen. Het hof heeft een drietal emolumenten waarop [eiser] aanspraak maakt, waaronder bonussen, niet toegewezen omdat zij niet behoren tot ‘het loon en overige vergoedingen’ in de zin van art. 8 lid 1 Waadi. In cassatie is vooral de uitleg van dit nationaalrechtelijke loonbegrip aan de orde. Daarover geeft de wetsgeschiedenis duidelijkheid. De verplichting tot gelijke behandeling van uitzendkrachten is mede terug te voeren op Richtlijn 2008/104/EG<footnote-ref linkend="_0d51745c-453c-4c96-89e2-12e06a5810f0" /> (hierna: <emphasis role="bold">Uitzendrichtlijn</emphasis>). De te geven uitleg van het loonbegrip uit de Waadi moet daarom verenigbaar zijn met deze richtlijn. Volgens [eiser] is de door het hof gegeven uitleg dat niet. [eiser] baseert dat met name op het arrest van het Hof van Justitie van de EU (hierna: <emphasis role="bold">HvJ</emphasis>) in de zaak <emphasis role="italic">Luso Temp</emphasis>.<footnote-ref linkend="_359bc635-c198-4110-96f0-c4ea1d942ab3" /> Ik stel voor [eiser] niet in zijn betoog te volgen en zal concluderen tot verwerping van het beroep.</para>
+      <para />
+      <parablock>
+        <para />
+        <para>
+          <emphasis role="bold">2.</emphasis> <emphasis role="bold">Feiten</emphasis><footnote-ref linkend="_b360ce9c-483a-416b-beb0-4a7589e631c4" /></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Dosign maakt onder meer haar bedrijf van het uitlenen van op de arbeidsmarkt startend technisch personeel met de intentie dat de desbetreffende werknemers na verloop van tijd in dienst kunnen treden bij de opdrachtgever in kwestie.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>Dosign heeft op 27 september 2007 een Mantelovereenkomst met (een rechtsvoorgangster van) AkzoNobel Projects &amp; Engineering BV (hierna: <emphasis role="bold">Akzo</emphasis>) gesloten, waarin de voorwaarden zijn opgenomen op grond waarvan zij personeel aan Akzo ter beschikking zou stellen. Voor ieder personeelslid werden aanvullende afspraken gemaakt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>
+        [eiser] is met ingang van 5 oktober 2015 bij Dosign in dienst getreden in de functie van junior process engineer. In de arbeidsovereenkomst van 28 september 2015 is onder meer bepaald: <emphasis role="italic">“Uw werkzaamheden bestaan uit: diverse Process Engineering werkzaamheden. Deze werkzaamheden behoren tot de functie van jr. Process Engineer, die u uitvoert voor Akzo Nobel Projects &amp; Engineering BV”</emphasis>.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>Op de uitzendovereenkomst, op grond waarvan [eiser] door Dosign aan Akzo ter beschikking is gesteld, was geen cao van toepassing.<footnote-ref linkend="_ec613e87-4864-48d0-904a-3d9258a851a9" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>De arbeidsovereenkomst tussen Dosign en [eiser] is geëindigd met ingang van 1 mei 2017. Op die datum is [eiser] in dienst getreden bij Akzo in de functie van junior process engineer.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="procesverloop">
+    <title>
+      <nr>3</nr>Procesverloop</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Eerste aanleg</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>
+        [eiser] heeft op 26 november 2020, dus ongeveer 3,5 jaar na zijn uitdiensttreding, Dosign gedagvaard voor de kantonrechter in de rechtbank Rotterdam (hierna: <emphasis role="bold">de kantonrechter</emphasis>). [eiser] heeft daarbij gevorderd, voor zover thans van belang en samengevat, dat Dosign bij vonnis, uitvoerbaar bij voorraad, wordt veroordeeld tot betaling van € 21.573,34 ter zake van achterstallig loon, eenmalige uitkering, resultaat-afhankelijke beloning, vakantieaanspraken, feestdagen, verlof, prestatieverhoging en bonus, onder verstrekking van een deugdelijke bruto/netto-specificatie.<footnote-ref linkend="_61058aa4-a4b4-4d3b-9ec5-4e6194828b7b" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>Aan deze vordering heeft [eiser] ten grondslag gelegd dat de hiervoor in 2.3 genoemde arbeidsovereenkomst tussen partijen moet worden gekwalificeerd als uitzendovereenkomst in de zin van art. 7:690 BW en dat hij op grond van art. 8 lid 1 Waadi (oud) over de periode dat de arbeidsrelatie tussen partijen heeft geduurd, recht heeft op dezelfde voorwaarden als die golden voor werknemers die in een gelijke of gelijkwaardige functie in dienst van Akzo werkzaam waren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>Dosign heeft verweer gevoerd en geconcludeerd tot afwijzing van de vorderingen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <para>Bij vonnis van 25 juni 2021<footnote-ref linkend="_8f33db98-afdd-41ad-898d-8380dbd2f1dc" /> heeft de kantonrechter de vorderingen toegewezen en, onder I van het dictum, Dosign veroordeeld om aan [eiser] te betalen een bedrag van € 21.573,34 bruto en om aan hem een deugdelijke bruto/netto-specificatie van dit bedrag te verstrekken.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Hoger beroep</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <para>Dosign is onder aanvoering van drie grieven van dit vonnis in hoger beroep gekomen bij het gerechtshof Den Haag (hierna: <emphasis role="bold">het hof</emphasis>). Dosign heeft, kort weergegeven, geconcludeerd tot vernietiging van het vonnis en afwijzing van de vorderingen van [eiser] .<footnote-ref linkend="_61a70ba0-af23-45d5-8751-9b856e828bd5" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>
+        [eiser] heeft de grieven bestreden en geconcludeerd tot bekrachtiging van het vonnis.<footnote-ref linkend="_57589595-fffe-4b89-a22b-dcec3932c0f8" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <para>Op 8 december 2022 heeft de mondelinge behandeling plaatsgevonden. Daarvan is proces-verbaal opgemaakt. Partijen werden bijgestaan door hun advocaten.<footnote-ref linkend="_5c0fcfa2-f89b-475e-81ec-dfcd9693d570" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>Het hof heeft bij arrest van 28 februari 2023<footnote-ref linkend="_f66937a2-2b8c-4208-8d54-5689c0a79d58" />, voor zover thans van belang, het vonnis van de kantonrechter vernietigd en Dosign veroordeeld aan [eiser] € 14.891,60 bruto te betalen en aan hem een deugdelijke bruto/netto-specificatie te verstrekken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9</nr>
+      <para>Het hof stelt in rov. 4.6 voorop dat partijen er niet van mening over verschillen dat tussen hen een uitzendovereenkomst als bedoeld in art. 7:690 BW was gesloten, maar dat partijen wel van mening verschillen over het antwoord op de vraag of art. 8 lid 1 Waadi (oud) op hun overeenkomst van toepassing was en, zo ja, welke vergoedingen en emolumenten in dit geval onder die bepaling valt. Het hof vervolgt:</para>
+      <para />
+      <parablock>
+        <para>“4.7			Artikel 8 Waadi (oud) luidde in de hier aan de orde zijnde periode (5 oktober 2015 tot en met 30 april 2017) als volgt:</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">“1. De ter beschikking gestelde arbeidskracht heeft recht op ten minste dezelfde arbeidsvoorwaarden als die welke gelden voor werknemers werkzaam in gelijke of gelijkwaardige functies in dienst van de onderneming waar de terbeschikkingstelling plaatsvindt:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">[a.]	met betrekking tot het loon en overige vergoedingen;</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">[b.]		op grond van een collectieve arbeidsovereenkomst of andere niet wettelijke bepalingen van algemene strekking die van kracht zijn binnen de onderneming waar de terbeschikkingstelling plaatsvindt, met betrekking tot de arbeidstijden, daaronder begrepen overwerk, rusttijden, arbeid in nachtdienst, pauzes, de duur van vakantie en het werken op feestdagen.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">2. 	(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">3.	Bij collectieve arbeidsovereenkomst kan worden afgeweken van het eerste en tweede lid, mits:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">a.	indien de periode gedurende welke wordt afgeweken in duur is beperkt, die overeenkomst voorziet in een regeling op grond waarvan misbruik door elkaar opvolgende perioden van terbeschikkingstelling wordt voorkomen; en</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">b.	indien het een collectieve overeenkomst betreft die van toepassing is op de onderneming waar de terbeschikkingstelling plaatsvindt, die overeenkomst bepalingen bevat op grond waarvan een werkgever zich ervan moet verzekeren dat de aan zijn onderneming ter beschikking gestelde arbeidskrachten de arbeid verrichten tegen de arbeidsvoorwaarden, genoemd in het eerste lid, die voor deze arbeidskrachten bij die overeenkomst zijn voorgeschreven.” </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10</nr>
+      <para>Het hof oordeelt dat [eiser] bij Dosign werkzaam was in een functie die ‘gelijk of gelijkwaardig’ was in de zin van art. 8 lid 1 Waadi (oud) aan functies die werden vervuld binnen Akzo (rov. 4.10). Niet is gesteld of gebleken dat in dit geval bij cao was afgeweken van art. 8 lid 1 Waadi (oud), zodat de hoofdregel van gelijkstelling geldt (rov 4.11). Voorts komt Dosign geen beroep toe op de beperking van de beloningscomponenten zoals voorzien in de Akzo-cao, nu Dosign geen grief heeft gericht tegen het oordeel van de kantonrechter dat op de overeengekomen uitzendovereenkomst geen cao van toepassing was, en het hof niet gehouden is die cao buiten het door de grieven ontsloten gebied ambtshalve toe te passen (rov. 4.12). Dit oordeel is in cassatie niet bestreden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.11</nr>
+      <para>In rov. 4.13-4.15 komt het hof toe aan de bespreking van grief 3 van Dosign: </para>
+      <para />
+      <parablock>
+        <para>“4.13	Grief 3 betoogt dat de kantonrechter de vordering van € 21.574,34 bruto ten onrechte volledig heeft toegewezen. Zelfs als artikel 8 lid 1 Waadi (oud) van toepassing is, komen volgens Dosign de daarin begrepen posten Resultaat Afhankelijke Beloning (RAB) ten bedrage van € 3.221,47, PDD prestatieverhoging ten bedrage van € 145,29 en AKZO Bonus ten bedrage van € 3.315,98 (alles bruto en in totaal € 6.682,74) niet voor toewijzing in aanmerking omdat zij niet onder het loon en overige vergoedingen als bedoeld in artikel 8 lid 1 Waadi (oud) vallen. Het hof oordeelt als volgt.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14</nr>
+      <parablock>
+        <para>In de Memorie van Toelichting bij de wijziging van de Waadi (Kamerstukken 2010-2011, 32 895, nr. 3, pagina 12) worden de begrippen loon en vergoedingen in artikel 8 lid 1 Waadi (oud) als volgt gedefinieerd:</para>
+        <para>
+          <emphasis role="italic">“Met loon wordt in dit artikel gedoeld op loonbetaling in dezelfde schaal als die van toepassing is op gelijke of gelijkwaardige functies in de inlenende onderneming. Loon is niets anders dan de tegenprestatie voor de bedongen arbeid en omvat mede het loon over bijvoorbeeld overuren, voor het werken op feestdagen en het loon over vakantiedagen. Met overige vergoedingen wordt bedoeld: de vergoedingen voor reisuren, reiskosten, pensionkosten, koffiegeld en andere noodzakelijk te achten kostenvergoedingen, voor zover werknemers in dienst van de inlenende onderneming in soortgelijke omstandigheden eveneens daarop aanspraak kunnen doen gelden.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Op pagina 6 van diezelfde Memorie van Toelichting staat het volgende:</para>
+        <para>
+          <emphasis role="italic">“In het gewijzigde artikel 8 WAADI wordt nu ook de gelijke behandelingsnorm neergelegd voor ter beschikking gestelde arbeidskrachten met betrekking tot alle in artikel 5, lid 1, van de richtlijn genoemde essentiële arbeidsvoorwaarden (loon en overige vergoedingen, duur van de vakantie en het al dan niet werken op feestdagen, arbeidstijden, pauzes, rusttijden, nachtarbeid en overuren) en de in artikel 5, lid 1, onder a en b genoemde regels en maatregelen, die op basis van cao’s of andere niet wettelijke bepalingen van algemene strekking van kracht zijn binnen de inlenende onderneming. Het betreft hier een limitatieve opsomming. Voor </emphasis>
+          <emphasis role="underline italic">andere arbeidsvoorwaarden</emphasis>
+          <emphasis role="italic"> die van toepassing zijn binnen de inlenende onderneming hoeft dus </emphasis>
+          <emphasis role="underline italic">geen gelijke behandeling</emphasis>
+          <emphasis role="italic"> plaats te vinden.” [onderstreping hof]</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Verder is in de Memorie van Toelichting bij het wetsvoorstel Wet arbeidsmarkt in balans (Kamerstukken 2018-2019, 35 074, nr. 3) op blz. 34 en volgende over payrolling in verband met het nieuw voorgestelde artikel 8a van de Waadi, dat met ingang van 1 januari 2020 is ingevoerd, onder meer het volgende opgenomen:</para>
+        <para>
+          <emphasis role="italic">“Naast het gebruik van het lichtere arbeidsrechtelijk regime op grond van artikel 7:691 BW, dat niet geldt voor werknemers die rechtstreeks in dienst zijn van een opdrachtgever, ondervinden payrollwerknemers ook nadeel omdat niet dezelfde cao-arbeidsvoorwaarden op hen van toepassing zijn, maar op grond van artikel 8 van de Wet allocatie arbeidskrachten door intermediairs (Waadi) slechts een limitatieve gelijkstelling plaatsvindt met werknemers die direct in dienst zijn in gelijke of gelijkwaardige functies bij de opdrachtgever.”</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15</nr>
+      <para>Gelet op het voorgaande is het hof, anders dan de kantonrechter, van oordeel dat niet alle emolumenten waarop werknemers in dienst van Akzo in een gelijke of gelijkwaardige functie als [eiser] recht hadden, aangemerkt kunnen worden als loon in de zin van artikel 8 lid 1 Waadi (oud). Dit volgt uit de hiervoor geciteerde wetsgeschiedenis van art. 8 Waadi (oud) en de passage uit de wetsgeschiedenis van de Wet arbeidsmarkt in balans. Loon is volgens de eerste geciteerde Memorie van Toelichting “niets anders dan de tegenprestatie voor de bedongen arbeid en bevat mede het loon over bijvoorbeeld overuren, voor het werken op feestdagen en het loon over vakantiedagen.” Er is slechts sprake van een “limitatieve” gelijkstelling met de werknemers die rechtstreeks in dienst zijn bij de opdrachtgever, zoals de wetsgeschiedenis bevestigt. Tot het loon in de zin van artikel 8 lid 1 Waadi (oud) behoren dus niet de RAB, de PDD prestatievergoeding en de Akzo-bonus. Dit gaat om een totaalbedrag van € 6.682,74. Grief 3 slaagt. De vordering sub a is slechts toewijsbaar tot een bedrag van € 14.891,60 bruto, in plaats van het door de kantonrechter toegewezen bedrag van € 21.574,34.”</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Cassatie</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.12</nr>
+      <para>
+        [eiser] heeft tijdig cassatieberoep ingesteld tegen het arrest. Dosign heeft geconcludeerd tot verwerping. Dosign heeft haar standpunt schriftelijk doen toelichten door haar advocaat en door mr. J. van Elven, waarna [eiser] heeft gerepliceerd.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Bespreking van het cassatiemiddel</title>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <para>Het middel bestaat uit twee onderdelen. Ik start met een schets van het juridisch kader, waarvan de kern reeds is weergegeven in rov. 4.14 en 4.15 van het bestreden arrest.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Juridisch kader gelijke behandeling uitzendkrachten </emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>1. <emphasis role="underline">De invoering van (art. 8) Waadi (1998) </emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>De Waadi is ingevoerd in 1998.<footnote-ref linkend="_b7b2b0d4-da06-4f79-9bb5-c116329b1e86" /> In art. 8 lid 1 was de zogeheten ‘loonverhoudingsnorm’ neergelegd. Deze bepaling luidde destijds als volgt (<emphasis role="bold">onderstrepingen hier en in de citaten hierna zijn steeds door mij toegevoegd, tenzij anders staat aangegeven</emphasis>): </para>
+      <para />
+      <parablock>
+        <para>“Degene die arbeidskrachten ter beschikking stelt is aan deze arbeidskrachten <emphasis role="underline">loon en overige vergoedingen verschuldigd overeenkomstig het loon en de overige vergoedingen die worden toegekend aan werknemers</emphasis>, werkzaam in gelijke of gelijkwaardige functies <emphasis role="underline">in dienst van de onderneming</emphasis> bij welke de terbeschikkingstelling plaats vindt.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>Met de loonverhoudingsnorm werd een voordien in de Regeling voor het ter beschikking stellen van arbeidskrachten neergelegde gedragsnorm gecontinueerd.<footnote-ref linkend="_bdd4ebd8-aeae-4cc9-9a35-67973e21da6b" /> Het in die regeling vastgelegde systeem kwam er op neer dat, behalve wanneer in een cao anders is bepaald, de ter beschikking gestelde arbeidskracht overeenkomstige lonen en overige vergoedingen dient te ontvangen als de werknemers van de inlener die in gelijke of gelijkwaardige functie werkzaam zijn. Het doel van deze bepaling was het tegengaan van:</para>
+      <para />
+      <parablock>
+        <para>“(…) de verstorende werking op het loonpeil en op de arbeidsverhoudingen welke kan uitgaan van het gebruik van ter beschikking gestelde arbeidskrachten, wanneer zij een loon ontvangen dat afwijkt van de beloning van het personeel in rechtstreekse dienst van de inlener”.<footnote-ref linkend="_310a6918-a7d4-43bd-ae51-c1a8f5e85237" /></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>In de Memorie van Toelichting bij de Waadi (1998) wordt nader toegelicht wat onder ‘loon en overige vergoedingen’<footnote-ref linkend="_e788108d-94c1-4834-a173-9f49470dd520" /> in art. 8 lid 1 Waadi moet worden verstaan:<footnote-ref linkend="_1a3378b2-b7a0-4792-a86b-0bd626661d97" /></para>
+      <para />
+      <parablock>
+        <para>“Met de term «overeenkomstige lonen» wordt in dit artikel gedoeld op <emphasis role="underline">loonbetaling in dezelfde schaal</emphasis> als welke van toepassing is op <emphasis role="underline">gelijke of gelijkwaardige functies in de inlenende onderneming</emphasis>. Voorts is het degene die arbeidskrachten ter beschikking stelt alleen toegestaan aan ter beschikking gestelde arbeidskrachten vergoedingen voor reisuren, reiskosten, pensioenkosten, koffiegeld en ander noodzakelijk te achten <emphasis role="underline">kostenvergoedingen toe te kennen</emphasis>, voor zover werknemers in dienst van de inlenende onderneming in soortgelijke omstandigheden eveneens aanspraak daarop kunnen doen gelden. <emphasis role="italic">Hiermee is het begrip «overige vergoedingen» nader aangeduid</emphasis>.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <para>Het begrip ‘loon’ in art. 8 lid 1 Waadi zoals in 1998 ingevoerd heeft daarmee betrekking op loonbetaling in dezelfde schaal, ook wel aangeduid als ‘schaalloon’.</para>
+      <para />
+      <parablock>
+        <para>2. <emphasis role="underline">De Europese Uitzendrichtlijn (2008)</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <para>In 2008 is na jaren van voorbereiding de Uitzendrichtlijn tot stand gekomen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <para>Art. 2 omschrijft het doel van die richtlijn:</para>
+      <para />
+      <parablock>
+        <para>“Deze richtlijn heeft tot doel de bescherming van uitzendkrachten te garanderen en de kwaliteit van het uitzendwerk te verbeteren door de naleving van het in artikel 5 vervatte beginsel van gelijke behandeling ten aanzien van de uitzendkrachten te waarborgen (…).”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <para>Art. 5 lid 1, eerste alinea, Uitzendrichtlijn bevat het beginsel van gelijke behandeling van uitzendkrachten wat betreft ‘de essentiële arbeidsvoorwaarden’:</para>
+      <para />
+      <parablock>
+        <para>“De <emphasis role="underline">essentiële arbeidsvoorwaarden</emphasis> van uitzendkrachten zijn, voor de duur van hun opdracht bij een inlenende onderneming, <emphasis role="underline">ten minste dezelfde als die welke voor hen zouden gelden als zij rechtstreeks door de genoemde onderneming voor dezelfde functie in dienst waren genomen</emphasis>.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9</nr>
+      <para>De verplichting tot gelijke behandeling heeft betrekking op ‘essentiële arbeidsvoorwaarden’, welk begrip in art. 3 lid 1, onder f, is gedefinieerd als:</para>
+      <para />
+      <parablock>
+        <para>“de in wettelijke of bestuursrechtelijke bepalingen, collectieve arbeidsovereenkomsten en/of andere in de inlenende onderneming vigerende bindende bepalingen van algemene strekking vastgelegde <emphasis role="underline">arbeidsvoorwaarden met betrekking tot</emphasis>:</para>
+        <para>i) de <emphasis role="underline">arbeidstijd</emphasis>, overuren, pauzes, rusttijden, nachtarbeid, vakantie en feestdagen;</para>
+        <para>ii) de <emphasis role="underline">bezoldiging</emphasis>.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10</nr>
+      <para>De term ‘bezoldiging (onder ii)) wordt in de richtlijn niet gedefinieerd. In art. 3 lid 2 is bepaald dat de richtlijn “<emphasis role="italic">geen afbreuk [doet] aan het nationale recht wat de definitie van bezoldiging, arbeidsovereenkomst, arbeidsverhouding of werknemer betreft</emphasis>”.<footnote-ref linkend="_a1028217-4e34-44c1-bbc1-e68cb87717a7" /> De EU-wetgever heeft klaarblijkelijk de bevoegdheid van de lidstaten om die begrippen, waaronder ‘bezoldiging’, in de zin van het nationale recht te definiëren niet willen aantasten.<footnote-ref linkend="_a29fe666-0dd2-41a6-b186-789a6b28efb0" /> Daar mag niet - zo blijkt uit latere jurisprudentie - uit worden afgeleid dat de EU-wetgever ervan heeft afgezien om de draagwijdte van het begrip ‘bezoldiging’ in de zin van deze richtlijn zelf vast te leggen.<footnote-ref linkend="_ab4ee92d-7bbb-4796-b38b-4d70e3c109c2" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11</nr>
+      <para>Art. 5 lid 3 Uitzendrichtlijn bepaalt dat lidstaten sociale partners de mogelijkheid kunnen bieden om bij cao “<emphasis role="italic">regelingen inzake de arbeidsvoorwaarden voor uitzendkrachten</emphasis>” vast te stellen die afwijken van art. 5 lid 1, eerste alinea, Uitzendrichtlijn, mits in een adequaat beschermingsniveau wordt voorzien. </para>
+      <para />
+      <parablock>
+        <para>3. <emphasis role="underline">De implementatie van de Uitzendrichtlijn in de Nederlandse wetgeving</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12</nr>
+      <para>Ter implementatie van de Uitzendrichtlijn is de Waadi gewijzigd.<footnote-ref linkend="_59551e4f-46f1-457c-be77-41f11867c4b6" /> Art. 8 lid 1 Waadi is daarbij als volgt komen te luiden:</para>
+      <para />
+      <parablock>
+        <para>“De ter beschikking gestelde arbeidskracht <emphasis role="underline">heeft recht op ten minste dezelfde arbeidsvoorwaarden</emphasis> als die welke gelden voor werknemers werkzaam in gelijke of gelijkwaardige functies in dienst van de onderneming waar de terbeschikkingstelling plaatsvindt:</para>
+        <para>a. <emphasis role="underline">met betrekking tot het loon en overige vergoedingen;</emphasis></para>
+        <para>b. op grond van een collectieve arbeidsovereenkomst of andere niet wettelijke bepalingen van algemene strekking die van kracht zijn binnen de onderneming waar de terbeschikkingstelling plaatsvindt, met betrekking tot de arbeidstijden, daaronder begrepen overwerk, rusttijden, arbeid in nachtdienst, pauzes, de duur van vakantie en het werken op feestdagen.”</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Deze wettekst zal ik hierna aanduiden als <emphasis role="bold">art. 8 lid 1 Waadi (oud). </emphasis>Deze versie van art. 8 lid 1 Waadi is van toepassing geweest van april 2012 tot 1 januari 2020. Het is deze versie die gold in de hier relevante periode van 15 oktober 2015 tot en met 30 april 2017.<footnote-ref linkend="_901f6d1a-ad26-4558-b306-5bf4567051e1" /></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13</nr>
+      <para>Waar art. 8 lid 1 Waadi voordien alleen een gelijkebehandelingsnorm bevatte ten aanzien van ‘loon en overigevergoedingen’ (de in 4.2 genoemde loonverhoudingsnorm)<footnote-ref linkend="_a2f7e274-3dd5-4d5a-bede-66fed0035f92" />, is die norm met de implementatie van de Uitzendrichtlijn uitgebreid naar alle in art. 5 lid 1, eerste alinea, Uitzendrichtlijn bedoelde ‘essentiële arbeidsvoorwaarden’ (zie ook rov. 4.14, tweede tekstblok, van het bestreden arrest):<footnote-ref linkend="_88dcaaff-6da7-4184-a1a1-1ab1f5450efe" /></para>
+      <para />
+      <parablock>
+        <para>“In het gewijzigde artikel 8 WAADI wordt nu ook de <emphasis role="underline">gelijke behandelingsnorm</emphasis> neergelegd voor ter beschikking gestelde arbeidskrachten met betrekking tot <emphasis role="underline">alle in artikel 5, lid 1, van de richtlijn genoemde essentiële arbeidsvoorwaarden</emphasis> (…) en de in artikel 5, lid 1, onder a en b genoemde regels en maatregelen, die op basis van cao’s of andere niet wettelijke bepalingen van algemene strekking van kracht zijn binnen de inlenende onderneming. <emphasis role="underline">Het betreft hier een limitatieve opsomming</emphasis>. Voor andere arbeidsvoorwaarden die van toepassing zijn binnen de inlenende onderneming hoeft dus geen gelijke behandeling plaats te vinden.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14</nr>
+      <para>De gewijzigde bepaling voorziet dus in een gelijkstelling die betrekking heeft op de in art. 5 lid 1, eerste alinea, Uitzendrichtlijn genoemde essentiële arbeidsvoorwaarden.<footnote-ref linkend="_7eefe29a-4045-4037-89d5-be0ccdfb8f18" /> De opsomming van de essentiële arbeidsvoorwaarden is limitatief zodat voor andere arbeidsvoorwaarden die van toepassing zijn binnen de inlenende onderneming geen gelijke behandeling is vereist.<footnote-ref linkend="_87e41412-33e0-416d-b626-14ac149bdb48" /> De begrippen ‘loon en overige vergoedingen’ zijn met de implementatie van de Uitzendrichtlijn door de wetgever ongewijzigd gelaten.<footnote-ref linkend="_526864ca-8afc-44b1-b1da-455725b36808" /> In de memorie van toelichting op de Implementatiewet wordt opgemerkt (zie ook rov. 4.14, eerste tekstblok, van het bestreden arrest):<footnote-ref linkend="_72d9bb11-ff87-4c6e-8878-aec700708a7d" /></para>
+      <para />
+      <parablock>
+        <para>“Met loon wordt in dit artikel gedoeld op loonbetaling in dezelfde schaal als die van toepassing is op gelijke of gelijkwaardige functies in de inlenende onderneming. <emphasis role="underline">Loon is niets anders dan de tegenprestatie voor de bedongen arbeid en omvat mede het loon over bijvoorbeeld overuren, voor het werken op feestdagen en het loon over vakantiedagen</emphasis>. (…).”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15</nr>
+      <para>Dat de essentiële arbeidsvoorwaarden waarvoor gelijke behandeling is voorgeschreven limitatief zijn opgesomd zegt op zichzelf niets over de vraag die in deze zaak centraal staat, namelijk welke emolumenten precies onder de wettelijke term ‘loon en overige vergoedingen’ en onder Europese term ‘bezoldiging’ vallen. Daarvan bestaat geen limitatieve opsomming.</para>
+      <para />
+      <parablock>
+        <para>4. <emphasis role="underline">Wet arbeidsmarkt in balans: nadere wijziging Waadi</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.16</nr>
+      <para>Met de inwerkingtreding op 1 januari in 2020 van de Wet arbeidsmarkt in balans (hierna: <emphasis role="bold">Wab</emphasis>)<footnote-ref linkend="_205902b7-3354-47bb-a2d4-e9694525beb8" /> is, als onderdeel van die wet, een nieuw art. 8a Waadi ingevoerd voor arbeidskrachten die in het kader van <emphasis role="italic">payrolling</emphasis> ter beschikking zijn gesteld. Voor hen geldt een gelijkstelling in arbeidsvoorwaarden (en niet slechts in essentiële arbeidsvoorwaarden), met uitzondering van het bepaalde ten aanzien van adequate pensioenregelingen. Sindsdien geldt art. 8 Waadi voor arbeidskrachten die <emphasis role="italic">niet</emphasis> in het kader van payrolling ter beschikking zijn gesteld. Art. 8 lid 1 bevat het oude gelijkebehandelingsvoorschrift, zij het dat nu aan het begin van die bepaling staat: “<emphasis role="italic">De arbeidskracht, die niet in het kader van payrolling ter beschikking is gesteld, heeft recht op</emphasis> (…)”, waar stond: “<emphasis role="italic">De ter beschikking gestelde arbeidskracht heeft recht op (…).</emphasis>” Ongewijzigd is de gelijkstelling met de werknemers van de inlenende onderneming onder andere ten aanzien van “<emphasis role="italic">a. loon en overige vergoedingen</emphasis>”.<footnote-ref linkend="_7262b407-ab53-4800-958f-698a8927700d" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.17</nr>
+      <para>De toelichting bij dit gedeelte van de Wab werpt ook enig licht op art. 8 lid 1 Waadi (oud). Die bepaling behelst, zoals hiervoor is toegelicht, een limitatieve gelijkstelling, waarvan bij cao kan worden afgeweken. De afwijking bij cao is in beginsel onbeperkt mogelijk.<footnote-ref linkend="_bf0b5c3c-3c71-4331-905a-8ebf4bf65b4b" /> Met betrekking tot die afwijkingsmogelijkheid is in de memorie van toelichting verder opgemerkt (voetnoten in het origineel weggelaten):<footnote-ref linkend="_207fc9a4-fdd9-43fe-b881-fdd29ceecdcf" /></para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="underline">Van deze limitatieve gelijkstelling op grond van de Waadi kan evenwel ook bij cao worden afgeweken, hetgeen ook in de praktijk gebeurt.</emphasis> De cao’s die gelden in de uitzendsector, te weten de <emphasis role="underline">ABU-cao en NBBU-cao kennen een bepaling dat een uitzendkracht vanaf de eerste werkdag recht heeft op de inlenersbeloning</emphasis>, tenzij er sprake is van een contract voor onbepaalde tijd met het uitzendbureau. <emphasis role="underline">Deze inlenersbeloning is echter niet gelijk aan de gehele beloning zoals deze bij de opdrachtgever geldt, noch gelijk aan de rechten die op grond van artikel 8, eerste lid, van de Waadi zouden gelden.</emphasis> Deze inlenersbeloning bestaat uit het periodeloon, verschillende toeslagen en bijvoorbeeld de arbeidstijdverkorting. Met de inlenersbeloning wordt daardoor niet hetzelfde loon betaald aan de uitzendkracht als voor hem zou gelden als hij rechtstreeks in dienst was bij de opdrachtgever. <emphasis role="underline">Zo sluiten deze cao’s gelijke beloning ten aanzien van een dertiende maand, (vaste) eenmalige uitkeringen, bovenwettelijke uitkeringen en bijdragen voor scholing uit. Beide cao’s wijken dus in dat opzicht af van de limitatieve gelijkstelling van artikel 8, eerste lid, van de Waadi.</emphasis> (…)”</para>
+      </parablock>
+      <para />
+      <para />
+      <parablock>
+        <para>`	5. <emphasis role="underline">Internetconsultatie Wet verbetering zekerheid flexibele arbeidskrachten</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.18</nr>
+      <para>Op 9 juli 2023 werd een internetconsultatie gestart van het conceptvoorstel voor de Wet verbetering zekerheid flexibele arbeidskrachten.<footnote-ref linkend="_3d24b80b-afa9-427c-9529-01a4e33d6de0" /> Onderdeel van dit conceptwetsvoorstel is de verplichting van art. 8 lid 1 Waadi tot gelijke behandeling niet langer te beperken tot de limitatieve lijst van ‘essentiële arbeidsvoorwaarden’, maar uit te breiden naar alle arbeidsvoorwaarden. Van dit uitgangspunt kan nog steeds wel onder voorwaarden bij cao worden afgeweken. De wettekst van art. 8 lid 1, onder a, Waadi zal (opnieuw) niet wijzigen op het gebied van de gelijkstelling van loon en overige vergoedingen.<footnote-ref linkend="_35a9505d-c74c-4d5a-8eb6-9e80a93aaae1" /> Voor het onderwerp dat in deze zaak centraal staat wijzigt er in zoverre dus niets. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.19</nr>
+      <para>Palm merkt naar aanleiding van het conceptwetsvoorstel onder meer op:<footnote-ref linkend="_0e719790-a4c9-4279-b4e5-0674a13e61b1" /></para>
+      <para />
+      <parablock>
+        <para>“De regering schrijft in [par. 5.2.3] van het concept voor de memorie van toelichting wel dat het thans geldende gelijkebehandelingsvoorschrift in art. 8 Waadi alleen ziet op primaire arbeidsvoorwaarden, en niet op secundaire arbeidsvoorwaarden, zoals scholing en ontwikkeling, pensioen en bovenwettelijke regelingen bij ontslag. Mogelijk doet de Nederlandse wetgever er goed aan het begrip bezoldiging in de wet zelf of in een algemene maatregel van bestuur nader te definiëren.” </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>6. <emphasis role="underline">Rechtspraak van het Hof van Justitie EU (HvJ)</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.20</nr>
+      <para>In haar conclusie van 23 september 2022 in de zaak <emphasis role="italic">Uitzendbureau Solutions </emphasis>over het zogeheten uitzendbeding is A-G De Bock ingegaan op Europese rechtspraak over de Uitzendrichtlijn.<footnote-ref linkend="_9b0d81f9-ffe0-42bd-a069-ac24bd18a792" /> Zij stelt voorop dat het HvJ in verschillende uitspraken heeft overwogen dat aan de (begrippen in de) Uitzendrichtlijn een ruime uitleg toekomt, (mede) vanwege de beschermingsdoelstellingen die aan deze richtlijn ten grondslag liggen. Zij noemt in dat verband het arrest uit 2020 in de zaak <emphasis role="italic">JH/KG</emphasis><footnote-ref linkend="_977692ae-67fc-4fb0-be02-1c4fd194959c" /> en het arrest uit 2022 in de zaak <emphasis role="italic">Luso Temp</emphasis><footnote-ref linkend="_910bc7f1-a140-4570-b7c8-29726b2b54cd" />, dat naar <emphasis role="italic">JH/KG</emphasis> verwijst. In beide zaken ging het HvJ in op het begrip essentiële arbeidsvoorwaarden in de zin van art. 5 lid 1, eerste alinea, in verbinding met art. 3 lid 1, onder f, van de Uitzendrichtlijn, alsmede op de draagwijdte van het beginsel van gelijke behandeling.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.21</nr>
+      <para>De zaak <emphasis role="italic">Luso Temp</emphasis> betreft een Portugese regeling op grond waarvan de vergoeding voor niet-opgenomen jaarlijkse vakantiedagen met behoud van loon – en de overeenkomstige vakantietoeslag – waarop uitzendkrachten recht hebben bij de beëindiging van hun arbeidsverhouding met een inlenende onderneming, lager is (althans werd daar in de prejudiciële vraag van uitgegaan) dan de vergoeding waarop die uitzendkrachten in dezelfde situatie en om dezelfde reden recht zouden hebben indien zij rechtstreeks door die inlenende onderneming in dienst waren genomen om er gedurende dezelfde periode dezelfde functie uit te oefenen. Aan de orde was kort gezegd of de Uitzendrichtlijn zich tegen een dergelijk onderscheid verzet.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.22</nr>
+      <para>Het Hof oordeelt van wel. Dat vind ik niet verrassend, niet alleen vanwege de al genoemde (algemene) beschermingsgedachte maar ook omdat op grond van art. 31, lid 2, slotzin, van het Handvest iedere werknemer recht heeft op een “<emphasis role="italic">jaarlijkse vakantie met behoud van loon</emphasis>.”<footnote-ref linkend="_8fcee694-8d61-4222-8286-50d9918966f6" /> Bij bespreking van de vraag of het begrip ‘essentiële arbeidsvoorwaarden’ zich mede uitstrekt tot een vergoeding die bij de beëindiging van een uitzendarbeidsbetrekking verschuldigd is voor niet-opgenomen vakantiedagen met behoud van loon overweegt het HvJ onder meer:</para>
+      <para />
+      <parablock>
+        <para>“29		Volgens vaste rechtspraak dient bij de uitlegging van een Unierechtelijke bepaling niet alleen rekening te worden gehouden met haar bewoordingen, maar ook met de context en de doelstellingen van de regeling waarvan zij deel uitmaakt (…).</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>30		Ten eerste bevatten <emphasis role="underline">de bewoordingen van artikel 5, lid 1, eerste alinea,</emphasis> van richtlijn 2008/104 weliswaar geen enkele aanwijzing waaruit kan worden afgeleid of het in deze bepaling gebezigde begrip „essentiële arbeidsvoorwaarden” aldus moet worden uitgelegd dat het zich uitstrekt tot vergoeding in vorenbedoelde zin dan wel dat dit juist niet het geval is, maar verwijst dit begrip, overeenkomstig de in artikel 3, lid 1, onder f), van richtlijn 2008/104 vervatte definitie zowel naar vakantie als naar bezoldiging.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>31		Aangezien in deze definitie uitdrukkelijk naar vakantie wordt verwezen en uit overweging 1 van richtlijn 2008/104 blijkt dat <emphasis role="underline">deze richtlijn strekt tot het waarborgen van de volledige naleving van artikel 31 van het Handvest van de grondrechten, dat onder meer bepaalt dat iedere werknemer recht heeft op een jaarlijkse vakantie met behoud van loon, behoort het recht op jaarlijkse vakantie met behoud van loon evenwel tot de „essentiële arbeidsvoorwaarden</emphasis>” in de zin van artikel 5, lid 1, eerste alinea, van richtlijn 2008/104, gelezen in samenhang met artikel 3, lid 1, onder f), van deze richtlijn.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>(...)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>40		Wat (…) de met richtlijn 2008/104 nagestreefde doelstellingen betreft, zij opgemerkt dat deze richtlijn – zoals in punt 31 van dit arrest is vermeld – strekt tot het waarborgen van de volledige naleving van artikel 31 van het Handvest van de grondrechten, in lid 1 waarvan op algemene wijze het recht van iedere werknemer op gezonde, veilige en waardige arbeidsomstandigheden is erkend. In de toelichtingen bij het Handvest van de grondrechten (PB 2007, C 303, blz. 17) staat in dit verband te lezen dat de uitdrukking „arbeidsvoorwaarden” moet worden opgevat in de zin van artikel 156 VWEU. Laatstgenoemde bepaling verwijst echter enkel – zonder nadere omschrijving – naar „arbeidsvoorwaarden” als een van de gebieden van de sociale politiek van de Unie waarop de Europese Commissie kan optreden om de samenwerking tussen de lidstaten te bevorderen en de coördinatie van hun optreden te vergemakkelijken. <emphasis role="underline">In het licht van de met richtlijn 2008/104 nagestreefde doelstelling om de rechten van uitzendkrachten te beschermen pleit dit gebrek aan precisie voor een ruime uitlegging van het begrip „arbeidsvoorwaarden”</emphasis> [arrest van 14 oktober 2020, KG (Opeenvolgende opdrachten in het kader van uitzendarbeid), C‑681/18, EU:C:2020:823, punt 54].</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>41		Voorts blijkt uit de overwegingen 10 en 12 van richtlijn 2008/104 dat deze richtlijn – omdat er grote verschillen bestaan in het gebruik van uitzendarbeid en in de rechtspositie, het statuut en de arbeidsvoorwaarden van uitzendkrachten binnen de Unie – ertoe strekt een beschermingskader voor uitzendkrachten vast te stellen dat niet-discriminerend, transparant en evenredig is alsook de diversiteit van de arbeidsmarkten en de arbeidsverhoudingen eerbiedigt. <emphasis role="underline">Richtlijn 2008/104 heeft volgens artikel 2 ervan dan ook tot doel de bescherming van uitzendkrachten te garanderen en de kwaliteit van het uitzendwerk te verbeteren</emphasis> door de naleving van het beginsel van gelijke behandeling ten aanzien van uitzendkrachten te waarborgen en uitzendbureaus als werkgevers te erkennen, daarbij rekening houdend met de noodzaak om een geschikt kader te creëren voor de gebruikmaking van uitzendwerk teneinde op doeltreffende wijze bij te dragen tot de schepping van werkgelegenheid en de ontwikkeling van flexibele arbeidsvormen [arrest van 14 oktober 2020, KG (Opeenvolgende opdrachten in het kader van uitzendarbeid), C‑681/18, EU:C:2020:823, punt 40].</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>42		Bovendien zij opgemerkt dat in overweging 11 van richtlijn 2008/104 staat te lezen dat deze richtlijn er niet alleen toe strekt om tegemoet te komen aan de behoeften van de ondernemingen aan flexibiliteit, maar ook aan de behoeften van de werknemers om werk en privéleven te combineren. Aldus draagt zij tevens bij tot het scheppen van banen en tot de deelname aan en de inpassing op de arbeidsmarkt. <emphasis role="underline">Derhalve wordt met die richtlijn beoogd de door de ondernemingen nagestreefde doelstelling van flexibiliteit te verzoenen met de doelstelling van zekerheid, die verband houdt met de bescherming van de werknemers</emphasis> [arrest van 14 oktober 2020, KG (Opeenvolgende opdrachten in het kader van uitzendarbeid), C‑681/18, EU:C:2020:823, punt 50].</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>43		Deze tweeledige doelstelling beantwoordt dus aan de wens van de Uniewetgever om de voorwaarden voor uitzendarbeid aan te passen aan de „normale” arbeidsverhoudingen, temeer daar die wetgever in overweging 15 van richtlijn 2008/104 uitdrukkelijk heeft vermeld dat een overeenkomst voor onbepaalde tijd de algemene vorm van arbeid is. Deze richtlijn heeft bijgevolg ook tot doel de toegang van uitzendkrachten tot een vaste baan bij de inlenende onderneming te bevorderen. <emphasis role="underline">Het in artikel 5, lid 1, van richtlijn 2008/104 neergelegde beginsel van gelijke behandeling dient die tweeledige doelstelling</emphasis> [arrest van 14 oktober 2020, KG (Opeenvolgende opdrachten in het kader van uitzendarbeid), C‑681/18, EU:C:2020:823, punten 51 en 52].</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>44		Zoals de advocaat-generaal in punt 39 van zijn conclusie heeft opgemerkt, kan het evenwicht tussen enerzijds de bevordering van de werkgelegenheid en anderzijds de zekerheid op de arbeidsmarkt alleen tot stand worden gebracht indien het beginsel van gelijke behandeling ten volle wordt geëerbiedigd.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>45		<emphasis role="underline">Derhalve zou een uitlegging van het begrip „essentiële arbeidsvoorwaarden” die inhoudt dat artikel 5, lid 1, eerste alinea, van richtlijn 2008/104 niet van toepassing is op de vergoeding die een werkgever aan een uitzendkracht dient te betalen wegens de beëindiging van diens arbeidsverhouding, in strijd zijn met de in de punten 40 tot en met 44 van dit arrest uiteengezette doelstellingen van die richtlijn</emphasis>.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>(…).”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.23</nr>
+      <para>Vervolgens heeft het HvJ met betrekking tot de door de nationale rechter te verrichten beoordeling of is voldaan aan het beginsel van gelijke behandeling dat is opgenomen in art. 5 lid 1, eerste alinea, Uitzendrichtlijn het volgende overwogen:</para>
+      <para />
+      <parablock>
+        <para>“50  Derhalve staat het aan de verwijzende rechter om <emphasis role="underline">eerst na te gaan welke essentiële arbeidsvoorwaarden voor de uitzendkracht zouden gelden indien hij rechtstreeks door de inlenende onderneming in dienst was genomen om er gedurende dezelfde periode dezelfde functie uit te oefenen als die welke hij er daadwerkelijk uitoefent</emphasis>, en meer bepaald op welke vergoeding hij in het concrete geval wegens de beëindiging van zijn uitzendarbeidsbetrekking recht zou hebben voor niet-opgenomen jaarlijkse vakantiedagen met behoud van loon en de overeenkomstige vakantietoeslag. Zoals de advocaat-generaal in punt 60 van zijn conclusie in wezen heeft opgemerkt, staat het vervolgens aan de verwijzende rechter om die essentiële arbeidsvoorwaarden te vergelijken met de arbeidsvoorwaarden die voor de betrokken uitzendkracht daadwerkelijk gelden voor de duur van zijn opdracht bij de inlenende onderneming, teneinde zich op basis van alle relevante omstandigheden van het hoofdgeding ervan te vergewissen of het beginsel van gelijke behandeling al dan niet is geëerbiedigd ten aanzien van die uitzendkracht.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.24</nr>
+      <para>Ik merk op dat in deze zaak de crux niet zit in de vergelijking van de twee gevallen, maar in de uitleg van de essentiële arbeidsvoorwaarde ‘bezoldiging’.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.25</nr>
+      <para>Tot slot gaat het Hof in op de verplichting van de nationale rechter zijn nationale recht (zo veel mogelijk) richtlijnconform uit te leggen.<footnote-ref linkend="_76326f4d-90fa-4cdf-924c-70b50ac5440d" /> In deze zaak leunt het middel vooral op dat gedeelte van het arrest om te betogen dat aan het begrip ‘essentiële voorwaarden’ in art. 5 lid 1 van de Uitzendrichtlijn een richtlijnconforme en daarmee een ruime uitleg moet worden gegeven (zie hierna, de bespreking van onderdeel 1). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.26</nr>
+      <para>Zwemmer merkt in zijn noot bij het arrest <emphasis role="italic">Luso Temp </emphasis>onder meer op:</para>
+      <para />
+      <parablock>
+        <para>“Wel maakt deze uitspraak duidelijk dat wanneer in een bij de inlenende onderneming geldende cao of regeling bovenwettelijke vakantiedagen worden toegekend aan werknemers in dienst van werknemers van de inlenende onderneming, uitzendkrachten eveneens aanspraak maken op deze bovenwettelijke vakantiedagen. <emphasis role="underline">Minder duidelijk is vooralsnog hoe dat zit bij andere arbeidsvoorwaarden zoals</emphasis> verlofregelingen (en vergoedingen die de werknemer daarbij ontvangt), scholingsvergoedingen, <emphasis role="underline">bonussen, prestatie- of resultaatafhankelijke beloningen en eindejaars- of andere eenmalige uitkeringen</emphasis>. <emphasis role="underline">De tekst van art. 8 lid 1 Waadi zelf laat ruimte voor een ruimere uitleg dan de regering gaf in de hiervoor aangehaalde memorie van toelichting (…). Het Hof van Justitie legt het begrip essentiële arbeidsvoorwaarden ruim uit in dit arrest. Gelet op de wijze waarop art. 5 lid 1 Uitzendrichtlijn is geïmplementeerd in art. 8 lid 1 Waadi, heeft dit arrest echter geen gevolgen voor Nederland</emphasis>.” <footnote-ref linkend="_bf0ff2db-def6-4eae-8cc2-aea3a933ed6f" /></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.27</nr>
+      <para>Palm zegt over de betekenis van het arrest <emphasis role="italic">Luso Temp </emphasis>voor de Nederlandse wetgeving:<footnote-ref linkend="_4a960a65-3ec5-4a20-822d-ab8f22682433" /></para>
+      <para />
+      <parablock>
+        <para>“Kortom: hoewel de tekst van art. 8 Waadi weinig aanknopingspunten biedt voor een beperkte uitleg van die begrippen [te weten: loon en overige vergoedingen (in lid 1, onder a)], bevat de parlementaire geschiedenis van die wet wel argumenten voor het standpunt dat niet alle financiële arbeidsvoorwaarden als loon of overige vergoedingen moeten worden beschouwd.” </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.28</nr>
+      <para>Tot slot kom ik toe aan het arrest <emphasis role="italic">Randstad Empleo</emphasis> van begin dit jaar.<footnote-ref linkend="_45241c8d-6578-46d2-afac-f0687b117a7b" /> In deze Spaanse zaak ging het om een werknemer die bij de inlenende onderneming een arbeidsongeval had gehad als gevolg waarvan hij volledig en blijvend ongeschikt was geworden om zijn gebruikelijk beroep uit te oefenen. Op grond van de op de uitzendovereenkomst toepasselijke cao ontving deze werknemer een verzekeringsuitkering van € 10.500. Dat was minder dan een werknemer zou hebben ontvangen die rechtsreeks in dienst was de inlenende onderneming. De werknemer meende dat hem daarom een vergoeding van om en nabij € 60.000 had moeten worden betaald. Hij stelde een vordering tot schadevergoeding in tegen onder meer de werkgever ter grootte van het verschil tussen die bedragen. Volgens rechtspraak van het Spaanse Tribunal Supremo vallen op vrijwillige basis toegekende aanvullende socialezekerheidsuitkeringen niet onder het begrip ‘bezoldiging’ in de Spaanse wet waarmee de Uitzendrichtlijn is geïmplementeerd, omdat dergelijke uitkeringen niet rechtstreeks verband houden met de arbeid. Als gevolg daarvan viel de genoemde vergoeding niet onder het begrip ‘essentiële arbeidsvoorwaarden’ van art. 3 lid 1, onder f, en dus ook niet onder het gelijkebehandelingsvoorschrift van art. 5 lid 1 van die richtlijn. Een Spaanse appelrechter wilde van het HvJ weten of de rechtspraak van het hoogste Spaanse rechtscollege op dit punt wel verenigbaar was met de Uitzendrichtlijn. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.29</nr>
+      <para>Het HvJ onderzoekt of een vergoeding als de genoemde verzekeringsuitkering wegens arbeidsongeschiktheid onder het begrip ‘essentiële arbeidsvoorwaarden’ valt:</para>
+      <para />
+      <parablock>
+        <para>“43		Dienaangaande moet eraan worden herinnerd dat uit vaste rechtspraak voortvloeit dat <emphasis role="underline">het wezenlijke kenmerk van de bezoldiging hierin bestaat dat zij de economische tegenprestatie voor de betrokken dienst vormt</emphasis>, welke tegenprestatie gewoonlijk door de dienstverrichter en degene voor wie de dienst wordt verricht, in onderling overleg wordt vastgesteld (arrest van 11 november 2021, Manpower Lit, C‑948/19, EU:C:2021:906, punt 45 en aldaar aangehaalde rechtspraak).</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>(…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>48		Hoewel een vergoeding als bedoeld in punt 37 van het onderhavige arrest weliswaar niet rechtstreeks wordt betaald als tegenprestatie voor een arbeidsprestatie van een uitzendkracht, moet niettemin worden geoordeeld dat <emphasis role="underline">een dergelijke vergoeding een voordeel in geld vormt dat indirect door de werkgever wordt toegekend aan de werknemer uit hoofde van diens dienstbetrekking aangezien deze vergoeding is geregeld in een op de arbeidsverhouding van toepassing zijnde collectieve arbeidsovereenkomst</emphasis>. Voorts wordt die vergoeding aan die werknemer betaald <emphasis role="underline">ter compensatie van het inkomensverlies</emphasis> als gevolg van diens ongeschiktheid om zijn gebruikelijke beroep uit te oefenen, zodat daarmee wordt beoogd hem een bron van inkomsten te verzekeren.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>49		Bijgevolg is het <emphasis role="underline">begrip „bezoldiging</emphasis>” in de zin van artikel 3, lid 1, onder f), ii), van richtlijn 2008/104 <emphasis role="underline">ruim genoeg om een vergoeding te omvatten waarop uitzendkrachten aanspraak kunnen maken wegens volledige blijvende ongeschiktheid</emphasis> om hun gebruikelijke beroep uit te oefenen als gevolg van een arbeidsongeval dat zich heeft voorgedaan bij de inlenende onderneming.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>(…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>57		Aangezien <emphasis role="underline">richtlijn 2008/104 tot doel heeft om de bescherming van uitzendkrachten op het gebied van veiligheid en gezondheid op het werk te waarborgen</emphasis>, moet bijgevolg met de Commissie worden vastgesteld dat indien bij een arbeidsongeval het financiële risico voor de inlenende ondernemingen wat deze werknemers betreft geringer zou zijn dan met betrekking tot de werknemers die zij rechtstreeks in dienst nemen, deze ondernemingen minder geneigd zullen zijn om te investeren in de veiligheid van uitzendkrachten, hetgeen zou leiden tot miskenning van dat doel.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>58		De door richtlijn 2008/104 nagestreefde doelstellingen bieden dus steun aan de uitlegging van het begrip „bezoldiging” in de zin van artikel 3, lid 1, onder f), ii), van die richtlijn als „essentiële arbeidsvoorwaarde” in de zin van artikel 5, lid 1, eerste alinea, van die richtlijn, volgens welke dat begrip een vergoeding omvat waar een uitzendkracht aanspraak op kan maken wegens volledige blijvende ongeschiktheid om zijn gebruikelijke beroep uit te oefenen als gevolg van een arbeidsongeval dat zich heeft voorgedaan bij de inlenende onderneming.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.30</nr>
+      <para>Anders dan het arrest <emphasis role="italic">Luso Temp</emphasis> ziet het arrest <emphasis role="italic">Randstad/Empleo</emphasis> op de uitleg van het begrip ‘bezoldiging’. Daarop heeft ook deze zaak betrekking. Deze zaak gaat echter niet over een (verzekerings)uitkering ter vervanging van het loon. </para>
+      <para />
+      <parablock>
+        <para>7. <emphasis role="underline">Lagere rechtspraak (selectie)</emphasis></para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.31</nr>
+      <para>Bij het bespreken van de lagere rechtspraak beperk ik mij tot twee hofuitspraken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.32</nr>
+      <para>De <emphasis role="underline">eerste uitspraak</emphasis> is een arrest van het hof Den Haag van begin 2019 in de zaak <emphasis role="italic">Arrow Services</emphasis>.<footnote-ref linkend="_76720c4c-89ed-4ba6-b56a-4d6cc725cfc1" /> De werknemer in die zaak werkte in de vleessector en viel, voor een deel van de periode dat hij werkte in dienst van Arrow, onder de NBBU-cao voor uitzendkrachten. De werknemer vorderde te weinig betaald loon en toeslagen, waarbij hij zich baseerde op de cao voor de Vleessector. Volgens hof Den Haag valt onder de inlenerbeloning in ieder geval “<emphasis role="italic">het geldende periodeloon, periodieken, toeslagen en onbelaste kostenvergoedingen</emphasis>” (rov. 2.2.5), maar niet de eindejaarsuitkering. Van de eindejaarsuitkering op grond van de NBBU-cao kon immers - anders dan van loontoeslagen - “<emphasis role="italic">niet worden geoordeeld dat deze geacht wordt deel uit te maken van het periodeloon</emphasis>.” Van de eindejaarsuitkering op grond van de cao voor de Vleessector geldt dat dit “<emphasis role="italic">niet standaard periodiek als (extra) beloning voor gewerkte uren [wordt] toegekend</emphasis>”. Het betreft een extra vergoeding die wordt toegekend als een werknemer aan bepaalde voorwaarden voldoet (rov. 2.2.6). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.33</nr>
+      <para>De <emphasis role="underline">tweede uitspraak</emphasis> is een arrest van hof Amsterdam uit 2020 in de zaak <emphasis role="italic">Randstad Transport </emphasis>en werd hiervoor al even aangehaald.<footnote-ref linkend="_2007f865-d1cf-4e91-bfc3-ce347280b8f1" /> De werknemer in die zaak vorderde van het uitzendbureau onder meer achterstallig loon. Hij baseerde zich op een vergelijking tussen de op zijn arbeidsovereenkomst van toepassing zijnde cao BGV en de cao voor het personeel van de inlener (KLM). Onder de inlenersbeloning op grond van de cao BGV vielen, anders bij de KLM-cao, niet een eindejaarsuitkering en een winstuitkering (waar tegenover stond dat het vaste uurloon op grond van de KLM-cao lager was). Het hof Amsterdam overweegt dat uit de wetsgeschiedenis van de Waadi blijkt dat de wetgever heeft bedoeld om sociale partners de mogelijkheid te bieden om onbeperkt van de loonverhoudingsnorm af te wijken (rov. 3.6). Art. 5 lid 1 Uitzendrichtlijn is correct geïmplementeerd in art. 8 lid 1 Waadi (rov. 3.10). Uit de tekst van art. 5 lid 3 volgt dat de afwijkingsmogelijkheid bij cao ziet op alle ‘essentiële arbeidsvoorwaarden’, waaronder de bezoldiging. Wat onder bezoldiging moet worden begrepen, wordt blijkens het bepaalde in artikel 3 lid 2 overgelaten aan de lidstaten (rov. 3.13). Appellant heeft daarom onvoldoende aangevoerd ter onderbouwing van zijn standpunt dat art. 5 Uitzendrichtlijn niet juist is geïmplementeerd. Voor het stellen van prejudiciële vragen daarover ziet het hof Amsterdam geen aanleiding (rov. 3.16).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.34</nr>
+      <para>Na dit overzicht keer ik terug naar het middel.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Onderdeel 1 (loonbegrip art. 8 Waadi (oud))</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.35</nr>
+      <para>Onderdeel 1 richt zich tegen rov. 4.13 tot en met 4.15 (onder 3.11 geciteerd) en klaagt kort weergegeven dat het hof in het licht van de derde grief van Dosign rechtens onjuist en/of onbegrijpelijk heeft geoordeeld dat zowel de RAB en Akzo-bonus als de PDD-prestatieverhoging niet kunnen worden aangemerkt als ‘loon’ in de zin van art. 8 lid 1, onder a, Waadi (oud). Deze klachten worden uitgewerkt in vier subonderdelen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.36</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 1.1</emphasis> wijst erop dat het HvJ in het <emphasis role="italic">Luso Temp</emphasis>-arrest onder meer heeft uitgemaakt dat het begrip ‘essentiële arbeidsvoorwaarden voor uitzendkrachten’ in de zin van art. 5 lid 1, eerste alinea, gelezen in samenhang met art. 3 lid 1, onder f, Uitzendrichtlijn ruim moet worden uitgelegd in het licht van de met de Uitzendrichtlijn nagestreefde doelstellingen. Het subonderdeel klaagt dat het oordeel van het hof getuigt van een onjuiste rechtsopvatting over ‘loon en overige vergoedingen’ als bedoeld in art. 8 lid 1 Waadi (2012). Deze terminologie is ontleend aan of strookt met het begrip ‘essentiële arbeidsvoorwaarden voor uitzendkrachten’ als bedoeld in de Uitzendrichtlijn. Aldus heeft het hof onder (essentiële) arbeidsvoorwaarden ten onrechte niet ook de resultaatsafhankelijke beloning, prestatieverhoging en/of aan het bedrijfsresultaat gekoppelde bonus begrepen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.37</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 1.2</emphasis> klaagt <emphasis role="underline">onder a</emphasis> dat het hof art. 8 lid 1 Waadi (2012) ten onrechte niet heeft uitgelegd in overeenstemming met art. 5 lid 1, eerste alinea, gelezen in samenhang met art. 3 lid 1, onder f, van de Uitzendrichtlijn. Het subonderdeel wijst erop dat de nationale rechter bij toepassing van de nationale wet gehouden is om – ongeacht of wetsbepalingen dateren van een eerdere of latere datum dan een om te zetten richtlijn – het nationale recht zoveel mogelijk uit te leggen in het licht van de bewoordingen en het doel van een richtlijn teneinde het daarmee beoogde resultaat te bereiken. Deze richtlijnconforme uitlegging van art. 8 lid 1 Waadi (2012) brengt volgens het subonderdeel mee dat er niet slechts sprake is van ‘limitatieve’ maar van een volwaardige gelijkstelling van de essentiële arbeidsvoorwaarden voor uitzendkrachten.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.38</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 1.2</emphasis> klaagt <emphasis role="underline">onder b</emphasis> dat het hof ten onrechte bij de interpretatie van het begrip ‘loon’ in art. 8 lid 1, onder a, Waadi (2012) zich heeft beperkt tot de uit de wetsgeschiedenis blijkende bedoeling van de wetgever en heeft miskend dat dit wetsartikel en dat begrip richtlijnconform dienen te worden uitgelegd. Voor die richtlijnconforme uitleg was niet relevant of doorslaggevend dat de wetgever in zijn toelichting bij de wet van 2012 en/of die van 2020 ervan uitging dat het bij de in art. 5 lid 1 van de Uitzendrichtlijn genoemde essentiële voorwaarden een ‘limitatieve opsomming’ zou betreffen, onderscheidenlijk dat op grond van art. 8 Waadi (2012) “<emphasis role="italic">slechts een limitatieve gelijkstelling plaatsvindt</emphasis>”.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.39</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 1.3</emphasis> klaagt dat het hof bij zijn oordeelsvorming in rov. 4.13-4.15 een onjuiste toetsingsmaatstaf heeft aangelegd. Het hof diende volgens het <emphasis role="italic">Luso Temp</emphasis>-arrest met inachtneming van alle relevante omstandigheden van deze zaak zich ervan te vergewissen of ten aanzien van [eiser] het in art. 5 lid 1, eerste alinea, Uitzendrichtlijn neergelegde beginsel van gelijke behandeling is geëerbiedigd, door eerst na te gaan of de RAB, Akzo-bonus e.d. voor [eiser] zouden gelden als hij rechtstreeks door AkzoNobel in dienst was genomen, en vervolgens de essentiële arbeidsvoorwaarden te vergelijken met de arbeidsvoorwaarden die voor hem – daadwerkelijk – golden gedurende zijn opdracht bij AkzoNobel. Door die emolumenten buiten het loonbegrip van art. 8 Waadi (2012) te laten, heeft het hof het beginsel van gelijke behandeling veronachtzaamd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.40</nr>
+      <para>De klachten lenen zich voor gezamenlijke bespreking. Elk van de subonderdelen betoogt namelijk in de kern dat de drie emolumenten die het hof niet heeft toegewezen (RAB, de PDD-prestatieverhoging en de Akzo-bonus) behoren tot het beloningsbegrip (‘loon en overige vergoeding’) van art. 8 lid 1, onder a, Waadi (oud). Ter onderbouwing van dat betoog wordt beroep gedaan op de noodzaak het begrip ‘bezoldiging’ uit de Uitzendrichtlijn ruim uit te leggen, zoals volgens het middel vooral volgt uit het arrest <emphasis role="italic">Luso Temp</emphasis>. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.41</nr>
+      <para>Bij de bespreking stel ik voorop dat feitelijk uitgangspunt is dat op de uitzendovereenkomst van [eiser] geen cao van toepassing was. Verder dient temporeel te worden uitgegaan van de situatie zoals die gold ten tijde van de feiten (oktober 2015 - mei 2017). Als nadien de inlenersbeloning is verruimd en het gelijkebehandelingsvoorschrift daardoor in de praktijk een bredere draagwijdte heeft gekregen, volgt daar niet uit dat een dergelijke verruiming geacht moet worden ook al te hebben gegolden ten tijde van de feiten. Integendeel, juist als later een verruiming van de gelijkstelling zou zijn doorgevoerd, wijst dat erop dat de gelijkstelling voordien een beperktere reikwijdte had. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.42</nr>
+      <para>De drie emolumenten vormen niet de financiële tegenprestatie voor het verrichten van de bedongen arbeid door de ter beschikking gestelde uitzendkracht, hier [eiser] . Het begrip ‘loon en overige vergoedingen’ in art. 8 lid 1, onder a, Waadi ziet daar blijkens de wetsgeschiedenis niet op. Ik verwijs naar 4.14 en naar het in commentaar van Zwemmer en Palm op het <emphasis role="italic">Luso Temp</emphasis>-arrest (zie 4.26 en 4.27). Volgens hen is de wetsgeschiedenis duidelijk. Tot ‘loon en overige vergoedingen’ behoren onder meer toeslagen voor overuren, onregelmatigheidstoeslagen en vakantiegeld, maar niet prestatieafhankelijke en dus voorwaardelijke beloningen als bonussen. Een nadere aanknopingspunt voor deze uitleg bieden mijns inziens ook de zojuist besproken arresten van het hof Den Haag en het hof Amsterdam. Daaruit blijkt dat het in de in die zaken relevante periode praktijk was om een eindejaarsuitkering en een winstuitkering niet mee te nemen in de inlenersbeloning uit de toepasselijke cao. Het valt niet goed in te zien waarom bij het ontbreken van een cao, zoals in de onderhavige zaak feitelijk uitgangspunt is, de verplichting tot gelijke behandeling van uitzendkrachten dan een ruimere reikwijdte zou moeten hebben. Dit klemt te meer omdat het op grond van art. 5 lid 3 Uitzendrichtlijn sociale partners is toegestaan bij cao ten aanzien van alle ‘essentiële arbeidsvoorwaarden’ afwijkingen overeen te komen op de regel van de gelijkstelling van uitzendkrachten met werknemers die rechtstreeks in dienst zijn van het inlenende bedrijf. Daarbij geldt slechts de ‘ondergrens’ dat die afwijkingen plaatsvinden “<emphasis role="italic">met inachtneming van de algemene bescherming van de uitzendkrachten</emphasis>”. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.43</nr>
+      <para>Gelet op het voorgaande is het hof niet uitgegaan van een onjuiste uitleg van de begrippen ‘loon en overige vergoedingen’ in art. 8 lid 1, onder a, Waadi (oud) door te oordelen dat de drie gevorderde emolumenten niet vallen onder het bereik van die begrippen. In die omstandigheden hoeft er ook geen vergelijking te worden gemaakt met de fictieve situatie van de arbeidskracht die in dienst van de inlener in dezelfde periode gelijk of gelijkwaardig werk heeft verricht. Die vergelijking komt pas aan de orde indien de gelijkstelling verplicht is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.44</nr>
+      <para>De vraag die resteert is of de door het hof gegeven uitleg ook in overeenstemming is met de Uitzendrichtlijn. Het middel beantwoordt die vraag ontkennend, Dosign bevestigend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.45</nr>
+      <para>Ik stel voorop dat niet is gebleken, en naar mijn indruk door [eiser] ook niet wordt betoogd, dat de Uitzendrichtlijn niet correct zou zijn geïmplementeerd. Ik verwijs naar wat Zwemmer daarover zegt (zie 4.26). Dat betekent dat de ‘klassieke situatie’ waarin richtlijnconforme uitleg een hulpmiddel is om een gat te dichten tussen een richtlijnbepaling en de nationale regelgeving ter implementatie daarvan, zich hier niet voordoet. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.46</nr>
+      <para>Ook anderszins houdt de hiervoor gegeven uitleg van art. 8 lid 1, onder a, Waadi (oud) niet in dat de onderliggende richtlijnbepalingen (art. 5 lid 1, eerste alinea, in verbinding met art. 3 lid 1, onder f (ii), Uitzendrichtlijn) te restrictief en daarom onjuist zouden worden uitgelegd. Daarbij wijs ik op het volgende.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.47</nr>
+      <para>Deze zaak heeft betrekking op de reikwijdte van de gelijkstellingsverplichtingen ten aanzien van de beloning c.q. de bezoldiging. Zoals opgemerkt (zie voetnoot 18), wordt met de Uitzendrichtlijn onder meer beoogd de naleving van art. 31 Handvest te waarborgen. Welnu, in die bepaling wordt over bezoldiging niet gerept. Hierin zit een verschil met de financiële vergoedingen die aan de orde waren in de zaken <emphasis role="italic">Luso Temp</emphasis> en <emphasis role="italic">Randstad Empleo</emphasis>. In de eerste zaak ging het om loon wegens niet-opgenomen vakantiedagen. Art. 31 lid 2, slotzin, van het Handvest bepaalt expliciet dat de werknemer recht heeft op vakantie met behoud van loon (zie reeds 4.22). In de tweede zaak ging het om de hoogte van een op een cao gebaseerde financiële compensatie voor (algehele) arbeidsongeschiktheid, ter vervanging van loon dat de betrokken uitzendkracht niet meer kon verdienen wegens arbeidsongeschiktheid. Uit het arrest blijkt dat uitgangspunt voor de afbakening van het begrip bezoldiging is dat het gaat om een vergoeding die “<emphasis role="italic">rechtstreeks wordt betaald als tegenprestatie voor een arbeidsprestatie van een uitzendkracht</emphasis>” (zie punt 48, geciteerd in 4.31). Dat uitgangspunt staat er niet er aan in de weg om een vergoeding als in die zaak aan de orde te scharen onder het begrip ‘bezoldiging’ in de zin van art. 3, lid 1, onder f), ii) van de Uitzendrichtlijn (punt 49). Die vergoeding moest het loon van de als gevolg van een arbeidsongeval arbeidsongeschikt geworden uitzendkracht vervangen. De emolumenten waar deze zaak over gaat zijn van een andere orde want zij zouden naast en bovenop het loon komen, indien aan de daarvoor gestelde voorwaarden was voldaan.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.48</nr>
+      <para>Ik wijs er nog op dat met de Uitzendrichtlijn ook wordt nagestreefd “<emphasis role="italic">de doelstelling van zekerheid, die verband houdt met de bescherming van de werknemers</emphasis>”, zoals blijkt uit punt 42 van het arrest <emphasis role="italic">Luso Temp</emphasis> (geciteerd in 4.22) en waar het Hof ook op zinspeelt in punt 57 van het arrest <emphasis role="italic">Randstad Empleo </emphasis>(geciteerd in 4.29). Het niet toekennen van de drie emolumenten in deze zaak acht ik vanuit het oogpunt van zekerheid en bescherming van de uitzendkracht duidelijk van een andere orde dan de vergoedingen waar het in die zaken over ging, temeer omdat de emolumenten waarvan [eiser] betaling vordert afhangen van resultaten dan wel prestaties en daarom een voorwaardelijk karakter hebben. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.49</nr>
+      <para>Op zichzelf lijkt het niet onmogelijk om het begrip ‘loon en overige vergoedingen’ verder op te rekken en emolumenten als hier in geding daaronder te laten vallen. Dan kan in de praktijk wel de vraag rijzen of niet iedere vorm van pecuniaire vergoeding in de gelijkstelling moet worden meegenomen. Dan zou mogelijk ook pensioenopbouw in beeld komen omdat pensioen gezien kan worden als vorm van uitgestelde beloning. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.50</nr>
+      <para>Ik concludeer dat subonderdelen 1.1-1.3 falen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.51</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 1.4</emphasis> is een voortbouwklacht en faalt ook.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.52</nr>
+      <para>Aanleiding voor het stellen van een prejudiciële vraag aan het HvJ zie ik niet. Indien uw Raad echter enige twijfel heeft over de juistheid van de door het hof gegeven uitleg van art. 5 lid 1, eerste alinea, in samenhang met art. 3 lid 1, onder f, van de Uitzendrichtlijn en zou willen vernemen of de gelijkstellingsplicht ter zake van ‘bezoldiging’ verder reikt dan waar het hof in deze zaak van uit is gegaan, kan uiteraard een prejudiciële beslissing worden gevraagd. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Onderdeel 2 (uitleg grief Dosign)</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.53</nr>
+      <para>Onderdeel 2 is eveneens gericht tegen rov. 4.13 tot en met 4.15 van het bestreden arrest. Het klaagt erover dat het hof bij de beoordeling van grief 3 van Dosign ten onrechte en onbegrijpelijk ook de toewijsbaarheid van de PDD prestatieverhoging heeft betrokken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.54</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 2.1</emphasis> betoogt dat Dosign met grief 3 uitsluitend opkwam tegen het oordeel in rov. 4.12 en 4.16 van het eindvonnis met betrekking tot de RAB en de Akzo-bonus, <emphasis role="italic">en niet tegen</emphasis> het oordeel in rov. 4.15 van het eindvonnis met betrekking tot <emphasis role="italic">de PDD prestatieverhoging</emphasis>. Het subonderdeel klaagt dat het hof buiten de rechtsstrijd is getreden en het grievenstelsel en zijn taak als appelrechter heeft miskend door grief 3 zo uit te leggen dat die zich mede richtte tegen rov. 4.15. Het subonderdeel wijst er verder op dat [eiser] de grief in hoger beroep begreep als beperkt tot genoemde bonussen en klaagt dat aldus de uitleg van het hof ook onbegrijpelijk is in het licht van de gedingstukken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.55</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 2.2</emphasis> klaagt dat voor zover het hof in de toelichting op grief 3 heeft ingelezen dat Dosign deze grief ook richtte tegen rov. 4.15 van het vonnis, het hof heeft miskend dat daarmee niet werd voldaan aan het kenbaarheidsvereiste, omdat voor [eiser] niet duidelijk was en kon zijn dat grief 3 betrekking had op de PDD prestatieverhoging. Althans heeft het hof te lichte eisen gesteld aan de vereiste mate van kenbaarheid, en is de ruime uitleg van grief 3 in het licht van de toelichting daarop onbegrijpelijk, (te meer) nu het hof niet kenbaar heeft geoordeeld dat [eiser] de rechtsstrijd in hoger beroep in zoverre zou hebben aanvaard.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.56</nr>
+      <para>De subonderdelen lenen zich voor gezamenlijke bespreking. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.57</nr>
+      <para>De grenzen van de rechtsstrijd in hoger beroep worden in beginsel bepaald door de appeldagvaarding en de memorie van grieven. Voor de beantwoording van de vraag of een bepaald onderdeel van het geschil tussen partijen in hoger beroep (nog) aan de orde is, komt het dus aan op uitleg van deze gedingstukken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.58</nr>
+      <para>Als grieven worden aangemerkt alle gronden die de appellant aanvoert ten betoge dat de bestreden uitspraak behoort te worden vernietigd. De voor vernietiging aangevoerde gronden moeten behoorlijk naar voren zijn gebracht in het geding, zodat zij voldoende kenbaar zijn voor de rechter en voor de wederpartij, welke laatste immers moet kunnen weten waartegen zij zich in de procedure in hoger beroep heeft te verweren.<footnote-ref linkend="_518a68e4-b5f3-461e-b499-fdfb5f71c049" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.59</nr>
+      <para>Bij de uitleg van de memorie van grieven kan mede een rol spelen de wijze waarop de geïntimeerde de inhoud van dat stuk, blijkens zijn reactie daarop, heeft begrepen.<footnote-ref linkend="_c56297b5-8aa3-47aa-b024-2ae74d3efda4" /> Deze uitleg is, als van feitelijke aard, voorbehouden aan de feitenrechter en kan in cassatie niet op juistheid worden onderzocht.<footnote-ref linkend="_2b55a514-14ee-49f8-aa44-1163265d8205" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.60</nr>
+      <para>Grief 3 van Dosign – opgenomen in de appeldagvaarding – luidt, voor zover hier van belang, als volgt (mijn onderstreping):</para>
+      <para />
+      <parablock>
+        <para>“<emphasis role="bold">Grief 3 en meer specifiek r.o. 4.12 juncto 4.16 van het Eindvonnis, zijnde de overwegingen, dat Dosign de door [eiser] gevorderde bedragen RAB en Akzo bonus niet betwist zou hebben.</emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>32. Dosign Staffing heeft zich in eerste aanleg op het standpunt gesteld en stelt zich in appel nog steeds op het standpunt, dat (…) alleen de componenten op welke de inlenersbeloning is gestoeld, [eiser] zouden toekomen (…) Bonussen waar sprake van is, bij zowel de RAB als de Akzo bonus maken geen onderdeel uit van de inlenersbeloning (…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>33. Het zij herhaald, maar het Hof Amsterdam geeft in het door de rechtbank aangehaalde arrest d.d. 14 juli 2020 (ECLI:GHAMS:2020:2010) en meer specifiek r.o. 3.18 daarvan, de uit de MvT afgeleide definitie van loon en overige vergoedingen [weer]. De door de rechtbank toegewezen posten resultaat afhankelijke beloning, <emphasis role="underline">prestatieverhoging</emphasis> en bonus vallen, niet onder de door het Hof Amsterdam uit de MvT afgeleide definitie van loon en overige vergoedingen.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.61</nr>
+      <para>Aldus heeft Dosign in de kop van de grief weliswaar alleen rov. 4.12 en 4.16 van het vonnis van de kantonrechter en de daar behandelde RAB en de Akzo-bonus genoemd (en dus niet rov. 4.15 van het vonnis en de daar behandelde PDD prestatieverhoging), maar bij de toelichting van de grief heeft zij expliciet ook aan de prestatieverhoging gerefereerd. Het hof heeft daaruit klaarblijkelijk opgemaakt dat Dosign ook de toewijzing van de PDD-prestatieverhoging in hoger beroep ter discussie wilde stellen. Dat oordeel geeft geen blijk van een miskenning van de ‘kenbaarheidseis’, en is evenmin onbegrijpelijk, ook niet in het licht van de reactie van [eiser] op de grief.<footnote-ref linkend="_540c4f9c-9cc3-4305-89a9-4f2390d1acdb" /> In die reactie gaat [eiser] immers op <emphasis role="italic">geen </emphasis>van de hier genoemde componenten concreet in, zodat daaruit ook niet valt af te leiden dat hij ervan uitging dat de grief beperkt was tot de genoemde bonussen, zoals het middel betoogt. Dat [eiser] opmerkt dat Dosign in haar grief “<emphasis role="italic">herhaalt hetgeen eerder door haar is aangevoerd in de voorafgaande grieven en in eerste aanleg</emphasis>” lijkt overigens ook veeleer op het tegendeel te wijzen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.62</nr>
+      <para>Hierop stuiten de klachten van de subonderdelen 2.1 en 2.2 af.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.63</nr>
+      <para>
+        <emphasis role="underline">Subonderdeel 2.3</emphasis> tot slot bevat een op onderdeel 1 voortbouwende klacht. Deze klacht deelt het lot van onderdeel 1 en faalt derhalve.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>5</nr>Conclusie</title>
+    <para />
+    <parablock>
+      <para>De conclusie strekt tot verwerping van het cassatieberoep.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De Procureur-Generaal bij de</para>
+      <para>Hoge Raad der Nederlanden</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>A-G</para>
+    </parablock>
+    <para />
+  </section>
+  <footnote id="_e80d7cd4-ef48-4fc7-acea-3a9b5954f2b8" label="1">
+    <para> 	Wet van 14 mei 1998, houdende regels voor de niet-openbare arbeidsbemiddeling en het ter beschikking stellen van arbeidskrachten, <emphasis role="italic">Stb.</emphasis> 1998/306.</para>
+  </footnote>
+  <footnote id="_0d51745c-453c-4c96-89e2-12e06a5810f0" label="2">
+    <para> 	Richtlijn 2008/104/EG van het Europees Parlement en de Raad van 19 november 2008 betreffende uitzendarbeid, <emphasis role="italic">PbEU</emphasis> 2008, L 327/9.</para>
+  </footnote>
+  <footnote id="_359bc635-c198-4110-96f0-c4ea1d942ab3" label="3">
+    <para> 	HvJ 12 mei 2022, C-426/20, ECLI:EU:C:2022:373 (<emphasis role="italic">Luso Temp</emphasis>).</para>
+  </footnote>
+  <footnote id="_b360ce9c-483a-416b-beb0-4a7589e631c4" label="4">
+    <para> 	Vgl. het bestreden arrest van het hof Den Haag van 28 februari 2023, rov. 3, onder a tot en met d.</para>
+  </footnote>
+  <footnote id="_ec613e87-4864-48d0-904a-3d9258a851a9" label="5">
+    <para> 	Zie het bestreden arrest, rov. 4.12.</para>
+  </footnote>
+  <footnote id="_61058aa4-a4b4-4d3b-9ec5-4e6194828b7b" label="6">
+    <para> 	Zie voor de volledige vordering het bestreden arrest, rov. 4.1.</para>
+  </footnote>
+  <footnote id="_8f33db98-afdd-41ad-898d-8380dbd2f1dc" label="7">
+    <para> 	Rb. Rotterdam (ktr.) 25 juni 2021, ECLI:NL:RBROT:2021:6192, <emphasis role="italic">JAR</emphasis> 2021/185 m.nt. E.M. Hoogeveen.</para>
+  </footnote>
+  <footnote id="_61a70ba0-af23-45d5-8751-9b856e828bd5" label="8">
+    <para> 	Zie het bestreden arrest, rov. 4.4 en 4.5. Het uitlegoordeel van het hof in rov. 4.5 is in cassatie niet bestreden.</para>
+  </footnote>
+  <footnote id="_57589595-fffe-4b89-a22b-dcec3932c0f8" label="9">
+    <para> 	[eiser] heeft ook incidenteel hoger beroep ingesteld, maar dat is in cassatie niet meer van belang.</para>
+  </footnote>
+  <footnote id="_5c0fcfa2-f89b-475e-81ec-dfcd9693d570" label="10">
+    <para> 	De beide gefourneerde procesdossiers bevatten geen spreekaantekeningen van de advocaat van [eiser] .</para>
+  </footnote>
+  <footnote id="_f66937a2-2b8c-4208-8d54-5689c0a79d58" label="11">
+    <para> 	Hof Den Haag 28 februari 2023, ECLI:NL:GHDHA:2023:253, <emphasis role="italic">JAR</emphasis> 2023/101.</para>
+  </footnote>
+  <footnote id="_b7b2b0d4-da06-4f79-9bb5-c116329b1e86" label="12">
+    <para> 	Wet van 14 mei 1998, houdende regels voor de niet-openbare arbeidsbemiddeling en het ter beschikking stellen van arbeidskrachten, <emphasis role="italic">Stb.</emphasis> 1998/306.</para>
+  </footnote>
+  <footnote id="_bdd4ebd8-aeae-4cc9-9a35-67973e21da6b" label="13">
+    <para> 	Zie art. 6 van de Regeling van het Centraal Bestuur voor de Arbeidsvoorziening van 17 december 1990 voor het ter beschikking stellen van arbeidskrachten, <emphasis role="italic">Stcrt</emphasis>. 1990/245 (Regeling TBA).</para>
+  </footnote>
+  <footnote id="_310a6918-a7d4-43bd-ae51-c1a8f5e85237" label="14">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>1996-1997, 25 264, nr. 3, p. 12-13.</para>
+  </footnote>
+  <footnote id="_e788108d-94c1-4834-a173-9f49470dd520" label="15">
+    <para> 	Op te merken is dat de term ‘overeenkomstige lonen’ in de hierna geciteerde passage als zodanig niet in art. 8 Waadi voorkomt; van aanvang af is de terminologie ‘loon en overige vergoedingen’ gehanteerd; zie het voorstel van wet: <emphasis role="italic">Kamerstukken II </emphasis>1996-1997, 25 264, nr. 2. In de hiervoor genoemde Regeling TBA werd in art. 6 wel gesproken van ‘overeenkomstige lonen’. </para>
+  </footnote>
+  <footnote id="_1a3378b2-b7a0-4792-a86b-0bd626661d97" label="16">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>1996-1997, 25 264, nr. 3, p. 20. Deze toelichting stemt min of meer overeen met de toelichting op art. 6 Regeling TBA; zie <emphasis role="italic">Stcrt</emphasis>. 1990, 245 (p. 10, laatste alinea).</para>
+  </footnote>
+  <footnote id="_a1028217-4e34-44c1-bbc1-e68cb87717a7" label="17">
+    <para> 	Zie over de achtergrond van deze bepaling: S. Palm, ‘Gelijke behandeling van uitzendkrachten: twee arresten van het Hof van Justitie en een conceptwetsvoorstel’, <emphasis role="italic">TAR </emphasis>2023/340, par. 2.2. Deze auteur ziet een spanningsveld tussen de nationale definiëring van ‘bezoldiging’ en de Europese verplichting tot gelijke behandeling, maar erkent tegelijkertijd (in par. 2.4) dat het onzeker is of men aan de hand van het Unierecht tot een scherpe definiëring <emphasis role="italic">kan</emphasis> komen van de begrippen arbeidsvoorwaarden en bezoldiging. Volgens hem komt dit onder meer omdat de Uitzendrichtlijn met name tot doel heeft de naleving van art. 31 Handvest te waarborgen, in welke bepaling niet over bezoldiging wordt gerept. </para>
+  </footnote>
+  <footnote id="_a29fe666-0dd2-41a6-b186-789a6b28efb0" label="18">
+    <para>Zekić benadrukt dat van een ruime interpretatie van de term ‘bezoldiging’ moet worden uitgegaan, maar zij onderkent ook dat wat precies onder ‘bezoldiging’ moet worden begrepen en of hieronder bijvoorbeeld bedrijfspensioen of loondoorbetaling bij ziekte valt, op grond van art. 3 lid 2 Uitzendrichtlijn aan de lidstaten is overgelaten. Zie: N. Zekić, ‘Flexibele arbeid’, in: F.J.L. Pennings &amp; S.S.M. Peters (red.) <emphasis role="italic">Europees arbeidsrecht</emphasis>, Deventer: Wolters Kluwer 2021, p. 218. </para>
+  </footnote>
+  <footnote id="_ab4ee92d-7bbb-4796-b38b-4d70e3c109c2" label="19">
+    <para> 	Zie HvJ 17 november 2016, C‑216/15, ECLI:EU:C:2016:883 (<emphasis role="italic">Betriebsrat der Ruhrlandklinik</emphasis>), punten 30‑32, en HvJ 22 februari 2024, C-649/22, ECLI:EU:C:2024:156 (<emphasis role="italic">Randstad Empleo</emphasis>), punt 40.</para>
+  </footnote>
+  <footnote id="_59551e4f-46f1-457c-be77-41f11867c4b6" label="20">
+    <para> 	Wet van 19 april 2012 tot wijziging van de Wet allocatie arbeidskrachten door intermediairs en de Wet op de ondernemingsraden in verband met implementatie van de Richtlijn 2008/104/EG van het Europese Parlement en de Raad van 19 november 2008 betreffende uitzendarbeid, <emphasis role="italic">Stb. </emphasis>2012/173.</para>
+  </footnote>
+  <footnote id="_901f6d1a-ad26-4558-b306-5bf4567051e1" label="21">
+    <para> 	Ook het hof gaat daar uitdrukkelijk ook van uit. Zie rov. 4.7 van het bestreden arrest.</para>
+  </footnote>
+  <footnote id="_a2f7e274-3dd5-4d5a-bede-66fed0035f92" label="22">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>2010-2011, 32 89, nr. 3, p. 5: <emphasis role="italic">“In Nederland bestaat echter geen gelijke behandelingsnorm voor ter beschikking gestelde arbeidskrachten (met werknemers in de inlenende onderneming) met betrekking tot de in lid 1 genoemde essentiële arbeidsvoorwaarden (met uitzondering van loon)</emphasis>”.</para>
+  </footnote>
+  <footnote id="_88dcaaff-6da7-4184-a1a1-1ab1f5450efe" label="23">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>2010-2011, 32 895, nr. 3, p. 6.</para>
+  </footnote>
+  <footnote id="_7eefe29a-4045-4037-89d5-be0ccdfb8f18" label="24">
+    <para> 	Vgl. ook <emphasis role="italic">Kamerstukken II</emphasis> 2010-2011, 32 895, nr. 5, p. 5 en <emphasis role="italic">Kamerstukken II</emphasis> 2018-2019, 35 074, nr. 3, p. 34-35.</para>
+  </footnote>
+  <footnote id="_87e41412-33e0-416d-b626-14ac149bdb48" label="25">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>2010-2011, 32 895, nr. 3, p. 6.</para>
+  </footnote>
+  <footnote id="_526864ca-8afc-44b1-b1da-455725b36808" label="26">
+    <para> 	Zie voor een samenvatting van de wetsgeschiedenis ook de noot van E.M. Hoogeveen bij het vonnis van de kantonrechter in deze zaak, <emphasis role="italic">JAR </emphasis>2021/185, p. 1842.</para>
+  </footnote>
+  <footnote id="_72d9bb11-ff87-4c6e-8878-aec700708a7d" label="27">
+    <para>
+      <emphasis role="italic">Kamerstukken II</emphasis> 2010-2011, 32 895, nr. 3, p. 12. </para>
+  </footnote>
+  <footnote id="_205902b7-3354-47bb-a2d4-e9694525beb8" label="28">
+    <para>
+      <emphasis role="italic">Stb</emphasis>. 2019/219.</para>
+  </footnote>
+  <footnote id="_7262b407-ab53-4800-958f-698a8927700d" label="29">
+    <para> 	Indien dit beginsel is neergelegd in een cao spreekt men van een ‘inlenersbeloning’.</para>
+  </footnote>
+  <footnote id="_bf0b5c3c-3c71-4331-905a-8ebf4bf65b4b" label="30">
+    <para> 	Zie ook hof Amsterdam 14 juli 2020, ECLI:NL:GHAMS:2020:2010, rov. 3.5, 3.6 en 3.7, in de laatste rechtsoverweging onder verwijzing naar de memorie van toelichting bij het wetsvoorstel Wab, <emphasis role="italic">Kamerstukken II </emphasis>2018-2019, 35 074, nr. 3, p. 34.</para>
+  </footnote>
+  <footnote id="_207fc9a4-fdd9-43fe-b881-fdd29ceecdcf" label="31">
+    <para>
+      <emphasis role="italic">Kamerstukken II </emphasis>2018-2019, 35 074, nr. 3, p. 35. De wetgever duidt hier op het verschil tussen art. 8 en de inlenersbeloning volgens de genoemde cao’s; vgl. ook de slotzin op p. 35 van de MvT. Het gaat dus niet, zo begrijp ik, om het verschil tussen art. 8 en 8a Waadi, zoals Dosign wel lijkt te suggereren met de door haar aangebrachte toevoeging in het citaat onder 18 van haar schriftelijke toelichting. </para>
+  </footnote>
+  <footnote id="_3d24b80b-afa9-427c-9529-01a4e33d6de0" label="32">
+    <para> 	Inmiddels ligt het wetsvoorstel voor advies bij de Raad van State.</para>
+  </footnote>
+  <footnote id="_35a9505d-c74c-4d5a-8eb6-9e80a93aaae1" label="33">
+    <para> 	Concept memorie van toelichting, par. 5.2.3 en 5.4.</para>
+  </footnote>
+  <footnote id="_0e719790-a4c9-4279-b4e5-0674a13e61b1" label="34">
+    <para> 	S. Palm, ‘Gelijke behandeling van uitzendkrachten: twee arresten van het Hof van Justitie en een conceptwetsvoorstel’, <emphasis role="italic">TAR</emphasis> 2023/340, par. 7.3.</para>
+  </footnote>
+  <footnote id="_9b0d81f9-ffe0-42bd-a069-ac24bd18a792" label="35">
+    <para> 	ECLI:NL:PHR:2022:846, onder 7.18 e.v. In het gegeven overzicht ligt de nadruk op de vraag of de lidstaten misbruik moeten tegen gaan, in die zin dat zij maatregelen moeten nemen om de tijdelijkheid van het uitzendwerk te waarborgen. De tijdelijke aard van de terbeschikkingstelling aan de inlenende onderneming is in deze zaak niet in het geding, anders dan het geval was in de zaak <emphasis role="italic">JH/KG </emphasis>en in HvJ 17 maart 2002, C-323/20 ECLI:EU:C:2022:196 (<emphasis role="italic">N/Daimler</emphasis>).</para>
+  </footnote>
+  <footnote id="_977692ae-67fc-4fb0-be02-1c4fd194959c" label="36">
+    <para> 	HvJ 14 oktober 2020, C-681/18, ECLI:EU:2020:823, punt 54 (<emphasis role="italic">KG - Opeenvolgende opdrachten in het kader van uitzendarbeid</emphasis>)<emphasis role="italic">. </emphasis></para>
+  </footnote>
+  <footnote id="_910bc7f1-a140-4570-b7c8-29726b2b54cd" label="37">
+    <para> 	HvJ 12 mei 2022, C-426/20 (<emphasis role="italic">Luso Temp</emphasis>), ECLI:EU:C:2022:373, <emphasis role="italic">JAR</emphasis> 2022/145 m.nt. J.P.H. Zwemmer.</para>
+  </footnote>
+  <footnote id="_8fcee694-8d61-4222-8286-50d9918966f6" label="38">
+    <para> 	Zie ook hiervoor 4.13, het citaat uit de memorie van toelichting bij de Implementatiewet. In de woorden ‘het loon over vakantiedagen’ ligt m.i. al besloten dat de vergoeding voor niet-opgenomen jaarlijkse vakantiedagen bij beëindiging van de arbeidsovereenkomst van de uitzendkracht even hoog moet zijn als voor een werknemer die rechtstreeks in dienst is van de inlenende onderneming. </para>
+  </footnote>
+  <footnote id="_76326f4d-90fa-4cdf-924c-70b50ac5440d" label="39">
+    <para> 	Zie o.a. HvJ 17 maart 2022, C-232/20, ECLI:EU:C:2022:196 (<emphasis role="italic">N/Daimler</emphasis>)<emphasis role="italic">,</emphasis> punten 76 en 77. In de zaak <emphasis role="italic">Luso Temp</emphasis> was er in zoverre een feitelijke complicatie dat omstreden was of het Portugese arbeidswetboek werkelijk een onderscheid maakt bij de opbouw van vakantiedagen door uitzendkrachten en door werknemers die rechtstreeks in dienst zijn van de inlenende onderneming, iets waarover uiteraard enkel de nationale rechter kon beslissen.</para>
+  </footnote>
+  <footnote id="_bf0ff2db-def6-4eae-8cc2-aea3a933ed6f" label="40">
+    <para> 	J.P.H. Zwemmer, <emphasis role="italic">JAR </emphasis>2022/145, p. 1458. Dit sluit aan bij wat deze auteur kort daarvoor schreef: “<emphasis role="italic">Gelet op de toelichting van de regering kan gesteld worden dat het gelijke beloningsvoorschrift in art. 8 Waadi niet van toepassing is op bonussen, prestatie- of resultaatafhankelijke beloningen en eindejaars- of andere eenmalige uitkeringen. De tekst van de wet zelf laat echter ruimte voor een ruimere uitleg.</emphasis>” Zie J.P.H. Zwemmer, <emphasis role="italic">Arbeidsrechtelijke driehoeksverhoudingen</emphasis>, Den Haag: Boom Juridisch 2021, par.3.3, p. 40.</para>
+  </footnote>
+  <footnote id="_4a960a65-3ec5-4a20-822d-ab8f22682433" label="41">
+    <para> 	Zie S. Palm, ‘Gelijke behandeling van uitzendkrachten: twee arresten van het Hof van Justitie en een conceptwetsvoorstel’, <emphasis role="italic">TAR </emphasis>2023/340, par. 5.4. Palm bespreekt in dezelfde bijdrage ook HvJ 15 december 2022, C-311/31, ECLI:EU:C:2022:983 (<emphasis role="italic">TimePartner</emphasis>). Die zaak ging over de vraag of voldaan was aan de voorwaarden van art. 5 lid 3 Uitzendrichtlijn op grond waarvan bij cao van het gelijkebehandelingsvoorschrift kan worden afgeweken. Volgens Palm volgt uit dit arrest dat de in art. 8 lid 4 Waadi opgenomen afwijkingsmogelijkheid van het gelijkebehandelingsvoorschrift moet worden aangepast.</para>
+  </footnote>
+  <footnote id="_45241c8d-6578-46d2-afac-f0687b117a7b" label="42">
+    <para> 	HvJ 22 februari 2024, C-649/22, ECLI:EU:C:2024:156 (<emphasis role="italic">Randstad Empleo e.a</emphasis>.).</para>
+  </footnote>
+  <footnote id="_76720c4c-89ed-4ba6-b56a-4d6cc725cfc1" label="43">
+    <para> 	Hof Den Haag 15 januari 2019, ECLI:NL:GHDHA:2019:21, <emphasis role="italic">JAR </emphasis>2019/71 m.nt. E.C.A. Pronk.</para>
+  </footnote>
+  <footnote id="_2007f865-d1cf-4e91-bfc3-ce347280b8f1" label="44">
+    <para> 	Hof Amsterdam 14 juli 2020, ECLI:NL:GHAMS:2020:2010, <emphasis role="italic">JIN </emphasis>2020/148 m.nt. H. Mouselli. Zie voetnoot 29.</para>
+  </footnote>
+  <footnote id="_518a68e4-b5f3-461e-b499-fdfb5f71c049" label="45">
+    <para> 	Zie o.m. HR 3 februari 2006, ECLI:NL:HR:2006:AU8278, <emphasis role="italic">NJ</emphasis> 2006/120, rov. 4.3 en HR 1 februari 2019, ECLI:NL:HR:2019:137, <emphasis role="italic">NJ</emphasis> 2019/71, rov. 3.3.2.</para>
+  </footnote>
+  <footnote id="_c56297b5-8aa3-47aa-b024-2ae74d3efda4" label="46">
+    <para> 	Zie o.m. HR 5 april 2019, ECLI:NL:HR:2019:505, <emphasis role="italic">NJ</emphasis> 2019/158, rov. 3.3.2 en HR 23 juni 2023, ECLI:NL:HR:2023:970, <emphasis role="italic">NJ</emphasis> 2024/101 m.nt. F.M.J. Verstijlen, rov. 3.1.2.</para>
+  </footnote>
+  <footnote id="_2b55a514-14ee-49f8-aa44-1163265d8205" label="47">
+    <para> 	Zie o.m. HR 12 oktober 2018, ECLI:NL:HR:2018:1902, <emphasis role="italic">RvdW</emphasis> 2018/1119, rov. 3.3.2. Zie ook A.E.H. van der Voort Maarschalk in: Van der Wiel (red.), <emphasis role="italic">Cassatie</emphasis> 2019/68-69; Asser Procesrecht/Bakels, Hammerstein &amp; Wesseling-Van Gent 4 2018/117.</para>
+  </footnote>
+  <footnote id="_540c4f9c-9cc3-4305-89a9-4f2390d1acdb" label="48">
+    <para> 	Zie de memorie van antwoord tevens incidenteel appel onder 45: “<emphasis role="italic">Dosign Staffing heeft de omvang van de verschuldigde bedragen niet betwist. Wel de verschuldigdheid daarvan. Zij herhaalt in deze grief hetgeen eerder door haar is aangevoerd in de voorafgaande grieven en in eerste aanleg. Ook deze grief ligt voor verwerping gereed</emphasis>.”</para>
+  </footnote>
+</conclusie>
+</open-rechtspraak>

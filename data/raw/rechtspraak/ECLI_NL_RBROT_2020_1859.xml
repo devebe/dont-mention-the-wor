@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2020:1859</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T15:15:21</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-03-03</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2020-03-03</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">8194320</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2020-0273</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2020-0273</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2020:1859">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2020:1859</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2020-03-05T08:14:23</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-03-05</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2020:1859 Rechtbank Rotterdam , 03-03-2020 / 8194320</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2020:1859:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Geen sprake van disfunctioneren van werknemer die 17 jaar bij werkgever heeft gewerkt. Werkgever heeft kritiek op disfunctioneren niet concreet geformuleerd. ook geen sprake van ernstig en duurzaam verstoorde arbeidsverhouding.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2020:1859:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>zaaknummer: 8194320 VZ VERZ 19-20761</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>uitspraak: 3 maart 2020</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">beschikking van de kantonrechter, zitting houdende te Rotterdam,</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in het verzoek van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>de stichting </para>
+      <para>
+        <emphasis role="bold">Stichting Vestia </emphasis>
+      </para>
+      <para>gevestigd te Rotterdam, </para>
+      <para>verzoekster,</para>
+      <para>gemachtigde: mr. R. van der Stap,  </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [verweerster] , </emphasis>
+      </para>
+      <para>wonende te [woonplaats verweerster] , </para>
+      <para>verweerster,</para>
+      <para>gemachtigde: mr. P.F. van den Brink.  </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen worden hierna aangeduid als ‘Vestia’ en ‘ [verweerster] ’. </para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van de procedure</title>
+    <para>Het verloop van de procedure volgt uit de volgende processtukken: </para>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>het verzoekschrift, binnengekomen ter griffie op 26 november 2019, met bijlagen;</para>
+      </listitem>
+      <listitem>
+        <para>het verweerschrift, binnengekomen ter griffie op 29 januari 2020, met bijlagen;</para>
+      </listitem>
+      <listitem>
+        <para>de brief van 31 januari 2020 met aanvullende producties van Vestia; </para>
+      </listitem>
+      <listitem>
+        <para>de spreekaantekeningen van Vestia;</para>
+      </listitem>
+      <listitem>
+        <para>de pleitaantekeningen van [verweerster] .  </para>
+      </listitem>
+    </itemizedlist>
+    <para />
+    <parablock>
+      <para>De mondelinge behandeling in de zaak is gehouden op 4 februari 2020. Namens Vestia zijn verschenen de heren [naam 1] (teamleider [naam afdeling] ) en [naam 2] (manager afdeling Facilitaire zaken ) en mevrouw [naam 3] (HR manager), bijgestaan door de gemachtigde. [verweerster] is in persoon verschenen, bijgestaan door de gemachtigde. Partijen hebben hun standpunten doen toelichten door de respectievelijke gemachtigden die dit hebben gedaan aan de hand van spreekaantekeningen respectievelijk pleitaantekeningen, die zijn overgelegd. Van het ter zitting verhandelde heeft de griffier aantekeningen gehouden. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen hebben verzocht om aanhouding van een week om te bezien of partijen een minnelijke regeling kunnen treffen. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Bij faxberichten van 11 februari 2020 hebben partijen laten weten dat zij er niet in geslaagd zijn om een minnelijke regeling overeen te komen. Partijen hebben verzocht om beschikking te wijzen. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De uitspraak van de beschikking is bepaald op heden.</para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para>In deze procedure wordt uitgegaan van de volgende vaststaande feiten. </para>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Vestia is een woningcorporatie met als kernactiviteit het verhuren van woningen in de sociale sector. De kerngebieden zijn de regio Rijnmond en de regio Haaglanden. Naast de verhuur van sociale woningen, beheert Vestia ook woningen in de vrije sector, jongerenhuisvesting, zorgcomplexen, bedrijfspanden en garages. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>
+        [verweerster] , geboren op [geboortedatum] , is met ingang van 12 augustus 2003 bij Vestia in dienst getreden, laatstelijk in de functie van [naam functie] .  Het salaris van [verweerster] bedraagt € 3.520,- bruto per maand exclusief 8% vakantietoeslag, met een arbeidsomvang van 32 uur per week. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>
+        [verweerster] is bij Vestia werkzaam binnen het team [naam afdeling] . In totaal werken er binnen het team [naam afdeling] twaalf personen. Het team [naam afdeling] bestaat, naast Medewerkers [naam afdeling] (zes), verder uit een Senior Medewerker [naam afdeling] en Medewerkers Post &amp; Archiefzaken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>De heer [naam 1] (hierna: “ [naam 1] ”) is Teamleider [naam afdeling] en functioneel leidinggevende van [verweerster] . De heer [naam 2] (“ [naam 2] ”) is de manager van de afdeling Facilitaire Zaken. [naam 2] is de leidinggevende van [naam 1] en eindverantwoordelijk voor het team Facilitair/ [naam afdeling] .  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>Aanvankelijk was [verweerster] werkzaam als medewerkster Service &amp; Communicatie en sinds 2013 – nadat het team [naam afdeling] is ontstaan – in haar huidige functie.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <parablock>
+        <para>In het verslag van het functioneringsgesprek van 22 augustus 2017 staat voor zover van belang het volgende: <emphasis role="italic">“Er wordt over het algemeen door [voornaam verweerster] ( [verweerster] : opm Kntr) voldoende afgestemd en waar nodig tijdig en inhoudelijk goed gediscussieerd met de collega’s over de toepassing en uitvoering van de werkzaamheden in documentverwerking. Een belangrijk aandachtspunt daarbij voor [voornaam verweerster] en voor het team is om, wanneer blijkt dat een discussie niet snel leidt tot een bevredigend resultaat, tijdig door te schakelen naar [naam 2] ( [naam 2] : opm Kntr) en bij afwezigheid van [naam 2] de discussie te parkeren tot het moment dat [naam 2] weer aanwezig is. </emphasis></para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Input [voornaam verweerster] : Ik herken mezelf niet in het aandachtspunt en ga nooit een discussie op de afdeling aan. Indien dit in het team voorkomt probeer ik dat juist altijd te sussen”.</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>Tijdens het beoordelingsgesprek op 4 januari 2018 zijn twee aandachtspunten met [verweerster] besproken, te weten: I) de persoonlijk balans van [verweerster] in combinatie met haar inzet voor de ondernemingsraad van Vestia en II) het openstellen voor verbetersuggesties. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>De gesprekken tussen [naam 2] , [naam 1] en [verweerster] hebben ertoe geleid dat Vestia een ontwikkelplan heeft voorgelegd aan [verweerster] . Op 18 juni 2018 heeft Vestia het ontwikkelplan met [verweerster] besproken, dat de volgende vier doelen had: </para>
+      <para>- zelfstandig functioneren op het gewenste niveau van Medewerker [naam afdeling] : </para>
+      <para>- zonder voorbehoud meewerken en bijdragen aan een goede samenwerking met alle teamleden; </para>
+      <para>- in gedrag, communicatie en vooral samenwerking datgene doen en/of laten dat ten goede komt aan een prettige werksfeer en een constructieve samenwerking; </para>
+      <para>- openstaan voor feedback en opbouwende kritiek. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Er werden voor het ontwikkelplan drie maanden uitgetrokken. [verweerster] kreeg daarbij ondersteuning van Vestia aangeboden, van onder andere een (persoonlijke) coach. Het ontwikkelplan was niet verplicht. Vestia heeft [verweerster] de ruimte geboden om input te leveren op het ontwikkelplan. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10</nr>
+      <para>Op 12 juli 2018 heeft [verweerster] laten weten dat zij niet aan het ontwikkelplan wilde meewerken, omdat zij het niet eens was met de aanleiding van het ontwikkelplan en ook geen noodzaak zag om daaraan mee te werken. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11</nr>
+      <parablock>
+        <para>Op 8 oktober 2018 heeft er een functioneringsgesprek tussen [verweerster] en [naam 1] plaatsgevonden, waarin kritiekpunten c.q. aandachtspunten met [verweerster] zijn besproken. In het verslag staat, voor zover van belang, het volgende: </para>
+        <para>
+          <emphasis role="italic">“- </emphasis>
+          <emphasis role="bold italic">Ondersteuning/uitvoering DIM (Document Informatiemanagement) </emphasis>
+          <emphasis role="italic">(…) </emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Je hebt je in dit resultaatgebied niet echt laten zien. Je blijft nogal op de achtergrond, je levert te weinig proactieve ondersteuning en inbreng aan ideeën, tips, trucs, etc. in het teamoverleg, in je projecten, tijdens de cursus en in de afstemming met je collega’s. (…)</emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- </emphasis>
+        <emphasis role="bold italic">Ondersteuning/uitvoering [naam afdeling] (Documentaire Informatievoorziening)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">(…) heb je je weinig op de [naam afdeling] gemanifesteerd en is je bijdrage binnen het team beperkt geweest. Je hebt in hoofdzaak de meer routinematige en uitvoerende PAZ-taken verricht. </emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- (…) maar je laat te weinig aan benodigde doorontwikkeling zien en treedt onvoldoende pro-actief op. De waardering op deze resultaatafspraak is net aan ‘loopt volgens afspraak’. </emphasis>
+      </para>
+      <parablock>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Opschonen en herordenen I:/ schijf O&amp;O</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Vorig jaar ben je al als trekker benoemd en ook begonnen met een 1e PvA voor het opschonen en herordenen I:schijf.  (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Met ook je enthousiasme en alle gedane voorbereidingen, waren de verwachtingen op succes in de te nemen stappen gewoon goed. Helaas werd de praktijk nogal weerbarstig voor je, in de voorbereiding en uitvoering ging ondanks je goede bedoelingen nogal wat mis:</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">-Prestatie PP niet voldoende. (...)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">-PvA onvoldoende. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">-Samenwerking niet volgens verwachting. (…)</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Ondanks de vele bila’s, adviezen en coaching vanuit [naam 1] is het je niet gelukt binnen de redelijke termijn van 3-4 maanden een goed PvA op te leveren. (…)  </emphasis>
+        </para>
+        <para>
+          <emphasis role="bold italic">Aanvullende afspraken over kennis en ontwikkeling, vaardigheden en gedrag, samenwerking, klantgerichtheid</emphasis>
+          <emphasis role="italic"> (…) </emphasis>
+        </para>
+      </parablock>
+      <para>
+        <emphasis role="italic">- Helaas blijven je resultaten bij de LARM-opleiding achter (…). </emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Ander belangrijk aandachtspunt is dat je vanaf het begin van de cursus je geregeld negatief uitspreekt naar collega’s over nut en noodzaak van deze cursus. (…) Zoals je het nu inzet zorgt het voor onrust en twijfel. De cursus is met zorg uitgezocht, is niet verplicht, maar wordt wel van harte aanbevolen. Ik wil je dan ook dringend verzoeken deze kritiek voor je te houden, of deze te delen met [naam 1] . (…) </emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- In de warme samenwerking en communicatie heb je veel laten liggen. (…)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Daarnaast vind ik dat je hiermee je onvoldoende openstelt voor feedback en opbouwende kritiek van anderen. (…)</emphasis>
+      </para>
+      <para>
+        <emphasis role="italic">- Ik wil je dringend verzoeken uit de stelling te komen dat je geen ontwikkelplan nodig hebt. De huidige afdeling ontwikkelt zich fors door. Ik verwacht van jou dat jij hier ook aan meewerkt.(…)” </emphasis>
+      </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12</nr>
+      <para>Als feedback op het verslag heeft [verweerster] aangegeven – kort gezegd – dat de kritiek niet terecht was en zij zich daarin niet herkende, of externe factoren de oorzaak waren van de geconstateerde problemen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13</nr>
+      <para>
+        [verweerster] heeft eind oktober 2018 besloten om te starten met het ontwikkelplan en zij heeft op 29 oktober 2018 het ontwikkelplan voor akkoord ondertekend en is op zoek gegaan naar een cursus die aansluit bij de ontwikkelpunten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14</nr>
+      <parablock>
+        <para>In de brief van 8 november 2018 is het eerste voortgangsgesprek tussen partijen bevestigd, waarin een aantal werkafspraken, die gemaakt zijn, staan opgenomen: </para>
+        <para>
+          <emphasis role="italic">“ [voornaam verweerster] : </emphasis>
+        </para>
+      </parablock>
+      <orderedlist numeration="arabic">
+        <listitem>
+          <para>
+            <emphasis role="italic">Schrijft zich zelf in voor de herhaling van de VHIC modules 2-3. De kosten hiervan worden gehaald uit het LOB. De cursusdagen zijn in Utrecht, aanvang jan. 2019;</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Gaat vorm geven aan een warme samenwerking met alle collega’s [naam afdeling] (en PAZ);</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Richt zich vooralsnog op de ontwikkeling binnen de huidige [naam afdeling] -functie, maar oriënteert zich ook op andere mogelijkheden/functies; </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Gaat kijken of de FLOW handvatten kan geven in de verdere oriëntatie; </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Stopt met het delen van haar onvrede over de huidige situatie met de collega’s op de afdeling (…). </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Blijf vasthouden aan de goede intenties die we vandaag over en weer naar elkaar hebben uitgesproken. </emphasis>
+          </para>
+        </listitem>
+      </orderedlist>
+      <para>
+        <emphasis role="italic">
+          [naam 1] : ( [naam 1] : opm Kntr)</emphasis>
+      </para>
+      <orderedlist numeration="arabic">
+        <listitem>
+          <para>
+            <emphasis role="italic">Gaat op de maandagen een tweewekelijks voortgangsgesprek inplannen; </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Zal nakijken wat tav de cursus VHIC aan reiskosten, studietijd e.d. vergoed kan worden; </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Zal [naam 1] hoc [voornaam verweerster] attenderen op mogelijkheden, winst en verlies in de warme samenwerking en communicatie met de directe [naam afdeling] -collega’s, dit ook als aandachtspunt in de periodieke vervolggesprekken terug laten komen; </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Ook samen met [voornaam verweerster] uitgaan van de goede intenties zoals tijdens dit gesprek vandaag naar elkaar uitgesproken”. </emphasis>
+          </para>
+        </listitem>
+      </orderedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15</nr>
+      <para>Het tweede voortgangsgesprek heeft op 19 november 2018 plaatsgevonden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16</nr>
+      <para>Op 22 januari 2019 heeft het beoordelingsgesprek plaatsgevonden over het jaar 2018. Het eindoordeel was ‘slecht/matig’ (op een schaal van slecht/matig, normaal/goed, zeer goed, excellent). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17</nr>
+      <para>De eindevaluatie van het ontwikkelplan heeft op 5 februari 2019 plaatsgevonden en vermeldt dat [verweerster] vijf van de zes ontwikkelpunten c.q. doelstellingen niet heeft gehaald. [naam 1] heeft daarna de volgende vervolgafspraken met [verweerster] gemaakt: </para>
+      <orderedlist numeration="arabic">
+        <listitem>
+          <para>
+            <emphasis role="italic">ter verdere oriëntatie intern en extern stage lopen; </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">in overleg treden met de afdeling HR over het vervolg van het ontwikkelplan (verbeterplan, en/of begeleiding naar een andere functie). </emphasis>
+          </para>
+        </listitem>
+      </orderedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18</nr>
+      <para>Op 27 maart 2019 is een verbeterplan aan [verweerster] voorgelegd, ingaande per                  1 april 2019. Het verbeterplan zou voor de duur van zes maanden worden aangegaan, waarbij [verweerster] in die periode op vier onderdelen verbetering moest laten zien: </para>
+      <orderedlist numeration="arabic">
+        <listitem>
+          <para>
+            <emphasis role="italic">Je functioneert zelfstandig op het gewenste niveau van medewerker [naam afdeling] ;</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Je levert door je houding en gedrag een goede en pro-actieve bijdrage aan de samenwerking en communicatie binnen en buiten het team;</emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Je bent goed in staat (project)opdrachten aan te nemen, uit te werken en je weet deze met een positief resultaat op te leveren binnen de vooraf afgesproken (project)kaders van tijd, geld en kwaliteit; </emphasis>
+          </para>
+        </listitem>
+        <listitem>
+          <para>
+            <emphasis role="italic">Je staat open voor feedback en/of opbouwende kritiek en je gebruikt dit zonder voorbehoud als input in je ontwikkeling. </emphasis>
+          </para>
+        </listitem>
+      </orderedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19</nr>
+      <para>Op 8 april 2019 is de inhoud van het verbeterplan met [verweerster] besproken en door Vestia concreet uitgewerkt door middel van het benoemen van het doel c.q. de norm van het betreffende verbeterpunt, de huidige beoordeling daarvan en de concreet te ondernemen acties. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20</nr>
+      <para>Op 29 april 2019 heeft de eerste evaluatie plaatsgevonden, waarbij ieder van de onderdelen is geëvalueerd middels het gebruikmaken van ‘Tips’ en ‘Tops’. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21</nr>
+      <para>De tweede evaluatie heeft op 8 mei 2019 plaatsgevonden. Vanwege vakantie van [verweerster] heeft deze tweede evaluatie betrekking op een relatief korte periode.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22</nr>
+      <para>De derde evaluatie van het verbeterplan heeft op 6 juni 2019 en de vierde op 8 juli 2019  plaatsgevonden. De status van de verbeterpunten van [verweerster] waren nog ongewijzigd. Gemeld werd dat drie van de vier onderdelen van de doelstelling niet waren gerealiseerd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23</nr>
+      <para>De tussenconclusie (vijfde evaluatie) luidde: het verbetertraject van [verweerster] verloopt zeer moeizaam. Tijdens deze evaluatie – waar namens Vestia [naam 1] en mevrouw [naam 3] aanwezig waren – is [verweerster] boos weggelopen. [verweerster] heeft zich vervolgens ziek gemeld. Op 15 juli 2019 is [verweerster] weer op het werk teruggekeerd. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.24</nr>
+      <para>Op 22 juli 2019 heeft de zesde evaluatie plaatsgevonden. Op verzoek van [verweerster] heeft Vestia bij e-mail van 24 juli 2019 de diverse doelstellingen ‘SMART’ toegelicht / uitgewerkt. (‘SMART’ is een afkorting voor ‘Specifiek’ wat is het doel, ‘Meetbaar’ waarbij er een methode moet zijn om te bepalen in welke mate het doel op een bepaald moment is bereikt, ‘Acceptabel’ is er draagvlak, ‘Realistisch’ is het doel haalbaar, en ‘Tijdgebonden’ het doel moet binnen een zekere periode zijn behaald). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.25</nr>
+      <para>Tijdens de zevende evaluatie op 22 augustus 2019 heeft een mediator zich bij het gesprek aangesloten, mevrouw [naam mediator] . Het doel hiervan was enerzijds om ervoor te zorgen dat [verweerster] zich anders zou gaan opstellen richting Vestia in die zin dat [verweerster] de feedback zou gaan accepteren. Anderzijds is besproken dat er een vervolggesprek zou komen tussen [naam 1] en [verweerster] wanneer zij weer in een discussie terecht zouden komen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.26</nr>
+      <para>Op 29 augustus 2019 is tijdens een gesprek met [naam 1] en de persoonlijke coach van [verweerster] , mevrouw [naam coach] uitgesproken dat het niet realistisch was dat [verweerster] voor eind september 2019 op alle vier de verbeterpunten de noodzakelijke verbetering zou hebben gerealiseerd. De conclusie luidde: [verweerster] is niet geschikt voor de functie van medewerker [naam afdeling] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.27</nr>
+      <para>Vestia heeft op 20 september 2019 aan [verweerster] het beëindigingsvoorstel toegezonden met het verzoek om uiterlijk 27 september 2019 te laten weten of zij kon instemmen met de vaststellingsovereenkomst. [verweerster] is niet op het voorstel ingegaan en zij heeft zich op 2 oktober 2019 ziek gemeld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.28</nr>
+      <para>Vervolgens hebben de gemachtigden van partijen over en weer gecorrespondeerd. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het verzoek van Vestia en de grondslag daarvan</title>
+    <para>Vestia heeft verzocht, bij beschikking, voor zover mogelijk uitvoerbaar bij voorraad, de arbeidsovereenkomst tussen partijen te ontbinden primair op grond van artikel 7:671 b lid 1 onderdeel a BW jo artikel 7:669 lid 3 sub d BW en subsidiair op grond van artikel 7:671 b lid 1 sub 1 jo 7:669 lid 1 en lid 3 sub g BW, met veroordeling van [verweerster] in de kosten van de procedure.  </para>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>Aan het verzoek heeft Vestia naast de bovenstaande vaststaande feiten – kort en zakelijk weergegeven – het volgende ten grondslag gelegd. </para>
+      <para />
+      <paragroup>
+        <nr>3.1.1</nr>
+        <para>Primair is Vestia van mening dat [verweerster] ongeschikt is tot het verrichten van de bedongen arbeid, terwijl zij in ruime mate in de gelegenheid is gesteld om haar functioneren te verbeteren en de ongeschiktheid niet het gevolg is van onvoldoende zorg van Vestia voor scholing van [verweerster] of voor de arbeidsomstandigheden. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.2</nr>
+        <para>Vestia heeft een lange periode, op alle mogelijke manieren [verweerster] ondersteund om de noodzakelijke verbetering te realiseren. Er is onder meer een ontwikkelplan opgesteld en uitgevoerd en er is vervolgens een verbetertraject ingezet. Verder heeft [verweerster] interne begeleiding gekregen, maar ook (externe) begeleiding in de vorm van (job)coaches en cursussen gevolgd. Dit alles heeft echter geen positief effect gehad. Daarbij heeft het niet geholpen dat het [verweerster] ontbrak aan ook maar enige mate van zelfreflectie. [verweerster] wilde pertinent niet inzien dat haar functioneren diende te verbeteren en toonde (daarom) weinig bereidheid om mee te werken aan het ontwikkelplan en vervolgens het verbetertraject. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.3</nr>
+        <para>Ten onrechte wordt door [verweerster] beweerd dat het allemaal zo onduidelijk voor haar was. Het verbeterplan was wel degelijk voor [verweerster] duidelijk. Dat het verbeterplan nog meer ‘SMART’ is gemaakt, betekent niet dat het verbeterplan daarvoor onduidelijk was. Tijdens de tweewekelijkse gesprekken met [verweerster] is ook telkens gevraagd of alles voor haar duidelijk was en zo niet, dan werd haar uitgelegd wat er van haar werd verwacht aan de hand van concrete voorbeelden en afspraken. [verweerster] wist dat zij haar functioneren moest veranderen. Het probleem zat hem echter in de acceptatie hiervan door [verweerster] . </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.4</nr>
+        <para>Subsidiair stelt Vestia zich op het standpunt dat de arbeidsverhouding tussen partijen steeds meer onder druk is komen te staan met uiteindelijk de vaststelling dat de verhouding tussen partijen dermate is beschadigd c.q. onherstelbaar verstoord, als gevolg waarvan van Vestia in redelijkheid niet kan worden gevergd om de arbeidsovereenkomst voort te zetten. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.5</nr>
+        <para>De verstoring is volledig te wijten aan [verweerster] . Haar houding en gedrag zijn in een vroeg stadium al onderwerp van gesprek geworden tussen partijen en maakte ook onderdeel uit van het verbetertraject. Vestia heeft echter moeten vaststellen dat [verweerster] haar houding en gedrag niet in positieve zin heeft aangepast. Er zijn verschillende pogingen ondernomen om de relatie c.q. verhouding tussen partijen te herstellen, onder meer met behulp van een mediator, maar zonder succes. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.6</nr>
+        <para>Vestia heeft omgezien naar eventuele herplaatsingsmogelijkheden voor [verweerster] . Helaas is gebleken dat er geen herplaatsingsmogelijkheden voor [verweerster] zijn, noch dat deze binnen een redelijke termijn zijn te verwachten. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.7</nr>
+        <para>Onderhavig verzoek houdt geen verband met de arbeidsongeschiktheid van [verweerster] . Ook de ontbinding is niet gerelateerd aan het OR-lidmaatschap van [verweerster] . </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>3.1.8</nr>
+        <para>Vestia spreekt nadrukkelijk tegen dat zij zich verwijtbaar of zelfs ernstig verwijtbaar zou hebben gedragen gedurende het verbetertraject of voordien. Verder meent Vestia dat een beëindigingsvergoeding ter hoogte van de transitievergoeding op haar plaats is en er geen plaats is voor een aanvullende billijke vergoeding of anderszins. </para>
+        <para />
+      </paragroup>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>4</nr>Het verweer </title>
+    <para>Het verweer strekt primair tot afwijzing van het verzoek en subsidiair tot toewijzing van het verzoek met toekenning van een transitievergoeding aan [verweerster] ten laste van Vestia, alsmede een billijke vergoeding ter hoogte van € 100.000,00 dan wel een door de kantonrechter te bepalen bedrag, met veroordeling van Vestia tot betaling van de wettelijke rente over de vergoedingen en in de kosten van de procedure.  </para>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <para>Daartoe heeft [verweerster] – zakelijk en verkort weergegeven – het volgende aangevoerd. </para>
+      <para />
+      <paragroup>
+        <nr>4.1.1</nr>
+        <para>Er is sprake van een opzegverbod tijdens ziekte en tijdens OR-lidmaatschap.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.2</nr>
+        <para>
+          [verweerster] is thans arbeidsongeschikt en ondervindt onder meer ernstige psychische klachten. [verweerster] is uitgevallen vanwege de wijze waarop Vestia met haar is omgegaan, die grote gevolgen heeft op haar mentale gesteldheid. Er is dus wel een verband tussen het verzoek tot ontbinding van de arbeidsovereenkomst en de arbeidsongeschiktheid van [verweerster] . </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.3</nr>
+        <para>In een aantal beoordelingsmomenten komt ook naar voren dat Vestia van mening is dat [verweerster] teveel tijd aan haar OR-lidmaatschap zou besteden. Daarmee is een verband tussen de (gronden) van het verzoekschrift en het OR-lidmaatschap gegeven. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.4</nr>
+        <para>Er is geen sprake van disfunctioneren aan de zijde van [verweerster] . Zij heeft steeds normaal, goed tot zelfs uitstekend gefunctioneerd, zoals ook uit haar schriftelijke beoordelingen blijkt. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.5</nr>
+        <para>Eerst begin 2018 werd [verweerster] verrast met een ontwikkelplan, waartoe op basis van enige beoordeling en de feitelijke situatie geen noodzaak bestond. [verweerster] scoort op alle beoordelingscriteria ‘normaal/goed’. Dat er een tweetal aandachtspuntjes waren, namelijk 1) dat zij teveel tijd aan haar OR-lidmaatschap kwijt zou zijn en 2) dat zij niet open zou staan voor kritiek, betekent niet dat er een noodzaak zou zijn om ineens een ‘ontwikkelplan’ op te stellen. Vooral niet in het licht van het lange dienstverband van [verweerster] , gedurende welke zij altijd uitstekend heeft gefunctioneerd. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.6</nr>
+        <para>In zijn algemeenheid rust op de werkgever de verplichting om een vermeend disfunctioneren goed te onderbouwen en bovendien de werknemer goed duidelijk te maken waar het disfunctioneren uit bestaat. De diverse doelstellingen die Vestia heeft gesteld zijn niet concreet en meetbaar. Van [verweerster] werd ineens verwacht dat zij in een periode van drie maanden maar van alles moest gaan verbeteren. Wat precies en hoe is haar niet duidelijk gemaakt. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.7</nr>
+        <para>Het valt verder op dat de vier doelstellingen die in het kader van het ‘ontwikkelplan’ door Vestia zijn opgesteld, anders zijn dan de doelstellingen zoals opgenomen in de beoordeling over het jaar 2018. Vestia geeft dus verschillende signalen af en het is voor [verweerster] niet helder wat er van haar wordt verwacht. Ook de doelstellingen in het verbeterplan zijn niet concreet en in ieder geval niet objectief en meetbaar opgesteld. Het is nagenoeg onmogelijk voor een werknemer om op basis van die geformuleerde doelstellingen te weten wat er van hem of haar wordt verwacht en bovendien nagenoeg onmogelijk om na afloop van het traject (objectief) vast te stellen of de werknemer de doelstellingen heeft behaald. [verweerster] heeft dit meerdere malen kenbaar gemaakt aan Vestia. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.8</nr>
+        <para>Vestia heeft kennelijk zelf ook ingezien dat de doelstellingen niet concreet en duidelijk waren en zij heeft op 8 april 2019 pas voor het eerst een poging gedaan om de doelstellingen die al waren geformuleerd, nader te concretiseren. Desalniettemin heeft Vestia niet, althans onvoldoende inzichtelijk gemaakt en onvoldoende onderbouwd waar het vermeende disfunctioneren concreet uit zou bestaan. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.9</nr>
+        <para>
+          [verweerster] heeft in het kader van de zesde evaluatie Vestia verzocht om de verbeterpunten in het verbeterplan ‘SMART’ te maken. Zij wilde duidelijkheid hebben over de vraag wat er exact van haar werd verwacht, zo concreet, duidelijk en objectief meetbaar mogelijk. Per e-mail van 24 juli 2019 heeft Vestia het verbeterplan ‘SMART’ toegelicht/uitgewerkt. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.10</nr>
+        <para>Het aantal evaluatiegesprekken volgt zeer kort op elkaar. Pas op 22 juli 2019 heeft Vestia een poging gedaan om de diverse doelstellingen SMART te formuleren en snel daarna op 11 september 2019 is de stekker uit het verbetertraject getrokken. Dit is niet alleen prematuur, maar ook onzorgvuldig.</para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.11</nr>
+        <para>Subsidiair baseert Vestia haar verzoek op verstoring in de arbeidsverhouding, die te wijten zou zijn aan [verweerster] . Dat is niet juist. Er is geen sprake van een verstoring in de arbeidsverhouding, enkel vanwege het feit dat partijen van mening verschillen over de vraag of [verweerster] al dan niet in voldoende mate functioneert, over de vraag of Vestia al dan niet voldoende zou hebben gedaan om aan [verweerster] duidelijk te maken wat zij van [verweerster] verwacht en hoe zij dat functioneren zou dienen te verbeteren. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.12</nr>
+        <para>Vestia heeft zich voorts onvoldoende ingespannen om [verweerster] te herplaatsen in een andere passende functie. Het enkel overleggen van een vacaturelijst is onvoldoende. Er is geen gedegen onderzoek gedaan naar de herplaatsingsmogelijkheden binnen Vestia. </para>
+        <para />
+      </paragroup>
+      <paragroup>
+        <nr>4.1.13</nr>
+        <para>Op grond van vorenstaande verzoekt [verweerster] de kantonrechter het verzoek af te wijzen. Indien en voor zover er wel een grond zou zijn voor de ontbinding van de arbeidsovereenkomst, verzoekt [verweerster] de kantonrechter Vestia te veroordelen tot het betalen van de transitievergoeding van € 37.280,40 en daarnaast een billijke vergoeding van € 100.000,00 toe te kennen, omdat Vestia ernstig verwijtbaar heeft gehandeld en /of heeft nagelaten. </para>
+        <para />
+      </paragroup>
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>5</nr>De beoordeling van het verzoek </title>
+    <paragroup>
+      <nr>5.1</nr>
+      <para>Uit artikel 7:671b lid 2 BW volgt dat de kantonrechter een verzoek op grond van het eerste lid alleen kan inwilligen indien er geen opzegverboden of met deze opzegverboden naar aard en strekking vergelijkbare opzegverboden in een ander wettelijk voorschrift gelden. [verweerster] is thans nog arbeidsongeschikt en nu haar ziekte nog geen twee jaar heeft geduurd, is er in beginsel sprake van een opzegverbod als bedoeld in artikel 7:670 lid 1 onderdeel a BW. In afwijking daarvan kan een verzoek tot ontbinding worden ingewilligd als het verzoek geen verband houdt met de omstandigheden waarop de opzegverboden betrekking hebben. Hoewel door [verweerster] een beroep is gedaan op het opzegverbod is niet gebleken dat het ontbindingsverzoek verband houdt met de ziekte van [verweerster] . [verweerster] heeft zich immers pas ziek gemeld nadat Vestia heeft aangegeven de arbeidsovereenkomst tussen partijen te willen beëindigen. Het opzegverbod staat ingevolge het bepaalde in artikel 7:671b lid 6 sub a BW dan ook in beginsel niet in de weg aan ontbinding van de arbeidsovereenkomst. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2</nr>
+      <para>Evenmin is sprake van een opzegverbod tijdens lidmaatschap van een ondernemingsraad zoals bedoeld in artikel 7:670 lid 4 BW. Door [verweerster] is onvoldoende onderbouwd dat het ontbindingsverzoek verband houdt met de omstandigheden waarop dit opzegverbod betrekking heeft. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3</nr>
+      <para>Nu er geen sprake is van een opzegverbod, moet worden beoordeeld of de arbeidsovereenkomst tussen partijen dient te worden ontbonden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4</nr>
+      <para>Vooropgesteld wordt dat uit artikel 7:669 lid 1 BW volgt dat de arbeidsovereenkomst op verzoek van de werkgever alleen kan worden ontbonden indien daar een redelijke grond voor is en herplaatsing van de werknemer binnen een redelijke termijn niet mogelijk is of niet in de rede ligt, waarbij in lid 3 van dat wetsartikel nader is omschreven wat onder een redelijke grond moet worden verstaan. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5</nr>
+      <para>In artikel 7:669 lid 3 aanhef en onder d BW is bepaald, dat onder een redelijke grond als bedoeld in lid 1 wordt verstaan de ongeschiktheid van de werknemer tot het verrichten van de bedongen arbeid, anders dan ten gevolge van ziekte of gebreken van de werknemer, mits de werkgever de werknemer hiervan tijdig in kennis heeft gesteld en hem voldoende in de gelegenheid heeft gesteld zijn functioneren te verbeteren en de ongeschiktheid niet het gevolg is van onvoldoende zorg van de werkgever voor scholing van de werknemer of voor de arbeidsomstandigheden van de werknemer. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6</nr>
+      <para>Vestia heeft – kort gezegd – primair aan haar verzoek ten grondslag gelegd dat [verweerster] de taken en verantwoordelijkheden behorende bij haar functie van Medewerker [naam afdeling] niet voldoende beheerste en niet op juiste uitvoering gaf aan haar functie.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7</nr>
+      <para>
+        [verweerster] is al bijna 17 jaar in dienst bij Vestia en vervult sinds 2013 haar huidige functie bij de afdeling [naam afdeling] . De kantonrechter kan uit de vanaf 2014 overgelegde functioneringsverslagen en de jaarlijkse beoordelingen afleiden dat de beoordelingen van [verweerster] goed waren en dat er met haar over aandachtspunten zijn besproken. Uit die verslagen noch gesprekken is gebleken welke taken en verantwoordelijkheden die behoren bij de functie van Medewerker [naam afdeling] door [verweerster] niet voldoende werden beheerst. De kantonrechter constateert dan ook dat [verweerster] op 4 januari 2018 een prima beoordeling heeft gehad en in die beoordeling slechts twee aandachtspunten terugkomen en geen wezenlijke functie-eisen waaraan zij niet zou voldoen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.8</nr>
+      <para>Op basis van de overgelegde stukken is de kantonrechter dan ook van oordeel dat Vestia de kritiek op het disfunctioneren van [verweerster] te algemeen, te vaag en niet concreet heeft geformuleerd. Door Vestia is onvoldoende onderbouwd welke taken en of verantwoordelijkheden zij in haar functie niet voldoende beheerste dan wel daar niet de juiste uitvoering aan gaf. Ook de toelichting ter zitting door Vestia heeft onvoldoende duidelijkheid verschaft. Voor vrijwel iedere werknemer geldt dat er aandachtspunten zijn in het functioneren die tijdens een functioneringsgesprek c.q. beoordelingsgesprek worden genoemd. Het aan de orde zijn van aandachtspunten is echter niet hetzelfde als het niet voldoen aan bepaalde functie-eisen. Vestia heeft weliswaar in het ontwikkelplan en later in het verbeterplan over diverse doelstellingen en verwachtingen gesproken, maar die zijn alle evenmin concreet en duidelijk en niet objectief en meetbaar opgesteld. Zo is het voor de kantonrechter niet duidelijk wat er wordt bedoeld met het ‘zelfstandig functioneren op het gewenste niveau van medewerker [naam afdeling] ’ (doelstelling 1). Wat is “<emphasis role="italic">het gewenste”</emphasis> niveau? Welke <emphasis role="italic">“houding” en “gedrag</emphasis>” is nodig voor een pro-actieve bijdrage (doelstelling 2). Gezien deze algemene omschrijvingen is het is voor een werknemer onmogelijk om op basis daarvan te weten wat er van hen of haar wordt verwacht. Het had op de weg van Vestia gelegen om aan [verweerster] die bijna 17 bij haar in dienst is, duidelijk te maken waar het aan schortte en haar de ondersteuning en middelen te bieden om het door Vestia gestelde disfunctioneren te verbeteren. De kantonrechter komt derhalve tot de conclusie dat Vestia onvoldoende heeft onderbouwd dat [verweerster] ongeschikt zou zijn om de bedongen arbeid te verrichten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.9</nr>
+      <para>Daarbij komt dat, als al sprake zou zijn van disfunctioneren van [verweerster] , het verbetertraject niet aan de daaraan te stellen eisen voldoet. Niet is gebleken dat Vestia voldoende heeft gedaan om verbetering van het functioneren van [verweerster] te bewerkstelligen. Er is aan [verweerster] dus geen reële kans geboden het vermeende disfunctioneren te verbeteren, bij gebrek aan duidelijkheid omtrent de verwachtingen die Vestia kennelijk had. Vestia heeft pas omstreeks 8 april 2019 “handen en voeten” gegeven aan de doelstellingen die zij in het kader van het ontwikkelplan had gesteld. Nadat er een “SMART”- doelstelling is geformuleerd en [verweerster] op 24 juli 2019 duidelijk geworden is wat er van haar in dat verband werd verwacht, heeft Vestia – binnen twee maanden  – medio september 2019  al het verbeterplan (vroegtijdig) beëindigd.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.10</nr>
+      <para>Gezien het bovenstaande moet worden geconcludeerd dat er geen sprake is van voldragen d-grond, die een ontbinding van de arbeidsovereenkomst rechtvaardigt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.11</nr>
+      <para>Vestia heeft subsidiair aan het verzoek tot ontbinding ten grondslag gelegd dat de arbeidsverhouding tussen partijen is verstoord. Indien een beroep wordt gedaan op het bestaan van een redelijke grond in de zin van artikel 7:669 lid 3, onder g BW, dient te worden beoordeeld of er sprake is van een <emphasis role="italic">ernstig en duurzaam</emphasis> verstoorde arbeidsverhouding, die van dien aard is dat van de werkgever in redelijkheid niet langer gevergd kan worden het dienstverband te continueren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.12</nr>
+      <para>Het hiervoor genoemde duurzaamheidscriterium brengt met zich dat wanneer sprake is van een verstoorde relatie partijen tenminste constructieve en reële pogingen moeten hebben gedaan om te onderzoeken of de verstoorde relatie nog herstelbaar is, bijvoorbeeld door middel van gesprekken of mediation en dat die pogingen niet tot het gewenste resultaat hebben geleid. Van een werkgever mag verwacht worden dat zij daartoe zelf het initiatief neemt. Hoewel er bij het zevende evaluatiegesprek een mediator aanwezig was met de bedoeling dat het gesprek zo kon worden vorm gegeven dat [verweerster] feedback van Vestia zou gaan accepteren, is niet gebleken dat er daarna nog een poging is gedaan voor op z’n minst een constructief gesprek tussen partijen in het kader van de vraag of en hoe partijen nog uitvoering konden geven aan een verdere samenwerking.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.13</nr>
+      <para>Ter zitting is weliswaar gebleken dat de verhouding tussen partijen steeds meer onder druk is komen te staan, maar onvoldoende is gebleken dat sprake is van een <emphasis role="italic">duurzame en onherstelbare </emphasis>verstoring, in die zin dat van Vestia niet kan worden gevergd dat zij de arbeidsovereenkomst laat voortduren. Dit betekent dat het verzoek op de g-grond evenmin toewijsbaar is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.14</nr>
+      <para>De slotsom luidt dat het verzoek tot ontbinding van de arbeidsovereenkomst zal worden afgewezen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.15</nr>
+      <para>Hetgeen partijen verder nog naar voren hebben gebracht behoeft geen bespreking meer, nu dit, in het licht van hetgeen in deze beschikking is vastgesteld en overwogen, niet tot een andere beslissing kan leiden. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.16</nr>
+      <para>Vestia zal als de in het ongelijk gestelde partij veroordeeld worden in de proceskosten. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De kantonrechter: </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>6.1</nr>
+      <para>wijst af het verzoek tot ontbinding van de arbeidsovereenkomst; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.2</nr>
+      <para>veroordeelt Vestia in de proceskosten, tot aan deze uitspraak aan de zijde van [verweerster] vastgesteld op € 721,00 aan salaris voor de gemachtigde; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>6.3</nr>
+      <para>verklaart deze beschikking ten aanzien van de veroordeling uitvoerbaar bij voorraad.</para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. K.J. Bezuijen uitgesproken ter openbare terechtzitting. </para>
+        <para>821</para>
+      </parablock>
+    </paragroup>
+  </section>
+</uitspraak>
+</open-rechtspraak>

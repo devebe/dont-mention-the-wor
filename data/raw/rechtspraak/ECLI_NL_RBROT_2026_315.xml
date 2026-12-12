@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2026:315</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-01-27T07:23:59</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-01-16</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-01-12</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">11923773 HA VERZ 25-86</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#beschikking">Beschikking</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-0126</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2026-0126</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2026:315">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2026:315</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-01-22T15:52:25</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-01-22</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2026:315 Rechtbank Rotterdam , 12-01-2026 / 11923773 HA VERZ 25-86</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2026:315:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Ontslag op staande voet onder andere omdat werkneemster na haar schorsing vertrouwelijke bestanden naar haar privémail heeft gestuurd is rechtsgeldig. Werkgever moet wel 75% van de transitievergoeding betalen.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2026:315:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <bridgehead role="bold">RECHTBANK ROTTERDAM</bridgehead>
+    <para />
+    <parablock>
+      <para>locatie Dordrecht</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zaaknummer: 11923773 HA VERZ 25-86</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>datum uitspraak: 12 januari 2026 </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Beschikking van de kantonrechter</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">
+          [persoon A]
+        </emphasis>,</para>
+      <para>woonplaats: [woonplaats] ,</para>
+      <para>verzoekster, verweerster in het (voorwaardelijk) tegenverzoek,</para>
+      <para>gemachtigde: mr. K.F.A.M. Weijling,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">de gemeente Hoeksche Waard</emphasis>,</para>
+      <para>zetelplaats: Oud-Beijerland,</para>
+      <para>verweerster, verzoekster in het (voorwaardelijk) tegenverzoek,</para>
+      <para>gemachtigde: mr. V. Stavleu.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De partijen worden hierna ‘ [persoon A] ’ en ‘de Gemeente’ genoemd.</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Het dossier bestaat uit de volgende processtukken:</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het verzoekschrift van [persoon A] , met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>de brief van [persoon A] van 6 november 2025;</para>
+        </listitem>
+        <listitem>
+          <para>het verweerschrift van de Gemeente met (voorwaardelijk) tegenverzoek, met bijlagen;</para>
+        </listitem>
+        <listitem>
+          <para>de brief van [persoon A] van 1 december 2025, met bijlage; </para>
+        </listitem>
+        <listitem>
+          <para>de brief van de Gemeente van 3 december 2025; </para>
+        </listitem>
+        <listitem>
+          <para>de spreekaantekeningen van mr. Weijling. </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Op 8 december 2025 is de zaak tijdens een zitting met partijen en hun gemachtigden besproken.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>2</nr>De beoordeling</title>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="italic">Waar gaat de zaak over? </emphasis>
+      </para>
+    </parablock>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>
+        [persoon A] werkte sinds 1 juli 2001 bij de Gemeente. Haar functie was [naam functie] op de griffie. Zij is op 9 september 2025 op staande voet ontslagen, onder andere omdat zij na haar schorsing op 2 september 2025 vertrouwelijke bestanden naar haar privémail heeft gestuurd. [persoon A] verzoekt voor zover nodig een verklaring voor recht dat de schorsing onrechtmatig was. Ook wil zij dat de schorsing en het ontslag nietig worden verklaard, omdat de besluiten volgens haar onbevoegd zijn genomen. Als de kantonrechter daar anders over denkt, wil [persoon A] dat het ontslag op staande voet wordt vernietigd. [persoon A] wil ook dat de Gemeente het salaris doorbetaalt. De Gemeente vindt dat alle verzoeken van [persoon A] moeten worden afgewezen. Als de opzegging wordt vernietigd, verzoekt de Gemeente de kantonrechter de arbeidsovereenkomst te ontbinden vanwege (ernstig) verwijtbaar handelen. [persoon A] is het daar niet mee eens. Als de arbeidsovereenkomst toch wordt ontbonden, wil zij een transitievergoeding en een billijke vergoeding. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De uitkomst </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <para>
+        [persoon A] krijgt voor het grootste deel ongelijk. Het ontslag op staande voet blijft namelijk in stand, maar de kantonrechter kent 75% van de transitievergoeding toe aan [persoon A] . Hierna wordt uitgelegd waarom dit de uitkomst is.  </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Wat is er gebeurd? </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Voorafgaand aan het ontslag op staande voet op 9 september 2025 is er veel gebeurd op en rondom de griffie van de gemeenteraad van de Hoeksche Waard, waar [persoon A] als [naam functie] werkte. Niet alles is relevant voor de uitkomst van deze zaak. Alleen de feiten die de kantonrechter wel van belang vindt voor de beslissing, bespreekt zij hierna.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>Begin 2025 is intern onderzoek gedaan naar het handelen van de griffie. In een e-mail van 13 februari 2025 beschrijft de Programmadirecteur Bedrijfsvoering aan de Werkgeverscommissie<footnote-ref linkend="_8f5fd1e9-9a88-43dd-9a89-9468d4cdfa3c" /> de bevindingen als “een onthutsend beeld”.<footnote-ref linkend="_975f423b-ac04-479f-b0d7-21ce145cd5da" /> Zo zou er sprake zijn van onregelmatigheden bij declaraties van onder andere reiskosten en overuren, buitensporige promoties en een onwenselijke vorm van bejegening naar en belasting van de ambtelijke organisatie door de griffiemedewerkers, waaronder dus [persoon A] . </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Enige tijd later, op 17 juli 2025, stuurt [persoon A] samen met drie collega’s twee e-mails aan de waarnemend griffier, het Presidium, de Werkgeverscommissie de ondernemingsraad en de gemeentesecretaris waarin zij melding maakt van een structureel onveilige werkomgeving waarin sprake is van machtsmisbreuk en intimidatie door de waarnemend griffier.<footnote-ref linkend="_b492d33c-46a3-4e65-a4be-3238b6ee94cf" /> In de e-mail aan het Presidium, de ondernemingsraad en de gemeentesecretaris staat dat de griffiemedewerkers dit probleem al meermaals hebben aangekaart bij de Werkgeverscommissie. In de e-mail aan de waarnemend griffier en de Werkgeverscommissie staat dit niet. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <para>Een dag later, op 18 juli 2025 stuurt de Werkgeverscommissie een vertrouwelijke Raadsinformatiebrief (RIB) aan de gemeenteraad met daarin de bevindingen van het onderzoek naar de griffie.<footnote-ref linkend="_74b08611-7039-4e3d-8cc7-ec99ae5e5722" /> Daarna vinden er gesprekken plaats met de griffiemedewerkers en de Werkgeverscommissie, in groepsverband en individueel, om over de gestelde onveilige werkomgeving te praten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>Op 6 augustus 2025 stuurt de Werkgeverscommissie een brief aan [persoon A] waarin staat dat de Werkgeverscommissie verder onderzoek gaat doen en [persoon A] wordt met klem verzocht discreet om te gaan met deze kwestie en er niet met anderen over te spreken om het onderzoek zo zorgvuldig mogelijk aan te pakken.<footnote-ref linkend="_5be3d504-8d63-43d0-b837-68cc464b6870" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>De RIB is vervolgens in de pers terechtgekomen. Onduidelijk is wie verantwoordelijk is voor het lekken van de RIB aan de pers. Op 29 augustus 2025 stuurt [persoon A] samen met twee collega’s een e-mail aan de gemeenteraad waarin wordt gesuggereerd dat de Werkgeverscommissie de RIB heeft gelekt aan de pers en dat de griffiemedewerkers tot dan toe geen gelegenheid tot wederhoor hebben gekregen, terwijl zij hun visie op de RIB graag met de gemeenteraad willen delen. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <para>
+        [persoon A] is naar aanleiding van deze gebeurtenissen geschorst op 2 september 2025.<footnote-ref linkend="_9fa7be3d-030e-4f85-8fe0-972bab462ccb" /> In de schorsingsbrief staat dat aan [persoon A] voor de duur van de schorsing de toegang tot de gemeentelijke kantoren en andere locaties en de gemeentelijke systemen en het digitale netwerk wordt ontzegd. In de brief staat ook dat als [persoon A] (opnieuw) escalerend handelt, een ontslag op staande voet niet wordt uitgesloten. Na onderzoek van de ICT-afdeling heeft de Gemeente achterhaald dat [persoon A] na haar schorsing vele handelingen in de digitale werkomgeving van de Gemeente heeft verricht en onder meer vertrouwelijke informatie naar haar privémail en die van een collega heeft gestuurd. De Gemeente heeft [persoon A] in een gesprek op 9 september 2025 geconfronteerd met de bevindingen en haar vervolgens op staande voet ontslagen. Als dringende redenen, zowel afzonderlijk als in samenhang bezien, noemt de Werkgeverscommissie in de brief: </para>
+      <para>- het verzenden van vertrouwelijke bedrijfsinformatie, waarover [persoon A] al dan niet</para>
+      <para>reeds onrechtmatig beschikte, naar haar privé-emailadres; </para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het verzenden van personeelsvertrouwelijke informatie, waarover [persoon A] al dan niet reeds onrechtmatig beschikte, naar haar privé-emailadres;</para>
+        </listitem>
+        <listitem>
+          <para>het bewust permanent verwijderen van informatie in de digitale werkomgeving en daarmee het uitwissen van haar sporen van het verzenden van informatie naar haar privé-emailadres; </para>
+        </listitem>
+        <listitem>
+          <para>het maken van een ernstige inbreuk op de informatieveiligheid van de</para>
+        </listitem>
+      </itemizedlist>
+      <para>Gemeente;</para>
+      <itemizedlist mark="-">
+        <listitem>
+          <para>het schenden van de ambtelijke geheimhoudingsplicht;</para>
+        </listitem>
+        <listitem>
+          <para>een en ander in de context waarin [persoon A] reeds geschorst én gewaarschuwd was zich te onthouden van nader escalerend gedrag en waarin de Gemeente [persoon A] reeds op 16 juni 2025 had bericht over het beschadigde vertrouwen. </para>
+        </listitem>
+      </itemizedlist>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [persoon A] heeft geen belang bij een verklaring voor recht over de schorsing </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>
+        [persoon A] verzoekt (voor zover nodig) een verklaring voor recht dat de schorsing van 2 september 2025 onrechtmatig was. Op de vraag van de kantonrechter welk belang zij daarbij heeft, kon haar gemachtigde geen concreet antwoord geven. Daarom wordt dit verzoek alleen al door een gebrek aan belang afgewezen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De besluiten om [persoon A] te schorsen en te ontslaan zijn niet nietig of vernietigbaar </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Het primaire standpunt van [persoon A] is dat de besluiten om haar te schorsen en op staande voet te ontslaan nietig zijn, omdat die besluiten genomen zijn door de waarnemend griffier en hij daartoe niet bevoegd was. De besluiten zijn volgens [persoon A] daarom in strijd met de wet genomen. De kantonrechter volgt [persoon A] hierin niet, want de besluiten zijn genomen door de Werkgeverscommissie en partijen zijn het erover eens dat die commissie in ieder geval bevoegd was om zulke besluiten te nemen. De Gemeente heeft namelijk aangevoerd dat de Werkgeverscommissie heeft besloten om [persoon A] te schorsen en dat diezelfde commissie aan de waarnemend griffier de opdracht heeft gegeven om de schorsing aan haar mede te delen.<footnote-ref linkend="_de57f802-2861-4bae-9f42-2fbc52f5474e" /> [persoon A] heeft dit niet weersproken en daarom staat deze gang van zaken vast. Bovendien is de schorsingsbrief van 2 september 2025 mede namens de Werkgeverscommissie ondertekend.<footnote-ref linkend="_6dfb2d2d-9a9a-4052-9077-b23fb59109e8" /> Over het besluit om [persoon A] te ontslaan heeft de Gemeente onweersproken aangevoerd dat de Werkgeverscommissie in de ochtend van 9 september 2025 unaniem heeft besloten om haar op staande voet te ontslaan, tenzij uit het gesprek dat in de middag met [persoon A] zou volgen nieuwe feiten of omstandigheden zouden blijken.<footnote-ref linkend="_e0f3d81e-bf39-4302-8296-2e101bd233ff" /> Bovendien is de bevestiging van het ontslag op staande voet in de brief van 10 september 2025 ondertekend door de voorzitter van de Werkgeverscommissie.<footnote-ref linkend="_352440de-018a-41dd-b410-544584458547" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <para>Subsidiair stelt [persoon A] zich op het standpunt dat de Gemeente de normen van goed werkgeverschap en behoorlijke besluitvorming heeft geschonden door onduidelijkheid over en onzorgvuldig gebruik van een onbehoorlijk mandateringsproces. Deze schendingen rechtvaardigen volgens [persoon A] op zichzelf een vernietiging van het ontslag op staande voet. Ook hierin volgt de kantonrechter [persoon A] niet. Het moet door de ondertekening van de brieven voor haar duidelijk zijn geweest dat de besluiten zijn genomen door, dan wel in overleg met, de Werkgeverscommissie. Van onduidelijk of onzorgvuldig gebruik van een onbehoorlijk mandateringsproces is dus niet gebleken. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Het ontslag is geldig</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <para>De opzegging wordt niet vernietigd. Dat kan namelijk alleen als het ontslag niet geldig is (artikel 7:681 lid 1 onder a BW). Daar is in dit geval geen sprake van, want er is voldaan aan de voorwaarden voor een ontslag op staande voet. Dat zijn kort gezegd een dringende reden, onverwijld opzeggen en onverwijld mededelen van de reden (artikel 7:671 lid 1 onder c BW en artikel 7:677 BW). </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Er is een dringende reden</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <para>Er is een dringende reden voor ontslag op staande voet. Met een dringende reden wordt bedoeld één of meer eigenschappen en/of gedragingen van de werknemer die het voor de werkgever onmogelijk maken om door te gaan met het dienstverband (artikel 7:678 lid 1 BW). Of er een dringende reden is moet worden beoordeeld aan de hand van alle omstandigheden. Hierna wordt uitgelegd waarom hier sprake is van een dringende reden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <para>
+        [persoon A] betwist de feiten die de Gemeente aan de dringende redenen van het ontslag op staande voet ten grondslag legt niet, met uitzondering van het bewust verwijderen van informatie in de digitale werkomgeving en het schenden van haar ambtelijke geheimhoudingsplicht. Wat daarvan ook zij, in ieder geval staat vast dat [persoon A] een veelvoud aan vertrouwelijke e-mails naar zichzelf heeft gestuurd terwijl zij geschorst was, haar nadrukkelijk de toegang tot de gemeentelijke digitale omgeving was ontzegd en zij bovendien uitdrukkelijk gewaarschuwd was niet verder escalerend te handelen. Dit levert naar het oordeel van de kantonrechter een dringende reden op die het ontslag op staande voet rechtvaardigt, waarbij nadrukkelijk ook de achtergrond waartegen dit heeft plaatsgevonden meeweegt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.16.</nr>
+      <para>
+        [persoon A] had er namelijk al meerdere keren voor gekozen om de ingewikkelde situatie die op de griffie was ontstaan verder te laten escaleren. Voorbeelden daarvan zijn dat in de e-mail van 17 juli 2025 aan het Presidium, de ondernemingsraad en de gemeentesecretaris staat dat de griffiemedewerkers meermaals tevergeefs signalen hebben afgegeven aan de Werkgeverscommissie over een onveilige werkomgeving veroorzaakt door de waarnemend griffier, maar [persoon A] erkent dat dit niet waar is. Het gaat volgens [persoon A] om een onhandige woordkeuze, maar door met die onhandige woordkeuze een breed podium op te zoeken, heeft zij escalerend gehandeld. Bovendien heeft [persoon A] helemaal geen concrete invulling gegeven aan de door haar gestelde onveilige werkomgeving. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.17.</nr>
+      <para>Een ander voorbeeld van het escalerend handelen door [persoon A] is de e-mail van 29 augustus 2025 aan de gemeenteraad nadat zij op 6 augustus 2025 nog met klem was verzocht niet verder escalerend te handelen. In de e-mail van 29 augustus 2025 staat onder andere dat de griffiemedewerkers tot dan toe geen gelegenheid tot wederhoor hebben gekregen, terwijl er op 23 en 30 juli 2025 juist gesprekken zijn gevoerd met [persoon A] waarin actief is gevraagd naar de visie van [persoon A] en de Werkgeverscommissie bovendien op 6 augustus 2025 nog aan [persoon A] had laten weten dat zij verder onderzoek zou doen en wederhoor zou toepassen waar nodig. Ook wordt in de e-mail van 29 augustus 2025 de suggestie gewekt dat de Werkgeverscommissie de RIB aan de pers heeft gelekt, terwijl daarvoor geen aanwijzingen zijn. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.18.</nr>
+      <para>Toen [persoon A] na haar schorsing opnieuw escalerend handelde door niet naar een redelijke instructie van haar werkgever te luisteren, kon van de Gemeente in redelijkheid niet langer gevergd worden het dienstverband van [persoon A] voort te laten duren. Dat de gevolgen van het ontslag op staande voet voor [persoon A] heel groot zijn, maakt de uitkomst ook niet anders. Van de ervaren griffiemedewerkster die zij was, had juist anders verwacht mogen worden. Door haar handelen is het goed voorstelbaar dat de Gemeente ieder vertrouwen dat zij nog in haar had, heeft verloren. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Er is onverwijld opgezegd en de reden is onverwijld medegedeeld </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.19.</nr>
+      <para>Tussen de Gemeente en [persoon A] is er geen discussie over dat de Gemeente heeft voldaan aan de vereisten om de arbeidsovereenkomst onverwijld op te zeggen en de reden voor het ontslag onverwijld aan [persoon A] te laten weten. De kantonrechter heeft geen reden om daar anders over te oordelen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.20.</nr>
+      <para>Aangezien het ontslag in stand blijft en de arbeidsovereenkomst van [persoon A] is geëindigd, komt de kantonrechter niet toe aan de beoordeling van het ontbindingsverzoek van de Gemeente. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De Gemeente moet 75% van de transitievergoeding betalen </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.21.</nr>
+      <para>De kantonrechter kent de transitievergoeding toe aan [persoon A] . Er is weliswaar een dringende reden voor het ontslag op staande voet en het handelen van [persoon A] kwalificeert ook als ernstig verwijtbaar handelen, maar in dit geval is het niet toekennen van de transitievergoeding naar maatstaven van redelijkheid en billijkheid onaanvaardbaar (artikel 7:673 lid 8 BW). Bij dit oordeel wegen de volgende omstandigheden mee, die los staan van het ernstig verwijtbaar handelen van [persoon A] .<footnote-ref linkend="_ca5e9319-cfc0-4af8-850a-82c4cb43528e" /></para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.22.</nr>
+      <para>
+        [persoon A] is ruim 23 jaar in dienst geweest van de Gemeente en zij heeft niet betwist dat [persoon A] voor 2024 altijd goed heeft gefunctioneerd. Weliswaar had [persoon A] echt beter moeten weten, maar niet gebleken is dat zij kwade bedoelingen had toen zij de bestanden doorstuurde naar haar privémail. Ook is niet gebleken dat de Gemeente (tot nu toe) schade heeft ondervonden van het handelen van [persoon A] , bijvoorbeeld doordat de bestanden in handen van derden zijn gekomen, ook al kan dat ook worden toegerekend aan het eigen ingrijpen van de Gemeente waardoor de doorgestuurde bestanden vrij snel zijn verwijderd. Tot slot weegt mee dat [persoon A] na het ontslag op staande voet is gediagnosticeerd met kanker en dus ziek is en een heel moeilijke periode tegemoet gaat waarin zij niet kan werken. Ook daarna zal het na alles wat er is gebeurd niet makkelijk zijn voor [persoon A] om een nieuwe baan te vinden, zeker niet in de sector waar zij ruim 23 jaar in heeft gewerkt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.23.</nr>
+      <para>De transitievergoeding bedraagt per 9 mei 2025 € 65.150,85 bruto.<footnote-ref linkend="_026c61c2-967d-4355-b629-184a822deb75" /> Driekwart daarvan is € 48.863,14 bruto. De Gemeente wordt veroordeeld om dit bedrag aan [persoon A] te betalen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">
+            [persoon A] moet de proceskosten betalen</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.24.</nr>
+      <para>De proceskosten komen voor rekening van [persoon A] , omdat het ontslag op staande voet in stand blijft en zij dus voor het grootste deel ongelijk krijgt. De kantonrechter begroot de kosten die [persoon A] aan de Gemeente moet betalen op € 814,- aan salaris voor de gemachtigde en € 135,- aan nakosten. Dit is totaal € 949,-. Hier kan nog een bedrag bij komen als de uitspraak wordt betekend. De wettelijke rente wordt toegewezen.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De beschikking is uitvoerbaar bij voorraad</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.25.</nr>
+      <para>Deze beschikking wordt uitvoerbaar bij voorraad verklaard (artikel 288 Rv). Dat betekent dat de beschikking meteen mag worden uitgevoerd, ook als één van de partijen aan een hogere rechter vraagt om de zaak opnieuw te beoordelen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>De beslissing</title>
+    <para>De kantonrechter:</para>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>veroordeelt de Gemeente om aan [persoon A] te betalen € 48.863,14 bruto te betalen; </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>veroordeelt [persoon A] in de proceskosten, die aan de kant van de Gemeente tot vandaag worden vastgesteld op € 949,- met de wettelijke rente zoals bedoeld in artikel 6:119 BW over dat bedrag vanaf de vijftiende dag na vandaag tot de dag dat volledig is betaald;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad;</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <para>wijst al het andere af. </para>
+      <para />
+      <parablock>
+        <para>Deze beschikking is gegeven door mr. J.C. Halk en in het openbaar uitgesproken.</para>
+        <para>49039</para>
+      </parablock>
+      <para />
+    </paragroup>
+  </section>
+  <footnote id="_8f5fd1e9-9a88-43dd-9a89-9468d4cdfa3c" label="1">
+    <para> De Werkgeverscommissie bestaat uit leden van de gemeenteraad en oefent namens haar het werkgeverschap uit over de griffiemedewerkers. </para>
+  </footnote>
+  <footnote id="_975f423b-ac04-479f-b0d7-21ce145cd5da" label="2">
+    <para> Bijlage 7 van het verweerschrift. </para>
+  </footnote>
+  <footnote id="_b492d33c-46a3-4e65-a4be-3238b6ee94cf" label="3">
+    <para> Bijlagen 16 en 17 van het verweerschrift. </para>
+  </footnote>
+  <footnote id="_74b08611-7039-4e3d-8cc7-ec99ae5e5722" label="4">
+    <para> Bijlage 18 van het verweerschrift. </para>
+  </footnote>
+  <footnote id="_5be3d504-8d63-43d0-b837-68cc464b6870" label="5">
+    <para> Bijlage 21 van het verweerschrift. </para>
+  </footnote>
+  <footnote id="_9fa7be3d-030e-4f85-8fe0-972bab462ccb" label="6">
+    <para> Bijlage 25 van het verweerschrift. </para>
+  </footnote>
+  <footnote id="_de57f802-2861-4bae-9f42-2fbc52f5474e" label="7">
+    <para> Punt 42 van het verweerschrift.</para>
+  </footnote>
+  <footnote id="_6dfb2d2d-9a9a-4052-9077-b23fb59109e8" label="8">
+    <para> Bijlage 16 van het verzoekschrift. </para>
+  </footnote>
+  <footnote id="_e0f3d81e-bf39-4302-8296-2e101bd233ff" label="9">
+    <para> Punt 51 van het verweerschrift. </para>
+  </footnote>
+  <footnote id="_352440de-018a-41dd-b410-544584458547" label="10">
+    <para> Bijlage 17 van het verzoekschrift. </para>
+  </footnote>
+  <footnote id="_ca5e9319-cfc0-4af8-850a-82c4cb43528e" label="11">
+    <para> Hoge Raad 8 februari 2019, ECLI:NL:HR:2019:203. </para>
+  </footnote>
+  <footnote id="_026c61c2-967d-4355-b629-184a822deb75" label="12">
+    <para> Op basis van het maandsalaris ten tijde van het ontslag van € 8.192,33 bruto inclusief 17,05% IKB en een dienstverband van 23 jaar, 10 maanden en 9 dagen. </para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

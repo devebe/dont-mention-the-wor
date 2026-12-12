@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:HR:2020:1283</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T23:03:55</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-07-15</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Hoge_Raad_der_Nederlanden" scheme="overheid.RechterlijkeMacht">Hoge Raad</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2020-07-17</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">19/00150</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#artikel81ROzaken">Artikel 81 RO-zaken</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#cassatie">Cassatie</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:GHAMS:2018:4104" psi:type="http://psi.rechtspraak.nl/cassatie" psi:aanleg="http://psi.rechtspraak.nl/eerdereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#bekrachtiging/bevestiging">In cassatie op : ECLI:NL:GHAMS:2018:4104, Bekrachtiging/bevestiging</dcterms:relation>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:PHR:2020:161" psi:type="http://psi.rechtspraak.nl/conclusie" psi:aanleg="http://psi.rechtspraak.nl/eerdereAanleg" psi:gevolg="http://psi.rechtspraak.nl/gevolg#gevolgd">Conclusie: ECLI:NL:PHR:2020:161, Gevolgd</dcterms:relation>
+      <dcterms:relation rdfs:label="Formele relatie" ecli:resourceIdentifier="ECLI:NL:HR:2020:1444" psi:type="http://psi.rechtspraak.nl/herstel" psi:aanleg="http://psi.rechtspraak.nl/latereAanleg">Arrest: ECLI:NL:HR:2020:1444</dcterms:relation>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>JAR 2020/197</rdf:li>
+          <rdf:li>RvdW 2020/934</rdf:li>
+          <rdf:li>JONDR 2020/816</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:HR:2020:1283">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:HR:2020:1283</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2020-07-16T19:35:01</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2020-07-17</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:HR:2020:1283 Hoge Raad , 17-07-2020 / 19/00150</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:HR:2020:1283:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Art. 81 lid 1 RO. Ondernemingsrecht. WOR. Adviesrecht ondernemingsraad. Valt besluit onder primaat van de politiek (art. 46d onder b WOR)? Uitzondering op uitzondering (art. 46d onder b, laatste zinsnede, WOR)?</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:HR:2020:1283:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <parablock>
+    <para> HOGE RAAD DER NEDERLANDEN</para>
+  </parablock>
+  <parablock>
+    <para>CIVIELE KAMER</para>
+  </parablock>
+  <parablock>
+    <para>
+      <emphasis role="bold">Nummer</emphasis>	19/00150</para>
+    <para>
+      <emphasis role="bold">Datum   </emphasis>	17 juli 2020</para>
+  </parablock>
+  <parablock>
+    <para>BESCHIKKING</para>
+  </parablock>
+  <parablock>
+    <para>In de zaak van</para>
+  </parablock>
+  <parablock>
+    <para>GROEPSONDERNEMINGSRAAD RIJK,<?linebreak?>gevestigd te Den Haag, </para>
+    <para>VERZOEKER tot cassatie,</para>
+    <para>hierna: GOR Rijk,</para>
+    <para>advocaat: S.F. Sagel,</para>
+  </parablock>
+  <parablock>
+    <para>tegen</para>
+  </parablock>
+  <parablock>
+    <para>DE STAAT DER NEDERLANDEN (Ministerie van Binnenlandse Zaken en Koninkrijkrelaties),<?linebreak?>zetelende te Den Haag </para>
+    <para>VERWEERDER in cassatie,</para>
+    <para>hierna: de Staat,</para>
+    <para>advocaten: J.W.H. van Wijk en S.M. Kingma.</para>
+    <para>
+      <emphasis role="bold">1.	Procesverloop</emphasis>
+    </para>
+    <para>Voor het verloop van het geding in feitelijke instantie verwijst de Hoge Raad naar de beschikking in de zaak 200.237.806/01 OK van de ondernemingskamer van het gerechtshof Amsterdam van 8 oktober 2018.</para>
+    <para>GOR Rijk heeft tegen de beschikking van het hof beroep in cassatie ingesteld. Het cassatierekest is aan deze beschikking gehecht en maakt daarvan deel uit. </para>
+    <para>De Staat heeft verzocht het beroep te verwerpen.</para>
+    <para>De zaak is voor partijen toegelicht door hun advocaten.</para>
+    <para>De conclusie van de plaatsvervangend Procureur-Generaal strekt tot verwerping van het cassatieberoep.</para>
+  </parablock>
+  <section role="overwegingen">
+    <title>
+      <nr>2</nr>Beoordeling van het middel</title>
+    <para>De Hoge Raad heeft de klachten over de beschikking van de ondernemingskamer beoordeeld. De uitkomst hiervan is dat deze klachten niet kunnen leiden tot vernietiging van die beschikking. De Hoge Raad hoeft niet te motiveren waarom hij tot dit oordeel is gekomen. Bij de beoordeling van deze klachten is het namelijk niet nodig om antwoord te geven op vragen die van belang zijn voor de eenheid of de ontwikkeling van het recht (zie artikel 81 lid 1 van de Wet op de rechterlijke organisatie).</para>
+    <para />
+    <para />
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>3</nr>Beslissing</title>
+    <para>De Hoge Raad:</para>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>verwerpt het beroep;</para>
+      </listitem>
+      <listitem>
+        <para>veroordeelt GOR Rijk in de kosten van het geding in cassatie, tot op deze uitspraak aan de zijde van de Staat begroot op € 882,34 aan verschotten en € 1.800,-- voor salaris.</para>
+      </listitem>
+    </itemizedlist>
+    <para />
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door de raadsheren T.H. Tanja-van den Broek, als voorzitter, M.J. Kroeze en C.H. Sieburgh, en in het openbaar uitgesproken door de raadsheer M.V. Polak op <emphasis role="underline">17 juli 2020.</emphasis></para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

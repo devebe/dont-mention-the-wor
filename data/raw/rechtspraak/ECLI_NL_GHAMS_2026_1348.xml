@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2026:1348</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-11-12T10:03:19</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-05-18</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-04-09</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.359.584/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2026-0912</rdf:li>
+          <rdf:li>AR-Updates.nl 2026-0912</rdf:li>
+          <rdf:li>ARO 2026/57</rdf:li>
+          <rdf:li>JONDR 2026/731</rdf:li>
+          <rdf:li>TRA 2026/95 met annotatie van R.D. Poelstra</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:1348">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:1348</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-06-08T14:20:39</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-06-08</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2026:1348 Gerechtshof Amsterdam , 09-04-2026 / 200.359.584/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2026:1348:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK ; art. 25 WOR ; afwijzing verzoek.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2026:1348:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para />
+    <parablock>
+      <para>beschikking</para>
+      <para>___________________________________________________________________ </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.359.584/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 9 april 2026</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DE ONDERNEMINGSRAAD VAN HET CENTRAAL ORGAAN OPVANG ASIELZOEKERS</emphasis>,</para>
+      <para>gevestigd te ’s-Gravenhage,</para>
+      <para>
+        <emphasis role="bold">VERZOEKER</emphasis>
+      </para>
+      <para>Advocaten <emphasis role="bold">mrs. R.J. van der Ham </emphasis>en<emphasis role="bold"> G.D. Depla</emphasis>, kantoorhoudende te Utrecht,   </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de publiekrechtelijke rechtspersoon</para>
+      <para>zelfstandig bestuursorgaan <emphasis role="bold">CENTRAAL ORGAAN OPVANG ASIELZOEKERS,</emphasis></para>
+      <para>gevestigd te ‘s-Gravenhage,</para>
+      <para>
+        <emphasis role="bold">VERWEERDER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. R.E.M. Vink-Dijkstra</emphasis>, kantoorhoudende te Leiden,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Hierna zal verzoeker worden aangeduid als de OR en verweerder als het COA</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De zaak in het kort</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>Deze zaak gaat over een besluit tot wijziging van de topstructuur van het COA. Dat besluit heeft betrekking op de afdeling Vakontwikkeling &amp; Ondersteuning (V&amp;O) die zich richt op de kwaliteit en de doorontwikkeling van opvang en begeleiding op de lange termijn. Tot dusverre werd de afdeling V&amp;O gerekend tot het primaire proces, dat bestaat uit de opvang en de begeleiding van asielzoekers. Met het besluit beoogt het COA de afdeling V&amp;O samen te voegen met enkele onderdelen van de stafdienst Strategie, Bestuur &amp; Omgeving (SBO). Deze stafdienst behoort niet tot het primaire proces. Het besluit tot samenvoeging in een nieuwe afdeling V&amp;O/SBO is genomen in weerwil van een negatief advies van de OR. De OR vreest, kort gezegd, vooral dat de taken van V&amp;O in de nieuwe structuur op te grote afstand van het primaire proces komen te staan en dat de kwaliteitsverbetering van de begeleiding van asielzoekers daaronder zal lijden. Volgens de OR heeft het COA niet in redelijkheid tot dit besluit kunnen komen. Het COA meent dat de verzoeken van de OR moeten worden afgewezen.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <parablock>
+        <para>De OR heeft bij verzoekschrift van 26 september 2025 beroep ingesteld bij de Ondernemingskamer tegen een besluit van het COA van 26 augustus 2025, dat op 29 augustus 2025 aan de OR is meegedeeld. De OR heeft de Ondernemingskamer verzocht, </para>
+        <para>1. te oordelen dat het COA bij afweging van alle betrokken belangen niet in redelijkheid tot het besluit heeft kunnen komen; </para>
+        <para>2. het COA te gebieden het besluit in te trekken en alle gevolgen van dat besluit ongedaan te maken; </para>
+        <para>3. het COA te gelasten bij wege van voorziening de vacature van manager SBO open te zetten en in te vullen alsmede uitvoering te geven aan het besluit van 25 maart 2020; </para>
+        <para>4. Het COA te veroordelen in de kosten van deze procedure.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>In zijn verweerschrift dat op 17 december 2025 is ingediend, heeft het COA geconcludeerd tot afwijzing van het verzoek. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Het verzoek is behandeld tijdens de openbare zitting van de Ondernemingskamer van 8 januari 2026. Bij die gelegenheid hebben de advocaten de standpunten van partijen toegelicht aan de hand van overgelegde aantekeningen. De OR heeft voorafgaand aan de zitting aanvullende producties aan de Ondernemingskamer en de wederpartij gezonden. Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt. Op verzoek van partijen heeft de Ondernemingskamer een mediator aangewezen en de uitspraak aangehouden. Partijen hebben op 13 februari 2026 de Ondernemingskamer verzocht alsnog uitspraak te doen.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Feiten</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <para>Het COA is een zelfstandig bestuursorgaan (zbo). Ingevolge de Wet COA is het COA belast met de materiële en immateriële opvang van asielzoekers, het plaatsen van asielzoekers in een opvangvoorziening, het plaatsen van asielzoekers in gemeentelijke opvangplaatsen en het betalen van bijdragen aan de gemeenten die asielzoekers opvangen. Verder verricht het COA werkzaamheden met betrekking tot de bemiddeling bij de uitstroom van verblijfsgerechtigden en andere door de bewindspersonen aan het COA op te dragen taken die samenhangen met de opvang van asielzoekers. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <para>De huidige organisatiestructuur van het COA is in 2019/2020 tot stand gekomen en ziet er als volgt uit. Het COA heeft een bestuur, waaronder een driekoppig directieteam ressorteert. Het directieteam bestaat uit de drie directeuren van de drie directies (afdelingen) van het COA, te weten Opvang &amp; Begeleiding (O&amp;B), Bedrijfsvoering (Bv) en Vakontwikkeling &amp; Ondersteuning (V&amp;O). V&amp;O richt zich op de kwaliteit en de doorontwikkeling van opvang en begeleiding op de lange termijn. Deze directie vertaalt de strategische richting van het bestuur naar tactische en operationele doelstellingen en ontwikkelt en onderhoudt de kaders, methodieken en beleidslijnen, die nodig zijn voor een professionele en hoogwaardige begeleiding. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <para>Naast het bestuur en het directieteam kent het COA ook een drietal stafdiensten, waaronder de stafdienst Strategie, Bestuur &amp; Omgeving (SBO). De stafdienst SBO richt zich op strategische vraagstukken van de lange termijn, zoals capaciteit, corporate communicatie, stakeholdermanagement, internationale samenwerking en informatiemanagement. De stafdiensten worden rechtstreeks door het bestuur aangestuurd.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <parablock>
+        <para>Het huidige hoofdinrichtingsplan is vastgesteld bij besluit van 18 juli 2019 (het besluit “inrichtingsplan op organisatieniveau”), nadat de OR daarover had geadviseerd. De OR stelde zich toen op het standpunt dat V&amp;O onderdeel moest zijn en blijven van het primaire proces en daarom onderdeel moest blijven van O&amp;B, opdat de uitvoerende medewerkers maximaal konden profiteren van de kwaliteitsverbetering en monitoring die onder V&amp;O vallen. Dit advies is toen niet gevolgd: er is een aparte afdeling V&amp;O gecreëerd, naast de afdeling O&amp;B. In het besluit van 18 juli 2019 is op dit punt overwogen:</para>
+        <para>“In de visie van het bestuur is het vak opvang en begeleiding het primaire proces. Binnen dit primair proces zijn naar mening van het bestuur twee directies actief: Opvang &amp; Begeleiding en Vakontwikkeling &amp; -ondersteuning. Uit de gesprekken met de ondernemingsraad en uit dit advies is echter duidelijk geworden dat de ondernemingsraad adviseert geen dubbele sturingslijnen te ontwikkelen, vanuit beide directies en/of de vakgroepen. Het bestuur neemt dit advies over”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <parablock>
+        <para>Op 1 juli 2020 heeft het COA de ‘Bevoegdhedenregeling COA 2020’ gepubliceerd (Stcrt. 2020, nr. 34999) waarin het COA de bestuursrechtelijke en civielrechtelijke bevoegdheden in lijn heeft gebracht met de inrichting van de organisatie. De bevoegdhedenregeling bevat een beschrijving van de verschillende organisatieonderdelen en vermeldt onder meer: </para>
+        <para>“De directie V&amp;O is een directie in het primair proces die gericht is op de kwaliteit(sontwikkeling) van opvang en begeleiding op de lange termijn. V&amp;O heeft de taak de strategische inrichting vanuit het bestuur te vertalen naar tactische en operationele doelstellingen. V&amp;O is verantwoordelijk voor kaderstelling en monitoring voor het behalen van resultaten op kwaliteitsbewaking van begeleiding, professionele ontwikkeling, vakontwikkeling en vernieuwing, projectmanagement en beleidsvorming. V&amp;O vertaalt interne en externe ontwikkelingen (waaronder wet- en regelgeving) naar uitvoeringsbeleid.” .</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6</nr>
+      <para>Vanaf 2021 zijn er in opdracht van het bestuur diverse interne en externe onderzoeken uitgevoerd over de positionering en aansturing van V&amp;O en SBO. Geadviseerd werd, kort gezegd, de topstructuur aan te passen door een kleinere bestuursstaf in te richten die echt tot doel heeft het bestuur te ondersteunen en de overige onderdelen van SBO samen te voegen met V&amp;O .</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7</nr>
+      <parablock>
+        <para>Zo heeft het CAO bij brief van 16 december 2021 aan de OR geschreven:</para>
+        <para>“Het bestuur heeft [de interim-directeur V&amp;O] bij haar aantreden gevraagd om als onderdeel van haar opdracht advies uit te brengen over de positionering en aansturing van V&amp;O (..).</para>
+        <para>Op hoofdlijnen stelt zij dat V&amp;O op papier als lijndirectie is gepositioneerd, maar in de</para>
+        <para>praktijk als stafdirectie functioneert. Tevens constateert zij dat er nog kansen liggen om</para>
+        <para>te komen tot een gedeelde visie op vakontwikkeling en begeleiding, dat de verantwoordelijkheden en positie van het projectenbureau [<emphasis role="italic">een onderdeel van V&amp;O, toevoeging OK</emphasis>] meer duidelijkheid behoeven, dat er meer evenwichtigheid mogelijkheid is tussen de drie directies en dat de opdrachtverlening voor V&amp;O via duidelijkere routes kan verlopen.</para>
+        <para>Vanuit die observaties komt zij tot de conclusie dat het handhaven van de bestaande situatie suboptimaal is. Zij adviseert het bestuur om een nader voorstel te laten uitwerken naar een mogelijke wijziging in de topstructuur. Met daarbij overigens de nuancering dat een structuurwijziging alléén niet volstaat om de gewenste situatie te bereiken”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8</nr>
+      <para>Het COA is in januari 2022 gestart met het werven van een directeur-kwartiermaker V&amp;O, die tevens de opdracht kreeg het in de brief van 16 december 2021 genoemde nader voorstel uit te werken.  De conceptopdracht aan de kwartiermaker heeft het COA op 14 juli 2022 aan de OR gezonden. Omdat de OR geen inhoudelijke en procedurele bezwaren tegen de conceptopdracht had geuit, heeft het COA de opdracht aan de kwartiermaker verstrekt en de OR daarvan bij brief van 26 juli 2022 in kennis gesteld.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.9</nr>
+      <parablock>
+        <para>De OR heeft bij brief van 8 mei 2023 gereageerd op een conceptvoorstel van de kwartiermaker voor de positionering van V&amp;O en SBO van 31 maart 2023 . De OR schrijft onder andere:</para>
+        <para>“Na het lezen van het document was er één vraag die, in het kader van het gelopen dan wel mogelijk nog te lopen proces, expliciet naar boven kwam. De ondernemingsraad mist het bestuursbesluit dat de directie V&amp;O geen primair-proces-directie meer is”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.10</nr>
+      <parablock>
+        <para>In zijn reactie van 3 november 2023 bevestigt het COA dat begeleiding tot het primaire proces behoort. Hij merkt in de brief op:</para>
+        <para>“Allereerst wil ik benadrukken dat wij uw mening delen en van harte onderstrepen dat begeleiding behoort tot het primaire proces van het COA. Hoewel er geen (effectieve) begeleiding mogelijk is zonder opvang (als de basis van een veilige en leefbare verblijfplaats met zaken als eten en drinken niet goed geregeld is, is begeleiding bij voorbaat niet effectief), zit de kracht van het COA in het begeleiden van onze bewoners. (…) </para>
+        <para>Tegelijk denken wij met u dat een verdere professionalisering van deze begeleiding - inclusief het borgen hiervan in crises - nodig is en dat is precies de reden dat destijds de</para>
+        <para>directie V&amp;O is ingericht. De opdracht om begeleiding op een hoger niveau te brengen, samen met de collega’s van O&amp;B die de begeleiding in de praktijk vormgeven, alsmede de andere opdrachten die V&amp;O heeft gekregen bij het ontstaan van die directie, blijven onverkort van kracht. Deze worden dus nadrukkelijk niet - in uw woorden - aan de kant gezet.</para>
+        <para>(…)</para>
+        <para>Inhoudelijk levert het toevoegen van de professionele expertise van SBO aan V&amp;O een versterking op en zal er sprake zijn van meer synergie tussen de onderdelen. Zoals u ook terecht aangeeft kunnen strategievorming en de implementatie ervan beter. ‘Een stevigere verbinding tussen strategie- en beleidsvorming, alsmede een beter samenspel tussen strategie- en beleidsvorming enerzijds en de uitvoering ervan anderzijds’ was een van de te bereiken doelstellingen uit de opdracht aan de kwartiermaker. De praktijk laat zien dat het eigenaarschap voor strategie- en beleidsvorming steviger en meer in samenhang met elkaar belegd mag worden op het niveau van het directieteam, met een duidelijke regiefunctie en uiteraard waarborgen voor een goede betrokkenheid van de uitvoering in deze fase. En dat vervolgens de uitvoering ervan met de benodigde slagkracht, effectiviteit en efficiency kan plaatsvinden. Dit alles eveneens gericht op een grotere executiekracht”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.11</nr>
+      <parablock>
+        <para>In een memo van 14 december 2023 aan het COA schrijft de OR onder andere:</para>
+        <para>“•	De ondernemingsraad is niet meegenomen tijdens het kwartiermaker proces;</para>
+        <para>• Door het in het openbaar bespreken van onder andere een herijkt organogram en het aankondigen van nieuwe inrichtingsplannen is de ondernemingsraad uit positie gebracht. Hierdoor heeft de ondernemingsraad zich ook in het openbaar moeten uitspreken waardoor het proces ongewenst escaleerde;</para>
+        <para>• 	De besluiten van 2020 zijn nog niet allemaal geïmplementeerd. </para>
+        <para>Kijkend naar de opbrengst van de sessies die met de medewerkers gehouden zijn is vooral te zien dat de informatie die is opgehaald te maken heeft met zaken die niet relevant zijn in het kader van een mogelijke samenvoeging.</para>
+        <para>De ondernemingsraad stelt voor om een vervolg te geven aan de eerder gehouden sessies waarbij het vooral moet gaan over de vraag; Hoe nu verder?</para>
+        <para>1.	Door met alle groepen medewerkers vervolgsessies te houden waarbij de opgehaalde informatie vertaald kan worden naar concrete stappen. </para>
+        <para>2.	De bijlage bij de bestuurlijke reactie V&amp;O SBO door te nemen en voor 	bestuur/directie een advies op te stellen over de voortgang van de genomen 	besluiten.</para>
+        <para>3. 	Met de opbrengst van de eerste twee punten te onderzoeken welke herpositionering mogelijk c.q. noodzakelijk is voor de stafafdeling SBO waaronder de teams Communicatie en Stakeholdermanagement, Recht en Veiligheid en mogelijk een deel van Bestuursadvies”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.12</nr>
+      <parablock>
+        <para>In samenspraak met de OR heeft het COA [adviseur] opdracht gegeven om een advies aan het COA uit te brengen over de positionering van de afdeling SBO binnen de topstructuur van het COA. [adviseur] heeft op 2 juli 2024 zijn rapport “Versterken van de samenwerking tussen SBO en V&amp;O” aan het COA uitgebracht. In het rapport is een viertal scenario’s beschreven. In het rapport wordt opgemerkt:</para>
+        <para>“Op grond van een weging van deze scenario's (…) is de conclusie dat een samenvoeging van de eenheden die deel uitmaken van de stafafdeling SBO met V&amp;O meerwaarde heeft. De voorkeur gaat uit naar een scenario waarin er een nieuwe directie wordt gevormd met als onderdelen (in de huidige benamingen): Communicatie en relatiemanagement, Recht en veiligheid, Beleid primair proces, Projectbureau, Vakontwikkeling en begeleiding en een deel van Bestuursadvies.”</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Het rapport besluit onder andere met de navolgende opmerkingen:</para>
+        <para>“In 2020 was de wens om de strategische beleidsfunctie op de kaart te zetten leidend bij de toenmalige keuze voor wat de afdeling SBO is geworden. Dat heeft goed gewerkt. Nu is het tijd voor een volgende stap in de organisatieontwikkeling. Met de voorgestelde structuuraanpassing om SBO grotendeels samen te brengen met een nieuw te vormen directie (nu nog V&amp;O) wordt het interne samenspel tussen inhoudelijk ondersteunende disciplines vergemakkelijkt. Tot nu toe was dat sterk afhankelijk van de wijze waarop medewerkers hun functie hebben ingevuld en elkaar hebben opgezocht. Ook hebben leidinggevenden in hun coördinerende en sturende rol het samenspel een belangrijke bijdrage geleverd. Samenwerking over grenzen van afdelingen heen mag echter niet afhankelijk van de inzet van professionals en hun leidinggevende worden. Vandaar dat het belangrijk is om zodanige structurele voorwaarden te scheppen dat dat onderlinge samenspel nóg vanzelfsprekender wordt”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.13</nr>
+      <parablock>
+        <para>Na overlegvergaderingen op 12 september 2024 en 30 januari 2025 heeft het COA op 6 maart 2025 zijn notitie van ‘VerS naar Nu’ met de OR gedeeld . In deze notitie staat onder andere:</para>
+        <para>“Momenteel is de verhouding van directies V&amp;O ten opzichte van O&amp;B en BV onevenwichtig. Dit heeft te maken met de omvang van V&amp;O en rolonduidelijkheden in de relatie tot O&amp;B. De destijds gemaakte keuze om V&amp;O mee verantwoordelijk te maken voor de sturing op de (doorontwikkeling van) het primair proces werkte in de praktijk anders uit en botste daardoor met de integrale verantwoordelijkheid van het management bij O&amp;B. In die onderlinge samenwerking en begrip van elkaars rol is overigens al wel veel verbeterd. Daarnaast mist V&amp;O tot op heden kwantitatief en kwalitatief de capaciteit om haar ‘sturingsrol’ (kaderstelling, advisering, ondersteuning, monitoring) goed te vervullen. Met name de eenheid vakontwikkeling is te klein om de (inmiddels flink gegroeide) uitvoering (O&amp;B) van deskundig advies, training en ondersteuning te voorzien. Ook de afdeling projecten is nog relatief klein; het aantal projecten is groter dan dat het kleine team aan kan waardoor er projectleiderscapaciteit extern moet worden ingekocht. Verder mist de directie inhoudelijke capaciteit om het primair proces volwaardig bij te staan. Met name gaat het om advisering en ondersteuning inzake communicatie en bij juridische vraagstukken.</para>
+        <para>Bij vele opgaven zijn bovendien meerdere van deze disciplines betrokken, en dat vraagt om meer samenwerking tussen professionals en regie op de aanpak van de advisering en ondersteuning. Een aantal van die opgaven kunnen als strategisch worden beschouwd, vanwege de samenhang met activiteiten van ketenpartners, de mate van invloed op het primaire proces van het COA en/of de bestuurlijke betrokkenheid bij het onderwerp. Denk aan onderwerpen als veiligheid, capaciteit, internationaal. De regie over die opgaven is nu te versnipperd belegd. Door personele en organisatorische capaciteit voor deze strategische thema’s samen te brengen met de eenheden van V&amp;O ontstaat een directie die beter in staat is om de inhoudelijke en regiefunctie op beleidsvoorbereiding en implementatie te vervullen”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.14</nr>
+      <parablock>
+        <para>Op 16 april 2025 heeft het COA aan de OR advies gevraagd over een voorgenomen besluit tot aanpassing van de topstructuur met betrekking tot SBO en V&amp;O (hierna: de adviesaanvraag), waarbij een nieuwe directie V&amp;O/SBO ontstaat. Het voorgenomen besluit houdt het volgende in:</para>
+        <para>“•	De huidige directie V&amp;O wordt samengevoegd met de volgende onderdelen van het huidige SBO: team Recht en Veiligheid / Juridische zaken, het team Communicatie &amp; Relatiemanagement en uit het team Bestuursadvies: strategische adviseurs.</para>
+        <para>• 	Er wordt een nieuw team Bestuursondersteuning en -advies gevormd dat bestaat uit de bestuurssecretaris tevens teamhoofd, bestuursassistenten, chauffeurs en bestuursadviseurs. Ook de functionarissen Public Affairs en Stakeholdermanagement worden, in ieder geval voor de duur van twee jaar, onderdeel van dit team.”</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Blijkens de toelichting is het voorgenomen besluit ingegeven door de wens om de aansturing van de ondersteuning door bestuur en directieteam aan te passen opdat zowel bestuur als directieteam de eigen verantwoordelijkheden beter kan waarmaken. Daarbij gaat het bestuur zich meer concentreren op de rol van ‘bepaler opdrachtgever (richten)’ en het directieteam op ‘bepaler opdrachtnemer (verrichten)’. In de adviesaanvraag wordt opgemerkt:</para>
+        <para>“Het (voorgenomen) besluit zal uitgewerkt moeten worden in onder meer inrichtingsplannen voor de nieuwe directie (door de directeur V&amp;O) en voor de nieuwe</para>
+        <para>afdeling Bestuursondersteuning en -advies (door het teamhoofd Bestuursadvies)”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.15</nr>
+      <para>De adviesaanvraag is besproken in de overlegvergadering van 17 april 2025.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.16</nr>
+      <para>De OR heeft op 30 juni 2025 negatief geadviseerd over het voornemen van het COA de topstructuur voor wat betreft V&amp;O en SBO aan te passen . In het advies wordt onder meer opgemerkt dat de personele gevolgen van het voorgenomen besluit ontbreken. Verder bevat het advies een groot aantal vragen over zowel het besluitvormingsproces als de inhoud. Vragen hebben onder meer betrekking op de directie V&amp;O als onderdeel van het primair proces. Volgens de OR heeft het COA op sommige momenten erkend dat de directie V&amp;O wel een primair-proces-directie is, terwijl de directie V&amp;O op andere momenten wordt beschreven als de directie die met stafafdeling SBO moet werken aan een verbinding tussen strategie en beleidsvorming en een verzakelijking in de rolverdeling tussen bestuur en directie. De OR vraagt zich verder af welk probleem met de samenvoeging wordt opgelost. Volgens de OR kan de samenwerking tussen de directie V&amp;O en stafafdeling SBO ook worden verbeterd door de vacature manager SBO opnieuw in te vullen. In het advies worden verder veel kanttekeningen geplaatst en vragen gesteld over het rapport van [adviseur] en over eerdere adviesrapporten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.17</nr>
+      <para>Het COA heeft in afwijking van het negatieve advies van de OR op 26 augustus 2025 het “Besluit aanpassing topstructuur SBO V&amp;O” (hierna: het besluit) genomen. In de toelichting memoreert het COA dat de OR op diverse momenten in het besluitvormingsproces is betrokken, onder meer bij de werving van een nieuwe directeur V&amp;O, tevens kwartiermaker, bij de vaststelling van de opdracht aan de kwartiermaker en bij het formuleren van de opdracht aan [adviseur] . In reactie op de zorgen van de OR over V&amp;O als onderdeel van het primaire proces schrijft het COA dat de nieuw te vormen directie, zoals ook nu het geval is, niet zelf de begeleiding uitvoert, maar nog steeds gericht blijft op het primaire proces. Verder schrijft het COA onder meer: </para>
+      <para />
+      <parablock>
+        <para>“De aanpassing van de topstructuur past bij de wens en noodzaak om de aansturing van de ondersteuning door bestuur en directieteam aan te passen. Hiermee kunnen zowel bestuur als directieteam hun verantwoordelijkheden beter waarmaken. Hierbij gaat het bestuur zich nog meer concentreren op de rol van bepaler opdrachtgever (richten) en het directieteam op bepaler opdrachtnemer (verrichten). Deze noodzaak komt zowel voort uit de veranderende wereld om ons heen als uit ervaren knelpunten binnen en tussen organisatieonderdelen.</para>
+        <para>(…)</para>
+        <para>Het bestuur gaat zich nog meer concentreren op de rol van bepaler opdrachtgever (richten) door middel van het vaststellen van strategische kaders, het zijn van opdrachtgever van het directieteam en door het exploreren en onderhouden van de bestuurlijke contacten met stakeholders en de ondernemingsraad. Daar waar het bestuur of de portefeuillehouders in het bestuur tot nu toe nog rechtstreeks leidinggaven aan tactische of operationele uitvoering van onderdelen van de organisatie, past dat niet meer bij deze rolinvulling. Het bestuur vraagt dit voortaan aan het directieteam.</para>
+        <para>Veranderingen als gevolg hiervan zijn:</para>
+        <para>• Strategievorming wordt onderscheiden van strategievaststelling. Het bestuur stuurt niet zelf meer op de strategievorming (totstandkoming van de strategie via een afzonderlijke stafdienst) maar vraagt dit aan het directieteam. Vaststelling van de strategie en het geven van richting op hoofdlijnen bij die strategievorming blijft aan het bestuur.</para>
+        <para>• Iets soortgelijks speelt bij communicatie. De aansturing van communicatie komt bij een van de directeuren te liggen.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Het directieteam wordt als bepaler opdrachtnemer (verrichten) door het bestuur beter in staat gesteld om de organisatie integraal op tactisch en operationeel niveau aan te sturen. Het directieteam krijgt de verantwoordelijkheid en het mandaat voor de hiervoor genoemde taken. Deze taken komen dientengevolge (formatie, mensen, middelen volgen mandaat) onder de rechtstreekse aansturing van een van de directeuren te vallen. Als gevolg daarvan komt de stafdienst SBO (grotendeels) te vervallen”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.18</nr>
+      <para>Het besluit is bij brief van 29 augustus 2025 aan de OR medegedeeld en toegelicht .</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <parablock>
+        <para>De OR heeft aan zijn beroep ten grondslag gelegd dat het COA bij afweging van alle betrokken belangen niet in redelijkheid tot het besluit heeft kunnen komen. De gronden van het beroep houden – kort gezegd – in:</para>
+        <para>a. De adviesaanvraag geeft geen uiteenzetting van de personele gevolgen van het besluit. De OR verwijst in dit verband naar de verplichting van art. 25 lid 3 WOR om de personele gevolgen van het besluit inzichtelijk te maken. In het besluit zegt het COA dat het besluit geen personele gevolgen heeft en daarmee staat vast dat de personele gevolgen door het COA ook niet zijn meegewogen bij de vaststelling van het besluit.</para>
+        <para>b. Het COA heeft het besluit onvoldoende gemotiveerd. Daartoe betoogt de OR dat hij op 19 augustus 2019 afspraken heeft gemaakt met het COA dat de (nieuwe) directie van V&amp;O een primair-proces-directie zou worden. Dit blijkt volgens de OR uit het Bevoegdhedenbesluit COA 2020. Het besluit is in strijd met deze afspraken omdat de nieuw te vormen directie zowel strategische besluitvorming zal vormgeven als de uitvoering ondersteunen. Het OR erkent dat het COA mag terugkomen van een gemaakte afspraak maar meent dat op het COA in dat geval een verzwaarde motiveringsplicht rust waarom van een toezegging wordt teruggekomen.  </para>
+        <para>c. Alle betrokken belangen zijn onvoldoende afgewogen. Het besluit leidt tot een groot afbreukrisico voor (de organisatie van) het COA en een groot risico voor de wedewerkers en de asielzoekers. De gevolgen van het besluit voor het primaire proces zijn onvoldoende onderzocht.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <para>Het COA heeft gemotiveerd verweer gevoerd. De Ondernemingskamer zal hieronder waar nodig op dit verweer ingaan.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Algemene overwegingen</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.3</nr>
+      <para>Bij de beoordeling van het verzoek stelt de Ondernemingskamer voorop dat het COA is gehouden om bij zijn besluitvormingsproces alle kenbare betrokken gerechtvaardigde belangen te betrekken. De OR kan uitsluitend beroep tegen het besluit instellen op de grond dat het COA  bij afweging van de betrokken belangen niet in redelijkheid tot zijn besluit heeft kunnen komen. Het betreft hier een door de Ondernemingskamer te verrichten ‘marginale’ toetsing van de besluitvorming. De Ondernemingskamer gaat slechts na of het COA bij afweging van de betrokken belangen in redelijkheid tot zijn besluit heeft kunnen komen. Zij laat daarbij aan het COA beleidsvrijheid (vgl. ECLI:NL:HR:2018:725, <emphasis role="italic">Holland Casino</emphasis> en ECLI:NL:GHAMS:2019:4152, <emphasis role="italic">Secretariaat van de Gezondheidsraad</emphasis>). </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4</nr>
+      <para>Tot die beleidsvrijheid behoort de bevoegdheid van de ondernemer te bepalen hoe de organisatie wordt ingericht (ECLI:NL:GHAMS:2019:4152, <emphasis role="italic">Secretariaat van de Gezondheidsraad</emphasis>). Met het besluit wordt de topstructuur van het COA wat anders ingericht.  Het bestuur van het COA zal (vooral) verantwoordelijk zijn voor het bepalen van de strategie en het onderhouden van de contacten met de stakeholders. Zij is de opdrachtgever van de directie. De directie is verantwoordelijk voor de tactische en operationele leiding van het COA. In verband hiermee is, na het inwinnen van diverse (ook externe) adviezen, gekozen voor een kleinere, direct onder het bestuur ressorterende stafdienst die zich uitsluitend nog bezighoudt met de ondersteuning van het bestuur. De overige onderdelen van de stafdienst zijn samengevoegd met de bestaande directies. In deze zaak is vooral van belang dat de meeste onderdelen van de stafdienst van SBO overgaan naar de directie V&amp;O. De OR acht deze overgang onwenselijk en heeft daarmee een andere visie op de wenselijke inrichting van de organisatie van het COA. De OR vreest dat de taken van V&amp;O in de nieuwe structuur op te grote afstand van het primaire proces komen te staan en dat de kwaliteitsverbetering van de begeleiding van asielzoekers daaronder zal lijden. De omstandigheid dat de OR een andere opvatting heeft over de meest wenselijke interne organisatie leidt er niet toe dat het besluit kennelijk onredelijk is.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5</nr>
+      <para>Over de drie beroepsgronden overweegt de Ondernemingskamer als volgt.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">a. Personele gevolgen</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.6</nr>
+      <para>Het besluit heeft geen directe personele gevolgen op functieniveau of op individueel niveau. De daadwerkelijke positionering van teams en functies binnen de nieuwe directie V&amp;O/SBO zal plaatsvinden in een volgende fase van besluitvorming. Mocht in die fase blijken dat de inrichtingsplannen leiden tot personele gevolgen, dan zullen deze afzonderlijk ter advisering aan de OR worden voorgelegd, zo heeft het COA toegezegd. Omdat het besluit geen personele gevolgen in de zin van art. 25 lid 3 WOR heeft, faalt het beroep van de OR op deze bepaling.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">b. Motivering van het besluit</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.7</nr>
+      <para>De OR voert onder meer aan dat het besluit afwijkt van afspraken die mondeling op 19 augustus 2019 zijn gemaakt en die terecht zijn gekomen in de Bevoegdhedenregeling COA 2020 en in de implementatieplannen. Die afspraken behelsden volgens de OR dat de directie V&amp;O een primair-proces-directie was. Verder betoogt hij dat de directie V&amp;O nooit een eerlijke kans heeft gekregen om haar doelstellingen te behalen, dat het besluit berust op een advies van een interim-bestuurder V&amp;O die deze positie maar kort heeft bekleed en dat uit de discussie over het kwartiermakersonderzoek niet blijkt van zwaarwegende omstandigheden die meebrengen dat het bestuur niet aan de gemaakte afspraken mag worden gehouden. Volgens de OR is het afgesproken interne onderzoek nooit van de grond gekomen en wordt de OR steeds geconfronteerd met nieuwe argumenten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.8</nr>
+      <para>De Ondernemingskamer stelt vast dat de Bevoegdhedenregeling COA 2020 in de inleiding een algemene beschrijving van de organisatie bevat, waarna achtereenvolgens de bestuursrechtelijke bevoegdheidsverdeling en mandaten, alsmede de civielrechtelijke bevoegdheidsverdeling en volmachten worden geregeld. Uit de Bevoegdhedenregeling COA 2020 (en ook overigens) blijkt niet dat tussen de OR en het COA (op 19 augustus 2019) afspraken zijn gemaakt over de inrichting van de toen te vormen directie V&amp;O. Weliswaar zijn in het verleden implementatieplannen voor de directie V&amp;O gemaakt maar afspraken kunnen daarin niet worden gelezen. Anders dan de OR betoogt, kan ook niet worden aangenomen dat op het COA een verzwaarde motiveringsplicht rust in het geval hij zou willen terugkomen van in het verleden gemaakte afspraken. De OR heeft dit overigens ook niet aangevoerd in zijn advies zodat het COA daarop ook niet behoefde in te gaan in het besluit (vgl. ECLI:NL:HR:2018:725, <emphasis role="italic">Holland Casino</emphasis>).</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9</nr>
+      <para>Naar het oordeel van de Ondernemingskamer is het COA toereikend ingegaan op de inhoudelijke bezwaren die de OR in het advies heeft aangevoerd. De klacht van de OR over het uitvoerige en langjarige proces dat is voorafgegaan aan de adviesaanvraag slaagt niet. Het COA was niet gehouden daarop verder in te gaan dan het heeft gedaan in het besluit. Het besluit is blijkens de toelichting ingegeven door de wens dat het bestuur zich kort gezegd concentreert op de rol van ‘bepaler opdrachtgever (richten)’ door middel van het stellen van strategische kaders, terwijl het directieteam als ‘bepaler opdrachtnemer (verrichten)’ de organisatie op tactisch en operationeel niveau zal aansturen. Die keuze, die meebrengt dat de taken van V&amp;O weliswaar gericht blijven op het primaire proces, maar dat de directie waarin die taken worden uitgevoerd daarvan niet meer integraal deel uitmaakt, valt binnen de beleidsvrijheid van de ondernemer en is toereikend gemotiveerd. Hierop stuiten alle klachten onder b) af.</para>
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">c. Belangenafwegingen en afbreukrisico</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.10</nr>
+      <para>Omdat de OR in zijn advies niet heeft betoogd dat het COA niet alle betrokken belangen zorgvuldig heeft afgewogen, kan hij daar thans geen beroep (meer) op doen. De OR heeft ook niet onderbouwd dat het besluit een onacceptabel groot risico tot gevolg zou hebben voor medewerkers en asielzoekers. Het besluit ziet op een beperkte aanpassing van de structuur en heeft geen negatieve invloed op arbeidsplaatsen, functies of asielbeleid. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.11</nr>
+      <para>Voor zover het beroepschrift nog andere (deel)gronden zijn aangevoerd die in het voorgaande niet afzonderlijk zijn beoordeeld, falen deze nu zij onvoldoende rekening houden met de beleidsvrijheid van het COA en klaarblijkelijk berusten op de onjuiste premisse dat de Ondernemingskamer gehouden is tot een meer dan marginale toetsing van het besluit.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.12</nr>
+      <para>De slotsom is dat het beroep van de OR zal worden afgewezen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13</nr>
+      <para>Omdat het beroep van de OR wordt afgewezen, bestaat geen grond voor toewijzing van de verzochte (voorlopige) voorzieningen, noch daargelaten dat de verzochte voorzieningen als vermeld in 2.1 onder 3 geen voorzieningen zijn in de zin van art. 26 lid 5 en/of art. 26 lid 8 WOR.</para>
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>wijst het verzoek af.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. E. Loesberg, voorzitter, mr. A.P. Wessels en mr. J.M. de Jongh, raadsheren, en drs. P.G. Boumeester en prof. dr. mr. S. ten Have,  raden, in tegenwoordigheid van mr. F.C.W. Wijffels, griffier, en in het openbaar uitgesproken door mr. E. Loesberg op 9 april 2026.</para>
+    </parablock>
+  </section>
+</uitspraak>
+</open-rechtspraak>

@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBNNE:2016:2427</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T22:36:39</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2016-05-24</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Noord-Nederland" scheme="overheid.RechterlijkeMacht">Rechtbank Noord-Nederland</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2016-05-25</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">C/18/166398 / KG ZA 16-86</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#kortGeding">Kort geding</psi:procedure>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#opTegenspraak">Op tegenspraak</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Groningen</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0003045">Burgerlijk Wetboek Boek 2</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0003045&amp;artikel=263">Burgerlijk Wetboek Boek 2 263</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0003045&amp;artikel=264">Burgerlijk Wetboek Boek 2 264</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0003045&amp;artikel=267">Burgerlijk Wetboek Boek 2 267</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747">Wet op de ondernemingsraden</dcterms:references>
+      <dcterms:references rdfs:label="Wetsverwijzing" bwb:resourceIdentifier="jci1.31:c:BWBR0002747&amp;artikel=32">Wet op de ondernemingsraden 32</dcterms:references>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR 2016/1441</rdf:li>
+          <rdf:li>RO 2016/50</rdf:li>
+          <rdf:li>JONDR 2016/960</rdf:li>
+          <rdf:li>JOR 2016/230 met annotatie van mr. M. Holtzer</rdf:li>
+          <rdf:li>AR-Updates.nl 2016-0539</rdf:li>
+          <rdf:li>OR-Updates.nl 2016-0165</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2016-0539</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNNE:2016:2427">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNNE:2016:2427</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2016-05-24T14:37:17</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2016-05-25</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBNNE:2016:2427 Rechtbank Noord-Nederland , 25-05-2016 / C/18/166398 / KG ZA 16-86</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBNNE:2016:2427:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Een divisie van een bedrijf is overgenomen door een buitenlands private equity fonds (verticale splitsing). De ondernemingsraden vorderen in kort geding veroordeling van de Nederlandse holding om een Raad van Commissarissen in te stellen met daarin een werknemerscommissaris. Grondslag van de vordering is een obligatoire overeenkomst dan wel een ondernemingsovereenkomst als bedoeld in art. 32 lid 2 WOR. Meer subsidiair is de grondslag dat omdat de onderneming waaruit de divisie is afgesplitst een structuurvennootschap was en de afgesplitste divisie zelf ook weer een structuurvennootschap is, er terstond een verplichting is ontstaan tot het instellen van een RvC. De voorzieningenrechter acht het mogelijk dat hij een vennootschap verplicht tot het instellen van een RvC, hoezeer ook de AVA exclusief bevoegd is daartoe te beslissen. De voorzieningenrechter merkt een eventuele afspraak tot instelling van een RvC niet aan als een ondernemingsovereenkomst ex art. 32 lid 2 WOR. De voorzieningenrechter ziet, gelet op de feiten, onvoldoende grond om vrijwillige toepassing van het structuurregime op de voet van art. 2:267 BW aanwezig te achten. De voorzieningenrechter laat in het midden of divisie een structuurvennootschap vormt en voldoet aan de opgaveverplichting van art. 2:263 BW. Uit het eerste lid van art. 2:264 BW volgt namelijk dat pas na drie jaar inschrijving het structuurregime toepasselijk wordt; deze inloopperiode geldt ook voor deze bijzondere situatie van afsplitsing. De voorzieningenrechter wijst de vordering af; op grond van art. 22a WOR is er geen plaats voor een veroordeling van de verliezende partij in de proceskosten.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBNNE:2016:2427:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>
+      <inlinemediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="5c5f18ab-2d5b-4100-aaba-906ee12e1b0d" depth="2" width="13" format="image/png" />
+        </imageobject>
+      </inlinemediaobject>
+      <inlinemediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="13fc403d-6cd1-496f-ac87-490f36e597f3" depth="2" width="523" format="image/png" />
+        </imageobject>
+      </inlinemediaobject>vonnis</para>
+    <bridgehead role="bold">RECHTBANK NOORD-NEDERLAND</bridgehead>
+    <para />
+    <parablock>
+      <para>Afdeling privaatrecht</para>
+      <para>Locatie Groningen</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer / rolnummer: C/18/166398 / KG ZA 16-86</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">Vonnis in kort geding van 25 mei 2016</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>in de zaak van</para>
+    </parablock>
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>DE ONDERNEMINGSRAAD VAN SOLIDUS SOLUTIONS BOARD,</title>
+    <para>gevestigd te Bad Nieuweschans,</para>
+    <para>2.	<emphasis role="bold">DE ONDERNEMINGSRAAD VAN SOLIDUS SOLUTIONS </emphasis><?linebreak?><emphasis role="bold">OUDE PEKELA</emphasis>,</para>
+    <para>gevestigd te Oude Pekela,</para>
+    <para>3.	<emphasis role="bold">DE ONDERNEMINGSRAAD VAN SOLIDUS SOLUTIONS </emphasis><?linebreak?><emphasis role="bold">BERGEN OP ZOOM</emphasis>,</para>
+    <parablock>
+      <para>gevestigd te Bergen op Zoom,</para>
+      <para>eisers,</para>
+      <para>advocaat mr. J. Keizer,</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>tegen</para>
+    </parablock>
+    <para />
+    <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SOLIDUS SOLUTIONS SOLID BOARD B.V.</emphasis>,</para>
+      <para>gevestigd te Bad Nieuweschans,</para>
+    </parablock>
+    <para>2. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SOLIDUS SOLUTIONS SPECIALTIES DIVISION B.V.</emphasis>,</para>
+      <para>gevestigd te Bad Nieuweschans,</para>
+    </parablock>
+    <para>3. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SOLIDUS SOLUTIONS BOARD B.V.</emphasis>,</para>
+      <para>gevestigd te Bad Nieuweschans,</para>
+    </parablock>
+    <para>4. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SOLIDUS SOLUTIONS ATTICA B.V.</emphasis>,</para>
+      <para>gevestigd te Bad Nieuweschans,</para>
+    </parablock>
+    <para>5. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SOLIDUS SOLUTIONS TRITON B.V.</emphasis>,</para>
+      <para>gevestigd te Bad Nieuweschans,</para>
+    </parablock>
+    <para>6. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SOLIDUS SOLUTIONS OUDE PEKELA B.V.</emphasis>,</para>
+      <para>gevestigd te Oude Pekela,</para>
+    </parablock>
+    <para>7. de besloten vennootschap met beperkte aansprakelijkheid</para>
+    <parablock>
+      <para>
+        <emphasis role="bold">SOLIDUS SOLUTIONS BERGEN OP ZOOM B.V.</emphasis>,</para>
+      <para>gevestigd te Bergen op Zoom,</para>
+      <para>gedaagden,</para>
+      <para>advocaten mrs. R.C.M. Andriessen en J.K.A. van Loo.</para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>1</nr>De procedure</title>
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Op 22 april 2016 hebben eisers een dagvaarding aan gedaagden doen betekenen. Op 11 mei 2016 heeft een mondelinge behandeling plaatsgevonden alwaar namens eisers de heren [A] , [B] en [C] zijn verschenen, bijgestaan door mr. Keizer. <?linebreak?>Namens gedaagden zijn verschenen de heren [D] , [E] en [F] , bijgestaan door <?linebreak?>mrs. Andriessen en Van Loo. Partijen hebben hun standpunten – mede aan de hand van pleitaantekeningen – toegelicht.<?linebreak?>Van het verhandelde ter zitting heeft de griffier aantekening gehouden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2.</nr>
+      <para>Ten slotte is vonnis bepaald.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <paragroup>
+      <nr>2.1.</nr>
+      <para>De gedaagde partijen maakten eerder deel uit van het Smurfit Kappa-concern. Per 1 mei 2015 heeft een zogenaamde verticale afsplitsing plaatsgevonden van een deel van het Smurfit Kappa-concern, waarbij de aandelen van het desbetreffende concerndeel, bestaande uit de gedaagden partijen, zijn verkocht en overgedragen aan Aurelius AG te München (Duitsland), verder te noemen Aurelius, een Duitse investeringsmaatschappij (private equity).<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <parablock>
+        <para>Omtrent de positie van gedaagden kan voorts het volgende worden opgemerkt.<?linebreak?>Aurelius heeft –  met tussenkomst van twee Nederlandse houdstervennootschappen — alle aandelen in de voormalige Smurfit Kappa Specialties Division B.V. overgenomen, na een naamswijziging Solidus Solutions Specialties Division B.V. geheten. Daarmee werd ook de daaronder hangende groep overgenomen, bestaande uit Solidus Solutions Bergen op Zoom B.V. (voorheen Smurfit Kappa Trimbach B.V.), Solidus Solutions Board B.V. (voorheen Smurfit Kappa Solid Board B.V.), Solidus Solutions Oude Pekela B.V. (voorheen Smurfit Kappa GFS B.V.), Solidus Solutions Attica B.V. (voorheen Smurfit Kappa Attica B.V.) en Solidus Solutions Triton B.V. (voorheen Smurfit Kappa Triton B.V.). </para>
+        <para>De vennootschappen Attica en Triton zijn lege vennootschappen. Solidus Solutions</para>
+        <para>Specialties Division B.V. is de houdster van de divisie en heeft zelf geen activiteiten.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <parablock>
+        <para>In Solidus Solutions Board B.V. zijn vier karton-productielocaties ondergebracht. </para>
+        <para>Deze vennootschap, “de ondernemer” in de zin van de Wet op de ondernemingsraden (WOR), heeft een eigen ondernemingsraad en de heer [E] is de bestuurder in de zin van de WOR van deze onderneming(en).</para>
+        <para>Daarnaast zijn er twee karton-verwerkingsbedrijven ondergebracht in</para>
+        <para>Solidus Solutions Oude Pekela B.V. respectievelijk Solidus Solutions Bergen op Zoom</para>
+        <para>BV. Deze vennootschappen hebben een eigen Ondernemingsraad en de heer [D] is bestuurder in de zin van de WOR van deze beide ondernemingen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <parablock>
+        <para>In het kader van de aandelentransactie ten aanzien van de aandelen van Smurfit Kappa Specialties Division B.V. heeft een adviestraject ex artikel 25 WOR plaatsgevonden.</para>
+        <para>Smurfit Kappa heeft terzake advies gevraagd aan de betrokken ondernemingsraden:</para>
+        <para>• de Ondernemingsraad Smurfit Kappa Trimbach B.V. (thans Solidus Solutions Bergen op Zoom B.V.);</para>
+        <para>• de Ondernemingsraad Smurfit Kappa Solid Board B.V. (thans Solidus Solutions Board BV.) en</para>
+        <para>• de Ondernemingsraad Smurfit Kappa GFS B.V. (thans Solidus Solutions Oude Pekela B.V.).<?linebreak?></para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.5.</nr>
+      <para>Smurfit Kappa heeft de adviesaanvragen aan deze drie Ondernemingsraden tezamen verricht. Daartoe heeft zij een gezamenlijk overlegmodel ingericht waarbij door middel van zogenaamde platformbesprekingen van de ondernemingsraden en medewerkers van Smurfit Kappa. Ook de vakbonden zijn daarbij betrokken.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6.</nr>
+      <parablock>
+        <para>In het kader van de adviesaanvraag is door de directie van Smurfit Kappa onder meer het volgende aangegeven aan de gezamenlijke ondernemingsraden:</para>
+        <para>
+          <?linebreak?>“<emphasis role="italic">Legal structure</emphasis></para>
+        <para>
+          <emphasis role="italic">The legal structure is still being considered in consultation between Aurelius and management and can be provided as soon as it becomes established. In summary, it is envisaged that only the existing management will be directors of all the operating companies of the business which are wholly owned by Aurelius. The composition and division of responsabilities and authorities between the board of directors, AGM and Supervisory Boord is anticipated to be structured as currently is. The board of directors of the holding company that owns the Board mills and converters will likely be comprised of representatives of both Aurelius and management</emphasis>”.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7.</nr>
+      <para>De ondernemingsraden hebben op 27 maart 2015 negatief op het voorgenomen besluit geadviseerd, althans geadviseerd het besluit tot verkoop van de Solid Board-activiteiten (Smurfit Kappa Solid Board B.V., Smurfit Kappa GSF BV. en Smurfit Kappa Trimbach B.V.) en daarmee de overdracht aandelen daarvan nog niet te nemen. De ondernemingsraden hebben er bij de bestuurders op aangedrongen opnieuw met hen en de vakbonden in overleg te treden over de volgende punten: (-) het openhouden van de productielijnen; (-) de uitgangspunten voor een Sociaal Plan; (-) uitgangspunten waaraan een nieuwe pensioenregeling moet voldoen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8.</nr>
+      <para>Bij brief van 2 april 2015 heeft het bestuur van Smurfit Kappa aan de ondernemingsraden te kennen gegeven het negatieve advies van de ondernemingsraden niet te volgen en over te gaan tot verkoop van de Solid Board-activiteiten. Het bestuur heeft daarbij aangegeven dat zij de wachttijd van een maand in acht zou nemen, zoals voorgeschreven in de WOR.</para>
+    </paragroup>
+    <paragroup>
+      <nr>2.9.</nr>
+      <parablock>
+        <para>Nadien hebben gesprekken tussen bestuurders van Smurfit Kappa, de Ondernemingsraden, de vakbonden alsmede bestuurders van Aurelius plaatsgevonden die hebben geleid tot een convenant dat op 14 april 2015 is gesloten en is ondertekend door alle betrokken partijen.</para>
+        <para>Dat convenant bevat afspraken over de werkgelegenheid, de uitgangspunten voor een sociaal plan en de uitgangspunten voor een wijziging in de pensioenregeling.<?linebreak?>Onder de kop “Confirmation of positive advice and support trade unions” is daarbij opgenomen:<?linebreak?></para>
+        <para>“<emphasis role="italic">The above commitments are conditional, i.e. based on the understanding that the works councils will on this basis provide an unconditional, positive advice on the sale of the Solid Board activities with the related financing. (…).</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.10.</nr>
+      <para>Bij brief d.d. 17 april 2015 hebben de ondernemingsraden aan de directies van Smurfit Kappa Solid Board B.V., Smurfit Kappa Trimbach B.V. en Smurfit Kappa GSF B.V. laten weten dat er na het in eerste instantie afgegeven negatieve advies van de ondernemingsraden alsnog afdoende tegemoet was gekomen aan de door de ondernemingsraden in hun aanvankelijk negatieve advies opgeworpen aandachtspunten en dat het advies werd gegeven het voorgenomen besluit te nemen.<?linebreak?></para>
+    </paragroup>
+    <paragroup>
+      <nr>2.11.</nr>
+      <para>Na het positieve advies van de ondernemingsraden is het besluit tot verkoop van de Solid Board-activiteiten aan Aurelius genomen en heeft de aandelentransactie plaatsgevonden.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.12.</nr>
+      <parablock>
+        <para>Bij schrijven d.d. 13 mei 2015 heeft de heer [H] , CEO (ad interim) aan de ondernemingsraden meegedeeld:<?linebreak?></para>
+        <para>“<emphasis role="italic">Geachte leden van de Ondernemingsraden,</emphasis></para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">Op 17 april jonstleden hebben wij het definitieve advies ontvangen van de Ondernemingsraden betreffende de verkoop van de Solid Board activiteiten binnen Nederland, zijnde Solid Board B.V., GSF B.V. en Trimbach B.V.</emphasis>
+          <?linebreak?>
+        </para>
+        <para>
+          <emphasis role="italic">Door middel van deze brief willen wij bevestigen dat wij op basis van onze adviesaanvraag en het advies van de gezamenlijke Ondernemingsraden het volgende besluit hebben genomen:</emphasis>
+          <?linebreak?>
+        </para>
+        <para>
+          <emphasis role="italic">Wij hebben besloten om het advies van de Ondernemingsraden integraal over te nemen waarbij we op 2 punten een nuancering aanbrengen:</emphasis>
+          <?linebreak?>
+        </para>
+        <para>
+          <emphasis role="italic">1. Indien er een procedure wordt gestart om te komen tot de benoeming van een CEO voor alle overgenomen bedrijven, dan zal artikel 30 van de WOR gevolgd worden.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">2. Er wordt een Raad van Commissarissen ingesteld. Afgesproken is dat de Raad van Commissarissen een commissaris kent die als voordrachtscommissaris namens het personeel wordt aangesteld.</emphasis>”</para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>2.13.</nr>
+      <parablock>
+        <para>Bij e-mail van 30 juni 2015 aan [H] heeft de bestuurder van de FNV, de heer [I] , onder meer gevraagd naar de stand van zaken rond de afwikkeling van de met de Ondernemingsraden gemaakte afspraak omtrent de instelling van een Raad van Commissarissen.<?linebreak?>Vanwege ziekte van [H] heeft in zijn plaats de heer [D] , lid van de board of directors van Solidus Solutions, op die e-mail bij e-mail van 1 juli 2015 geantwoord:</para>
+        <para>
+          <?linebreak?>“<emphasis role="italic">(…)</emphasis><?linebreak?><emphasis role="italic">Aanstaande vrijdag 3 juli staat een gesprek gepland tussen de voltallige OR’en van Solid Board</emphasis></para>
+        <para>
+          <emphasis role="italic">Mills, GSF, Trimbach en de directie van Solidus ( [F] , [E] , [G] en ondergetekende ( [H] ivm ziekte afwezig).</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">De aanstelling van de nieuwe CEO en de totstandkoming van de RVC staan hierbij prominent op de agenda. Naast het onderling verder kennis maken met de OR’en en bijpraten over de huidige gang van zaken van de bedrijfsvoering.</emphasis>
+          <?linebreak?>
+        </para>
+        <para>
+          <emphasis role="italic">Ik wil absoluut het gevoel wegnemen dat hierbij sprake is van traineren, alhoewel ik me terdege besef dat men eea sneller tot stand had willen zien komen. De eerste 8 weken na de overname waren echter ook zeer hectisch zoals je kunt begrijpen.</emphasis>
+        </para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">We hebben afgesproken dat we betrokkenheid zullen creëren bij de aanstelling van de nieuwe CEO. Idem RVC.</emphasis>
+        </para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">Wij zijn dus ook voornemens om hierin vrijdag flinke stappen in te kunnen nemen.</emphasis>
+        </para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">Uiteraard zullen we je van dit proces op de hoogte houden. Zeker na de meeting van as vrijdag 3 juli.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">(…)</emphasis>”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.14.</nr>
+      <parablock>
+        <para>Naar aanleiding van een vergadering tussen de ondernemingsraden op 21 januari 2016 hebben zij een brief doen toekomen aan de heer [F] , CEO binnen Solidus</para>
+        <para>Solutions. In dit schrijven hebben de ondernemingsraden expliciet verzocht aan Solidus Solutions duidelijk aan te geven of zij bereid was om de met de ondernemingsraden gesloten overeenkomst tot het instellen van een Raad van Commissarissen in de over te nemen bedrijven van Smurfit Kappa gestand te doen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.15.</nr>
+      <parablock>
+        <para>Bij schrijven d.d. 15 februari 2016 heeft de heer [F] namens Solidus Solutions onder meer het volgende aan de ondernemingsraden doen weten:</para>
+        <para>
+          <?linebreak?>“<emphasis role="italic">(…)</emphasis><?linebreak?><emphasis role="italic">De Board of Directors (heeft) begrepen dat we informeel hadden afgesproken dat een Raad van Commissarissen niet noodzakelijk was in de nabije toekomst en dat regelmatig overleg met de diverse ondernemingsraden van meer toegevoegde waarde zou zijn. Wij erkennen dat u nu heel duidelijk maakt dat dit niet het geval is.</emphasis></para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">Tijdens het verkoopproces hebben de verschillende ondernemingsraden begrepen dat er verschillende beloften en mededelingen waren gedaan met betrekking tot dit onderwerp. De Board of Directors heeft toegelicht dat zij hier niet van op de hoogte was. In ieder geval heeft de Board of Directors de gezamenlijke ondernemingsraden ondersteund bij het uitzoeken van de waarheid en inzicht krijgen in de werkelijke status van deze zaak.</emphasis>
+        </para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">Aangezien dit punt op de agenda blijft staan, is de Board of Directors het er mee eens dat nu duidelijkheid moet worden gegeven.</emphasis>
+          <?linebreak?>
+        </para>
+        <para>
+          <emphasis role="italic">De Board of Directors heeft altijd gezegd dat zij de wettelijke verplichting met betrekking tot het al dan niet installeren van een Raad van Commissarissen zal volgen. Het juridisch advies dat we krijgen is dat een Raad van Commissarissen op dit moment niet wettelijk verplicht is.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Daarom zal de onderneming geen Raad van Commissarissen benoemen, mochten de eisen veranderen dan zal dit opnieuw worden beoordeeld.</emphasis>”.</para>
+      </parablock>
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>
+      <?linebreak?>3.	Het geschil</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>De vordering van eisers strekt ertoe gedaagden te veroordelen om conform <?linebreak?>artikel 2:268 j° artikel 2:269 BW een Raad van Commissarissen met de daarbij behorende wettelijke bevoegdheden in te stellen, waarin één commissaris zal worden benoemd op voordracht van eisers, zulks binnen drie maanden na betekening van dit vonnis, een en ander op straffe van een dwangsom van € 10.000,00 per dag of gedeelte van een dag dat gedaagden na betekening van dit vonnis in gebreke blijven aan deze veroordeling te voldoen, met veroordeling van gedaagden in de kosten van de onderhavige procedure, het nasalaris daaronder begrepen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Gedaagden hebben verweer gevoerd. </para>
+      <para>
+        <?linebreak?>
+      </para>
+    </paragroup>
+  </section>
+  <section role="overwegingen">
+    <title>
+      <nr>4</nr>De beoordeling</title>
+    <bridgehead role="italic">Vooropmerkingen</bridgehead>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <parablock>
+        <para>Eisers treden gezamenlijk op en stellen gezamenlijk één vordering in, terwijl het drie afzonderlijke ondernemingsraden betreft die niet in alle opzichten eenzelfde rechtspositiepositie hebben jegens gedaagden. Eisers duiden in de dagvaarding de zeven gedaagde vennootschappen gezamenlijk aan als ‘Solidus Solutions’, terwijl duidelijk is dat verplichtingen jegens eisers – indien aanwezig - deze vennootschappen niet alle op gelijke wijze aangaan. </para>
+        <para>In het navolgende zal blijken dat de vordering niet toewijsbaar is; de daarvoor gegeven argumentatie staat los van de positie van elke afzonderlijke eiser c.q. elke afzonderlijke gedaagde. Om die reden wordt hierna niet nader ingegaan op die individuele posities en worden eisers en gedaagden als twee collectieven aangemerkt.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>De voorzieningenrechter veronderstelt dat, anders dan gedaagden kennelijk menen, de rechter een vennootschap kan veroordelen een Raad van Commissarissen in te stellen, hoezeer ook de algemene vergadering van aandeelhouders (AVA) exclusief bevoegd is (door middel van statutenwijziging) tot instelling hiervan te beslissen. De AVA is immers geen rechtspersoon, zodat bij rechterlijke beslissing de verplichting slechts kan worden opgelegd aan de vennootschap; deze rechtspersoon dient in geval van veroordeling er ‘intern’ voor zorg te dragen dat daaraan gevolg wordt gegeven.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Spoedeisend belang</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <parablock>
+        <para>Eisers stellen dat uit de feiten en omstandigheden zoals die zich in 2015 voordeden ter gelegenheid van de afsplitsing van de <emphasis role="italic">Specialties-</emphasis>divisie en onderbrenging daarvan in Aurelius, een verplichting voortvloeit voor gedaagden om een Raad van Commissarissen in te stellen, waarin één werknemerscommissaris plaats heeft. </para>
+        <para>Vast staat dat gedaagden niet tegemoet komen aan de verlangens van eisers.</para>
+        <para>Nu de aanwezigheid van een werknemerscommissaris de belangen van de werknemers van de betrokken onderneming dient, strijdt het uitblijven van een Raad van Commissarissen met die belangen en is een spoedeisend belang van eisers (om hun vordering door de voorzieningenrechter te zien beoordeeld) gegeven.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Grondslag van de vordering</emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <parablock>
+        <para>Eisers stellen dat er sprake is van een met gedaagden gesloten overeenkomst. Nadat de toezegging was gedaan dat er een Raad van Commissarissen zou worden ingesteld, is positief geadviseerd op de voorgelegde adviesaanvraag. De afspraak dat een Raad van Commissarissen zou worden ingesteld, maakte geen onderdeel uit van de adviesaanvraag en viel dus buiten het bereik van de beroepsprocedure bij de Ondernemingskamer ex artikel 26 WOR. </para>
+        <para>Er is een obligatoire overeenkomst gesloten, aldus eisers. Ook kan worden gesteld dat de overeenkomst het karakter heeft van een ondernemingsovereenkomst ex artikel 32 lid 2 WOR. </para>
+        <para>Indien de voorzieningenrechter geen overeenkomst aanneemt, is er in ieder geval sprake van een zodanige toezegging, dat naleving daarvan kan worden gevorderd op grond van de redelijkheid en billijkheid als bedoeld in artikel 2:8 BW danwel artikel 6:248 BW, alsmede het vertrouwensbeginsel.</para>
+        <para>Meer subsidiair voeren eisers aan dat gedaagden zijn losgemaakt uit het onder het structuurvennootschapsregime vallende Smurfit Kappa-concern en sedertdien ook op zichzelf weer voldoen aan de eisen van een structuurvennootschap; derhalve zijn zij op grond van artikel 2:262 en volgende BW gehouden een Raad van Commissarissen met daarin een commissaris op voordracht van eisers in te stellen. </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Overeenkomst</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>De <emphasis role="italic">Specialties-</emphasis>divisie als geheel is (door middel van een aandelentransactie) per 1 mei 2015 in Aurelius ondergebracht. Eisers stellen dat met de nieuwe aandeelhouder een overeenkomst als bedoeld in artikel 6:213 BW en/of een ondernemingsovereenkomst als bedoeld in het tweede lid van artikel 32 WOR is gesloten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>Van een <emphasis role="italic">“ondernemingsovereenkomst”</emphasis> als bedoeld in artikel 32 lid 2 WOR is naar het oordeel van de voorzieningenrechter geen sprake. De WOR bepaalt dat een dergelijke overeenkomst handelt over extra bevoegdheden die aan de OR worden toegekend, danwel over aanvullende voorschriften betreffende de toepassing van de WOR (en het krachtens deze wet bepaalde). Een <emphasis role="italic">“ondernemingsovereenkomst”</emphasis> ziet derhalve uitsluitend op procedurele of inhoudelijke aspecten van de medezeggenschap. Het door de onderneming op zich nemen van de verplichting om de wettelijke regels van een structuurvennootschap te volgen, althans van de verplichting om een Raad van Commissarissen in te stellen, valt hier buiten. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <parablock>
+        <para>Naar eisers stellen is er met de nieuwe aandeelhouder overeengekomen dat er een Raad van Commissarissen zou worden ingesteld met daarin een werknemerscommissaris. Aannemende dat er voor gedaagden geen wettelijke <emphasis role="italic">verplichting</emphasis> bestaat omdat zij een structuurvennootschap vormen (zie voor die verplichting hierna onder 4.10.), zou het hier gaan om een vrijwillige toepassing van het structuurregime overeenkomstig artikel 2:267 BW.</para>
+        <para>Wil een obligatoire overeenkomst als hier gesteld door eisers, aanwezig kunnen worden geacht, dan moet er op enig moment wilsovereenstemming zijn ontstaan, dat wil zeggen dat van de zijde van Aurelius ingestemd is met het verlangen van eisers dat een dergelijke Raad van Commissarissen zou worden ingesteld.<?linebreak?></para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <parablock>
+        <para>De voorzieningenrechter kan uit de op dit moment voorliggende gegevens niet de conclusie trekken dat van de zijde van de nieuwe aandeelhouder kenbaar is gemaakt dat deze zich verplichtte tot het na de aandelenoverdracht instellen van een Raad van Commissarissen.</para>
+        <para>Daaromtrent wordt het volgende overwogen.</para>
+        <para>In het adviestraject dat met het oog op de voorgenomen overgang van de <emphasis role="italic">Specialties-</emphasis>divisie naar Aurelius werd doorlopen, was de instelling van een ‘eigen’ Raad van Commissarissen een onderwerp van gesprek. Uit de stukken blijkt dat dit niet het belangrijkste onderwerp vormde (er was met name meer aandacht voor behoud van werkgelegenheid en veiligstelling van een pensioenregeling), maar Smurfit Kappa wist dat eisers juist in verband met het karakter van Aurelius als ‘durfinvesteerder’ hechtten aan een werknemerscommissaris. Van de zijde van Smurfit Kappa werd aan eisers toegezegd dat er een Raad van Commissarissen zou worden ingesteld voor de divisie. De brief van [H] van 13 mei 2015 (hiervoor onder 2.12. aangehaald) bevestigt dit; bij die brief moet evenwel de kanttekening worden geplaatst dat deze is opgesteld door [H] in zijn hoedanigheid van CEO van Smurfit Kappa, ter gelegenheid van de afronding van het adviestraject. Bedoelde brief is geen uitlating van de zijde van de nieuwe aandeelhouder.</para>
+        <para>Eisers hebben een groot aantal schriftelijke verklaringen in het geding gebracht van OR-leden die participeerden in het adviestraject en in die hoedanigheid op 26 maart 2015 ook kennis hebben gemaakt met de door Aurelius naar voren geschoven nieuwe directeur, de heer [E] . Deze verklaringen, hoe verschillend van inhoud ook, bevatten als het gaat om het cruciale punt van de toezegging dat er een Raad van Commissarissen zou worden ingesteld, steevast één zin: de heer [E] heeft gezegd <emphasis role="italic">“dat een Raad van Commissarissen geen probleem was”</emphasis>. De stelselmatigheid van het aanhalen van deze zin wijst op de beperktheid van de mededeling. Gedaagden hebben ter zitting aangevoerd dat [E] op 26 maart 2015 (slechts) kenbaar heeft gemaakt dat als de wet een Raad van Commissarissen voorschrijft, deze er zou komen.</para>
+        <para>Voorts wordt in de door eisers overgelegde verklaringen van OR-leden verwezen naar bijeenkomsten (gezamenlijke OR-vergadering, personeelsbijeenkomst) in april 2015, alwaar opnieuw zou zijn bevestigd dat er een Raad van Commissarissen zou worden ingesteld; opgemerkt moet worden dat tijdens deze bijeenkomsten geen functionarissen in dienst van Aurelius aanwezig waren. </para>
+        <para>Tot slot is het veelbetekenend te achten dat in het op 14 april 2015 door eisers, de vakbonden, Smurfit Kappa en Aurelius gesloten convenant (zie hiervoor onder 2.9.) met geen woord wordt gerept over de instelling van een Raad van Commissarissen, terwijl het de toezegging van eisers inhoudt dat zij <emphasis role="italic">“unconditional”</emphasis> positief zullen adviseren inzake de overgang van de <emphasis role="italic">Specialties-</emphasis>divisie.</para>
+        <para>Al bij al is het zeker dat met Smurfit Kappa is gesproken over de instelling van een Raad van Commissarissen en zijn er enige aanwijzingen dat gedaagden daarmee hebben ingestemd; die aanwijzingen zijn echter niet zo sterk dat het thans aannemelijk is dat gedaagden zich daadwerkelijk hebben verplicht tot instelling van een Raad van Commissarissen. </para>
+        <para>De voorzieningenrechter bedenkt bij het voorgaande nog dat een Raad van Commissarissen niet een eenduidig fenomeen is; met name de bevoegdheid van dit orgaan om de bestuurders te benoemen kan (zo blijkt uit artikel 2:265 BW) ontbreken in geval de vennootschap onderdeel uitmaakt van een internationaal concern (zoals hier: gedaagden maken onderdeel uit van Aurelius); gesteld noch gebleken is dat de specifieke bevoegdheden van een in te stellen Raad van Commissarissen door eisers zijn besproken met de nieuwe aandeelhouder, hetgeen bij een ‘overeenkomst’ ter zake alleszins voor de hand zou hebben gelegen.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Redelijkheid en billijkheid, opgewekt vertrouwen</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <para>Als wordt aangenomen dat gedaagden (en hun moedervennootschap Aurelius) zich niet ‘vrijwillig’ hebben vastgelegd op de instelling van een Raad van Commissarissen, valt niet in te zien hoe redelijkheid en billijkheid (desondanks) c.q. het vertrouwensbeginsel zouden dwingen tot een dergelijke stap.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Structuurvennootschap</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <parablock>
+        <para>De vennootschappen van Smurfit Kappa in Nederland voldeden aan de wettelijke eisen voor het instellen van een structuurregime; op die grond bestond op holding-niveau een Raad van Commissarissen. Omdat op dat niveau het structuurregime gold, waren afhankelijke vennootschappen – waaronder gedaagden – op de voet van het bepaalde in het derde lid van artikel 2:263 BW vrijgesteld van het doen van opgave dat zij voldeden aan de voorwaarden die haar kwalificeerden als structuurvennootschap. </para>
+        <para>Door de verticale splitsing is voor de <emphasis role="italic">Specialties-</emphasis>divisie een nieuwe juridische situatie gaan gelden. Indien gedaagden op dit moment voldoen aan de wettelijke eisen voor het instellen van een structuurregime, moeten zij op de voet van het eerste lid van artikel 2:263 BW daarvan opgave doen aan het Handelsregister. Eisers stellen dat op gedaagden die verplichting rust, gedaagden weerspreken dat gemotiveerd. De voorzieningenrechter kan thans in het midden laten of gedaagden verplicht zijn tot bedoelde opgave, omdat deze op dit moment nog geen verplichting schept te handelen overeenkomstig het structuurregime. Uit het eerste lid van artikel 2:264 BW volgt immers dat pas na drie jaar onafgebroken inschrijving van een opgave het structuurregime toepasselijk wordt. De bijzondere situatie waarin gedaagden zich bevinden maakt dit niet anders; het standpunt van eisers dat een concern zich door opsplitsing niet gedurende drie jaar kan ontdoen van het structuurregime, verwerpt de voorzieningenrechter. De wetgever had het anders kunnen regelen en in artikel 264 expliciet kunnen bepalen dat de ‘inloopperiode’ van drie jaar niet geldt als een voorheen afhankelijke vennootschap op eigen benen komt <emphasis role="underline">en</emphasis> zij zelfstandig voldoet aan de wettelijke eisen van het structuurregime, maar zo is de wet nu eenmaal niet geredigeerd.</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Afwijzing; kosten</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <parablock>
+        <para>De vordering van eisers komt, zo volgt uit het voorgaande, niet voor toewijzing in aanmerking.</para>
+        <para>Uit het bepaalde in artikel 22a WOR (<emphasis role="italic">In rechtsgedingen tussen de ondernemer en de ondernemingsraad kan de ondernemingsraad niet in de proceskosten worden veroordeeld.</emphasis>) volgt dat – ook als de vordering wordt afgewezen – er geen plaats is voor veroordeling van eisers in de kosten van gedaagden. </para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para>De voorzieningenrechter</para>
+    <para />
+    <parablock>
+      <para>wijst de vordering af.<?linebreak?></para>
+      <para>Dit vonnis is gewezen door mr. W.J.A.M. Dijkers en in het openbaar uitgesproken op 25 mei 2016.<footnote-ref linkend="_f004fe44-5877-4023-9052-7f064faeef96" /></para>
+    </parablock>
+    <para />
+  </section>
+  <footnote id="_f004fe44-5877-4023-9052-7f064faeef96" label="1">
+    <para />
+    <para>coll: wjamd/js</para>
+  </footnote>
+</uitspraak>
+</open-rechtspraak>

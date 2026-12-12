@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2023:1827</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-22T16:27:52</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-07-27</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2023-07-25</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.321.058/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#hogerBeroep">Hoger beroep</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>JAR 2023/236</rdf:li>
+          <rdf:li>ARO 2023/117</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2023:1827">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2023:1827</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-07-31T12:27:50</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-07-31</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2023:1827 Gerechtshof Amsterdam , 25-07-2023 / 200.321.058/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2023:1827:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>WMS - afwijzing van het beroep tegen de uitspraak van de Landelijke Commissie van Geschillen WMS</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2023:1827:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <mediaobject>
+      <imageobject>
+        <imagedata align="center" scale="100" fileref="51cc2c23-4bb0-40a1-9b87-a45a78cafb43" depth="166" width="250" format="image/png" />
+      </imageobject>
+    </mediaobject>
+    <parablock>
+      <para>beschikking</para>
+      <para>___________________________________________________________________ </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>zaaknummer: 200.321.058/01 OK</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 25 juli 2023</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">DE PERSONEELSGELEDING VAN DE DEELRAAD VAN VIERTAAL DEN HAAG,</emphasis>
+      </para>
+      <para>gevestigd te Den Haag,</para>
+      <para>
+        <emphasis role="bold">VERZOEKSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. S. Aartsen </emphasis>en<emphasis role="bold"> mr. J. Croonen</emphasis>, beiden kantoorhoudende te Utrecht,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">STICHTING VIERTAAL</emphasis>,</para>
+      <para>gevestigd te Amsterdam,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. M.W.A. Scholtes</emphasis>, kantoorhoudende te Den Haag.</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>1.1</nr>
+      <para>Verzoekster en verweerster worden hierna respectievelijk aangeduid met de PDR en het bevoegd gezag.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.2</nr>
+      <parablock>
+        <para>De PDR is bij op 6 januari 2023 ingekomen verzoekschrift met producties in beroep gekomen tegen de uitspraak van de Landelijke Commissie voor Geschillen Wms (hierna: de Commissie) van 9 december 2022, gewezen tussen de PDR als verzoekster en het bevoegd gezag als verweerster. In deze uitspraak heeft de Commissie geoordeeld dat zij niet bevoegd is kennis te nemen van een deel van het verzoek en dat de PDR voor het overige niet-ontvankelijk is omdat de verzoeken een onderwerp betreffen waarover de PDR geen medezeggenschap toekomt. De PDR heeft de Ondernemingskamer verzocht om de uitspraak van de Commissie te vernietigen en alsnog:</para>
+        <para>a. te bepalen dat aan de PDR het recht van instemming toekomt; </para>
+        <para>b. te bepalen dat het bevoegd gezag in strijd heeft gehandeld met de Wet medezeggenschap op scholen (Wms) door het besluit tot gelijke verdeling van de arbeidsmarkttoelage onder haar scholen niet ter instemming voor te leggen aan de PDR;</para>
+        <para>c. aan het bevoegd gezag de plicht op te leggen zich per direct te onthouden van handelingen die strekken tot uitvoering van het (nietig) besluit tot gelijke verdeling van de arbeidsmarkttoelage onder al haar scholen; </para>
+        <para>d. te bepalen dat een nieuw voorgenomen besluit moet worden genomen, dat ter instemming aan de PDR wordt gezonden en waarvan de inhoud overeenkomstig de (bijlagen van de) regeling arbeidsmarkttoelage is; </para>
+        <para>e. het bevoegd gezag te veroordelen in de kosten van beide instanties, het salaris advocaat en de nakosten daarbij begrepen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.3</nr>
+      <para>Het bevoegd gezag heeft bij op 23 februari 2023 ingekomen verweerschrift met producties de Ondernemingskamer verzocht het verzoek af te wijzen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>1.4</nr>
+      <para>Het verzoek is behandeld ter openbare terechtzitting van de Ondernemingskamer van 15 juni 2023. Bij die gelegenheid hebben de advocaten de standpunten van de onderscheiden partijen toegelicht aan de hand van - aan de Ondernemingskamer en de wederpartij overgelegde - aantekeningen. Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt.</para>
+      <para />
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>De feiten</title>
+    <para />
+    <paragroup>
+      <nr>2.1</nr>
+      <para>Stichting VierTaal verzorgt onderwijs voor leerlingen die slechthorend zijn en/of een taalontwikkelingsstoornis hebben. Zij is het bevoegd gezag voor zeven (speciaal primair en voortgezet onderwijs) scholen en vier ambulante diensten. Landelijk zijn de scholen en diensten verdeeld over vier regio's: Noord-Holland Noord, Amsterdam Speciaal Onderwijs, Amsterdam Voortgezet Onderwijs en Den Haag.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2</nr>
+      <para>Aan elke regio is een (lokale) deelraad verbonden; de PDR is de deelraad verbonden aan regio Den Haag. Aan het bevoegd gezag is één (gemeenschappelijke) medezeggenschapsraad (MR) verbonden, die bestaat uit zeventien leden, van wie acht leden uit en door het personeel gekozen, van elke regio twee, en acht leden uit en door ouders gekozen, ook van elke regio twee en één ouder vanuit een ambulante dienst.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3</nr>
+      <para>Ten behoeve van het herstel en de ontwikkeling van het onderwijs tijdens en na de coronapandemie, heeft de overheid het Nationaal Programma Onderwijs ingesteld. Onderdeel hiervan is een arbeidsmarkttoelage, die bedoeld is om het werk op scholen met het grootste risico op onderwijsachterstanden aantrekkelijker te maken. Hiervoor heeft de Minister voor Basis- en Voortgezet Onderwijs en Media op 14 oktober 2021 de Regeling bijzondere en aanvullende bekostiging uitvoering arbeidsmarkttoelage Nationaal Programma Onderwijs PO en VO (hierna: de Regeling) vastgesteld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4</nr>
+      <para>In (de toelichting op) de Regeling is opgenomen dat schoolbesturen van vestigingen met relatief veel leerlingen met risico op onderwijsachterstanden extra middelen krijgen voor een arbeidsmarkttoelage. De basis voor de verdeling is de relatieve achterstandsscore of het relatief hoogste aantal cumi-leerlingen (leerling behorend tot een culturele minderheid) per vestiging. Per schoolsoort (regulier onderwijs, speciaal basisonderwijs, (voortgezet) speciaal onderwijs en voortgezet onderwijs) heeft 15% van de vestigingen met het grootste risico op onderwijsachterstanden recht op bekostiging voor de arbeidsmarkttoelage. Deze scholen zijn benoemd in een bijlage bij de Regeling. De totaalsom van de arbeidsmarkttoelage wordt telkens uitgekeerd aan het betreffende bevoegd gezag. </para>
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.5</nr>
+      <para>Uit de bijlagen bij de Regeling volgt dat vier scholen van het bevoegd gezag aanspraak kunnen maken op de arbeidsmarkttoelage, te weten de Cor Emousschool, VierTaal College Amsterdam, Viertaal College Den Haag en Burgemeester de Wildeschool. De Cor Emousschool en Viertaal College Den Haag vallen onder regio Den Haag.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.6</nr>
+      <para>Op 27 oktober 2021 heeft het bevoegd gezag de Personeelsgeleding van de (gemeenschappelijke) MR (hierna: de PMR) verzocht om in te stemmen met uitkering van een vast bedrag aan arbeidsmarkttoelage aan al het personeel in dienst van VierTaal, naar rato van de betrekkingsomvang. De PMR heeft op 4 november 2021 instemming op het voorgenomen besluit verleend.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.7</nr>
+      <para>Het bevoegd gezag heeft op 22 november 2021 het besluit genomen om de arbeidsmarkttoelage uit te keren aan iedere medewerker die bij het bevoegd gezag in dienst is, naar rato van de betrekkingsomvang.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.8</nr>
+      <para>Enkele medewerkers van VierTaal Den Haag hebben het bevoegd gezag per brief van 7 december 2021 meegedeeld dat zij het niet eens zijn met de verdeling van de arbeidsmarkttoelage.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.9</nr>
+      <para>Het bevoegd gezag heeft op 22 december 2021 meegedeeld het besluit ongewijzigd te laten. Op 22 december 2021 heeft de PDR de nietigheid van het besluit van het bevoegd gezag van 22 november 2021 ingeroepen.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Het wettelijk kader</title>
+    <para />
+    <paragroup>
+      <nr>3.1</nr>
+      <parablock>
+        <para>De Regeling houdt onder meer het volgende in: </para>
+        <para>“<emphasis role="bold">Artikel 2. Doel van de bijzondere en aanvullende bekostiging</emphasis></para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>1. De minister verstrekt aan het bevoegd gezag van een basisschool, speciale school voor basisonderwijs, school voor (Voortgezet) speciaal onderwijs of school voor voortgezet onderwijs met relatief veel leerlingen met een risico op onderwijsachterstanden als gevolg van COVID-19 bijzondere en aanvullende bekostiging voor de uitvoering van het Nationaal Programma Onderwijs.</para>
+        <para>2. De in het eerste lid bedoelde bekostiging is bedoeld voor het toekennen van een arbeidsmarkttoelage aan al het personeel dat werkzaam is op de in aanmerking komende vestiging of vestigingen zoals opgenomen in bijlage 1 en 2 bij deze regeling.</para>
+        <para>(…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Artikel 3. Bijzondere bekostiging scholen voor primair onderwijs</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>1. De minister verstrekt bijzondere bekostiging aan: </para>
+        <para>a. Het bevoegd gezag van een basisschool (…)</para>
+        <para>b. het bevoegd gezag van een speciale school voor basisonderwijs of school voor (voortgezet) 	speciaal onderwijs met een of meer vestigingen met de relatief meeste leerlingen met een 	niet-Nederlandse culturele achtergrond.</para>
+        <para>(…)</para>
+      </parablock>
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="bold">Artikel 5. Besteding en verantwoording</emphasis>
+        </para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>1.  (…)</para>
+        <para>2.  De bijzondere en aanvulling bekostiging voor het doel, genoemd in artikel 2, kan ook worden besteed aan andere activiteiten waarvoor bekostiging wordt verstrekt.”</para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2</nr>
+      <parablock>
+        <para>In de bij de Regeling horende toelichting is het volgende opgenomen: </para>
+        <para>“Algemene toelichting op de Regeling:</para>
+        <para>(…)</para>
+        <para>Over de precieze inzet en verdeling van de voor arbeidsmarkttoelagen beschikbare middelen, worden op vestigingsniveau, tussen het bevoegd gezag en het personeelsdeel medezeggenschapsraad P(G)MR, afspraken gemaakt. In het po [primair onderwijs, toev. OK] voert het schoolbestuur dit overleg met het personeelsdeel van de gemeenschappelijke medezeggenschap (PGMR). Dit is zo geregeld in de cao PO (artikel 6.15). Het is evenwel waardevol, te meer wanneer het bevoegd gezag en de PGMR afwijken van kaders en richtlijnen, het goede gesprek over de inzet en verdeling van de toelage ook breder te voeren in de omgeving van de vestigingen die behoren tot de 15% (bijvoorbeeld met de PMR van deze vestigingen). In het vo [voortgezet onderwijs, toev. OK] voert het schoolbestuur overleg met de PMR, op grond van artikel 12, eerste lid, onderdeel g, van de Wet medezeggenschap op scholen. Als binnen het schoolbestuur meerdere vestigingen voor vo in aanmerking komen voor de toelage, kan het zijn dat de gemeenschappelijke medezeggenschap (PGMR) bevoegd is. De PGMR wordt betrokken als er sprake is van een aangelegenheid van gemeenschappelijk belang voor alle scholen of een meerderheid van de scholen (artikel 16, eerste lid, van de Wet medezeggenschap op scholen). Wanneer dat in het vo het geval is, hangt af van de specifieke situatie binnen het schoolbestuur. De PO-Raad en de VO-raad hebben een richtlijn opgesteld voor de wijze van toekenning van de arbeidsmarkttoelage. </para>
+        <para>De arbeidsmarkttoelage is bedoeld om tijdens het Nationaal Programma Onderwijs het werk op scholen met een groter risico op onderwijsachterstanden aantrekkelijker te maken, omdat op die wijze de kansengelijkheid wordt bevorderd. Daarom is het de bedoeling dat de extra bekostiging voor een arbeidsmarkttoelage wordt besteed aan een extra beloning voor personeel op die vestigingen waarvoor het schoolbestuur de extra bekostiging ontvangt. Het is niet de bedoeling dat de middelen gaan naar personeel op vestigingen waarvoor géén extra bekostiging voor de arbeidsmarkttoelage is toegekend of naar andere doelen. (…)</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Toelichting op artikel 5:</emphasis>
+        </para>
+        <para>De verstrekking van de bekostiging voor een arbeidsmarkttoelage leidt tot het beter belonen van onderwijspersoneel en beoogt bij te dragen aan behoud van personeel op vestigingen met het grootste risico op onderwijsachterstanden. Het bestuur besluit met de personeelsgeleding van de gemeenschappelijke medezeggenschapsraad in het po (…) op grond van artikel 6.15 van de cao PO (…). ”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3</nr>
+      <parablock>
+        <para>De Richtlijn arbeidsmarkttoelagen op achterstandsscholen van de PO-raad en de VO-raad  houdt onder meer het volgende in:</para>
+        <para>“Over de precieze inzet en verdeling van de voor arbeidsmarkttoelagen beschikbare middelen, worden per vestiging, tussen het bevoegd gezag en het personeelsdeel medezeggenschapsraad P(G)MR, afspraken gemaakt. (…) In het PO is in artikel 6.15 van de cao vastgelegd dat voor het toekennen van een dergelijke toelage, instemming van de PGMR nodig is.”</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.4</nr>
+      <parablock>
+        <para>Artikel 6.15 van de hier toepasselijke Collectieve Arbeidsovereenkomst voor het primair onderwijs (hierna: cao PO) luidt voor zover hier van belang:</para>
+        <para>1. De werkgever kan de werknemer in bijzondere omstandigheden gratificaties en toelagen verstrekken. </para>
+        <para>2. De werkgever die gebruik wil maken van de in het vorige lid genoemde mogelijkheid, formuleert hiervoor in overleg met de PGMR beleid. In dit beleid wordt aangegeven welke beloningsvormen de werkgever hanteert en in welke gevallen extra beloning kan worden toegekend. (…)</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5</nr>
+      <parablock>
+        <para>De Wms houdt voor zover hier van belang het volgende in:</para>
+        <para>	Artikel 12 lid 1:</para>
+        <para>Het bevoegd gezag behoeft de voorafgaande instemming van het deel van de medezeggenschapsraad dat uit en door het personeel is gekozen, voor elk door het bevoegd gezag te nemen besluit met betrekking tot de volgende aangelegenheden:</para>
+        <para>(…)</para>
+        <para>g. vaststelling of wijziging van het beleid met betrekking tot de toekenning van salarissen, toelagen en gratificaties aan het personeel;</para>
+        <para>		(…)</para>
+        <para>p.	vaststelling of wijziging van regels waarover partijen die een collectieve arbeidsovereenkomst hebben gesloten, zijn overeengekomen dat die regels of de wijziging daarvan in het overleg tussen bevoegd gezag en het personeelsdeel van de medezeggenschapsraad tot stand wordt gebracht;	</para>
+      </parablock>
+      <para />
+      <parablock>
+        <para>Artikel 16 lid 1:</para>
+        <para>De gemeenschappelijke medezeggenschapsraad treedt, indien het aangelegenheden betreft die van gemeenschappelijk belang zijn voor alle scholen of voor de meerderheid van de scholen, in de plaats van de medezeggenschapsraad van die scholen. De eerste volzin is van overeenkomstige toepassing op de onderscheiden geledingen van de gemeenschappelijke medezeggenschapsraad indien het bevoegdheden van een geleding van de medezeggenschapsraad betreft.</para>
+      </parablock>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De beslissing van de Commissie</title>
+    <para />
+    <paragroup>
+      <nr>4.1</nr>
+      <para>De PDR heeft zich bij de Commissie op het standpunt gesteld dat haar ter zake van de arbeidsmarkttoelage een  instemmingsrecht toekomt en dat het bevoegd gezag het besluit tot verdeling van de arbeidsmarkttoelage heeft genomen zonder de benodigde instemming als bedoeld in artikel 32 lid 3 Wms. Om die reden  heeft de PDR de Commissie verzocht:</para>
+      <para />
+      <parablock>
+        <para>i.	vast te stellen dat aan de PDR het instemmingsrecht toekomt;</para>
+        <para>ii. 	te bepalen dat het bevoegd gezag in strijd heeft gehandeld met de Wms door het besluit tot gelijkelijke verdeling van de arbeidsmarkttoelage onder al haar scholen niet ter instemming voor te leggen aan de PDR;</para>
+        <para>iii.	aan het bevoegd gezag ex artikel 32 lid 4 Wms de plicht op te leggen zich per direct te onthouden van handelingen die strekken tot uitvoering van het (nietig) besluit tot gelijkelijke verdeling van de arbeidsmarkttoelage onder al haar scholen;</para>
+        <para>iv.	te bepalen dat een nieuw voorgenomen besluit moet worden genomen, dat ter instemming aan de PDR wordt gezonden en waarvan de inhoud overeenkomstig de (bijlagen van de) regeling is; en</para>
+        <para>v.	voor zover de PMR ter zake wel het recht van instemming had, te bepalen dat het aan de PMR voorgelegde voorgenomen besluit strijdig is met (het doel van) de regeling.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2</nr>
+      <parablock>
+        <para>De commissie heeft geoordeeld dat zij niet bevoegd is kennis te nemen van het verzoek als bedoeld onder v. omdat dit niet ziet op een geschil als bedoeld in de Wms. Ten aanzien van de verzoeken i. tot en met iv. overwoog de Commissie het volgende:</para>
+        <para>“5.6	De Commissie oordeelt dat het besluit van het bevoegd gezag tot verdeling van de arbeidsmarkttoelage aan te merken is als een besluit over de aangelegenheden als bedoeld in artikel 12 lid 1 onder g en onder p Wms. </para>
+        <para>(…)  </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>5.11</nr>
+      <para>Uit de stukken en het verhandelde ter zitting is gebleken dat vier van de zeven scholen van het bevoegd gezag in aanmerking komen voor de arbeidsmarkttoelage. Twee van de in aanmerking komende scholen, te weten de Cor Emousschool en VierTaal College Den Haag, vallen onder regio VierTaal Den Haag. De twee andere scholen vallen onder andere regio’s van het bevoegd gezag. Verder acht de Commissie van belang dat uit de toelichting op de regeling tevens kan worden opgemaakt dat het bevoegd gezag in overleg met de P(G)MR de hoogte van de toelage bepaalt en dat partijen er voor kunnen kiezen om het bedrag net iets anders te verdelen over de verschillende vestigingen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.12</nr>
+      <para>Gelet op de twee hierboven genoemde elementen is de Commissie van oordeel dat de verdeling van de arbeidsmarkttoelage in onderhavige kwestie een onderwerp is dat naar zijn aard en inhoud van gemeenschappelijk belang is voor de meerderheid van de scholen van het bevoegd gezag.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.13</nr>
+      <para>Aldus komt de instemmingsbevoegdheid, gelet op de medezeggenschapsstructuur van het bevoegd gezag, toe aan de PMR en niet aan de PDR. De PDR is daarom niet-ontvankelijk in haar verzoek. Daaraan doet niet af dat het met instemming van de PMR genomen besluit mogelijk in strijd is met het in artikel 2 lid 2 neergelegde doel van de regeling.”</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>5.1</nr>
+      <parablock>
+        <para>De PDR heeft aan haar beroep ten grondslag gelegd dat de Commissie ten onrechte heeft overwogen en geoordeeld dat: </para>
+        <para>1. de verdeling van de arbeidsmarkttoelage een onderwerp is van gemeenschappelijk belang, mede omdat vier van de zeven scholen die onder de Stichting vallen in aanmerking komen voor de arbeidsmarkttoelage;</para>
+        <para>2. de verdeling van de arbeidsmarkttoelage een onderwerp is van gemeenschappelijk belang, mede omdat uit de toelichting op de Regeling tevens kan worden opgemaakt dat het bevoegd gezag in overleg met de P(G)MR de hoogte van de toelage bepaalt; </para>
+        <para>3. de verdeling van de arbeidsmarkttoelage een onderwerp is van gemeenschappelijk belang, mede omdat uit de toelichting op de Regeling tevens kan worden opgemaakt dat partijen ervoor kunnen kiezen om het bedrag net iets anders te verdelen onder de verschillende vestigingen; en</para>
+        <para>4. de verdeling van de arbeidsmarkttoelage in de onderhavige kwestie een onderwerp is dat naar zijn aard en inhoud van gemeenschappelijk belang is voor de meerderheid van de scholen.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.2</nr>
+      <para>De PDR voert in de kern aan dat het besluit van het bevoegd gezag om de arbeidsmarkttoelage naar rato van de betrekkingsomvang te verdelen over al het personeel dat in dienst is van het bevoegd gezag, evident in strijd is met de aard en de strekking van de Regeling. Uit de toelichting op de Regeling blijkt ondubbelzinnig dat de arbeidsmarkttoelage bedoeld is om het werk op scholen met een groter risico op onderwijsachterstanden aantrekkelijker te maken, omdat op die wijze de kansengelijkheid wordt bevorderd. Daarom is het de bedoeling dat de extra bekostiging voor een arbeidsmarkttoelage wordt besteed aan een extra beloning voor personeel op die vestigingen waarvoor het schoolbestuur de extra bekostiging ontvangt. Het is niet de bedoeling dat de middelen gaan naar personeel op vestigingen waarvoor géén extra bekostiging voor de arbeidsmarkttoelage is toegekend of naar andere doelen. Het bevoegd gezag heeft dit volstrekt miskend en daarmee welbewust gehandeld in strijd met de bedoeling van de regeling. Het bevoegd gezag heeft het besluit vervolgens ter instemming aan de (gemeenschappelijke) PMR voorgelegd, waardoor ten onrechte ook het personeel dat niet in aanmerking zou komen voor een arbeidsmarkttoelage, betrokken werd bij de medezeggenschap over de gelden die zouden moeten toekomen aan het personeel van de scholen aan wie de toelage was toegekend. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.3</nr>
+      <para>De PDR wijst er verder op dat aan het bevoegd gezag weliswaar zeven scholen zijn verbonden maar ook vier ambulante diensten, dat wil zeggen in totaal elf “vestigingen”. De vier scholen waaraan de arbeidsmarktoelage is toegekend vormen dus, anders dan de Commissie heeft overwogen, geen meerderheid van de vestigingen en de verdeling van de arbeidsmarkttoelage is daarom niet een aangelegenheid van gemeenschappelijk belang als bedoeld in artikel 16 lid 1 Wms. Artikel 6.15 van de toepasselijke cao PO heeft volgens de PDR alleen betrekking op toelagen waarover het bevoegd gezag zelf kan beschikken en waarover zij dus beleid kan formuleren en niet op deze arbeidsmarkttoelage waarvan de voorwaarden voor toekenning in de toelichting op de Regeling dwingend zijn voorgeschreven. De door de Commissie genoemde mogelijkheid om de arbeidsmarkttoelage “net iets anders te verdelen over de verschillende vestigingen” heeft volgens de PDR betrekking op de verdeling tussen vestigingen waaraan een toelage is toegekend en niet ook op verdeling over vestigingen die niet in aanmerking komen voor een arbeidsmarkttoelage op grond van de Regeling. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.4</nr>
+      <para>Het bevoegd gezag heeft zich op het standpunt gesteld dat het instemmingsrecht ter zake van het besluit over de verdeling van de arbeidsmarkttoelage op grond van de Regeling en de toepasselijke cao PO toekomt aan de (gemeenschappelijke) PMR en niet aan de PDR. De Commissie heeft daarom volgens het bevoegd gezag terecht geoordeeld dat de PDR niet in haar verzoek kan worden ontvangen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.5</nr>
+      <para>De Ondernemingskamer stelt voorop dat de juistheid van het besluit van het bevoegd gezag om de arbeidsmarkttoelage naar rato van de betrekkingsomvang uit te keren aan iedere medewerker die in dienst is bij een van de scholen van het bevoegd gezag in deze zaak niet ter beoordeling staat. De Commissie heeft zich daarom terecht niet bevoegd geacht kennis te nemen van het onder 4.1 sub v. genoemde verzoek. De in deze procedure te beantwoorden vraag is uitsluitend of het bevoegd gezag haar verplichtingen op grond van de Wms heeft nageleefd. Meer concreet moet worden beoordeeld of het bevoegd gezag in dit geval voor het nemen van het besluit de voorafgaande instemming van de PDR behoefde of dat het instemmingsrecht hier aan de (gemeenschappelijke) PMR toekomt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.6</nr>
+      <para>De onder het bevoegd gezag vallende scholen, waaronder de Cor Emousschool en het Viertaal College Den Haag verzorgen speciaal (voortgezet) onderwijs en voor het personeel van de scholen geldt ook de cao PO, zo is tussen partijen niet in geschil. Op grond van artikel 3 lid 1 onder b van de Regeling wordt de bijzondere bekostiging daarom verstrekt aan het bevoegd gezag en zijn de regels zoals die volgens de Regeling en haar toelichting gelden voor het primair onderwijs hier toepasselijk. In de toelichting op de Regeling en in de Richtlijn van de PO-raad en VO-raad is uitdrukkelijk bepaald dat het bevoegd gezag in het primair onderwijs op grond van artikel 6.15 cao PO over de precieze inzet en verdeling van de voor arbeidsmarkttoelagen beschikbare middelen afspraken dient te maken met het personeelsdeel van de gemeenschappelijke medezeggenschap (de PGMR). Daarmee staat vast dat het instemmingsrecht ter zake van het besluit tot verdeling van de arbeidsmarkttoelage op grond van de Regeling in dit geval toekomt aan de (gemeenschappelijke) PMR. Dat de PDR meent dat artikel 6.15 cao PO niet voor het onderhavig geval is bedoeld omdat de voorwaarden voor toekenning van de arbeidsmarkttoelage in de toelichting op de Regeling dwingend zijn voorgeschreven, leidt niet tot een ander oordeel. Uit de toelichting bij de Regeling volgt immers dat het de bedoeling is dat de onder 3.3 aangehaalde Richtlijn van de PO-raad en VO-raad wordt gevolgd. Daarin is uitdrukkelijk de keuze gemaakt om artikel 6.15 cao PO wel van toepassing te laten zijn. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>5.7</nr>
+      <para>Het voorgaande leidt tot de slotsom dat de Commissie terecht heeft geoordeeld dat aan de PDR in dit geval geen instemmingsrecht toekomt en dat de PDR daarom niet-ontvankelijk was in haar verzoek. De overige door de PDR aangevoerde gronden behoeven daarom geen bespreking. Het beroep van de PDR slaagt om dezelfde reden niet en haar verzoek zal dan ook worden afgewezen.</para>
+      <para />
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>6</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>wijst het verzoek van de PDR af.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door A.W.H. Vink, voorzitter, mr. M.A.M. Vaessen en mr. A.J. Wolfs, raadsheren, en prof. drs. E. Eeftink RA en mr. drs. G. Boon RA, raden, in tegenwoordigheid van mr. D.I. Frans, griffier, en in het openbaar uitgesproken op 25 juli 2023.</para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>

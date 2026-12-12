@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:RBROT:2022:10979</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2024-10-02T15:51:15</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-12-15</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Rechtbank_Rotterdam" scheme="overheid.RechterlijkeMacht">Rechtbank Rotterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2022-12-16</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">9869554 - 9870387 - 9870724</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegEnkelvoudig">Eerste aanleg - enkelvoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Rotterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_arbeidsrecht">Civiel recht; Arbeidsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>AR-Updates.nl 2023-0046</rdf:li>
+          <rdf:li>Sdu Nieuws Arbeidsrecht 2023/18</rdf:li>
+          <rdf:li>VAAN-AR-Updates.nl 2023-0046</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2022:10979">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBROT:2022:10979</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2023-01-03T09:53:06</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2023-01-03</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:RBROT:2022:10979 Rechtbank Rotterdam , 16-12-2022 / 9869554 - 9870387 - 9870724</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:RBROT:2022:10979:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>Arbeidsrecht. Onkostenvergoeding. Wijziging arbeidsvoorwaarde?</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:RBROT:2022:10979:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+<uitspraak.info>
+<bridgehead role="bold">
+RECHTBANK ROTTERDAM
+</bridgehead>
+<para />
+<parablock>
+<para>
+locatie Rotterdam
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+zaaknummers: 9869554 CV EXPL 22-14381
+</para>
+<para>
+9870387 CV EXPL 22-14384
+</para>
+<para>
+9870724 CV EXPL 22-14398
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+datum uitspraak: 16 december 2022
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+<emphasis role="bold">
+Vonnis van de kantonrechter
+</emphasis>
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+in de zaak van
+</para>
+</parablock>
+<para />
+</uitspraak.info>
+<section>
+<title>
+<nr>
+1
+</nr>
+[naam01] ,
+</title>
+<para>
+woonplaats: [woonplaats01] (gemeente [plaats01] ),
+</para>
+<para>
+2.
+<emphasis role="bold">
+[naam02]
+</emphasis>
+,
+</para>
+<para>
+woonplaats: [woonplaats02] ,
+</para>
+<para>
+3.
+<emphasis role="bold">
+[naam03]
+</emphasis>
+,
+</para>
+<parablock>
+<para>
+woonplaats: [woonplaats03] ,
+</para>
+<para>
+gemachtigde: mr. I. Scheele,
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+tegen
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+<emphasis role="bold">
+Linde Gas Benelux B.V.
+</emphasis>
+,
+</para>
+<para>
+vestigingsplaats: Schiedam,
+</para>
+<para>
+gedaagde,
+</para>
+<para>
+gemachtigden: mr. S. Palm en mr. Y.E. Bijloo.
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+De partijen worden hierna [naam01] , [naam02] , [naam03] en Linde Gas genoemd.
+</para>
+</parablock>
+<para />
+</section>
+<section>
+<title>
+<nr>
+1
+</nr>
+De procedure
+</title>
+<para />
+<paragroup>
+<nr>
+1.1.
+</nr>
+<para>
+Het dossier bestaat uit de volgende processtukken:
+</para>
+<itemizedlist mark="-">
+<listitem>
+<para>
+de dagvaardingen van 3 mei 2022, met bijlagen;
+</para>
+</listitem>
+<listitem>
+<para>
+het antwoord, met bijlagen.
+</para>
+</listitem>
+</itemizedlist>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+1.2.
+</nr>
+<para>
+Op 18 november 2022 is de zaak tijdens een mondelinge behandeling met partijen en hun gemachtigden besproken.
+</para>
+<para />
+</paragroup>
+</section>
+<section role="overwegingen">
+<title>
+<nr>
+2
+</nr>
+De beoordeling
+</title>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+inleiding
+</emphasis>
+</para>
+</parablock>
+<para />
+<paragroup>
+<nr>
+2.1.
+</nr>
+<para>
+[naam01] , [naam02] en [naam03] werken bij Linde Gas. Het gaat in deze zaak om de onkostenvergoeding die zij krijgen. Linde Gas heeft de manier waarop die vergoeding wordt betaald veranderd. Er wordt niet langer een vaste vergoeding per maand betaald, deels netto en deels bruto, maar er is een onkostenvergoeding op declaratiesysteem ingevoerd. De vraag is of dat mag. [naam01] , [naam02] en [naam03] vorderen betaling van de onkostenvergoeding op de oude manier, met rente en kosten. Het gaat bij [naam01] en [naam02] om € 48,82 bruto en € 110,00 netto per maand en bij [naam03] om € 13,82 bruto en € 145,00 netto per maand.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+onkostenvergoeding
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.2.
+</nr>
+<para>
+In artikel 23 van het Personeelshandboek staat:
+</para>
+<para />
+<parablock>
+<para>
+1. Doelgroep
+</para>
+<para>
+De medewerker die permanent werkzaam is in de buitendienst in een van de hierna genoemde functies ontvangt een maandelijkse onkostenvergoeding.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.3.
+</nr>
+<para>
+Linde Gas schrijft op 24 februari 2021 aan haar medewerkers, voor zover nu van belang:
+</para>
+<para />
+<parablock>
+<para>
+Uit de salarisadministratie blijkt dat u een vaste onkostenvergoeding heeft conform artikel 23 van ons Handboek HR. De regeling zoals deze is vastgelegd in het handboek stamt uit 2011 en is in overleg met de Belastingdienst destijds tot stand gekomen. Inmiddels is het 2021 en is het om verschillende redenen nodig om de onkostenvergoedingen opnieuw tegen het licht te houden.
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+Naast het feit dat het verplicht is om de onkostenvergoedingen periodiek tegen het licht te houden is door de coronacrisis en het thuiswerken het kostenpatroon veranderd. Op basis van een goedkeuring van het kabinet was het mogelijk om de vaste kostenvergoeding, nog gedeeltelijk onbelast door het betalen tot 1 januari 2021. Na 1 januari 2021 is dit fiscaal niet meer mogelijk. Voor medewerkers die vallen onder categorie 2 en 3 (…) in de regeling, is de situatie door het thuiswerken dusdanig gewijzigd dat de onkosten niet meer worden gemaakt omdat zakelijke uitgaven voor onderweg (parkeren/tol en consumpties) aanzienlijk lager zijn of zelfs grotendeels zijn komen te vervallen als gevolg van verminderd klantbezoek.
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+Linde is verplicht zich aan de juiste belastingwetgeving te houden. Duidelijk is dat het hier gaat om onkostenvergoedingen waar geen of nauwelijks kosten meer tegenover staan. Het betreft hier geen loon, al realiseren wij ons dat medewerkers dat wel zo ervaren. Dit is echter niet terecht.
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+In de salarisbetaling van Februari 2021 zijn de onkostenvergoedingen daarom volledig gebruteerd. In Maart 2021 zal er dus geen (of gedeeltelijke) netto-onkostenvergoeding meer betaald worden. In de tussentijd kunnen onkosten gedeclareerd worden onder goedkeuring van uw leidinggevende en door gebruikmaking van het bijgaande declaratieformulier. De directie zal verder bezien hoe in de toekomst om te gaan met deze regelingen.
+</para>
+</parablock>
+<para />
+<parablock>
+<para>
+In overleg met de Ondernemingsraad zijn wij een thuiswerkbeleid aan het formuleren. Dit beleid voorziet in een zogenoemde “waar je werkt” vergoeding. Voor iedere dag dat iemand thuis werkt, geldt er een vergoeding van € 2,- netto. Na instemming van de OR zal de regeling ingevoerd worden.
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.4.
+</nr>
+<para>
+De onkostenvergoeding is een arbeidsvoorwaarde. Daar zijn partijen het (intussen) over eens. [naam01] , [naam02] en [naam03] stellen dat Linde Gas die arbeidsvoorwaarde, zonder daar zwaarwichtige redenen voor te hebben, eenzijdig heeft gewijzigd. De kantonrechter deelt dat standpunt echter niet. Linde Gas heeft de arbeidsvoorwaarde niet gewijzigd. Alleen de manier waarop aan de arbeidsvoorwaarde uitvoering wordt gegeven is veranderd. Zowel voor als na de brief van 24 februari 2021 krijgen de werknemers een vergoeding voor de door hen gemaakte onkosten. In het oude systeem door een vaste maandelijkse vergoeding met de mogelijkheid om, als er meer kosten waren gemaakt, deze extra kosten te declareren. In het nieuwe systeem worden alle kosten vergoed op declaratiebasis. [naam01] , [naam02] en [naam03] noemen geen kosten die in het oude systeem wel, maar in het nieuwe systeem niet worden vergoed. Niemand krijgt dus in het nieuwe systeem minder dan in het oude systeem: alle kosten werden vergoed en alle kosten worden vergoed. Linde Gas legt in haar conclusie van antwoord uitgebreid uit wat haar tot de wijziging in de uitvoering heeft gebracht. Die uitleg komt kort gezegd op het volgende neer: de manier waarop contacten met klanten worden onderhouden is veranderd, dat was al zo voor de coronacrisis en de coronacrisis heeft dat proces versneld. De contacten verlopen veel meer dan in het verleden digitaal. Dat heeft tot gevolg dat er minder onkosten worden gemaakt. De gegeven uitleg komt de kantonrechter aannemelijk voor, nog los van de vraag of de uitleg beslissend zou moeten zijn wanneer de werknemers in het nieuwe systeem niet meer of minder krijgen dan in het oude systeem.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.5.
+</nr>
+<para>
+Het voorgaande zou anders kunnen zijn als in de oude onkostenvergoeding (ook) een looncomponent zat. [naam01] , [naam02] en [naam03] stellen in de dagvaarding echter niet dat dit zo was. Hun gemachtigde gaf tijdens de mondelinge behandeling aan dat de vaste onkostenvergoeding wel is ervaren of gezien als verkapt loon. Een dergelijk gevoel is niet onbegrijpelijk. Iedere maand een vast bedrag extra op de loonafrekening kan aanvoelen als loon. Dat was het echter niet, in die zin dat uit niets blijkt dat in de onkostenvergoeding een looncomponent was besloten waarop de werknemers tegenover Linde Gas aanspraak konden maken. Linde Gas legt onder 5.4. van haar conclusie van antwoord uit dat uit alles blijkt dat deze vergoeding nooit anders gezien kon worden dan als een vergoeding voor gemaakte kosten
+<footnote-ref linkend="_8634cbd7-cb38-4931-9be1-69e14f84451e" />
+. [naam01] , [naam02] en [naam03] hebben wat Linde Gas schrijft onder 5.4. van haar conclusie van antwoord niet bestreden. Tijdens de mondelinge behandeling is aan de orde geweest dat in een eerdere fase de onkostenvergoeding deels is gebruteerd omdat de Belastingdienst vond dat deze te hoog was in verhouding tot de verantwoorde kosten. Dit had tot gevolg dat de werknemers een deel van de vergoeding die zij eerst netto ontvingen vanaf dat moment bruto ontvingen. Kennelijk heeft Linde Gas dit toen zo opgelost, maar dit betekent nog niet dat de vergoeding (deels) als loon is aan te merken en de werknemers op die grond instandhouding van de vaste vergoeding van Linde Gas kunnen verlangen.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.6.
+</nr>
+<para>
+Het gaat zoals overwogen niet om een wijziging van een arbeidsvoorwaarde maar om een wijziging van de uitvoering van die arbeidsvoorwaarde. Gesteld noch gebleken is dat kosten die voorheen via de onkostenvergoeding werden vergoed nu niet meer worden vergoed. Dat deze wijziging, die tot een wijziging van het Personeelshandboek leidt, aanvankelijk niet met de Ondernemingsraad is besproken is geen goede aanpak, zoals Linde Gas intussen ook heeft onderkend, maar dit heeft niet tot gevolg dat de wijziging tegenover de werknemers zonder effect is.
+</para>
+<para />
+<parablock>
+<para>
+<emphasis role="italic">
+conclusie
+</emphasis>
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.7.
+</nr>
+<para>
+De conclusie is dat Linde Gas de manier waarop de onkostenvergoeding wordt betaald mocht wijzigen, in die zin dat onkosten nu op declaratiebasis aan de werknemers worden vergoed. De vorderingen van [naam01] , [naam02] en [naam03] zijn daarom niet toewijsbaar.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.8.
+</nr>
+<para>
+[naam01] , [naam02] en [naam03] krijgen ongelijk. Zij worden daarom veroordeeld in de proceskosten. De kantonrechter stelt deze kosten aan de kant van Linde Gas tot vandaag vast op in totaal € 996,00 aan salaris voor de gemachtigden (twee punten van € 498,00 per punt voor de conclusie van antwoord en voor het bijwonen van de mondelinge behandeling). Voor kosten die Linde Gas maakt na deze uitspraak moeten [naam01] , [naam02] en [naam03] een bedrag van in totaal € 124,00 betalen. De hiervoor genoemde bedragen zijn bedoeld voor de drie zaken samen omdat deze gelijktijdig zijn behandeld, de conclusies gelijkluidend zijn en [naam01] , [naam02] en [naam03] door dezelfde gemachtigde worden vertegenwoordigd. Er kan nog een bedrag bijkomen als dit vonnis wordt betekend (officieel door een deurwaarder wordt overhandigd). Hierover hoeft in dit vonnis echter geen aparte beslissing te worden opgenomen. De gevorderde rente over de proceskosten is ook toewijsbaar.
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+2.9.
+</nr>
+<para>
+Dit vonnis wordt zoals gevorderd uitvoerbaar bij voorraad verklaard. Dit betekent dat als deze zaak aan een hogere rechter wordt voorgelegd, Linde Gas in afwachting van de uitspraak van die hogere rechter kan verlangen dat de proceskosten worden betaald.
+</para>
+<para />
+</paragroup>
+</section>
+<section role="beslissing">
+<title>
+<nr>
+3
+</nr>
+De beslissing
+</title>
+<para />
+<parablock>
+<para>
+De kantonrechter:
+</para>
+</parablock>
+<para />
+<paragroup>
+<nr>
+3.1.
+</nr>
+<para>
+wijst de vorderingen van [naam01] , [naam02] en [naam03] af;
+</para>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.2.
+</nr>
+<parablock>
+<para>
+veroordeelt [naam01] , [naam02] en [naam03] in de proceskosten, tot vandaag aan de kant van Linde Gas een bedrag van in totaal € 996,00, vermeerderd met de nakosten van
+</para>
+<para>
+€ 124,00, beide bedragen te vermeerderen met de wettelijke rente vanaf vijftien dagen na de datum van dit vonnis tot aan de dag van betaling;
+</para>
+</parablock>
+<para />
+</paragroup>
+<paragroup>
+<nr>
+3.3.
+</nr>
+<para>
+verklaart dit vonnis wat de proceskostenveroordeling betreft uitvoerbaar bij voorraad.
+</para>
+<para />
+<parablock>
+<para>
+Dit vonnis is gewezen door mr. J.W. Langeler en in het openbaar uitgesproken.
+</para>
+<para>
+686
+</para>
+</parablock>
+</paragroup>
+</section>
+<footnote id="_8634cbd7-cb38-4931-9be1-69e14f84451e" label="1">
+<para>
+Linde Gas noemt onder andere:
+</para>
+<para>
+- artikel 13 van de arbeidsovereenkomst van de werknemers vermeldt dat de werknemer een onkostenvergoeding ontvangt ter dekking van de dagelijkse kosten;
+</para>
+<para>
+- artikel 23 van het personeelshandboek beschrijft de opbouw van de onkostenvergoeding (kosten uitgedrukt als percentage van het geheel).
+</para>
+</footnote>
+</uitspraak>
+</open-rechtspraak>

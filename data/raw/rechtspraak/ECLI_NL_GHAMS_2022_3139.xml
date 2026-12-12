@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2022:3139</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2025-03-21T18:59:07</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-11-07</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2022-11-03</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.317.829/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+          <rdf:li>JOR 2022/285 met annotatie van Bartman, S.M.</rdf:li>
+          <rdf:li>NJF 2022/472</rdf:li>
+          <rdf:li>OR-Updates.nl 2022-0259</rdf:li>
+          <rdf:li>ARO 2022/158</rdf:li>
+          <rdf:li>RO 2023/3</rdf:li>
+          <rdf:li>JONDR 2022/821</rdf:li>
+          <rdf:li>JONDR 2023/20</rdf:li>
+          <rdf:li>TRA 2023/55 met annotatie van L.C.J. Sprengers</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2022:3139">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2022:3139</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2022-11-07T11:06:37</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2022-11-07</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2022:3139 Gerechtshof Amsterdam , 03-11-2022 / 200.317.829/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2022:3139:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK; Enquete; toewijzing verzoek advocaat-generaal tot treffen onmiddellijke voorziening; voorshands gegronde redenen; mondelinge uitspraak; art. 2:345 lid 2, 349a lid 3 BW</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2022:3139:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <para>proces-verbaal</para>
+  <para>___________________________________________________________________ </para>
+  <parablock>
+    <para>
+      <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+    </para>
+    <para>
+      <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+    </para>
+  </parablock>
+  <parablock>
+    <para>zaaknummer: 200.317.829/01 OK</para>
+  </parablock>
+  <parablock>
+    <para>Proces-verbaal van het verhandelde ter openbare terechtzitting van de Ondernemingskamer van het Gerechtshof Amsterdam van 3 november 2022.</para>
+  </parablock>
+  <parablock>
+    <para>Tegenwoordig zijn mr. A.W.H. Vink, voorzitter, mr. A.J. Wolfs en mr. M.A.M. Vaessen, raadsheren, drs. P.G. Boumeester en mr. D.E.M. Aleman MBA, raden, en mr. S.C. Prins en mr. D.I. Frans, griffiers.</para>
+  </parablock>
+  <parablock>
+    <para>Aan de orde is de behandeling van het verzoekschrift van</para>
+  </parablock>
+  <parablock>
+    <para>
+      <emphasis role="bold">DE ADVOCAAT-GENERAAL BIJ HET RESSORTSPARKET</emphasis>,</para>
+    <para>
+      <emphasis role="bold">mr. M.E. de Meijer</emphasis>,</para>
+    <para>zetelend te Amsterdam,</para>
+    <para>
+      <emphasis role="bold">VERZOEKER</emphasis>,</para>
+    <para>advocaat: <emphasis role="bold">mr. P.P.M. van Kippersluis</emphasis>, kantoorhoudende te Den Haag,</para>
+  </parablock>
+  <parablock>
+    <para>t e g e n</para>
+  </parablock>
+  <para>1. de besloten vennootschap met beperkte aansprakelijkheid</para>
+  <parablock>
+    <para>
+      <emphasis role="bold">CENTRIC HOLDING B.V.</emphasis>,</para>
+    <para>gevestigd te Gouda,</para>
+  </parablock>
+  <para>2. de besloten vennootschap met beperkte aansprakelijkheid</para>
+  <parablock>
+    <para>
+      <emphasis role="bold">CENTRIC NETHERLANDS HOLDING B.V.</emphasis>,</para>
+    <para>gevestigd te Gouda,</para>
+  </parablock>
+  <para>3. de besloten vennootschap met beperkte aansprakelijkheid</para>
+  <parablock>
+    <para>
+      <emphasis role="bold">CENTRIC NETHERLANDS B.V.</emphasis>,</para>
+    <para>gevestigd te Gouda,</para>
+    <para>
+      <emphasis role="bold">VERWEERSTERS</emphasis>,</para>
+    <para>niet bij advocaat verschenen,</para>
+  </parablock>
+  <parablock>
+    <para>e n  t e g e n </para>
+  </parablock>
+  <para>4. de besloten vennootschap met beperkte aansprakelijkheid</para>
+  <parablock>
+    <para>
+      <emphasis role="bold">
+        [A]
+      </emphasis>,</para>
+    <para>gevestigd te [....] ,</para>
+  </parablock>
+  <para>5. <emphasis role="bold">[B] </emphasis></para>
+  <parablock>
+    <para>wonende te [....] ,</para>
+    <para>
+      <emphasis role="bold">BELANGHEBBENDEN,</emphasis>
+    </para>
+    <para>advocaat: <emphasis role="bold">mr. P.B.A. Acda, </emphasis>kantoorhoudende te Roermond,</para>
+  </parablock>
+  <parablock>
+    <para>e n  t e g e n </para>
+  </parablock>
+  <section>
+    <title>
+      <nr>6</nr>DE ONDERNEMINGSRAAD VAN CENTRIC NETHERLANDS B.V.</title>
+    <parablock>
+      <para>gevestigd te Gouda,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE,</emphasis>
+      </para>
+      <para>advocaten: <emphasis role="bold">mr. R.J.W. Analbers</emphasis> en <emphasis role="bold">mr. T.L.C.W. Noordoven</emphasis>, beiden kantoorhoudende te Amsterdam</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>e n  t e g e n </para>
+    </parablock>
+    <para />
+    <para />
+  </section>
+  <section>
+    <title>
+      <nr>7</nr> [C] ,</title>
+    <parablock>
+      <para>wonende te [....] ,</para>
+      <para>
+        <emphasis role="bold">BELANGHEBBENDE</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. J.C. van Nass</emphasis> en <emphasis role="bold">mr. H. Schreur</emphasis>, beiden kantoorhoudende te Amsterdam.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Hierna zullen partijen en andere (rechts)personen (ook) als volgt worden aangeduid:</para>
+    </parablock>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>verzoeker als de advocaat-generaal;</para>
+      </listitem>
+      <listitem>
+        <para>verweersters ieder afzonderlijk als Centric Holding, Centric Netherlands Holding, Centric Netherlands en gezamenlijk als Centric;</para>
+      </listitem>
+      <listitem>
+        <para>belanghebbenden sub 4 als [A] ;</para>
+      </listitem>
+      <listitem>
+        <para>belanghebbende sub 5 als [B] ;</para>
+      </listitem>
+      <listitem>
+        <para>belanghebbende sub 6 als de ondernemingsraad;</para>
+      </listitem>
+      <listitem>
+        <para>belanghebbende sub 7 als [C] ;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [D] , oud partner van [B] , als [D] ;</para>
+      </listitem>
+      <listitem>
+        <para>Dutch Solar Systems B.V. als DSS;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [E] , voormalig uitvoerende bestuurder van Centric Holding, als [E] ;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [F] , voormalig uitvoerende bestuurder en CEO van Centric Holding, als [F] ;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [G] , voormalig niet uitvoerende bestuurder van Centric Holding, als [G] ;</para>
+      </listitem>
+      <listitem>
+        <para>
+          [H] , voormalig niet uitvoerende bestuurder van Centric Holding, als [H] .</para>
+      </listitem>
+    </itemizedlist>
+    <para />
+    <parablock>
+      <para>Ter terechtzitting zijn aanwezig:</para>
+    </parablock>
+    <para>- de advocaat-generaal, bijgestaan door mr. Kippersluis voormeld; </para>
+    <para>- [B] , voor zichzelf en in zijn hoedanigheid van bestuurder van [A] en als niet uitvoerende bestuurder van Centric Holding B.V., bijgestaan door mr. Acda voormeld;</para>
+    <para>- [C] , voor zichzelf en als geschorste niet uitvoerende bestuurder van Centric Holding, bijgestaan door mr. Van Nass, voormeld;</para>
+    <para>- [I] , [J] , [K] , en [L] , respectievelijk leden en voorzitter van de ondernemingsraad, bijgestaan door mr. Analbers voormeld;</para>
+    <para>- [M] , de partner van [B] .</para>
+    <para />
+    <parablock>
+      <para>De advocaat-generaal heeft bij verzoekschrift van 24 oktober 2022, zoals aangevuld op 2 november 2022, de Ondernemingskamer verzocht, kort weergegeven, </para>
+    </parablock>
+    <orderedlist numeration="arabic">
+      <listitem>
+        <para>een onderzoek te bevelen naar het beleid en de gang van zaken van Centric over de periode vanaf 1 januari 2018, althans 18 december 2021; </para>
+      </listitem>
+      <listitem>
+        <para>als onmiddellijke voorzieningen voor de duur van de procedure </para>
+      </listitem>
+    </orderedlist>
+    <parablock>
+      <para>a. [B] te schorsen als lid van het bestuur van Centric Holding en een derde persoon te benoemen tot uitvoerende bestuurder van Centric Holding met doorslaggevende stem; </para>
+      <para>b. de door [A] gehouden aandelen in Centric Holding ten titel van beheer over te dragen aan een door de Ondernemingskamer te benoemen beheerder; </para>
+      <para>c. het besluit tot schorsing van [C] als niet uitvoerende bestuurder van Centric Holding van 2 november 2022 te schorsen;</para>
+      <para>d. of een andere voorziening te treffen die de Ondernemingskamer juist acht;</para>
+    </parablock>
+    <para>3. Centric en de verschenen belanghebbenden die verweer voeren hoofdelijk te veroordelen in de kosten van de procedure.</para>
+    <para />
+    <parablock>
+      <para>Bij brief van 25 oktober 2022 heeft de Ondernemingskamer partijen opgeroepen voor een mondelinge behandeling op 3 november 2022 met de mededeling dat uitsluitend het verzoek tot het treffen van onmiddellijke voorzieningen zal worden behandeld en dat de verdere behandeling van het verzoek zal plaatsvinden op een nader te bepalen datum.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        [A] en [B] hebben bij verweerschrift van 1 november 2022 de Ondernemingskamer verzocht het verzoek van de advocaat-generaal af te wijzen en de advocaat-generaal te veroordelen in de kosten van de procedure.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>
+        [C] heeft bij verweerschrift van 1 november 2022 de Ondernemingskamer verzocht het verzoek van de advocaat-generaal tot het treffen van bepaalde onmiddellijke voorzieningen toe te wijzen.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De ondernemingsraad heeft eveneens bij verweerschrift van 1 november 2022 de Ondernemingskamer verzocht het verzoek van de advocaat-generaal tot het treffen van bepaalde onmiddellijke voorzieningen toe te wijzen. Daarnaast heeft de ondernemingsraad de Ondernemingskamer verzocht, bij wijze van een aanvullende onmiddellijke voorziening, een derde persoon te benoemen tot niet uitvoerende bestuurder van Centric Holding tevens voorzitter van de raad van bestuur.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Bij e-mail van 2 november 2022 heeft mr. Acda (namens [B] ) de Ondernemingskamer verzocht het verzoek van de advocaat-generaal achter gesloten deuren te behandelen. Dit verzoek is op dezelfde dag door de Ondernemingskamer afgewezen.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Bij akte van 2 november 2022 heeft de advocaat-generaal, bij wijze van een aanvullende onmiddellijke voorziening, de Ondernemingskamer verzocht het besluit van 2 november 2022 tot schorsing van [C] als niet uitvoerende bestuurder van Centric Holding te schorsen.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De volgende nadere producties zijn overgelegd:</para>
+    </parablock>
+    <itemizedlist mark="-">
+      <listitem>
+        <para>Productie 53 van de zijde van de advocaat-generaal;</para>
+      </listitem>
+      <listitem>
+        <para>Productie 1 van de zijde van [C] ;</para>
+      </listitem>
+      <listitem>
+        <para>Productie 6 van de zijde van [A] en [B] .</para>
+      </listitem>
+    </itemizedlist>
+    <para />
+    <parablock>
+      <para>De voorzitter maakt melding dat het bezwaar van [B] tegen het maken van geluidsopnames van zijn stem wordt gehonoreerd. Om praktische redenen zal worden toegestaan dat de hele zitting wordt opgenomen. Door degenen die de geluidsopnames maken is toegezegd dat na afloop van de zitting hetgeen [B] zelf naar voren heeft gebracht, zal worden gewist en niet zal worden uitgezonden of zal worden gebruikt in podcasts of anderszins. Het voorgaande geldt ook voor [M] .</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Bij e-mail van 2 november heeft mr. Acda (namens [A] en [B] ) de Ondernemingskamer bericht dat [C] , als gevolg van het besluit van [B] om [C] als niet uitvoerende bestuurder van Centric Holding te schorsen, niet langer als belanghebbende kan worden aangemerkt in de procedure. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer beslist dat [C] als belanghebbende heeft te gelden, nu de aangevoerde bezwaren ook zien op het besluit hem te schorsen als niet uitvoerende bestuurder van Centric Holding. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De advocaat-generaal en de advocaten lichten de standpunten van de onderscheiden partijen toe aan de hand van – aan de Ondernemingskamer en de wederpartijen overgelegde – aantekeningen en onder overlegging van op voorhand aan de Ondernemingskamer en de wederpartijen gezonden nadere productie(s). Partijen en hun advocaten beantwoorden vragen van de Ondernemingskamer en verstrekken inlichtingen. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De ondernemingsraad en [C] verzoeken de Ondernemingskamer in verband met de toestand van Centric aanstonds mondeling uitspraak te doen, de advocaat-generaal ondersteunt dit verzoek.  </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Partijen maken gebruik van de geboden gelegenheid om te repliceren onderscheidenlijk te dupliceren.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De voorzitter deelt mede dat de Ondernemingskamer gelet op het spoedeisend belang van de verzochte voorzieningen mondeling uitspraak zal doen en schorst de behandeling ter terechtzitting voor beraad. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Na hervatting van de behandeling doet de Ondernemingskamer als volgt mondeling uitspraak:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De eerste vraag is of voldoende is gebleken dat het verzoek van de advocaat-generaal is gedaan in het openbaar belang (art 2:345 lid 2 BW). Dat is het geval. Bij Centric werken in Nederland ongeveer 2500 personen. De vennootschappen verzorgen vitale IT diensten voor een groot aantal publieke en semi publieke organisaties, waaronder DNB, Bank Nederlandse gemeenten en 70% van de Nederlandse gemeenten. Een juist beleid en een juiste gang van zaken bij Centric dient derhalve ook het openbaar belang. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Vooralsnog is uitsluitend het verzoek tot het treffen van onmiddellijke voorzieningen aan de orde. Daarbij geldt dat, indien nog geen onderzoek is gelast, de Ondernemingskamer slechts onmiddellijke voorzieningen kan treffen indien naar haar voorlopig oordeel gegronde redenen bestaan te twijfelen aan een juist beleid en een juiste gang van zaken van Centric en er zwaarwegende redenen zijn die maken dat de toestand van de vennootschappen het treffen van die onmiddellijke voorzieningen vereist.  </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Dat is hier het geval. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Redengevend is daarvoor het volgende.</para>
+    </parablock>
+    <para />
+    <itemizedlist mark="-">
+      <listitem>
+        <para>
+          [B] is al sinds langere tijd verwikkeld in een reeks van geschillen met [D] . Voor die geschillen is in de media veel aandacht en een en ander heeft geleid tot vragen in de Tweede Kamer, mede gelet op de vitale diensten die Centric levert aan Nederlandse (semi) overheidsinstellingen. Deze negatieve publiciteit met betrekking tot de persoon van [B] is schadelijk gebleken voor het vertrouwen in Centric. Dit heeft ertoe geleid dat met instemming van [B] is besloten dat [B] afstand zou nemen van het dagelijkse bestuur van Centric. [B] is daarom per 4 januari 2021 teruggetreden als niet uitvoerende bestuurder. </para>
+      </listitem>
+      <listitem>
+        <para>
+          [B] heeft zich afzijdig gehouden totdat Centric in december 2021 door [D] in een procedure werd betrokken. Vanaf dat moment is [B] zich weer gaan bemoeien met het beleid en de gang van zaken van Centric. Zo heeft hij de regie over het door Centric te voeren verweer aan zich getrokken en is de door [B] aangezochte advocaat ook voor de vennootschap gaan optreden, zonder dat hij daartoe van het bestuur van Centric opdracht of instructies heeft gekregen. </para>
+      </listitem>
+      <listitem>
+        <para>Met name de gang van zaken rondom de beslaglegging door Centric (en DSS) onder [B] ten laste van [D] roept vragen op. Aannemelijk is dat – zoals ook de kort geding rechter op 2 mei 2022 heeft geoordeeld – dit beslag uitsluitend bedoeld was om verhaal van door [B] verbeurde dwangsommen te voorkomen en dat daarom een vordering van Centric op [D] is gefabriceerd. Oogmerk was [D] te dwingen de mediation met [B] te hervatten. Het bestuur van Centric heeft daar aan meegewerkt, althans heeft daar onvoldoende weerstand aan geboden. </para>
+      </listitem>
+      <listitem>
+        <para>Nadat de kort geding rechter deze gang van zaken op 2 mei 2022 als misbruik van recht had aangemerkt, heeft het bestuur zich beraden. Uitkomst daarvan was dat Centric tegenover [D] voortaan haar eigen koers zou moeten varen en dat [B] zich op afstand van het bestuur dient te houden. [B] heeft hierop de confrontatie met [F] gezocht en in een e-mail van 19 mei 2022 gedreigd het vertrouwen in hem op te zeggen. [F] en [E] hebben naar aanleiding van deze gang van zaken in een bestuursmemo van 22 mei 2022 uiteengezet dat en waarom zij zich op hun positie zouden beraden en onder meer overwogen een enquêteprocedure bij de Ondernemingskamer te beginnen. De niet uitvoerende bestuurders [C] , [G] en [H] konden zich daar niet in vinden. Zij meenden echter dat de verhoudingen tussen [B] en [F] onherstelbaar waren. Dit leidde tot het terugtreden van [F] en [E] per respectievelijk 7 juni 2022 en 1 juli 2022. </para>
+      </listitem>
+      <listitem>
+        <para>Op 8 juni 2022 is in een persbericht aangekondigd dat [C] tot nieuwe CEO van Centric Holding benoemd zou worden. Pas daarna is daartoe een adviesaanvraag bij de ondernemingsraad ingediend. </para>
+      </listitem>
+      <listitem>
+        <para>Op 6 juli 2022 heeft de advocaat-generaal een onderzoek aangekondigd.</para>
+      </listitem>
+      <listitem>
+        <para>De accountant van Centric, RSM, die was aangesteld nadat EY zich eind 2020 al had teruggetrokken in verband met uitlatingen van [B] , heeft op 26 juli 2022 laten weten dat zij haar werkzaamheden alleen zou voortzetten als [B] op geen enkele wijze meer betrokken zou zijn bij het bestuur van de vennootschap. </para>
+      </listitem>
+      <listitem>
+        <para>Op 26 september 2022 heeft de ondernemingsraad negatief geadviseerd over de benoeming van [C] tot CEO. </para>
+      </listitem>
+      <listitem>
+        <para>Diezelfde dag heeft de advocaat-generaal haar bezwaren tegen het beleid en de gang van zaken kenbaar gemaakt en een voorstel gedaan voor een oplossing die bestaat in het toekennen van het enquêterecht aan de ondernemingsraad en het versterken van de organisatie van de ondernemingsraad.</para>
+      </listitem>
+      <listitem>
+        <para>Op 17 oktober 2022 heeft de advocaat van [B] aangekondigd dat hij voornemens is om zichzelf opnieuw te benoemen als niet uitvoerende bestuurder en voorzitter van de raad van bestuur van Centric Holding.</para>
+      </listitem>
+      <listitem>
+        <para>Op 19 oktober 2022 heeft [B] zichzelf benoemd tot niet uitvoerende bestuurder van Centric Holding en voorzitter van de raad van bestuur, waarmee hij een doorslaggevende stem heeft in het bestuur. [H] en [G] zijn diezelfde dag teruggetreden als niet uitvoerende bestuurders. Het bestuur van Centric bestond daarmee op dat moment uit de niet uitvoerende bestuurders [C] en [B] , waarbij [B] als voorzitter een doorslaggevende stem heeft.  </para>
+      </listitem>
+      <listitem>
+        <para>Op 20 oktober 2022 heeft de advocaat-generaal een ultimatum gesteld: als [B] niet terugtreedt als niet uitvoerende bestuurder van Centric Holding wordt op maandag 24 oktober 2022 een enquêteverzoek ingediend. </para>
+      </listitem>
+      <listitem>
+        <para>Bij brief van 23 oktober 2022 heeft [B] aan de advocaat-generaal geschreven dat en waarom hij niet zal terugtreden als bestuurder.</para>
+      </listitem>
+      <listitem>
+        <para>Op 24 oktober 2022 heeft de advocaat-generaal het onderhavig enquêteverzoek ingediend. </para>
+      </listitem>
+      <listitem>
+        <para>
+          [B] heeft namens Centric de advocaat van Centric verboden om zich namens de vennootschappen te stellen in de enquêteprocedure met als gevolg dat Centric in deze procedure niet vertegenwoordigd is.</para>
+      </listitem>
+      <listitem>
+        <para>Bij verweerschrift van 1 november 2022 heeft [C] zich achter de verzoeken van de advocaat-generaal geschaard. Op 2 november 2022 is hij door [B] namens het niet uitvoerende bestuur geschorst. </para>
+      </listitem>
+    </itemizedlist>
+    <para />
+    <parablock>
+      <para>Uit deze gang van zaken blijkt dat het bestuur van Centric niet in staat is gebleken om voldoende zelfstandig en onafhankelijk te opereren en dat daarbij het belang van Centric en de door haar gedreven onderneming onvoldoende gescheiden wordt gehouden van de privé belangen van [B] . Dit heeft geleid tot grote onrust en onvrede onder het personeel, de klanten en de zakelijk dienstverleners van Centric. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De stand van zaken is nu zo dat het bestuur van Centric Holding uitsluitend nog bestaat uit [B] . [B] lijkt echter niet in staat om het belang van Centric gescheiden te houden van zijn privé belangen en zijn conflict met [D] . De inhoud en de toon van de brieven van [B] aan de advocaat-generaal en de Ondernemingskamer van 23 oktober 2022 en 26 oktober 2022 geven aanleiding te twijfelen aan het vermogen van [B] om rationele beslissingen te nemen in het belang van de onderneming van Centric en roepen de vraag op of hij voldoende in staat is om leiding te geven aan een onderneming met de aard en omvang van Centric. Dit levert voorshands een gegronde reden op om te twijfelen aan een juist beleid en juiste gang van zaken bij Centric.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>De ondernemingsraad en [C] steunen het verzoek tot schorsing van [B] als bestuurder. [H] en [G] menen dat het niet in het belang is van Centric dat [B] terugkeert als bestuurder. Ondertussen heeft de accountant van de vennootschap zich teruggetrokken; verzekeraar Zurich heeft de cyber security polis opgezegd. [B] heeft verhinderd dat Centric in deze procedure fatsoenlijk vertegenwoordigd is.  </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Onder meer ASML en DNB hebben het contract met Centric niet verlengd of opgezegd. Belangrijke klanten waaronder Arbo Unie, PGGM en Bank Nederlandse gemeenten overwegen de relatie met Centric te beëindigen. Er is grote onrust onder het personeel dat dreigt naar elders te vertrekken. Een deel van het personeel is al vertrokken. De werving van nieuw personeel stokt. Centric kampt hierdoor met hoge kosten voor de noodzakelijke inhuur van mensen om vertrekkend personeel op te vangen. De Nederlandse activiteiten van Centric zijn als gevolg daarvan inmiddels verlieslatend. Dit alles vormt een directe en acute bedreiging voor de continuïteit van de onderneming. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Het voorgaande levert naar voorshands oordeel van de Ondernemingskamer een gegronde reden op om te twijfelen aan een juist beleid en een juiste gang van zaken van Centric. Bovendien zijn er zwaarwegende redenen zijn die maken dat de toestand van de vennootschappen het treffen van de gevraagde onmiddellijke voorzieningen vereist. </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Dit leidt tot de volgende beslissing.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>schorst, bij wijze van onmiddellijke voorziening en vooralsnog voor de duur van de procedure, met onmiddellijke ingang [B] als bestuurder van Centric Holding B.V.; </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>benoemt bij wijze van onmiddellijke voorziening met onmiddellijke ingang en vooralsnog voor de duur van de procedure een nader aan te wijzen en aan partijen bekend te maken persoon tot uitvoerende bestuurder van Centric Holding B.V. en bepaalt dat deze bestuurder zelfstandig bevoegd is Centric Holding B.V. te vertegenwoordigen;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>en benoemt een nader aan te wijzen en aan partijen bekend te maken persoon tot niet uitvoerende bestuurder van Centric Holding B.V. tevens voorzitter van de raad van bestuur met beslissende stem;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>bepaalt vooralsnog voor de duur van het geding dat de door [A] gehouden aandelen in Centric Holding B.V. met uitzondering van één aandeel met onmiddellijke ingang ten titel van beheer zijn overgedragen aan een nader aan te wijzen en aan partijen bekend te maken persoon;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>bepaalt dat het salaris en de kosten van de bestuurders en van de beheerder van aandelen voor rekening komen van Centric Holding B.V.;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>schorst bij wijze van onmiddellijke voorziening voor de duur van de procedure het besluit van het niet uitvoerende bestuur van Centric Holding van 2 november 2022 tot schorsing van [C] als niet uitvoerende bestuurder van Centric Holding B.V.;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>bepaalt dat het verzoek voor het overige zal worden behandeld op een nader te bepalen datum.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>De voorzitter sluit de behandeling ter terechtzitting.</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>Waarvan proces-verbaal,</para>
+    </parablock>
+    <para />
+    <para />
+    <para />
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>
