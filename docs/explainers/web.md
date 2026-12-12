@@ -1,0 +1,95 @@
+# Explainer: web (the website for the chat)
+
+_The website where works council members ask questions about the WOR, read the answer with its
+sources, keep several conversations and ask follow-ups. It replaces the prototype
+(`services/web/prototype`) at the same address._
+
+## Why it exists
+The chat itself (`chat-worker`) only answers programs. People need a page with a question box, the
+answer with clickable sources, and the disclaimer. The prototype showed which parts that page needs
+(`services/web/COMPONENTS.md`); this is the same page built from those parts, with tests, and usable
+on a phone.
+
+## At a glance
+- **Runs:** in the visitor's browser. The files are served by the Cloudflare Worker `chat` at
+  `https://chat.raadbijmedezeggenschap.workers.dev`. Locally: `npm run dev` in `services/web`
+  (`http://localhost:5173`).
+- **Reads:** nothing on the server. In the browser it calls the chat (`POST /api/chat` and
+  `GET /api/limits`, `docs/contracts/chat-api.md` 0.3).
+- **Produces:** nothing on the server. Conversations are saved in the visitor's own browser.
+- **Code:** `services/web/src/`: `components/` (one file per part of the page), `lib/` (talking to
+  the chat, saving conversations, reading answer text), `theme.ts` (fonts and colours).
+- **Tests:** `services/web/test/` (`npm test`).
+- **Deploy:** `docs/workflows/deploy-web.md`.
+
+## Step by step
+
+### 1. Show the page
+The browser loads the page and its fonts from the Worker. The fonts (Fira Sans for text, IBM Plex
+Mono for citations) come from the site itself, so the browser makes no requests to Google or other
+font services. Light or dark is what the visitor chose last; on a first visit it follows the
+computer's own setting. On a narrow screen (a phone) the list of conversations is hidden behind the
+☰ button in the header.
+
+### 2. Open the saved conversations
+Earlier conversations are read from the browser's own storage (`localStorage`) and listed newest
+first. Conversations asked on the prototype are carried over. They never leave the visitor's
+computer, except as described in step 4. Each one can be deleted (✕), after a confirmation that
+names it.
+
+### 3. Show how many questions are left
+The page asks the chat how many questions this visitor and the whole site have used today
+(`GET /api/limits`, which does not count as a question) and shows it under the question box:
+"Nog 17 van 20 vragen vandaag". "Hoeveel kan ik vragen?" explains the limits, including that
+everyone on one office network shares the count. After every answer the numbers are updated.
+
+### 4. Ask a question
+The visitor types a question (3 to 1,000 characters; a counter appears near the end) or clicks an
+example. The page sends it to the chat. If the conversation already has answers, it also sends the
+last three questions with their answers, so the chat can understand a follow-up such as "en als de
+OR weigert?". A "not found" answer is sent as empty, because its fixed text says nothing about the
+subject.
+
+### 5. Show the answer
+The question appears as a speech bubble on the right; the answer stays full width on the left. The
+answer comes back as plain text with markers like `[S1]`. The page turns only those markers into
+links to the numbered sources below the answer; it never treats the answer as HTML. Clicking a
+marker jumps to its source. Each source links to the official text (wetten.overheid.nl or
+uitspraken.rechtspraak.nl) and says what it is (a law article, a ruling, …). When the chat rewrote a
+follow-up, the page shows how it understood it ("Begrepen als: …"). The disclaimer is shown under
+every answer and every error.
+
+The thread follows a new answer, unless the visitor has scrolled up to read. Screen readers hear a
+short announcement when an answer arrives.
+
+### 6. When it fails
+For the per-minute limit, a countdown shows when to try again. For a daily limit, the message says
+to come back tomorrow. For anything else (the chat unreachable or briefly unavailable) there is an
+"Opnieuw proberen" button that asks the same question again.
+
+### 7. Save
+The conversation, with the full answers, is saved in the browser again, so it can be read back
+later without asking the chat. If the browser's storage is full, the oldest conversations are not
+saved, and the page says how many.
+
+## What it deliberately does not do
+- It has no server code and no accounts: the Worker only hands out the files.
+- It does not send anything except the question and, for follow-ups, the last three turns.
+- It has no English interface yet (questions in English do work).
+
+## When something goes wrong
+- **"De chat is niet bereikbaar"**: the chat Worker is down, or the page's address is not in the
+  chat's `ALLOWED_ORIGINS` (`services/chat/worker/wrangler.jsonc`); see `docs/workflows/deploy-web.md`.
+- **"tijdelijk niet beschikbaar"**: usually Aura Free has paused; see `chat-worker.md`.
+- **Conversations gone**: they live in one browser on one computer; clearing site data deletes them.
+
+## Terms
+| Term | Meaning |
+|---|---|
+| Base Web | Uber's library of ready-made page parts (buttons, text boxes, banners) for React |
+| React | A way of building web pages out of reusable parts (components) |
+| `localStorage` | Storage inside the browser, per website; nothing is sent anywhere |
+| Static assets | Files served as they are (the page, scripts, fonts), without code running on the server |
+
+## Keep this up to date
+Update this file in the same commit as any change to the steps above.

@@ -21,4 +21,5 @@ How it differs from the other docs:
 | [`wor-graph.md`](wor-graph.md) | The program that builds the knowledge graph and loads it into Neo4j |
 | [`chat-index.md`](chat-index.md) | The program that builds the chat's search index (embeddings in Vectorize) |
 | [`chat-worker.md`](chat-worker.md) | The service that answers chat questions from the law and rulings, with citations |
-| [`web-prototype.md`](web-prototype.md) | The first website for the chat: ask questions, keep conversations, follow-ups |
+| [`web.md`](web.md) | The website for the chat: ask questions, keep conversations, follow-ups, see what's left today |
+| [`web-prototype.md`](web-prototype.md) | The first website for the chat (replaced by `web.md`, kept for reference) |

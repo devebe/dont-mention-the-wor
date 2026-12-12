@@ -2,7 +2,8 @@
 
 _A one-page website where you can ask the chat questions, keep several conversations and ask
 follow-ups. It is a prototype: built to try the look (Base Web, Fira Sans) and to find out which
-parts the real site needs, not to be the final site._
+parts the real site needs, not to be the final site. **Replaced** by the site in `services/web`
+(`web.md`), which now runs at its address; the prototype is kept for reference._
 
 ## Why it exists
 The chat itself (`chat-worker`) only answers programs. People need a page with a question box, the

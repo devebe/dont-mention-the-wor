@@ -1,6 +1,7 @@
 # Workflow: deploy-web-prototype
 
-_Deploy the web prototype (`services/web/prototype`) to Cloudflare, or run it locally._
+_Superseded by `deploy-web.md`: the site (`services/web`) now runs at this address. The prototype uses the
+same Worker name, so deploying it would replace the site; only run it locally._
 
 - Owner: _(fill in)_
 - Trigger: by hand, after a change to `services/web/prototype/`

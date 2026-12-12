@@ -1,5 +1,7 @@
 # Components distilled from the prototype
 
+_Kept as written for the prototype. The site's current list is `../COMPONENTS.md`._
+
 _The prototype (`src/App.tsx`) is one file on purpose. This is the list of React components the real
 site (`services/web`, ADR 0010) should have, one per section of the page, with the behaviour each
 owns. "Prototype today" notes what the prototype does now and what it gets wrong._
