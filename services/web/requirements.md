@@ -1,7 +1,7 @@
 # Web front end: requirements and lessons from the test page
 
 _Written 2026-12-12, after a throwaway test page (plain HTML, served on `localhost:5173`) was used to
-try the deployed chat Worker. Contract: `docs/contracts/chat-api.md` (0.2)._
+try the deployed chat Worker. Contract: `docs/contracts/chat-api.md` (0.3)._
 
 ## Must have (from the project rules and the contract)
 - **Disclaimer with every answer and every error**, as the API returns it (`disclaimer`). Never
@@ -12,6 +12,8 @@ try the deployed chat Worker. Contract: `docs/contracts/chat-api.md` (0.2)._
   a ruling look different.
 - **"Not found" looks different from an answer.** `grounded: false` is a normal 200 response with a
   fixed text; show it as such (the test page used a "not found in sources" label).
+- **Show what is left today** (`limits`, chat-api 0.3), and explain that one network (an office)
+  counts as one visitor, so colleagues share the daily questions.
 - **Errors by `code`**, not by HTTP status alone: `rate_limited` (wait `Retry-After` seconds),
   `daily_limit` and `capacity_reached` ("try again tomorrow"), `unavailable` / `internal` (retry later).
 - **No HTML from the API is ever rendered.** Build the answer from text nodes; split on the markers

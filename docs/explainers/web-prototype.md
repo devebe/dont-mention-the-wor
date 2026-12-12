@@ -31,6 +31,12 @@ Google or other font services. Light or dark is remembered from the last visit.
 Earlier conversations are read from the browser's own storage (`localStorage`) and listed on the
 left, newest first. They never leave the visitor's computer, except as described in step 3.
 
+### 2b. Show how many questions are left
+The page asks the chat how many questions this visitor and the whole site have used today
+(`GET /api/limits`, which does not count as a question) and shows it under the question box:
+"Nog 17 van 20 vragen vandaag". "Hoeveel kan ik vragen?" explains the limits, including that
+everyone on one office network shares the count. After every answer the numbers are updated.
+
 ### 3. Ask a question
 When the visitor sends a question, the page sends it to the chat. If the conversation already has
 answers, it also sends the last three questions with their answers, so the chat can understand a
@@ -42,7 +48,9 @@ The answer comes back as plain text with markers like `[S1]`. The page turns onl
 links to the numbered sources below the answer; it never treats the answer as HTML. Each source
 links to the official text (wetten.overheid.nl or uitspraken.rechtspraak.nl). When the chat
 rewrote a follow-up, the page shows how it understood it ("Begrepen als: …"). The disclaimer is shown
-under every answer and every error.
+under every answer and every error. Questions appear as speech bubbles on the right; answers stay
+full width on the left. When a question failed because of the per-minute limit, a countdown shows
+when to try again, with a button to retry.
 
 ### 5. Save
 The conversation, with the full answers, is saved in the browser again, so it can be read back

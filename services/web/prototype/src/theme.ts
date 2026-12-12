@@ -18,3 +18,8 @@ function withFonts(typography: Typography): Typography {
 
 export const lightTheme = createLightTheme({ typography: withFonts(LightTheme.typography) });
 export const darkTheme = createDarkTheme({ typography: withFonts(DarkTheme.typography) });
+
+/** Background of the question bubble. Light: a pale blue under dark text; dark: a muted navy under
+ * light text (both well above WCAG AA contrast). */
+export const QUESTION_BUBBLE = { light: "#E7F0FD", dark: "#1C3150" };
+export const isDark = (theme: { name?: string }) => theme.name?.startsWith("dark") ?? false;

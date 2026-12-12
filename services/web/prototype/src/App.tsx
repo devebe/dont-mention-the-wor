@@ -8,8 +8,8 @@ import { Navigation } from "baseui/side-navigation";
 import { Switch } from "baseui/switch";
 import { Tag, KIND as TAG_KIND } from "baseui/tag";
 import { Textarea } from "baseui/textarea";
-import { PLEX_MONO } from "./theme";
-import { HeadingSmall, HeadingXSmall, LabelMedium, LabelSmall, ParagraphMedium, ParagraphSmall } from "baseui/typography";
+import { isDark, PLEX_MONO, QUESTION_BUBBLE } from "./theme";
+import { HeadingSmall, HeadingXSmall, LabelSmall, ParagraphMedium, ParagraphSmall } from "baseui/typography";
 
 // The deployed chat; override with VITE_CHAT_ENDPOINT (e.g. a local `npm run dev` of the chat Worker).
 const ENDPOINT = import.meta.env.VITE_CHAT_ENDPOINT ?? "https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat";
@@ -25,10 +25,19 @@ const KIND_LABEL: Record<string, string> = {
 };
 
 interface Source { ref: string; node_id: string; kind: string; citation: string; url: string | null; excerpt: string }
+/** Today's usage, as the chat reports it (chat-api 0.3 `limits`). */
+interface Limits {
+  visitor: { used: number; limit: number };
+  site: { used: number; limit: number };
+  per_minute: number;
+  resets_at: string;
+}
 interface Response {
   answer?: string; grounded?: boolean; sources?: Source[]; disclaimer?: string; model?: string; search_question?: string;
+  truncated?: boolean; limits?: Limits;
   error?: { code: string; message: string }; status: number; retryAfter?: string | null; seconds?: string;
 }
+const LIMITS_ENDPOINT = ENDPOINT.replace(/\/api\/chat$/, "/api/limits");
 interface Turn { id: string; question: string; at: string; response: Response | null }
 interface Conversation { id: string; title: string; turns: Turn[] }
 
@@ -42,6 +51,16 @@ export function App({ dark, onDarkChange }: { dark: boolean; onDarkChange: (dark
   const [currentId, setCurrentId] = useState<string | null>(conversations[0]?.id ?? null);
   const [question, setQuestion] = useState("");
   const [busy, setBusy] = useState(false);
+  const [limits, setLimits] = useState<Limits | null>(null);
+
+  // Show today's counts before the first question (does not count as one). An older chat without
+  // /api/limits simply leaves the meter hidden.
+  useEffect(() => {
+    fetch(LIMITS_ENDPOINT)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => data?.limits && setLimits(data.limits))
+      .catch(() => {});
+  }, []);
   const thread = useRef<HTMLDivElement>(null);
 
   useEffect(() => localStorage.setItem(KEY, JSON.stringify(conversations)), [conversations]);
@@ -92,6 +111,7 @@ export function App({ dark, onDarkChange }: { dark: boolean; onDarkChange: (dark
     } catch (err) {
       response = { error: { code: "network", message: `De chat is niet bereikbaar: ${(err as Error).message}` }, status: 0 };
     }
+    if (response.limits) setLimits(response.limits);
     update({ ...conv, turns: conv.turns.map((t) => (t.id === turn.id ? { ...t, response } : t)) });
     setBusy(false);
   }
@@ -148,7 +168,7 @@ export function App({ dark, onDarkChange }: { dark: boolean; onDarkChange: (dark
                 </div>
               </>
             ) : (
-              current.turns.map((t) => <TurnView key={t.id} turn={t} />)
+              current.turns.map((t) => <TurnView key={t.id} turn={t} onRetry={busy ? undefined : () => void ask(t.question)} />)
             )}
           </div>
         </div>
@@ -168,6 +188,7 @@ export function App({ dark, onDarkChange }: { dark: boolean; onDarkChange: (dark
                 <Button type="submit" isLoading={busy}>Vraag stellen</Button>
               </div>
             </FormControl>
+            {limits && <UsageMeter limits={limits} />}
           </div>
         </form>
       </main>
@@ -175,22 +196,33 @@ export function App({ dark, onDarkChange }: { dark: boolean; onDarkChange: (dark
   );
 }
 
-function TurnView({ turn }: { turn: Turn }) {
+function TurnView({ turn, onRetry }: { turn: Turn; onRetry?: () => void }) {
   const [css, theme] = useStyletron();
   const r = turn.response;
   const section = css({ marginBottom: theme.sizing.scale1000 });
   return (
     <section className={section}>
-      <LabelMedium marginBottom="scale200" overrides={{ Block: { style: { fontWeight: 600, fontSize: "18px" } } }}>{turn.question}</LabelMedium>
-      {r?.search_question && r.search_question !== turn.question && (
-        <ParagraphSmall margin="0" color={theme.colors.contentTertiary}>Begrepen als: {r.search_question}</ParagraphSmall>
-      )}
+      {/* The question: a speech bubble on the right; the answer below stays full width on the left. */}
+      <div className={css({ display: "flex", flexDirection: "column", alignItems: "flex-end", marginBottom: theme.sizing.scale500 })}>
+        <h3 className={css({
+          ...theme.typography.ParagraphMedium,
+          margin: 0,
+          padding: "8px 12px",
+          borderRadius: "16px 16px 0 16px", // all corners round except bottom right: the bubble's tail
+          backgroundColor: isDark(theme) ? QUESTION_BUBBLE.dark : QUESTION_BUBBLE.light,
+          color: theme.colors.contentPrimary,
+          maxWidth: "80%",
+          whiteSpace: "pre-wrap",
+          overflowWrap: "anywhere",
+        })}>{turn.question}</h3>
+        {r?.search_question && r.search_question !== turn.question && (
+          <ParagraphSmall margin="4px 0 0" color={theme.colors.contentTertiary}>Begrepen als: {r.search_question}</ParagraphSmall>
+        )}
+      </div>
       {!r ? (
         <ParagraphSmall color={theme.colors.contentTertiary}>Bezig met zoeken en antwoorden…</ParagraphSmall>
       ) : r.error ? (
-        <Banner kind={BANNER_KIND.negative} hierarchy={HIERARCHY.low}>
-          {r.error.message}{r.retryAfter ? ` (opnieuw over ${r.retryAfter} s)` : ""}
-        </Banner>
+        <ErrorNotice response={r} onRetry={onRetry} />
       ) : (
         <>
           <Tag closeable={false} kind={r.grounded ? TAG_KIND.green : TAG_KIND.yellow}>
@@ -237,4 +269,55 @@ function withRefs(text: string, id: string): ReactNode[] {
 function Citation({ children }: { children: ReactNode }) {
   const [css] = useStyletron();
   return <span className={css({ fontFamily: PLEX_MONO, fontWeight: 500 })}>{children}</span>;
+}
+
+/** How many questions are left today, and the rules behind it (chat-api `limits`). */
+function UsageMeter({ limits }: { limits: Limits }) {
+  const [css, theme] = useStyletron();
+  const left = Math.max(0, limits.visitor.limit - limits.visitor.used);
+  const siteLeft = Math.max(0, limits.site.limit - limits.site.used);
+  const low = left <= 3 || siteLeft <= 5;
+  const resets = new Date(limits.resets_at).toLocaleTimeString("nl-NL", { hour: "2-digit", minute: "2-digit" });
+  return (
+    <div className={css({ marginTop: theme.sizing.scale300 })}>
+      <ParagraphSmall margin="0" color={low ? theme.colors.contentWarning : theme.colors.contentSecondary}>
+        {left === 0
+          ? `U heeft vandaag geen vragen meer over. Om ${resets} kunt u weer vragen stellen.`
+          : `Nog ${left} van ${limits.visitor.limit} vragen vandaag.`}
+        {siteLeft <= 10 && left > 0 ? ` De hele site heeft vandaag nog ${siteLeft} vragen.` : ""}
+      </ParagraphSmall>
+      <details className={css({ ...theme.typography.ParagraphXSmall, color: theme.colors.contentTertiary, marginTop: theme.sizing.scale100 })}>
+        <summary className={css({ cursor: "pointer" })}>Hoeveel kan ik vragen?</summary>
+        Maximaal {limits.per_minute} vragen per minuut en {limits.visitor.limit} per dag, en {limits.site.limit} per
+        dag voor de hele site, zodat de gratis rekenruimte niet opraakt. Iedereen op hetzelfde netwerk (bijvoorbeeld
+        op kantoor) deelt deze {limits.visitor.limit} vragen. De tellers beginnen om {resets} opnieuw. Vragen waar
+        niets over gevonden wordt, tellen ook mee.
+      </details>
+    </div>
+  );
+}
+
+/** A failed question: the message, a countdown when the chat says when to retry, and a retry button. */
+function ErrorNotice({ response, onRetry }: { response: Response; onRetry?: () => void }) {
+  const [css, theme] = useStyletron();
+  const code = response.error?.code ?? "internal";
+  const wait = code === "rate_limited" ? Number(response.retryAfter) || 60 : 0;
+  const [left, setLeft] = useState(wait);
+  useEffect(() => {
+    if (left <= 0) return;
+    const timer = setTimeout(() => setLeft((s) => s - 1), 1000);
+    return () => clearTimeout(timer);
+  }, [left]);
+  const tomorrow = code === "daily_limit" || code === "capacity_reached";
+  return (
+    <Banner kind={BANNER_KIND.negative} hierarchy={HIERARCHY.low}>
+      {response.error?.message}
+      {left > 0 && ` Nog ${left} s.`}
+      {!tomorrow && onRetry && (
+        <div className={css({ marginTop: theme.sizing.scale300 })}>
+          <Button size={SIZE.mini} kind={BUTTON_KIND.secondary} disabled={left > 0} onClick={onRetry}>Opnieuw proberen</Button>
+        </div>
+      )}
+    </Banner>
+  );
 }
