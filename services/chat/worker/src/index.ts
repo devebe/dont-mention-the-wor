@@ -1,7 +1,7 @@
 import { answerQuestion, notGrounded } from "./answer";
 import { standaloneQuestion } from "./followup";
 import { detectLang, TEXTS } from "./lang";
-import { enforceLimits } from "./limits";
+import { currentLimits, enforceLimits } from "./limits";
 import { retrieve } from "./retrieve";
 import { ChatError, type ChatResponse, type Env, type Lang, type Turn } from "./types";
 
@@ -15,6 +15,14 @@ export default {
     let lang: Lang = "nl";
 
     try {
+      if (url.pathname === "/api/limits") {
+        // Today's counts without counting anything, so the page can show them before a question.
+        const asked = url.searchParams.get("lang");
+        if (asked === "en" || asked === "nl") lang = asked;
+        if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+        if (request.method !== "GET") throw new ChatError("method_not_allowed", 405, "use GET");
+        return json({ limits: await currentLimits(env, request), disclaimer: TEXTS[lang].disclaimer }, 200, cors);
+      }
       if (url.pathname !== "/api/chat") throw new ChatError("not_found", 404, "not found");
       if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
       if (request.method !== "POST") throw new ChatError("method_not_allowed", 405, "use POST");
@@ -22,19 +30,20 @@ export default {
       const body = await parseRequest(request);
       lang = body.lang ?? detectLang(body.question, body.history.at(-1)?.question);
 
-      await enforceLimits(env, request);
+      const limits = await enforceLimits(env, request);
       // A follow-up is first rewritten to stand on its own; from here on only that question counts.
       const searchQuestion = await standaloneQuestion(env, body.question, body.history);
       const hits = await retrieve(env, searchQuestion);
       const result = hits.length ? await answerQuestion(env, searchQuestion, lang, hits) : notGrounded(env, lang);
-      const response: ChatResponse = { ...result, search_question: searchQuestion };
+      const response: ChatResponse = { ...result, search_question: searchQuestion, limits };
       return json(response, 200, cors);
     } catch (error) {
       const known = error instanceof ChatError ? error : new ChatError("internal", 500, String(error));
       if (!(error instanceof ChatError)) console.error("unexpected error", error);
       const headers = { ...cors, ...(known.retryAfter ? { "Retry-After": String(known.retryAfter) } : {}) };
       const t = TEXTS[lang];
-      return json({ error: { code: known.code, message: t.errors[known.code] }, disclaimer: t.disclaimer }, known.status, headers);
+      const body = { error: { code: known.code, message: t.errors[known.code] }, disclaimer: t.disclaimer };
+      return json(known.limits ? { ...body, limits: known.limits } : body, known.status, headers);
     }
   },
 } satisfies ExportedHandler<Env>;
@@ -78,7 +87,7 @@ function corsHeaders(request: Request, env: Env): Record<string, string> {
   if (!origin || !allowed.includes(origin)) return {};
   return {
     "Access-Control-Allow-Origin": origin,
-    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
     "Access-Control-Expose-Headers": "Retry-After",
     "Access-Control-Max-Age": "86400",

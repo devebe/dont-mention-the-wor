@@ -15,6 +15,7 @@ export interface Env {
   NEIGHBOURS_PER_HIT: string;
   DAILY_LIMIT_PER_VISITOR: string;
   DAILY_LIMIT_TOTAL: string;
+  PER_MINUTE_LIMIT: string; // informational: must equal ratelimits[0].simple.limit in wrangler.jsonc
   ALLOWED_ORIGINS: string;
 
   // secrets
@@ -84,11 +85,21 @@ export interface ChatAnswer {
   disclaimer: string;
   lang: Lang;
   model: string;
+  truncated: boolean;
 }
 
-/** What the endpoint returns on 200: the answer plus the question as it was understood. */
+/** Today's usage as reported to the user (chat-api `limits`). */
+export interface Limits {
+  visitor: { used: number; limit: number };
+  site: { used: number; limit: number };
+  per_minute: number;
+  resets_at: string;
+}
+
+/** What the endpoint returns on 200: the answer, the question as understood, today's usage. */
 export interface ChatResponse extends ChatAnswer {
   search_question: string;
+  limits: Limits;
 }
 
 export type ErrorCode =
@@ -107,6 +118,7 @@ export class ChatError extends Error {
     readonly status: number,
     message: string,
     readonly retryAfter?: number,
+    readonly limits?: Limits,
   ) {
     super(message);
   }

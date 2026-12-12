@@ -1,11 +1,11 @@
 import Ajv2020 from "ajv/dist/2020";
 import { afterEach, describe, expect, it } from "vitest";
 import schema from "../../../../docs/contracts/schemas/chat-api.schema.json";
-import { checkAnswer } from "../src/answer";
+import { checkAnswer, lastCompleteSentence, wasCutOff } from "../src/answer";
 import { buildContext, citationFor, urlFor } from "../src/context";
 import { cleanRewrite, rewriteMessage } from "../src/followup";
 import { detectLang, TEXTS } from "../src/lang";
-import { secondsUntilNextUtcDay, UsageCounter, visitorId } from "../src/limits";
+import { nextUtcMidnight, secondsUntilNextUtcDay, UsageCounter, visitorId } from "../src/limits";
 import { NO_ANSWER } from "../src/prompt";
 import worker from "../src/index";
 import { ask, fakeEnv, NODES } from "./fakes";
@@ -13,11 +13,13 @@ import { ask, fakeEnv, NODES } from "./fakes";
 // Contract test: every response must match docs/contracts/schemas/chat-api.schema.json.
 const ajv = new Ajv2020({ allErrors: true });
 ajv.addSchema(schema);
-const validAnswer = ajv.getSchema("chat-api/0.2#/$defs/answer")!;
-const validError = ajv.getSchema("chat-api/0.2#/$defs/error")!;
-const validRequest = ajv.getSchema("chat-api/0.2#/$defs/request")!;
+const validAnswer = ajv.getSchema("chat-api/0.3#/$defs/answer")!;
+const validError = ajv.getSchema("chat-api/0.3#/$defs/error")!;
+const validRequest = ajv.getSchema("chat-api/0.3#/$defs/request")!;
+const validLimits = ajv.getSchema("chat-api/0.3#/$defs/limitsResponse")!;
 // checkAnswer builds the answer; the endpoint adds search_question.
-const asResponse = (answer: object) => ({ ...answer, search_question: "Wat is art. 27?" });
+const LIMITS = { visitor: { used: 1, limit: 20 }, site: { used: 1, limit: 60 }, per_minute: 4, resets_at: "2026-12-13T00:00:00Z" };
+const asResponse = (answer: object) => ({ ...answer, search_question: "Wat is art. 27?", limits: LIMITS });
 
 let restore = () => {};
 afterEach(() => restore());
@@ -111,6 +113,36 @@ describe("checkAnswer", () => {
     const result = checkAnswer(raw, entries, env, "en");
     expect(result).toMatchObject({ grounded: false, sources: [], answer: TEXTS.en.noAnswer });
     expect(validAnswer(asResponse(result))).toBe(true);
+  });
+});
+
+describe("answers that hit the length limit", () => {
+  it.each([
+    ["Eerste zin [S1]. Tweede zin die halverwege stop", "Eerste zin [S1]."],
+    ["- punt een [S1]\n- punt twee [S2]\n- punt dr", "- punt een [S1]\n- punt twee [S2]"],
+    ["Zonder einde", ""],
+  ])("cuts %j back to %j", (raw, expected) => {
+    expect(lastCompleteSentence(raw)).toBe(expected);
+  });
+
+  it("uses the reported token count, else the text's ending", () => {
+    expect(wasCutOff("Klaar [S1].", 1000, 1000)).toBe(true);
+    expect(wasCutOff("Halverwege", 400, 1000)).toBe(false);
+    expect(wasCutOff("Halverwege de zin", undefined, 1000)).toBe(true);
+    expect(wasCutOff("Netjes af [S1].", undefined, 1000)).toBe(false);
+  });
+
+  it("ends a cut-off answer at its last sentence and says it was shortened", async () => {
+    const { data } = await run({ modelAnswer: "Instemming is nodig [S1]. De ondernemer moet daarna nog", usage: { completion_tokens: 1000 } });
+    expect(validAnswer(data)).toBe(true);
+    expect(data).toMatchObject({ grounded: true, truncated: true });
+    expect(data.answer).toBe(`Instemming is nodig [S1].\n\n${TEXTS.nl.truncatedNote}`);
+  });
+
+  it("is not shortened when the model finished", async () => {
+    const { data } = await run({ usage: { completion_tokens: 120 } });
+    expect(data.truncated).toBe(false);
+    expect(data.answer).not.toContain(TEXTS.nl.truncatedNote);
   });
 });
 
@@ -263,16 +295,52 @@ describe("limits", () => {
       deleteAll: async () => store.clear(),
     };
     const counter = new UsageCounter({ storage } as never, {} as never);
-    expect(await counter.take("2026-12-11", 2)).toBe(true);
-    expect(await counter.take("2026-12-11", 2)).toBe(true);
-    expect(await counter.take("2026-12-11", 2)).toBe(false);
-    expect(await counter.take("2026-12-12", 2)).toBe(true); // new day
+    expect(await counter.take("2026-12-11", 2)).toEqual({ allowed: true, used: 1 });
+    expect(await counter.take("2026-12-11", 2)).toEqual({ allowed: true, used: 2 });
+    expect(await counter.take("2026-12-11", 2)).toEqual({ allowed: false, used: 2 });
+    expect(await counter.peek("2026-12-11")).toBe(2); // peeking counts nothing
+    expect(await counter.peek("2026-12-12")).toBe(0);
+    expect(await counter.take("2026-12-12", 2)).toEqual({ allowed: true, used: 1 }); // new day
     await counter.alarm();
     expect(store.size).toBe(0);
   });
 
   it("knows how long until the next UTC day", () => {
     expect(secondsUntilNextUtcDay(new Date("2026-12-11T23:59:00Z"))).toBe(60);
+    expect(nextUtcMidnight(new Date("2026-12-11T23:59:00Z"))).toBe("2026-12-12T00:00:00Z");
+  });
+
+  it("reports today's usage with every answer", async () => {
+    const { data } = await run({ used: { visitor: 2, site: 10 } });
+    expect(validAnswer(data)).toBe(true);
+    expect(data.limits).toMatchObject({ visitor: { used: 3, limit: 20 }, site: { used: 11, limit: 60 }, per_minute: 4 });
+    expect(data.limits.resets_at).toMatch(/T00:00:00Z$/);
+  });
+
+  it.each([
+    [{ dailyOk: [false, true], used: { visitor: 20, site: 30 } }, "daily_limit", { visitor: { used: 20, limit: 20 }, site: { used: 30, limit: 60 } }],
+    [{ dailyOk: [true, false], used: { visitor: 5, site: 60 } }, "capacity_reached", { visitor: { used: 6, limit: 20 }, site: { used: 60, limit: 60 } }],
+  ])("carries limits on %j", async (options, code, expected) => {
+    const { data } = await run(options);
+    expect(data.error.code).toBe(code);
+    expect(validError(data)).toBe(true);
+    expect(data.limits).toMatchObject(expected);
+  });
+
+  it("GET /api/limits shows the counts without counting", async () => {
+    const fake = fakeEnv({ used: { visitor: 7, site: 40 } });
+    restore = fake.restore;
+    const get = () => worker.fetch(new Request("https://chat.example/api/limits?lang=en", { headers: { "CF-Connecting-IP": "203.0.113.9", Origin: "https://example.org" } }), fake.env);
+    const first = await get();
+    const data = (await first.json()) as any;
+    expect(first.status).toBe(200);
+    expect(validLimits(data)).toBe(true);
+    expect(data.limits).toMatchObject({ visitor: { used: 7 }, site: { used: 40 } });
+    expect(data.disclaimer).toBe(TEXTS.en.disclaimer);
+    expect(first.headers.get("Access-Control-Allow-Methods")).toContain("GET");
+    expect(((await (await get()).json()) as any).limits.visitor.used).toBe(7); // still 7
+    const post = await worker.fetch(new Request("https://chat.example/api/limits", { method: "POST" }), fake.env);
+    expect(post.status).toBe(405);
   });
 });
 

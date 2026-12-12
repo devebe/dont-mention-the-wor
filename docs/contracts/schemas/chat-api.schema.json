@@ -1,26 +1,49 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "chat-api/0.2",
-  "title": "chat-api 0.2 (see ../chat-api.md)",
+  "$id": "chat-api/0.3",
+  "title": "chat-api 0.3 (see ../chat-api.md)",
   "$defs": {
-    "lang": { "enum": ["nl", "en"] },
+    "lang": {
+      "enum": [
+        "nl",
+        "en"
+      ]
+    },
     "request": {
       "type": "object",
-      "required": ["question"],
+      "required": [
+        "question"
+      ],
       "additionalProperties": false,
       "properties": {
-        "question": { "type": "string", "minLength": 3, "maxLength": 1000 },
-        "lang": { "$ref": "#/$defs/lang" },
+        "question": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 1000
+        },
+        "lang": {
+          "$ref": "#/$defs/lang"
+        },
         "history": {
           "type": "array",
           "maxItems": 3,
           "items": {
             "type": "object",
-            "required": ["question", "answer"],
+            "required": [
+              "question",
+              "answer"
+            ],
             "additionalProperties": false,
             "properties": {
-              "question": { "type": "string", "minLength": 3, "maxLength": 1000 },
-              "answer": { "type": "string", "maxLength": 6000 }
+              "question": {
+                "type": "string",
+                "minLength": 3,
+                "maxLength": 1000
+              },
+              "answer": {
+                "type": "string",
+                "maxLength": 6000
+              }
             }
           }
         }
@@ -28,49 +51,208 @@
     },
     "source": {
       "type": "object",
-      "required": ["ref", "node_id", "kind", "citation", "url", "excerpt"],
+      "required": [
+        "ref",
+        "node_id",
+        "kind",
+        "citation",
+        "url",
+        "excerpt"
+      ],
       "additionalProperties": false,
       "properties": {
-        "ref": { "type": "string", "pattern": "^S[0-9]+$" },
-        "node_id": { "type": "string", "minLength": 1 },
-        "kind": { "type": "string", "minLength": 1 },
-        "citation": { "type": "string", "minLength": 1 },
-        "url": { "type": ["string", "null"] },
-        "excerpt": { "type": "string", "maxLength": 300 }
+        "ref": {
+          "type": "string",
+          "pattern": "^S[0-9]+$"
+        },
+        "node_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "citation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "excerpt": {
+          "type": "string",
+          "maxLength": 300
+        }
       }
     },
     "answer": {
       "type": "object",
-      "required": ["answer", "grounded", "sources", "disclaimer", "lang", "model", "search_question"],
+      "required": [
+        "answer",
+        "grounded",
+        "sources",
+        "disclaimer",
+        "lang",
+        "model",
+        "search_question",
+        "truncated",
+        "limits"
+      ],
       "additionalProperties": false,
       "properties": {
-        "answer": { "type": "string", "minLength": 1 },
-        "grounded": { "type": "boolean" },
-        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
-        "disclaimer": { "type": "string", "minLength": 1 },
-        "lang": { "$ref": "#/$defs/lang" },
-        "model": { "type": "string" },
-        "search_question": { "type": "string", "minLength": 3, "maxLength": 1000 }
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grounded": {
+          "type": "boolean"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "disclaimer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lang": {
+          "$ref": "#/$defs/lang"
+        },
+        "model": {
+          "type": "string"
+        },
+        "search_question": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 1000
+        },
+        "truncated": {
+          "type": "boolean"
+        },
+        "limits": {
+          "$ref": "#/$defs/limits"
+        }
       }
     },
     "error": {
       "type": "object",
-      "required": ["error", "disclaimer"],
+      "required": [
+        "error",
+        "disclaimer"
+      ],
       "additionalProperties": false,
       "properties": {
         "error": {
           "type": "object",
-          "required": ["code", "message"],
+          "required": [
+            "code",
+            "message"
+          ],
           "additionalProperties": false,
           "properties": {
             "code": {
-              "enum": ["invalid_request", "not_found", "method_not_allowed", "rate_limited",
-                       "daily_limit", "capacity_reached", "unavailable", "internal"]
+              "enum": [
+                "invalid_request",
+                "not_found",
+                "method_not_allowed",
+                "rate_limited",
+                "daily_limit",
+                "capacity_reached",
+                "unavailable",
+                "internal"
+              ]
             },
-            "message": { "type": "string" }
+            "message": {
+              "type": "string"
+            }
           }
         },
-        "disclaimer": { "type": "string", "minLength": 1 }
+        "disclaimer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limits": {
+          "$ref": "#/$defs/limits"
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "required": [
+        "visitor",
+        "site",
+        "per_minute",
+        "resets_at"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "visitor": {
+          "type": "object",
+          "required": [
+            "used",
+            "limit"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "used": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "site": {
+          "type": "object",
+          "required": [
+            "used",
+            "limit"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "used": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "per_minute": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "resets_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T00:00:00Z$"
+        }
+      }
+    },
+    "limitsResponse": {
+      "type": "object",
+      "required": [
+        "limits",
+        "disclaimer"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "limits": {
+          "$ref": "#/$defs/limits"
+        },
+        "disclaimer": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     }
   }

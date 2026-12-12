@@ -19,6 +19,8 @@ export interface FakeOptions {
   neo4jErrors?: { code: string; message: string }[];
   burstOk?: boolean;
   dailyOk?: boolean[]; // visitor, global
+  used?: { visitor: number; site: number }; // counts before this request
+  usage?: { completion_tokens?: number }; // what Workers AI reports for the answer
 }
 
 export interface Calls {
@@ -31,6 +33,8 @@ export interface Calls {
 export function fakeEnv(options: FakeOptions = {}): { env: Env; calls: Calls; restore: () => void } {
   const calls: Calls = { chat: [], rewrite: [], embedded: [], cypher: [] };
   const daily = [...(options.dailyOk ?? [true, true])];
+  const counts: Record<string, number> = { visitor: options.used?.visitor ?? 2, global: options.used?.site ?? 10 };
+  const which = (name: string) => (name === "global" ? "global" : "visitor");
 
   const AI = {
     run: async (model: string, input: Record<string, unknown>) => {
@@ -45,7 +49,7 @@ export function fakeEnv(options: FakeOptions = {}): { env: Env; calls: Calls; re
         return { response: options.rewrite ?? "Heeft de OR instemmingsrecht bij roosters als de OR weigert?" };
       }
       calls.chat.push(input as never);
-      return { response: options.modelAnswer ?? "Instemming is nodig voor werktijdenregelingen [S1]." };
+      return { response: options.modelAnswer ?? "Instemming is nodig voor werktijdenregelingen [S1].", usage: options.usage };
     },
   };
   const VECTORS = {
@@ -82,17 +86,25 @@ export function fakeEnv(options: FakeOptions = {}): { env: Env; calls: Calls; re
     BURST_LIMIT: { limit: async () => ({ success: options.burstOk ?? true }) },
     USAGE: {
       idFromName: (name: string) => name,
-      get: () => ({ take: async () => daily.shift() ?? true }),
+      get: (name: string) => ({
+        take: async () => {
+          const allowed = daily.shift() ?? true;
+          if (allowed) counts[which(name)]++;
+          return { allowed, used: counts[which(name)] };
+        },
+        peek: async () => counts[which(name)],
+      }),
     },
     CHAT_MODEL: "@cf/mistralai/mistral-small-3.1-24b-instruct",
     EMBEDDING_MODEL: "@cf/baai/bge-m3",
     TEMPERATURE: "0.1",
-    MAX_ANSWER_TOKENS: "700",
+    MAX_ANSWER_TOKENS: "1000",
     TOP_K: "8",
     MIN_SCORE: "0.45",
     NEIGHBOURS_PER_HIT: "4",
     DAILY_LIMIT_PER_VISITOR: "20",
     DAILY_LIMIT_TOTAL: "60",
+    PER_MINUTE_LIMIT: "4",
     NEO4J_DATABASE: "neo4j",
     ALLOWED_ORIGINS: "https://example.org",
     NEO4J_QUERY_URL: "https://abcd.databases.neo4j.io/",

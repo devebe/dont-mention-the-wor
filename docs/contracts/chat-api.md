@@ -1,6 +1,6 @@
 # Contract: chat-api
 
-- Version: 0.2 (draft)
+- Version: 0.3 (draft)
 - Producer: `services/chat/worker` (Cloudflare Worker)
 - Consumer: `services/web`
 - Schema: `schemas/chat-api.schema.json`
@@ -43,7 +43,14 @@ answer, and are never a source: a claim must still cite this answer's own `sourc
   "disclaimer": "Dit antwoord is automatisch gegenereerd uit openbare bronnen ...",
   "lang": "nl",
   "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-  "search_question": "Wanneer heeft de ondernemingsraad instemmingsrecht?"
+  "search_question": "Wanneer heeft de ondernemingsraad instemmingsrecht?",
+  "truncated": false,
+  "limits": {
+    "visitor": { "used": 3, "limit": 20 },
+    "site": { "used": 15, "limit": 60 },
+    "per_minute": 4,
+    "resets_at": "2026-12-13T00:00:00Z"
+  }
 }
 ```
 
@@ -60,16 +67,35 @@ answer, and are never a source: a claim must still cite this answer's own `sourc
 | `disclaimer` | **Always present.** The web shows it with every answer. |
 | `lang` | Language of `disclaimer` and fixed texts. |
 | `model` | Model that wrote the answer (for traceability). |
+| `truncated` | `true` if the answer hit the length limit: it then ends at the last complete sentence, followed by a fixed note that it was shortened (in `lang`). |
+| `limits` | How much of today's allowance is used, after this question (see "Limits" below). |
 | `search_question` | The question as the chat understood, searched and answered it. Equal to `question` (trimmed) when there is no `history`; otherwise the follow-up rewritten to stand on its own, in the language of `question`. The web may show it ("understood as: …") so users can see how a follow-up was read. |
+
+### Limits
+`limits` tells the user how many questions are left today. Shape:
+
+| Field | Meaning |
+|---|---|
+| `visitor.used` / `visitor.limit` | Questions counted today for this visitor, and the daily maximum. A visitor is one internet address, so people on the same office network share this count. |
+| `site.used` / `site.limit` | Questions counted today for the whole site, and its daily maximum (protects the free model allocation). |
+| `per_minute` | The maximum per visitor per minute. Only the rule is given: the per-minute count itself is not available. |
+| `resets_at` | When the daily counts start again (ISO 8601, UTC midnight). |
+
+Every question that passes the per-minute check is counted, also when nothing relevant is found.
+
+`GET /api/limits` returns `{"limits": {...}, "disclaimer": "..."}` with the counts as they are now,
+without counting anything, so the web can show them before the first question. It is not subject
+to the per-minute limit.
 
 ### Errors
 Every error response has the shape `{"error": {"code": "...", "message": "..."}, "disclaimer": "..."}`.
+`daily_limit` and `capacity_reached` errors also carry `limits`.
 
 | HTTP | `code` | When | Web should |
 |---|---|---|---|
 | 400 | `invalid_request` | Not JSON, `question` missing, too short or too long, unknown `lang`, malformed `history` or more than 3 turns | Show the message |
 | 404 | `not_found` | Unknown path | — |
-| 405 | `method_not_allowed` | Not `POST` (except `OPTIONS` for CORS) | — |
+| 405 | `method_not_allowed` | Not `POST` on `/api/chat`, not `GET` on `/api/limits` (`OPTIONS` is allowed on both, for CORS) | — |
 | 429 | `rate_limited` | Too many questions from this visitor in a short time | Wait `Retry-After` seconds |
 | 429 | `daily_limit` | This visitor's daily number of questions is used up | Say "try again tomorrow" |
 | 503 | `capacity_reached` | The site's total daily budget is used up (protects the free model quota) | Say "try again tomorrow" |
@@ -91,11 +117,17 @@ Every error response has the shape `{"error": {"code": "...", "message": "..."},
   interpretation nodes.
 - Follow-ups never widen what counts as a source: `history` only shapes `search_question`; earlier
   answers are not passed to the answering model and cannot be cited.
-- No personal data is stored. `history` is used for the one request and not kept. Rate limiting uses a salted hash of the visitor's IP address, kept at
-  most until the end of the day (UTC).
+- No personal data is stored. `history` is used for the one request and not kept. Rate limiting
+  uses a salted hash of the visitor's IP address, kept at most until the end of the day (UTC);
+  `limits` reports only counts, never the address or its hash.
+- An answer never ends mid-sentence: when it reaches the length limit it is cut back to the last
+  complete sentence and `truncated` is `true`.
 - CORS: only origins listed in the Worker's `ALLOWED_ORIGINS` may call the endpoint from a browser.
 
 ## Changelog
+- 0.3 (2026-12-12): `limits` on answers and on `daily_limit` / `capacity_reached` errors;
+  `GET /api/limits`; `truncated` on answers. Backward compatible for clients: only new fields and a
+  new endpoint.
 - 0.2 (2026-12-12): optional `history` (last 3 turns) for follow-up questions; response field
   `search_question`. Backward compatible for clients: 0.1 requests are still valid and answered as before.
 - 0.1 (2026-12-11): first shape: single question, cited sources, disclaimer, error codes.

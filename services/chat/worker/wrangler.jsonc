@@ -24,12 +24,13 @@
     "CHAT_MODEL": "@cf/mistralai/mistral-small-3.1-24b-instruct",
     "EMBEDDING_MODEL": "@cf/baai/bge-m3",
     "TEMPERATURE": "0.1",
-    "MAX_ANSWER_TOKENS": "700",
+    "MAX_ANSWER_TOKENS": "1000",
     "TOP_K": "8",
     "MIN_SCORE": "0.45",
     "NEIGHBOURS_PER_HIT": "4",
     "DAILY_LIMIT_PER_VISITOR": "20",
     "DAILY_LIMIT_TOTAL": "60",
+    "PER_MINUTE_LIMIT": "4", // only reported to users; must equal ratelimits[0].simple.limit
     "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:8787,https://chat.raadbijmedezeggenschap.workers.dev"
   }
 }
