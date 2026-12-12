@@ -100,7 +100,14 @@ describe("checkAnswer", () => {
     expect(result.sources).toHaveLength(1);
   });
 
-  it.each([NO_ANSWER, "", "An answer without any citation.", "Only invented [S7]."])("is not grounded for %j", (raw) => {
+  it("keeps a cited partial answer and drops the model's NO_ANSWER line", () => {
+    const raw = `Instemming is nodig [S1].\n\n${NO_ANSWER} about the procedure when the OR refuses.`;
+    const result = checkAnswer(raw, entries, env, "nl");
+    expect(result).toMatchObject({ grounded: true, answer: "Instemming is nodig [S1]." });
+    expect(result.answer).not.toContain(NO_ANSWER);
+  });
+
+  it.each([NO_ANSWER, `${NO_ANSWER}.`, `${NO_ANSWER}\nDe bronnen gaan hier niet over [S1].`, "", "An answer without any citation.", "Only invented [S7]."])("is not grounded for %j", (raw) => {
     const result = checkAnswer(raw, entries, env, "en");
     expect(result).toMatchObject({ grounded: false, sources: [], answer: TEXTS.en.noAnswer });
     expect(validAnswer(asResponse(result))).toBe(true);

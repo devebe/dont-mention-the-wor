@@ -34,8 +34,17 @@ async function generate(env: Env, content: string): Promise<string> {
  * reference is replaced by the fixed "not found" text.
  */
 export function checkAnswer(raw: string, entries: ContextEntry[], env: Pick<Env, "CHAT_MODEL">, lang: Lang): ChatAnswer {
-  const text = raw.trim();
-  if (!text || text.includes(NO_ANSWER)) return notGrounded(env, lang);
+  // NO_ANSWER as the whole reply (or its start) means "not in the sources". Inside an otherwise cited
+  // answer it is the model marking an uncovered part: drop that line, keep the rest (seen live,
+  // 2026-12-12: "NO_ANSWER about the procedure when ..." after a fully cited answer).
+  const trimmed = raw.trim();
+  if (!trimmed || trimmed.startsWith(NO_ANSWER)) return notGrounded(env, lang);
+  const text = trimmed
+    .split("\n")
+    .filter((line) => !line.includes(NO_ANSWER))
+    .join("\n")
+    .trim();
+  if (!text) return notGrounded(env, lang);
 
   const byRef = new Map(entries.map((e) => [e.ref, e]));
   const renumber = new Map<string, string>();

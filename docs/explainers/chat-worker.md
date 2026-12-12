@@ -92,8 +92,13 @@ stated by the court". At most 16 sources and about 14,000 characters.
 
 ### 6. The model writes the answer
 The model receives fixed instructions (`src/prompt.ts`), the numbered sources and the question.
-The instructions say, in short:
-- use only the sources, not your own knowledge; if they don't answer it, say `NO_ANSWER`;
+The instructions first describe the reader (a works council member, usually not a lawyer) and the
+tone: a friendly, experienced colleague who explains in plain, flowing sentences, speaks to the
+reader as "you" ("je"/"jullie" in Dutch), explains legal terms, says what a rule means for the
+council, and skips filler. An example contrasts a flat answer with a warmer one. The tone never
+overrides the rules, which say, in short:
+- use only the sources, not your own knowledge; if they don't answer it at all, reply only `NO_ANSWER`;
+  if they answer part of it, answer that part and say which part they don't cover;
 - put the source number after every statement about the law or a ruling;
 - say what kind of source something is: law is stated plainly; a ruling is "court X held in year Y";
   unreviewed analysis is "according to our analysis"; when courts disagree, show both sides;
@@ -108,8 +113,10 @@ The model can still make mistakes, so its answer is checked:
 - source numbers that were not in the list are removed;
 - the remaining ones are renumbered 1, 2, 3 in order of appearance, and only those sources are
   returned;
-- if no valid citation is left, or the model said `NO_ANSWER`, the answer is replaced by the fixed
-  "I can't answer this from the sources" text.
+- if the model replied `NO_ANSWER`, or no valid citation is left, the answer is replaced by the fixed
+  "I can't answer this from the sources" text;
+- if the model wrote `NO_ANSWER` inside an otherwise cited answer (to mark a part the sources don't
+  cover), only that line is removed; the rest is kept and checked as above.
 
 Every response, including errors, carries the disclaimer: generated from public sources, not
 reviewed by a legal professional, verify before acting.
