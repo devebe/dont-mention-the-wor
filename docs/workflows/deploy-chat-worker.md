@@ -6,7 +6,7 @@ _Deploy the chat Worker (`services/chat/worker`) to Cloudflare, or run it locall
 - Trigger: by hand, after a change to `services/chat/worker/` (code, prompt, limits, model)
 - Inputs: a Cloudflare account; secrets `NEO4J_QUERY_URL`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`,
   `NEO4J_DATABASE`, `VISITOR_SALT`; a filled vector index (`update-chat-index.md`)
-- Outputs: the Worker `wor-chat` serving `POST /api/chat` (`docs/contracts/chat-api.md`)
+- Outputs: the Worker `wor-llm-config` serving `POST /api/chat` at `https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat` (`docs/contracts/chat-api.md`)
 
 What it does, step by step: `docs/explainers/chat-worker.md`. Node.js 20 or later is needed (`npm`).
 

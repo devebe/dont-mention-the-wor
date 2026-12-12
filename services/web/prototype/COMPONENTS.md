@@ -111,4 +111,4 @@ Label, textarea, send button.
 
 ## Open
 - Colours: the prototype still uses Base Web's default palette.
-- URL and hosting name: the prototype runs as the Worker `wor-web-prototype`.
+- URL and hosting name: the prototype runs as the Worker `chat` at https://chat.raadbijmedezeggenschap.workers.dev; a custom domain later.

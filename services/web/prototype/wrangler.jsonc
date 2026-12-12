@@ -2,7 +2,7 @@
 // See docs/explainers/web-prototype.md and docs/workflows/deploy-web-prototype.md.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "wor-web-prototype",
+  "name": "chat",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
 }

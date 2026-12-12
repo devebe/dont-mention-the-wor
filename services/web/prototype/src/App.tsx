@@ -12,7 +12,7 @@ import { PLEX_MONO } from "./theme";
 import { HeadingSmall, HeadingXSmall, LabelMedium, LabelSmall, ParagraphMedium, ParagraphSmall } from "baseui/typography";
 
 // The deployed chat; override with VITE_CHAT_ENDPOINT (e.g. a local `npm run dev` of the chat Worker).
-const ENDPOINT = import.meta.env.VITE_CHAT_ENDPOINT ?? "https://wor-chat.wor-chat-worker.workers.dev/api/chat";
+const ENDPOINT = import.meta.env.VITE_CHAT_ENDPOINT ?? "https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat";
 const KEY = "wor-chat-test:conversations"; // shared with the other test pages on this origin
 const EXAMPLES = [
   "Wanneer heeft de ondernemingsraad instemmingsrecht?",

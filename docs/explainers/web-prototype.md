@@ -12,7 +12,7 @@ NL Design System, Base Web); this is the chosen one (ADR 0010), kept so its less
 
 ## At a glance
 - **Runs:** in the visitor's browser. The files are served by the Cloudflare Worker
-  `wor-web-prototype` at `https://wor-web-prototype.wor-chat-worker.workers.dev`. Locally:
+  `chat` at `https://chat.raadbijmedezeggenschap.workers.dev`. Locally:
   `npm run dev` in `services/web/prototype` (`http://localhost:5173`).
 - **Reads:** nothing on the server. In the browser it calls the chat (`POST /api/chat`,
   `docs/contracts/chat-api.md`).

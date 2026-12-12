@@ -16,8 +16,8 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 | `services/ingest` (`wor-ingest`) | Working. Monthly on GitHub; a change to the law opens a PR | `docs/explainers/wor-ingest.md`, `.github/workflows/fetch-wor.yml` |
 | `services/caselaw` (`caselaw-ingest`) | Working. Weekly (Mon 05:17 UTC), commits to main. **Backfill from 2015 was running** | `docs/explainers/caselaw-ingest.md`, `.github/workflows/weekly-scrape.yml` |
 | `services/graph` (`wor-graph`) | Layer A built and loaded into Aura. Rebuilds on data changes and after the weekly caselaw job | `docs/explainers/wor-graph.md`, `.github/workflows/build-graph.yml` |
-| `services/chat` | **Deployed**: `https://wor-chat.wor-chat-worker.workers.dev/api/chat` (chat-api 0.2, with follow-ups). Index holds the 394 law passages only (no rulings yet). Worker `services/chat/worker` (Workers AI + Vectorize + Neo4j over HTTPS) and Python `chat-index`. Decisions: ADR 0007, 0008 (follow-ups by rewriting) | `docs/explainers/chat-worker.md`, `docs/explainers/chat-index.md`, `docs/workflows/deploy-chat-worker.md`, `docs/contracts/chat-api.md` |
-| `services/web` | **Prototype deployed**: `https://wor-web-prototype.wor-chat-worker.workers.dev` (React + Base Web, Fira Sans / IBM Plex Mono; ADR 0010). Real site not built yet; components distilled | `services/web/prototype/COMPONENTS.md`, `services/web/requirements.md`, `docs/explainers/web-prototype.md` |
+| `services/chat` | **Deployed** as Worker `wor-llm-config`: `https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat` (chat-api 0.2, with follow-ups). Index holds the 394 law passages only (no rulings yet). Worker `services/chat/worker` (Workers AI + Vectorize + Neo4j over HTTPS) and Python `chat-index`. Decisions: ADR 0007, 0008 (follow-ups by rewriting) | `docs/explainers/chat-worker.md`, `docs/explainers/chat-index.md`, `docs/workflows/deploy-chat-worker.md`, `docs/contracts/chat-api.md` |
+| `services/web` | **Prototype deployed**: `https://chat.raadbijmedezeggenschap.workers.dev` (Worker `chat`) (React + Base Web, Fira Sans / IBM Plex Mono; ADR 0010). Real site not built yet; components distilled | `services/web/prototype/COMPONENTS.md`, `services/web/requirements.md`, `docs/explainers/web-prototype.md` |
 
 ## Rules to keep (also in `CLAUDE.md`)
 - Every program/skill gets a plain-language **explainer** in `docs/explainers/` in the same commit.
@@ -58,7 +58,8 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 3. **Chat**: write evals (`docs/workflows/run-evals.md`, `evals/` is still empty), including
    follow-up cases, to measure whether claims are cited and correct; tune `MIN_SCORE`/`TOP_K`/prompt
    against them. Open: scheduling the index refresh (now by hand).
-4. **Web**: decide the URL and hosting name (now `*.wor-chat-worker.workers.dev`); then build the
+4. **Web**: workers.dev for now (a cheap `.nl` domain later lets site and back end share one
+   address); then build the
    real site from `services/web/prototype/COMPONENTS.md`, add its address to the chat's
    `ALLOWED_ORIGINS` and redeploy the chat.
 
@@ -71,7 +72,9 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
   developer-tools install dialog.)
 - No Node on the PATH by default: use nvm's Node 24 (`~/.nvm/versions/node/v24.9.0/bin`) for the
   Worker (`npm ci && npm test && npm run typecheck` in `services/chat/worker`).
-- Cloudflare: wrangler is logged in on this Mac; account subdomain `wor-chat-worker.workers.dev`.
+- Cloudflare: wrangler is logged in on this Mac; account subdomain `raadbijmedezeggenschap.workers.dev`.
+  Workers: `wor-llm-config` (chat back end, `services/chat/worker`), `chat` (site,
+  `services/web/prototype`). The Vectorize index is still called `wor-chat`.
   On Aura Free the Neo4j database name is the instance id (Worker secret `NEO4J_DATABASE`).
 - Commands: `uv run pytest` · `uv run wor-ingest fetch` · `uv run caselaw-ingest update|backfill|reparse`
   · `uv run wor-graph build [--load]` · `uv run chat-index build|push`.

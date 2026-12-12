@@ -6,7 +6,7 @@ _Deploy the web prototype (`services/web/prototype`) to Cloudflare, or run it lo
 - Trigger: by hand, after a change to `services/web/prototype/`
 - Inputs: wrangler logged in to the Cloudflare account (`npx wrangler login`); the chat Worker
   deployed (`deploy-chat-worker.md`)
-- Outputs: the Worker `wor-web-prototype` at `https://wor-web-prototype.wor-chat-worker.workers.dev`
+- Outputs: the Worker `chat` at `https://chat.raadbijmedezeggenschap.workers.dev`
 
 What it does, step by step: `docs/explainers/web-prototype.md`. Node.js 20 or later.
 

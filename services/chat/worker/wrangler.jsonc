@@ -3,13 +3,14 @@
 // -> `npx wrangler secret put <NAME>`, or .dev.vars for local development.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "wor-chat",
+  "name": "wor-llm-config",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
   "observability": { "enabled": true },
 
   "ai": { "binding": "AI" },
-  "vectorize": [{ "binding": "VECTORS", "index_name": "wor-chat" }],
+  // remote: local `npm run dev` uses the real index too (Vectorize has no local version).
+  "vectorize": [{ "binding": "VECTORS", "index_name": "wor-chat", "remote": true }],
 
   // Burst limit per visitor (Cloudflare allows a period of 10 or 60 seconds).
   "ratelimits": [
@@ -29,6 +30,6 @@
     "NEIGHBOURS_PER_HIT": "4",
     "DAILY_LIMIT_PER_VISITOR": "20",
     "DAILY_LIMIT_TOTAL": "60",
-    "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:8787,https://wor-web-prototype.wor-chat-worker.workers.dev"
+    "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:8787,https://chat.raadbijmedezeggenschap.workers.dev"
   }
 }
