@@ -33,4 +33,5 @@ uv run caselaw-ingest update # collect new/changed court rulings into data/casel
 uv run wor-graph build --load # rebuild the knowledge graph and replace Neo4j contents (needs NEO4J_* in .env)
 uv run chat-index push       # refresh the chat's vector index in Vectorize (needs CLOUDFLARE_* in .env)
 cd services/chat/worker && npm ci && npm test   # chat Worker tests (TypeScript); deploy: docs/workflows/deploy-chat-worker.md
+cd services/web/prototype && npm ci && npm run dev   # web prototype on localhost:5173; deploy: docs/workflows/deploy-web-prototype.md
 ```
