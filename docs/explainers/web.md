@@ -12,12 +12,13 @@ on a phone.
 
 ## At a glance
 - **Runs:** in the visitor's browser. The files are served by the Cloudflare Worker `chat` at
-  `https://chat.raadbijmedezeggenschap.workers.dev`. Locally: `npm run dev` in `services/web`
-  (`http://localhost:5173`).
+  `https://orchat.devebe.nl`; the old address `https://chat.raadbijmedezeggenschap.workers.dev`
+  sends visitors there. Locally: `npm run dev` in `services/web` (`http://localhost:5173`).
 - **Reads:** nothing on the server. In the browser it calls the chat (`POST /api/chat` and
-  `GET /api/limits`, `docs/contracts/chat-api.md` 0.4).
+  `GET /api/limits`, `docs/contracts/chat-api.md` 0.4) on the same address: Cloudflare hands
+  `/api/*` to the chat Worker (ADR 0012).
 - **Produces:** nothing on the server. Conversations are saved in the visitor's own browser.
-- **Code:** `services/web/src/`: `components/` (one file per part of the page), `lib/` (talking to
+- **Code:** `services/web/worker/index.ts` (the redirect from the old address), `services/web/src/`: `components/` (one file per part of the page), `lib/` (talking to
   the chat, saving conversations, reading answer text), `theme.ts` (fonts and colours).
 - **Tests:** `services/web/test/` (`npm test`).
 - **Deploy:** `docs/workflows/deploy-web.md`.
@@ -25,7 +26,8 @@ on a phone.
 ## Step by step
 
 ### 1. Show the page
-The browser loads the page and its fonts from the Worker. The fonts (Fira Sans for text, IBM Plex
+A visitor on the old address is first sent on to `orchat.devebe.nl`, to the same page. (Their
+conversations stay behind with the old address, see "When something goes wrong".) The browser loads the page and its fonts from the Worker. The fonts (Fira Sans for text, IBM Plex
 Mono for citations) come from the site itself, so the browser makes no requests to Google or other
 font services. Light or dark is what the visitor chose last; on a first visit it follows the
 computer's own setting.
@@ -91,15 +93,17 @@ later without asking the chat. If the browser's storage is full, the oldest conv
 saved, and the page says how many.
 
 ## What it deliberately does not do
-- It has no server code and no accounts: the Worker only hands out the files.
+- It has no accounts, and no server code beyond the redirect: the Worker hands out the files.
 - It does not send anything except the question and, for follow-ups, the last three turns.
 - It has no English interface yet (questions in English do work).
 
 ## When something goes wrong
-- **"De chat is niet bereikbaar"**: the chat Worker is down, or the page's address is not in the
-  chat's `ALLOWED_ORIGINS` (`services/chat/worker/wrangler.jsonc`); see `docs/workflows/deploy-web.md`.
+- **"De chat is niet bereikbaar"**: the chat Worker is down, or its route `orchat.devebe.nl/api/*`
+  is missing; see `docs/workflows/deploy-web.md`.
 - **"tijdelijk niet beschikbaar"**: usually Aura Free has paused; see `chat-worker.md`.
-- **Conversations gone**: they live in one browser on one computer; clearing site data deletes them.
+- **Conversations gone**: they live in one browser on one computer, for one address; clearing site
+  data deletes them. Conversations from before the move to `orchat.devebe.nl` stay with the old
+  address and are not carried over.
 
 ## Terms
 | Term | Meaning |

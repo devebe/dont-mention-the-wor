@@ -6,7 +6,9 @@ _Deploy the chat Worker (`services/chat/worker`) to Cloudflare, or run it locall
 - Trigger: by hand, after a change to `services/chat/worker/` (code, prompt, limits, model)
 - Inputs: a Cloudflare account; secrets `NEO4J_QUERY_URL`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`,
   `NEO4J_DATABASE`, `VISITOR_SALT`; a filled vector index (`update-chat-index.md`)
-- Outputs: the Worker `wor-llm-config` serving `POST /api/chat` at `https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat` (`docs/contracts/chat-api.md`)
+- Outputs: the Worker `wor-llm-config` serving `POST /api/chat` at `https://orchat.devebe.nl/api/chat`
+  (route, ADR 0012) and at `https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat`
+  (`docs/contracts/chat-api.md`)
 
 What it does, step by step: `docs/explainers/chat-worker.md`. Node.js 20 or later is needed (`npm`).
 
@@ -36,6 +38,8 @@ Questions asked locally count towards the same free daily allocation.
    The Neo4j values are the same as `NEO4J_USERNAME`/`NEO4J_PASSWORD`/`NEO4J_DATABASE` in `.env`; the URL is the
    host part of `NEO4J_URI` with `https://` instead of `neo4j+s://`.
 3. Set `ALLOWED_ORIGINS` in `wrangler.jsonc` to the website's address(es).
+4. The route `orchat.devebe.nl/api/*` needs the domain active in Cloudflare and the site deployed
+   on it first (`deploy-web.md`).
 
 ## Deploy
 ```

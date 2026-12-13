@@ -1,8 +1,10 @@
 import type { ChatResult, Limits, Turn } from "./types";
 
-/** The deployed chat; override with VITE_CHAT_ENDPOINT (e.g. a local `npm run dev` of the chat Worker). */
-export const CHAT_ENDPOINT: string =
-  import.meta.env.VITE_CHAT_ENDPOINT ?? "https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat";
+/**
+ * The chat, on the site's own address (ADR 0012): Cloudflare sends /api/* to the chat Worker, and
+ * `npm run dev` forwards it (vite.config.ts). VITE_CHAT_ENDPOINT overrides it with a full address.
+ */
+export const CHAT_ENDPOINT: string = import.meta.env.VITE_CHAT_ENDPOINT ?? "/api/chat";
 export const LIMITS_ENDPOINT = CHAT_ENDPOINT.replace(/\/api\/chat$/, "/api/limits");
 
 export const MIN_QUESTION = 3;

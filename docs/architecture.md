@@ -28,6 +28,8 @@
   rewrites a follow-up into a standalone question and answers only that (decision 0008).
 - Web: its own Cloudflare Worker serving static files, built with Vite + TypeScript + React,
   components from Base Web in our own theme (decision 0010, superseding 0009).
+- Address: site and chat share `https://orchat.devebe.nl`; the chat answers `/api/*` there
+  (decision 0012).
 
 ## Open questions
 - Scheduling of the chat index refresh (now by hand)

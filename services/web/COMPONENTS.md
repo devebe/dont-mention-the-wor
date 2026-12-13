@@ -189,4 +189,4 @@ Label, textarea, send button.
 
 ## Open
 - Colours: the prototype still uses Base Web's default palette.
-- URL and hosting name: the site runs as the Worker `chat` at https://chat.raadbijmedezeggenschap.workers.dev; a custom domain later.
+- ~~URL and hosting name~~: the Worker `chat` at https://orchat.devebe.nl (ADR 0012).

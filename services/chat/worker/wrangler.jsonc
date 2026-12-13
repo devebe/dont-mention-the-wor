@@ -8,6 +8,11 @@
   "compatibility_date": "2026-12-01",
   "observability": { "enabled": true },
 
+  // The site's domain sends /api/* here (ADR 0012); a route wins over the site's custom domain on
+  // the same hostname. The workers.dev address stays for local development and checks.
+  "workers_dev": true,
+  "routes": [{ "pattern": "orchat.devebe.nl/api/*", "zone_name": "devebe.nl" }],
+
   "ai": { "binding": "AI" },
   // remote: local `npm run dev` uses the real index too (Vectorize has no local version).
   "vectorize": [{ "binding": "VECTORS", "index_name": "wor-chat", "remote": true }],
@@ -31,6 +36,6 @@
     "DAILY_LIMIT_PER_VISITOR": "20",
     "DAILY_LIMIT_TOTAL": "60",
     "PER_MINUTE_LIMIT": "4", // only reported to users; must equal ratelimits[0].simple.limit
-    "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:8787,https://chat.raadbijmedezeggenschap.workers.dev"
+    "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:8787,https://orchat.devebe.nl,https://chat.raadbijmedezeggenschap.workers.dev"
   }
 }

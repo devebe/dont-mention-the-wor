@@ -1,9 +1,19 @@
-// The website: a Worker that only serves the built files in dist/ (no server code).
-// Same Worker name as the prototype, so a deploy replaces it at https://chat.raadbijmedezeggenschap.workers.dev.
+// The website: a Worker that serves the built files in dist/ at https://orchat.devebe.nl (ADR 0012).
+// Its only code (worker/index.ts) redirects the old workers.dev address to that domain; it runs
+// first on every request so the redirect also covers the files. /api/* on the domain goes to the
+// chat Worker (a route in services/chat/worker/wrangler.jsonc), not here.
 // See docs/explainers/web.md and docs/workflows/deploy-web.md.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "chat",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+  "workers_dev": true, // kept, only to redirect old links
+  "routes": [{ "pattern": "orchat.devebe.nl", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  }
 }
