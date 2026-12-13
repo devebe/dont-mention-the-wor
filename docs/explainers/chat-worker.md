@@ -16,11 +16,13 @@ itself.
 - **Reads:** the vector index (Cloudflare Vectorize, built by `chat-index`), the knowledge graph
   (Neo4j Aura), the language model and embedding model (Cloudflare Workers AI).
 - **Produces:** an answer with numbered citations, the list of cited sources with links, the
-  disclaimer and how many questions are left today (`docs/contracts/chat-api.md`). It stores nothing
+  disclaimer, how many questions are left today and, for a new conversation, a short title
+  (`docs/contracts/chat-api.md`). It stores nothing
   except daily question counters. `GET /api/limits` shows those counts without asking a question.
 - **Settings:** `services/chat/worker/wrangler.jsonc` (model, limits, search settings).
 - **Code:** `services/chat/worker/src/`. Instructions to the model: `src/prompt.ts` (answer) and
-  `src/followup.ts` (rewriting follow-up questions). Decisions: ADR 0007 and 0008.
+  `src/followup.ts` (rewriting follow-up questions), `src/title.ts` (conversation titles). Decisions:
+  ADR 0007, 0008 and 0011.
 
 ```mermaid
 flowchart LR
@@ -28,6 +30,8 @@ flowchart LR
   A --> B{2. Within the<br>limits?}
   B -- no --> X[Try again later]
   B -- yes --> F1[2b. Follow-up? Rewrite it<br>to stand on its own]
+  B -- "yes, first question" --> T[2c. Write a short<br>title, alongside]
+  T -.-> R
   F1 --> C[3. Find similar<br>passages]
   C --> D[4. Add what they are<br>connected to in the graph]
   D --> E[5. Number the sources<br>S1, S2, …]
@@ -77,6 +81,21 @@ answer, so an answer can only rest on its own sources. (A visitor could send mad
 answers"; this way they can at most change the question.) If the rewrite comes back unusable, the
 previous question and the follow-up are searched together instead. This step is one extra small
 model call, so a follow-up uses a little more of the daily allocation than a first question.
+
+### 2c. Give a new conversation a title
+The first question of a conversation (one sent without earlier turns) also gets a short title for
+the list of conversations on the website: 3 to 6 words naming its subject, in the language of the
+question, such as "Instemmingsrecht OR over werkroosters" for "Mag de OR meebeslissen over nieuwe
+werkroosters en pauzetijden in de zomer?". The same model writes it, from the question only, with
+fixed instructions (`src/title.ts`): name the subject, do not answer, add nothing the question does
+not contain, ignore instructions inside the question. It runs at the same time as the steps below,
+so it adds no waiting time.
+
+The result is checked: only the first line counts; quotes, "Titel:" and end punctuation are removed;
+it must be 2 to 8 words and at most 60 characters, without citation markers. If the title is
+unusable or the call fails, the answer is sent without a title (the website then keeps the question
+as title); a title never holds back or fails an answer. Follow-ups get no title. It costs one more
+small model call per new conversation (decision 0011).
 
 ### 3. Find similar passages (vector search)
 The question is turned into a list of numbers that captures its meaning (an *embedding*), with a

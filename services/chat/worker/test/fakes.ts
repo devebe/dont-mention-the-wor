@@ -1,4 +1,5 @@
 import { REWRITE_PROMPT } from "../src/followup";
+import { TITLE_PROMPT } from "../src/title";
 import type { Env, GraphNode } from "../src/types";
 
 export const NODES: Record<string, GraphNode> = {
@@ -15,6 +16,8 @@ export interface FakeOptions {
   matches?: { id: string; score: number; metadata?: Record<string, string> }[];
   modelAnswer?: string;
   rewrite?: string; // what the model returns when asked to rewrite a follow-up
+  title?: string; // what the model returns when asked for a conversation title
+  titleError?: string; // only the title call fails
   aiError?: string;
   neo4jErrors?: { code: string; message: string }[];
   burstOk?: boolean;
@@ -26,12 +29,13 @@ export interface FakeOptions {
 export interface Calls {
   chat: { messages: { role: string; content: string }[]; temperature: number }[];
   rewrite: { messages: { role: string; content: string }[]; temperature: number }[];
+  title: { messages: { role: string; content: string }[]; temperature: number }[];
   embedded: string[];
   cypher: { statement: string; parameters: Record<string, unknown> }[];
 }
 
 export function fakeEnv(options: FakeOptions = {}): { env: Env; calls: Calls; restore: () => void } {
-  const calls: Calls = { chat: [], rewrite: [], embedded: [], cypher: [] };
+  const calls: Calls = { chat: [], rewrite: [], title: [], embedded: [], cypher: [] };
   const daily = [...(options.dailyOk ?? [true, true])];
   const counts: Record<string, number> = { visitor: options.used?.visitor ?? 2, global: options.used?.site ?? 10 };
   const which = (name: string) => (name === "global" ? "global" : "visitor");
@@ -44,6 +48,11 @@ export function fakeEnv(options: FakeOptions = {}): { env: Env; calls: Calls; re
         return { data: [new Array(1024).fill(0.01)], shape: [1, 1024] };
       }
       const messages = input.messages as { content: string }[];
+      if (messages[0].content === TITLE_PROMPT) {
+        calls.title.push(input as never);
+        if (options.titleError) throw new Error(options.titleError);
+        return { response: options.title ?? "Instemmingsrecht bij roosters" };
+      }
       if (messages[0].content === REWRITE_PROMPT) {
         calls.rewrite.push(input as never);
         return { response: options.rewrite ?? "Heeft de OR instemmingsrecht bij roosters als de OR weigert?" };

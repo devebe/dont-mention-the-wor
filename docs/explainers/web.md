@@ -15,7 +15,7 @@ on a phone.
   `https://chat.raadbijmedezeggenschap.workers.dev`. Locally: `npm run dev` in `services/web`
   (`http://localhost:5173`).
 - **Reads:** nothing on the server. In the browser it calls the chat (`POST /api/chat` and
-  `GET /api/limits`, `docs/contracts/chat-api.md` 0.3).
+  `GET /api/limits`, `docs/contracts/chat-api.md` 0.4).
 - **Produces:** nothing on the server. Conversations are saved in the visitor's own browser.
 - **Code:** `services/web/src/`: `components/` (one file per part of the page), `lib/` (talking to
   the chat, saving conversations, reading answer text), `theme.ts` (fonts and colours).
@@ -77,6 +77,13 @@ short announcement when an answer arrives.
 For the per-minute limit, a countdown shows when to try again. For a daily limit, the message says
 to come back tomorrow. For anything else (the chat unreachable or briefly unavailable) there is an
 "Opnieuw proberen" button that asks the same question again.
+
+### 6b. Give the conversation a title
+While the first answer is on its way, the conversation is listed under its question. With that
+answer the chat sends a short title of 3 to 6 words ("Instemmingsrecht OR over werkroosters"), and
+the page uses it instead. It does not if the visitor renamed the conversation in the meantime, and
+if the chat sends no title, the question stays. Follow-ups never change the title. Conversations
+saved before titles existed keep their question.
 
 ### 7. Save
 The conversation, with the full answers, is saved in the browser again, so it can be read back

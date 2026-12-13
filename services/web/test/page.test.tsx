@@ -11,7 +11,7 @@ describe("the whole page", () => {
     vi.stubGlobal("fetch", vi.fn(async (url: string) => url.endsWith("/api/limits")
       ? new Response(JSON.stringify({ limits, disclaimer: "d" }))
       : new Response(JSON.stringify({
-          answer: "Ja, voor roosters [S1].", grounded: true, truncated: false, model: "m", search_question: "x", disclaimer: "Niet beoordeeld.",
+          answer: "Ja, voor roosters [S1].", title: "Instemmingsrecht bij roosters", grounded: true, truncated: false, model: "m", search_question: "x", disclaimer: "Niet beoordeeld.",
           sources: [{ ref: "S1", node_id: "n", kind: "Article", citation: "art. 27 WOR", url: null, excerpt: "…" }],
           limits: { ...limits, visitor: { used: 3, limit: 20 } },
         }))));
@@ -21,7 +21,7 @@ describe("the whole page", () => {
     fireEvent.click(screen.getByRole("button", { name: "Wanneer heeft de ondernemingsraad instemmingsrecht?" }));
     expect(await screen.findByText("Niet beoordeeld.")).toBeTruthy();
     expect(screen.getByText("Nog 17 van 20 vragen vandaag.")).toBeTruthy();
-    expect(screen.getByRole("button", { name: "Wanneer heeft de ondernemingsraad instemmingsrecht?" })).toBeTruthy(); // now in the list
+    expect(loadConversations()[0].title).toBe("Instemmingsrecht bij roosters"); // the chat's summary, not the question
     expect(loadConversations()[0].turns[0].response?.grounded).toBe(true);
     vi.unstubAllGlobals();
   });

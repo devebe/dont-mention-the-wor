@@ -1,4 +1,4 @@
-// Shapes from docs/contracts/chat-api.md (0.3). Only what the site reads.
+// Shapes from docs/contracts/chat-api.md (0.4). Only what the site reads.
 
 export interface Source {
   ref: string; // "S1"
@@ -25,6 +25,7 @@ export interface ChatResult {
   sources?: Source[];
   model?: string;
   search_question?: string;
+  title?: string; // 3–6 word title, only for the first question of a conversation (chat-api 0.4)
   limits?: Limits;
   disclaimer?: string;
   error?: { code: string; message: string };

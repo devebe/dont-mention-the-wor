@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { splitRefs } from "../src/lib/answerText";
 import { askChat, buildHistory, fetchLimits } from "../src/lib/chatClient";
-import { loadConversations, newestFirst, saveConversations, STORE_KEY, titleFor } from "../src/lib/conversationStore";
+import { loadConversations, newestFirst, saveConversations, STORE_KEY, titleAfterAnswer, titleFor } from "../src/lib/conversationStore";
 import type { Conversation, Turn } from "../src/lib/types";
 
 const turn = (question: string, response: Turn["response"], at = "2026-12-12T10:00:00Z"): Turn => ({ id: question, question, at, response });
@@ -76,6 +76,20 @@ describe("conversation store", () => {
   it("sorts newest first and shortens titles", () => {
     expect(newestFirst([conv("a", "2026-12-11T00:00:00Z"), conv("b", "2026-12-12T00:00:00Z")]).map((c) => c.id)).toEqual(["b", "a"]);
     expect(titleFor("x".repeat(80))).toHaveLength(58);
+  });
+});
+
+describe("conversation title after the first answer", () => {
+  const question = "Mag de OR meebeslissen over nieuwe werkroosters?";
+  it("takes the chat's summary for a new conversation", () => {
+    expect(titleAfterAnswer(question, question, true, "Instemmingsrecht bij werkroosters")).toBe("Instemmingsrecht bij werkroosters");
+  });
+  it("keeps the question without a summary, and keeps a name the visitor gave meanwhile", () => {
+    expect(titleAfterAnswer(question, question, true, undefined)).toBe(question);
+    expect(titleAfterAnswer("Roosters", question, true, "Instemmingsrecht bij werkroosters")).toBe("Roosters");
+  });
+  it("never changes the title on a follow-up", () => {
+    expect(titleAfterAnswer("Roosters", "Roosters", false, "Iets anders")).toBe("Roosters");
   });
 });
 

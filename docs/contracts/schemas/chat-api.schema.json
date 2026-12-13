@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "chat-api/0.3",
-  "title": "chat-api 0.3 (see ../chat-api.md)",
+  "$id": "chat-api/0.4",
+  "title": "chat-api 0.4 (see ../chat-api.md)",
   "$defs": {
     "lang": {
       "enum": [
@@ -134,6 +134,11 @@
         },
         "truncated": {
           "type": "boolean"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
         },
         "limits": {
           "$ref": "#/$defs/limits"

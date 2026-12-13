@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useStyletron } from "baseui";
 import { Notification, KIND as NOTE_KIND } from "baseui/notification";
 import { askChat, fetchLimits } from "../lib/chatClient";
-import { loadConversations, newestFirst, saveConversations, titleFor } from "../lib/conversationStore";
+import { loadConversations, newestFirst, saveConversations, titleAfterAnswer, titleFor } from "../lib/conversationStore";
 import type { Conversation, Limits, Turn } from "../lib/types";
 import { QuestionForm } from "./QuestionForm";
 import { FLOATING_CLEARANCE, SidePanel } from "./SidePanel";
@@ -66,7 +66,12 @@ export function AppShell({ dark, onDarkChange }: { dark: boolean; onDarkChange: 
     setBusy(true);
     const response = await askChat(question, base.turns);
     if (response.limits) setLimits(response.limits);
-    put({ ...conv, turns: conv.turns.map((t) => (t.id === turn.id ? { ...t, response } : t)) });
+    // Save into the conversation as it is now: the visitor may have renamed or deleted it while waiting.
+    setConversations((all) => all.map((c) => (c.id !== conv.id ? c : {
+      ...c,
+      turns: c.turns.map((t) => (t.id === turn.id ? { ...t, response } : t)),
+      title: titleAfterAnswer(c.title, conv.title, base.turns.length === 0, response.title),
+    })));
     setBusy(false);
   }
 

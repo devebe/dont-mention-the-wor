@@ -73,8 +73,8 @@ it takes room (`onDockedChange`), so the header can keep clear of it.
 - **Colours on the grey panel**: hover is `backgroundTertiary` (buttons and rows), the open
   conversation is a white row (`backgroundPrimary`), the footer line is `backgroundTertiary`;
   Base Web's own hover grey is the panel's colour and would not show.
-- **Corners**: 8px for controls (buttons, rows), 16px for the card: the controls sit 8px inside it,
-  so the corners are concentric. All are squircles (`corner-shape: squircle`, a superellipse close
+- **Corners**, all concentric: 16px for the card; 8px for controls (buttons, rows), which sit 8px
+  inside it; 4px for what sits 4px inside a row (the "⋯" button, the rename field). All are squircles (`corner-shape: squircle`, a superellipse close
   to Apple's continuous corners) via `corners()` in `theme.ts`; browsers without `corner-shape`
   (Chrome and Edge have it since 139) show ordinary rounded corners.
 - **Motion**: 400ms, ease-in-out (`MOTION` in `theme.ts`): size, corner radius, colour and shadow
@@ -90,14 +90,20 @@ the icon in the same place (and no tooltip). Optional warning dot. Also holds `W
 (the pencil, drawn after Feather's MIT-licensed "edit" icon).
 
 ### `ConversationList`
-The heading "Gesprekken", the saved conversations (newest activity first) as `ConversationItem`s,
-and a short note that conversations stay in this browser.
+The heading "Gesprekken" and the saved conversations (newest activity first) as
+`ConversationItem`s. No note about storage here: that conversations stay in this browser belongs
+on the planned "about / how this works" page.
 
 ### `ConversationItem`
 One saved conversation.
-- Titled by the first question (or the name the visitor gave it); cut off with "…" on one line,
-  the full title on hover (`title`).
-- Rows have 8px corners; the "⋯" button is 32×32px with 8px corners.
+- Titled by the chat's 3–6 word summary of the first question (chat-api 0.4 `title`, decision
+  0011); by the question itself while the first answer is pending, when the chat sends no title, and
+  for conversations from before titles; or by the name the visitor gave it, which a summary never
+  overwrites (`titleAfterAnswer`). Cut off with "…" on one line, the full title on hover.
+- Rows are 40px high (like the panel buttons), with 8px corners; the "⋯" button is 32×32px with
+  4px corners (concentric with the row: it sits 4px inside it) and a 20px icon, 4px from the top,
+  bottom and right of its row. The rename field (also 4px corners) is
+  32px high, so the row keeps its height while editing.
 - A "⋯" button appears on hover and on keyboard focus (always on touch screens), with a menu:
   **Naam wijzigen** (the title becomes a text field: Enter or leaving it saves, Escape cancels,
   an empty name keeps the old one) and **Verwijderen** (after a confirmation that names it).
@@ -174,7 +180,7 @@ Label, textarea, send button.
 
 ## Not components: modules
 - `chatClient`: the one place that calls `POST /api/chat`. Types from `docs/contracts/chat-api.md`
-  (0.3), `src/lib/chatClient.ts`; builds `history` from the last 3 answered turns (grounded answers' text, empty for "not
+  (0.4), `src/lib/chatClient.ts`; builds `history` from the last 3 answered turns (grounded answers' text, empty for "not
   found", errors skipped); reads `Retry-After` and `limits`; `GET /api/limits` for the meter.
 - `conversationStore` (`src/lib/conversationStore.ts`): conversations in `localStorage`, with a version number in the stored data so
   the format can change later; handles a full storage quota (drop the oldest conversations, say so); carries over the prototype's saved conversations.

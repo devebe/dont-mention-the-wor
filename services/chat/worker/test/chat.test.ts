@@ -7,16 +7,17 @@ import { cleanRewrite, rewriteMessage } from "../src/followup";
 import { detectLang, TEXTS } from "../src/lang";
 import { nextUtcMidnight, secondsUntilNextUtcDay, UsageCounter, visitorId } from "../src/limits";
 import { NO_ANSWER } from "../src/prompt";
+import { cleanTitle } from "../src/title";
 import worker from "../src/index";
 import { ask, fakeEnv, NODES } from "./fakes";
 
 // Contract test: every response must match docs/contracts/schemas/chat-api.schema.json.
 const ajv = new Ajv2020({ allErrors: true });
 ajv.addSchema(schema);
-const validAnswer = ajv.getSchema("chat-api/0.3#/$defs/answer")!;
-const validError = ajv.getSchema("chat-api/0.3#/$defs/error")!;
-const validRequest = ajv.getSchema("chat-api/0.3#/$defs/request")!;
-const validLimits = ajv.getSchema("chat-api/0.3#/$defs/limitsResponse")!;
+const validAnswer = ajv.getSchema("chat-api/0.4#/$defs/answer")!;
+const validError = ajv.getSchema("chat-api/0.4#/$defs/error")!;
+const validRequest = ajv.getSchema("chat-api/0.4#/$defs/request")!;
+const validLimits = ajv.getSchema("chat-api/0.4#/$defs/limitsResponse")!;
 // checkAnswer builds the answer; the endpoint adds search_question.
 const LIMITS = { visitor: { used: 1, limit: 20 }, site: { used: 1, limit: 60 }, per_minute: 4, resets_at: "2026-12-13T00:00:00Z" };
 const asResponse = (answer: object) => ({ ...answer, search_question: "Wat is art. 27?", limits: LIMITS });
@@ -229,6 +230,50 @@ describe("POST /api/chat", () => {
     expect(get.status).toBe(405);
     const other = await worker.fetch(new Request("https://chat.example/"), fake.env);
     expect(other.status).toBe(404);
+  });
+});
+
+describe("conversation titles (decision 0011)", () => {
+  it("gives the first question of a conversation a short title, written from the question only", async () => {
+    const { data, calls } = await run({});
+    expect(validAnswer(data)).toBe(true);
+    expect(data.title).toBe("Instemmingsrecht bij roosters");
+    expect(calls.title).toHaveLength(1);
+    expect(calls.title[0].temperature).toBe(0);
+    expect(calls.title[0].messages[1].content).toBe("QUESTION: Heeft de OR instemmingsrecht bij roosters?");
+  });
+
+  it("also titles a question nothing was found for", async () => {
+    const { data } = await run({ matches: [{ id: "wor:art:27", score: 0.2 }] });
+    expect(data.grounded).toBe(false);
+    expect(data.title).toBe("Instemmingsrecht bij roosters");
+    expect(validAnswer(data)).toBe(true);
+  });
+
+  it("makes no title for a follow-up", async () => {
+    const history = [{ question: "Heeft de OR instemmingsrecht bij roosters?", answer: "Ja [S1]." }];
+    const { data, calls } = await run({}, { question: "En als de OR weigert?", history });
+    expect(data.title).toBeUndefined();
+    expect(calls.title).toHaveLength(0);
+  });
+
+  it("answers without a title when the title call fails or gives something unusable", async () => {
+    const failed = await run({ titleError: "model overloaded" });
+    expect(failed.response.status).toBe(200);
+    expect(failed.data.title).toBeUndefined();
+    expect(validAnswer(failed.data)).toBe(true);
+    const rambling = await run({ title: "De ondernemingsraad heeft instemmingsrecht bij roosters omdat artikel 27 dat zegt" });
+    expect(rambling.data.title).toBeUndefined();
+  });
+
+  it("cleans the model's title or refuses it", () => {
+    expect(cleanTitle("Instemmingsrecht bij werkroosters.")).toBe("Instemmingsrecht bij werkroosters");
+    expect(cleanTitle("\"Advies bij reorganisatie\"\nExtra uitleg")).toBe("Advies bij reorganisatie");
+    expect(cleanTitle("Titel: **Overleg met de ondernemer**")).toBe("Overleg met de ondernemer");
+    expect(cleanTitle("")).toBeUndefined();
+    expect(cleanTitle("Roosters")).toBeUndefined(); // one word
+    expect(cleanTitle("Instemming nodig [S1]")).toBeUndefined();
+    expect(cleanTitle("a ".repeat(40))).toBeUndefined();
   });
 });
 

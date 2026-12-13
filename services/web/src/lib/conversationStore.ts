@@ -51,3 +51,12 @@ export function newestFirst(conversations: Conversation[]): Conversation[] {
   const at = (c: Conversation) => c.updated ?? c.turns.at(-1)?.at ?? "";
   return [...conversations].sort((a, b) => at(b).localeCompare(at(a)));
 }
+
+/**
+ * The conversation's title once the answer to its first question is in: the chat's short summary
+ * (chat-api `title`, decision 0011), unless the visitor renamed the conversation while waiting.
+ * Otherwise the title stays as it is (the question, shortened).
+ */
+export function titleAfterAnswer(now: string, provisional: string, firstQuestion: boolean, summary?: string): string {
+  return firstQuestion && summary && now === provisional ? summary : now;
+}

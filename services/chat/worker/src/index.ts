@@ -3,6 +3,7 @@ import { standaloneQuestion } from "./followup";
 import { detectLang, TEXTS } from "./lang";
 import { currentLimits, enforceLimits } from "./limits";
 import { retrieve } from "./retrieve";
+import { conversationTitle } from "./title";
 import { ChatError, type ChatResponse, type Env, type Lang, type Turn } from "./types";
 
 export { UsageCounter } from "./limits";
@@ -31,11 +32,14 @@ export default {
       lang = body.lang ?? detectLang(body.question, body.history.at(-1)?.question);
 
       const limits = await enforceLimits(env, request);
+      // A new conversation also gets a short title, written alongside the search and the answer.
+      const title = body.history.length === 0 ? conversationTitle(env, body.question) : Promise.resolve(undefined);
       // A follow-up is first rewritten to stand on its own; from here on only that question counts.
       const searchQuestion = await standaloneQuestion(env, body.question, body.history);
       const hits = await retrieve(env, searchQuestion);
       const result = hits.length ? await answerQuestion(env, searchQuestion, lang, hits) : notGrounded(env, lang);
-      const response: ChatResponse = { ...result, search_question: searchQuestion, limits };
+      const titled = await title;
+      const response: ChatResponse = { ...result, search_question: searchQuestion, limits, ...(titled ? { title: titled } : {}) };
       return json(response, 200, cors);
     } catch (error) {
       const known = error instanceof ChatError ? error : new ChatError("internal", 500, String(error));

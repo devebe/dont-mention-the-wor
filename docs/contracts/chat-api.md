@@ -1,6 +1,6 @@
 # Contract: chat-api
 
-- Version: 0.3 (draft)
+- Version: 0.4 (draft)
 - Producer: `services/chat/worker` (Cloudflare Worker)
 - Consumer: `services/web`
 - Schema: `schemas/chat-api.schema.json`
@@ -70,6 +70,7 @@ answer, and are never a source: a claim must still cite this answer's own `sourc
 | `truncated` | `true` if the answer hit the length limit: it then ends at the last complete sentence, followed by a fixed note that it was shortened (in `lang`). |
 | `limits` | How much of today's allowance is used, after this question (see "Limits" below). |
 | `search_question` | The question as the chat understood, searched and answered it. Equal to `question` (trimmed) when there is no `history`; otherwise the follow-up rewritten to stand on its own, in the language of `question`. The web may show it ("understood as: …") so users can see how a follow-up was read. |
+| `title` | **Only on the first question of a conversation** (a request without `history`), and only when it could be made; otherwise absent. A short title for the conversation: 3–6 words naming the subject, at most 60 characters, in the language of `question`, no full stop (e.g. "Instemmingsrecht bij werkroosters"). Written by the chat model from `question` alone; it contains no answer and no citation, and is not a legal claim. The web uses it as the conversation's title; when absent, the web titles the conversation by its first question. |
 
 ### Limits
 `limits` tells the user how many questions are left today. Shape:
@@ -122,9 +123,15 @@ Every error response has the shape `{"error": {"code": "...", "message": "..."},
   `limits` reports only counts, never the address or its hash.
 - An answer never ends mid-sentence: when it reaches the length limit it is cut back to the last
   complete sentence and `truncated` is `true`.
+- `title` never carries a claim about the law: it names the subject of the question, is written
+  from the question only (never from sources or earlier answers), and a failure to make one never
+  fails the answer.
 - CORS: only origins listed in the Worker's `ALLOWED_ORIGINS` may call the endpoint from a browser.
 
 ## Changelog
+- 0.4 (2026-12-13): optional `title` on the answer to the first question of a conversation (no
+  `history`), a 3–6 word summary for the conversation list (decision 0011). Backward compatible:
+  an optional new field; clients that ignore it title conversations by the question as before.
 - 0.3 (2026-12-12): `limits` on answers and on `daily_limit` / `capacity_reached` errors;
   `GET /api/limits`; `truncated` on answers. Backward compatible for clients: only new fields and a
   new endpoint.

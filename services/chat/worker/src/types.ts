@@ -96,10 +96,12 @@ export interface Limits {
   resets_at: string;
 }
 
-/** What the endpoint returns on 200: the answer, the question as understood, today's usage. */
+/** What the endpoint returns on 200: the answer, the question as understood, today's usage, and for a
+ * new conversation its title. */
 export interface ChatResponse extends ChatAnswer {
   search_question: string;
   limits: Limits;
+  title?: string; // only for the first question of a conversation (decision 0011)
 }
 
 export type ErrorCode =
