@@ -1,6 +1,6 @@
 # Handoff – start here in a new conversation
 
-_Last updated 2026-12-12 (chat deployed, follow-ups, web front end decided). Detailed history: `docs/sessions/2026-12-11-session-log.md`._
+_Last updated 2026-12-13 (real site live with the side panel; conversation titles, chat-api 0.4). Detailed history: `docs/sessions/2026-12-11-session-log.md`._
 
 **Prompt to start a new session:**
 > Read `CLAUDE.md` and `docs/sessions/HANDOFF.md`, then check the open items below before we continue.
@@ -16,8 +16,8 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 | `services/ingest` (`wor-ingest`) | Working. Monthly on GitHub; a change to the law opens a PR | `docs/explainers/wor-ingest.md`, `.github/workflows/fetch-wor.yml` |
 | `services/caselaw` (`caselaw-ingest`) | Working. Weekly (Mon 05:17 UTC), commits to main. **Backfill from 2015 was running** | `docs/explainers/caselaw-ingest.md`, `.github/workflows/weekly-scrape.yml` |
 | `services/graph` (`wor-graph`) | Layer A built and loaded into Aura. Rebuilds on data changes and after the weekly caselaw job | `docs/explainers/wor-graph.md`, `.github/workflows/build-graph.yml` |
-| `services/chat` | **Deployed** as Worker `wor-llm-config`: `https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat` (chat-api 0.2, with follow-ups). Index holds the 394 law passages only (no rulings yet). Worker `services/chat/worker` (Workers AI + Vectorize + Neo4j over HTTPS) and Python `chat-index`. Decisions: ADR 0007, 0008 (follow-ups by rewriting) | `docs/explainers/chat-worker.md`, `docs/explainers/chat-index.md`, `docs/workflows/deploy-chat-worker.md`, `docs/contracts/chat-api.md` |
-| `services/web` | **Prototype deployed**: `https://chat.raadbijmedezeggenschap.workers.dev` (Worker `chat`) (React + Base Web, Fira Sans / IBM Plex Mono; ADR 0010). Real site not built yet; components distilled | `services/web/prototype/COMPONENTS.md`, `services/web/requirements.md`, `docs/explainers/web-prototype.md` |
+| `services/chat` | **Deployed** as Worker `wor-llm-config`: `https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat` (chat-api 0.4: follow-ups, daily limits, and a 3–6 word `title` for a new conversation; deployed 2026-12-13, version b7b2f895). Index holds the 394 law passages only (no rulings yet). Worker `services/chat/worker` (Workers AI + Vectorize + Neo4j over HTTPS) and Python `chat-index`. Decisions: ADR 0007, 0008 (follow-ups by rewriting), 0011 (conversation titles by the chat model) | `docs/explainers/chat-worker.md`, `docs/explainers/chat-index.md`, `docs/workflows/deploy-chat-worker.md`, `docs/contracts/chat-api.md` |
+| `services/web` | **Deployed** (2026-12-13, version 9e2630bb): `https://chat.raadbijmedezeggenschap.workers.dev` (Worker `chat`). React + Vite + Base Web in our own theme (Fira Sans / IBM Plex Mono, squircle corners, 400ms motion; ADR 0010). Side panel: a floating card fixed top left that grows into a grey aside (full screen on phones), with the conversations (rename/delete), usage meter and a warning dot when questions run low. Conversations live in the browser only. The prototype (`services/web/prototype`) is replaced: same Worker name, never deploy it | `services/web/COMPONENTS.md`, `docs/explainers/web.md`, `docs/workflows/deploy-web.md`, `services/web/requirements.md` |
 
 ## Rules to keep (also in `CLAUDE.md`)
 - Every program/skill gets a plain-language **explainer** in `docs/explainers/` in the same commit.
@@ -44,6 +44,8 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
    300-minute budget). Check `gh run view 48877792297`. If its commit says "not finished", start it
    again with the same date. Its success should trigger *Build graph* (via `workflow_run`); verify
    Aura then holds law + rulings.
+   Since then a backfill commit landed on main (`73f1fb7`, "703 new rulings", 2026-12-12); check
+   whether the backfill finished before doing item 0.
 2. Look at the backfilled data: how many rulings; how many match only weak terms such as
    *medezeggenschap*; party-extraction quality (`parties_confidence: low`).
 3. GitHub may switch off the monthly WOR schedule after 60 quiet days (weekly caselaw commits
@@ -58,10 +60,20 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 3. **Chat**: write evals (`docs/workflows/run-evals.md`, `evals/` is still empty), including
    follow-up cases, to measure whether claims are cited and correct; tune `MIN_SCORE`/`TOP_K`/prompt
    against them. Open: scheduling the index refresh (now by hand).
-4. **Web**: workers.dev for now (a cheap `.nl` domain later lets site and back end share one
-   address); then build the
-   real site from `services/web/prototype/COMPONENTS.md`, add its address to the chat's
-   `ALLOWED_ORIGINS` and redeploy the chat.
+   Include conversation titles (`src/title.ts`, prompt `title@1`): a first live trial gave usable
+   2–6 word titles, some reading like keyword lists ("Werkgever OR advies nieuwe directeur"); a
+   more stylistic prompt invented words, so it was reverted. Tune against evals.
+4. **Web** (open items, see `services/web/COMPONENTS.md`):
+   - An "about / how this works" page: sources, limits, not reviewed by a lawyer, and that
+     conversations stay in this browser (that note was removed from the side panel on purpose).
+   - Our own colour palette (still Base Web's greys); NL/EN switch for the interface.
+   - Delete confirmation is still the browser's `confirm()`; a styled dialog would fit better.
+   - Tablet widths (about 768–1000px): the floating side panel card can overlap the start of the
+     first answer; consider left padding on the thread.
+   - The side panel starts closed on a first visit; the usage meter is inside it (a warning dot on
+     ☰ shows when questions run low).
+   - Later: a cheap `.nl` domain so site and back end share one address (add it to the chat's
+     `ALLOWED_ORIGINS`, redeploy the chat).
 
 ## Practical notes
 - Secrets on GitHub: `RECHTSPRAAK_CONTACT`, `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`,
@@ -71,10 +83,16 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 - No system Python: always `uv run …`. `uv sync` to install. (Calling `python3` opens Apple's
   developer-tools install dialog.)
 - No Node on the PATH by default: use nvm's Node 24 (`~/.nvm/versions/node/v24.9.0/bin`) for the
-  Worker (`npm ci && npm test && npm run typecheck` in `services/chat/worker`).
+  chat Worker (`npm ci && npm test && npm run typecheck` in `services/chat/worker`) and the site
+  (`npm ci && npm test && npm run dev` in `services/web`; deploy: `npm run deploy`).
 - Cloudflare: wrangler is logged in on this Mac; account subdomain `raadbijmedezeggenschap.workers.dev`.
-  Workers: `wor-llm-config` (chat back end, `services/chat/worker`), `chat` (site,
-  `services/web/prototype`). The Vectorize index is still called `wor-chat`.
+  Workers: `wor-llm-config` (chat back end, `services/chat/worker`), `chat` (site, `services/web`;
+  never deploy `services/web/prototype`, it has the same name). The Vectorize index is still called `wor-chat`.
   On Aura Free the Neo4j database name is the instance id (Worker secret `NEO4J_DATABASE`).
+- Visual checks of the site were done with headless Chrome driven over the DevTools protocol (a
+  small Node script, not in the repo): it can set localStorage, click, measure element positions
+  and take screenshots. Plain `--screenshot` at phone width renders wider than 390px.
+- git warns "too many unreachable loose objects" and that `.git/gc.log` blocks automatic cleanup;
+  harmless; fix with `git prune` and deleting `.git/gc.log` when convenient.
 - Commands: `uv run pytest` · `uv run wor-ingest fetch` · `uv run caselaw-ingest update|backfill|reparse`
   · `uv run wor-graph build [--load]` · `uv run chat-index build|push`.
