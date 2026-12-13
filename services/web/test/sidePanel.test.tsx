@@ -31,6 +31,16 @@ describe("SidePanel", () => {
     expect(onNew).toHaveBeenCalledOnce();
   });
 
+  it("keeps ☰ in place and turns the pencil into a \"Nieuw gesprek\" button when expanding", () => {
+    panel();
+    const menu = screen.getByRole("button", { name: "Menu uitklappen" });
+    const write = screen.getByRole("button", { name: "Nieuw gesprek" });
+    expand();
+    expect(screen.getByRole("button", { name: "Menu inklappen" })).toBe(menu); // same element, not re-created
+    expect(screen.getByRole("button", { name: "Nieuw gesprek" })).toBe(write);
+    expect(write.textContent).toContain("Nieuw gesprek");
+  });
+
   it("expands to the list and footer, collapses again, and remembers it", () => {
     panel({ footer: <p>Nog 17 van 20 vragen vandaag.</p> });
     expand();
@@ -47,6 +57,14 @@ describe("SidePanel", () => {
     expect(screen.getByTestId("warning-dot")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Menu uitklappen. Nog 2 vragen vandaag." }));
     expect(screen.queryByTestId("warning-dot")).toBeNull(); // the meter itself is now in view
+  });
+
+  it("reports when it takes room beside the page (open, wide screen) and when it floats", () => {
+    const onDockedChange = vi.fn();
+    panel({ onDockedChange });
+    expect(onDockedChange).toHaveBeenLastCalledWith(false);
+    expand();
+    expect(onDockedChange).toHaveBeenLastCalledWith(true);
   });
 
   it("shows no dot without an alert", () => {

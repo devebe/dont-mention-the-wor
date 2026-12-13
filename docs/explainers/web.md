@@ -35,11 +35,12 @@ Earlier conversations are read from the browser's own storage (`localStorage`). 
 on the prototype are carried over. They never leave the visitor's computer, except as described in
 step 4.
 
-They are listed in the side panel on the left. Collapsed, the panel is a narrow strip with two
-buttons: ☰ ("Menu uitklappen") and a pencil ("Nieuw gesprek"); their names appear as a tooltip when
-the mouse rests on them. ☰ opens the panel (at most 400px wide) with the conversations, newest
-first. On a computer the panel sits beside the page and stays open or closed as the visitor left
-it; on a phone it opens over the page and closes again once a conversation is chosen.
+They are listed in the side panel. Closed, the panel is a small floating card in the top left corner
+with two buttons: ☰ ("Menu uitklappen") and a pencil ("Nieuw gesprek"); their names appear as a
+tooltip when the mouse rests on them. The card takes no room, so the conversation stays centred.
+☰ opens the panel with the conversations, newest first. On a computer it becomes a grey panel beside
+the page (at most 400px wide) and stays open or closed as the visitor left it; on a phone it fills
+the whole screen and closes again once a conversation is chosen.
 
 A long title is cut off with "…". Resting the mouse on a conversation shows a "⋯" button (on a
 phone it is always there) with two choices: **Naam wijzigen** (type a new name, Enter saves, Escape

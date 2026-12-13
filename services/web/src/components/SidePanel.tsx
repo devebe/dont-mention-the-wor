@@ -1,16 +1,23 @@
-import { useId, useState, type ReactNode } from "react";
+import { useEffect, useId, useState, type ReactNode } from "react";
 import { useStyletron } from "baseui";
 import { Drawer, ANCHOR, SIZE as DRAWER_SIZE } from "baseui/drawer";
 import { Menu } from "baseui/icon";
-import { PLACEMENT } from "baseui/tooltip";
 import type { Conversation } from "../lib/types";
 import { NARROW, useMedia } from "../lib/useMedia";
+import { corners, isDark, MOTION, NO_MOTION, RADIUS as RADII } from "../theme";
 import { ConversationList } from "./ConversationList";
-import { IconButton, WriteIcon } from "./IconButton";
+import { ICON, ICON_BUTTON, IconButton, WriteIcon } from "./IconButton";
 
 const STATE_KEY = "wor-chat:side-panel"; // "open" | "closed", wide screens only
-const RAIL = "56px";
-const PANEL = "min(400px, 40vw)";
+const GAP = 8; // around the card, inside the card, and between the buttons
+const RADIUS = RADII.card; // 16px
+const CARD_WIDTH = `${GAP + ICON_BUTTON + GAP}px`; // 56px
+const CARD_HEIGHT = `${GAP + ICON_BUTTON + GAP + ICON_BUTTON + GAP}px`; // 104px
+const PANEL_WIDE = "min(400px, 40vw)";
+const TEXT_INSET = `${GAP + (ICON_BUTTON - ICON) / 2}px`; // 18px: text lines up with the icons above
+
+/** Left padding the page's header needs while the closed card floats over its top left corner. */
+export const FLOATING_CLEARANCE = `${GAP + GAP + ICON_BUTTON + GAP + 16}px`; // 80px
 
 export interface SidePanelProps {
   conversations: Conversation[]; // newest first
@@ -24,6 +31,8 @@ export interface SidePanelProps {
   /** Something the visitor should see while the panel is collapsed (questions running low): adds a
    * warning dot to ☰ and this text to its tooltip and accessible name. */
   alert?: string | null;
+  /** Told whether the panel takes room beside the page (open on a wide screen) or floats over it. */
+  onDockedChange?: (docked: boolean) => void;
 }
 
 function savedOpen(): boolean {
@@ -31,80 +40,112 @@ function savedOpen(): boolean {
 }
 
 /**
- * The side panel with the saved conversations. Collapsed, it is a narrow strip with two icon buttons:
- * "Menu uitklappen" (☰) and "Nieuw gesprek" (pencil). Expanded, it shows the conversation list and the
- * footer, at most 400px wide. On a wide screen it sits beside the page and remembers whether it was
- * open; on a phone it opens over the page and closes again once a conversation is chosen.
+ * The side panel with the saved conversations.
+ * - Closed: a small floating card (16px squircle corners, shadow) 8px from the top left of the page, holding two
+ *   40×40px buttons: ☰ "Menu uitklappen" and a pencil "Nieuw gesprek". It takes no room, so the
+ *   conversation stays centred on the whole page.
+ * - Open on a wide screen: the card grows (400ms) into a grey aside beside the page, at most 400px wide,
+ *   8px from the edges, 16px squircle corners, no shadow. ☰ stays put; the pencil becomes "Nieuw gesprek"; the
+ *   conversation list and footer fade in. Whether it was open is remembered.
+ * - Open on a phone: the card grows to fill the whole screen; closes once a conversation is chosen.
  */
-export function SidePanel({ conversations, currentId, onSelect, onNew, onRename, onDelete, footer, alert }: SidePanelProps) {
+export function SidePanel({ conversations, currentId, onSelect, onNew, onRename, onDelete, footer, alert, onDockedChange }: SidePanelProps) {
   const [css, theme] = useStyletron();
   const narrow = useMedia(NARROW);
   const panelId = useId();
   const [wideOpen, setWideOpen] = useState(savedOpen);
-  const [overlayOpen, setOverlayOpen] = useState(false);
-  const open = narrow ? overlayOpen : wideOpen;
+  const [phoneOpen, setPhoneOpen] = useState(false);
+  const docked = !narrow && wideOpen;
+  useEffect(() => { onDockedChange?.(docked); }, [docked, onDockedChange]);
 
   function setOpen(value: boolean) {
-    if (narrow) { setOverlayOpen(value); return; }
+    if (narrow) { setPhoneOpen(value); return; }
     setWideOpen(value);
     try { localStorage.setItem(STATE_KEY, value ? "open" : "closed"); } catch { /* storage full: not remembered */ }
   }
-  const closeOnPhone = () => { if (narrow) setOverlayOpen(false); };
+  const closeOnPhone = () => { if (narrow) setPhoneOpen(false); };
 
-  const toolbar = (expanded: boolean) => (
-    <div className={css({
-      display: "flex", flexDirection: expanded ? "row" : "column", alignItems: "center",
-      justifyContent: expanded ? "space-between" : "flex-start", gap: theme.sizing.scale300,
-      padding: theme.sizing.scale300, flexShrink: 0,
-    })}>
-      <IconButton label={expanded ? "Menu inklappen" : alert ? `Menu uitklappen. ${alert}` : "Menu uitklappen"}
-                  onClick={() => setOpen(!expanded)} dot={!expanded && !!alert} expanded={expanded} controls={panelId} placement={expanded ? PLACEMENT.bottom : PLACEMENT.right}>
-        <Menu size={24} />
-      </IconButton>
-      <IconButton label="Nieuw gesprek" onClick={() => { onNew(); closeOnPhone(); }}
-                  placement={expanded ? PLACEMENT.bottom : PLACEMENT.right}>
-        <WriteIcon size={20} />
-      </IconButton>
-    </div>
-  );
+  // Closed, the card lifts off the page: white with a shadow (dark mode: a lighter grey, as a shadow
+  // hardly shows there). Open, it is part of the page: grey, flat.
+  const floating = { backgroundColor: isDark(theme) ? theme.colors.backgroundSecondary : theme.colors.backgroundPrimary, boxShadow: theme.lighting.shadow600 };
+  const embedded = { backgroundColor: theme.colors.backgroundSecondary, boxShadow: "none" };
+  const cardMotion = { transitionProperty: "width, height, border-radius, background-color, box-shadow", ...MOTION, ...NO_MOTION };
 
-  const content = (
-    <div id={panelId} className={css({ display: "flex", flexDirection: "column", height: "100%", minHeight: 0 })}>
-      {toolbar(true)}
-      <div className={css({ flex: 1, minHeight: 0, overflowY: "auto" })}>
-        <ConversationList conversations={conversations} currentId={currentId}
-                          onSelect={(id) => { onSelect(id); closeOnPhone(); }} onRename={onRename} onDelete={onDelete} />
+  /** Buttons, list and footer: collapsed (only the buttons show) or expanded at `width`. */
+  const inner = (expanded: boolean, width: string, id: string) => (
+    <div className={css({ display: "flex", flexDirection: "column", height: "100%", minHeight: 0 })}>
+      <div className={css({ display: "flex", flexDirection: "column", gap: `${GAP}px`, flexShrink: 0, padding: `${GAP}px` })}>
+        <IconButton label={expanded ? "Menu inklappen" : alert ? `Menu uitklappen. ${alert}` : "Menu uitklappen"}
+                    onClick={() => setOpen(!expanded)} dot={!expanded && !!alert} expanded={expanded}
+                    controls={narrow ? `${panelId}-phone` : id}>
+          <Menu size={ICON} />
+        </IconButton>
+        <IconButton label="Nieuw gesprek" showLabel={expanded} onClick={() => { onNew(); closeOnPhone(); }}>
+          <WriteIcon size={ICON} />
+        </IconButton>
       </div>
-      {footer && (
-        <div className={css({
-          flexShrink: 0, padding: `${theme.sizing.scale400} ${theme.sizing.scale600} ${theme.sizing.scale500}`,
-          borderTop: `1px solid ${theme.colors.borderOpaque}`,
-        })}>
-          {footer}
+      {/* Kept at the expanded width, so nothing re-wraps while the card grows; unreachable when collapsed. */}
+      <div id={id} inert={!expanded} aria-hidden={!expanded} className={css({
+        display: "flex", flexDirection: "column", flex: 1, minHeight: 0, width,
+        opacity: expanded ? 1 : 0, transitionProperty: "opacity", ...MOTION, ...NO_MOTION,
+      })}>
+        <div className={css({ flex: 1, minHeight: 0, overflowY: "auto", paddingTop: theme.sizing.scale400 })}>
+          <ConversationList conversations={conversations} currentId={currentId}
+                            onSelect={(cid) => { onSelect(cid); closeOnPhone(); }} onRename={onRename} onDelete={onDelete} />
         </div>
-      )}
+        {footer && (
+          <div className={css({
+            flexShrink: 0, paddingTop: theme.sizing.scale400, paddingBottom: theme.sizing.scale500,
+            paddingLeft: TEXT_INSET, paddingRight: TEXT_INSET, borderTop: `1px solid ${theme.colors.backgroundTertiary}`,
+          })}>
+            {footer}
+          </div>
+        )}
+      </div>
     </div>
   );
 
-  const reduceMotion = { "@media (prefers-reduced-motion: reduce)": { transition: "none" } };
   return (
     <>
-      <aside aria-label="Zijpaneel" className={css({
-        width: !narrow && open ? PANEL : RAIL, flexShrink: 0, height: "100%", overflow: "hidden",
-        borderRight: `1px solid ${theme.colors.borderOpaque}`, backgroundColor: theme.colors.backgroundPrimary,
-        transition: "width 200ms ease", ...reduceMotion,
+      {/* The room the panel takes in the page: none while it floats, the card plus its margin when docked. */}
+      <div className={css({
+        position: "relative", flexShrink: 0, height: "100%",
+        width: docked ? `calc(${PANEL_WIDE} + ${GAP}px)` : "0px", transitionProperty: "width", ...MOTION, ...NO_MOTION,
       })}>
-        {!narrow && open ? content : toolbar(false)}
-      </aside>
+        <aside aria-label="Zijpaneel" className={css({
+          position: "absolute", top: `${GAP}px`, left: `${GAP}px`, zIndex: 10, overflow: "hidden",
+          width: docked ? PANEL_WIDE : CARD_WIDTH, height: docked ? `calc(100% - ${2 * GAP}px)` : CARD_HEIGHT,
+          ...corners(RADIUS),
+          ...(docked ? embedded : floating), ...cardMotion,
+        })}>
+          {inner(docked, PANEL_WIDE, panelId)}
+        </aside>
+      </div>
       {narrow && (
-        <Drawer isOpen={overlayOpen} onClose={() => setOverlayOpen(false)} anchor={ANCHOR.left} size={DRAWER_SIZE.auto}
-                autoFocus showBackdrop
+        // A full-screen takeover on a phone. The Drawer starts exactly as the closed card, on top of it,
+        // and grows to fill the screen (and back), so ☰ stays put. Gives focus lock and Escape.
+        <Drawer isOpen={phoneOpen} onClose={() => setPhoneOpen(false)} anchor={ANCHOR.left} size={DRAWER_SIZE.auto}
+                autoFocus showBackdrop={false}
                 overrides={{
-                  Close: { style: { display: "none" } }, // the ☰ button closes it
-                  DrawerContainer: { props: { role: "dialog", "aria-modal": true, "aria-label": "Gesprekken" }, style: { width: "min(400px, 85vw)" } },
+                  Root: { style: { zIndex: 15 } }, // above the closed card (10), below menus and tooltips (20)
+                  Close: { style: { display: "none" } }, // ☰ closes it, as does Escape
+                  DrawerContainer: {
+                    props: { role: "dialog", "aria-modal": true, "aria-label": "Gesprekken" },
+                    style: ({ $isVisible }: { $isVisible: boolean }) => ({
+                      transform: "none", opacity: 1, overflow: "hidden", boxSizing: "border-box",
+                      top: $isVisible ? 0 : `${GAP}px`, left: $isVisible ? 0 : `${GAP}px`,
+                      width: $isVisible ? "100vw" : CARD_WIDTH, height: $isVisible ? "100dvh" : CARD_HEIGHT,
+                      ...corners($isVisible ? 0 : RADIUS),
+                      // the card's own 8px offset moves inside, so the buttons stay where they were
+                      paddingTop: $isVisible ? `${GAP}px` : 0, paddingLeft: $isVisible ? `${GAP}px` : 0,
+                      ...($isVisible ? embedded : floating),
+                      transitionProperty: "top, left, width, height, padding, border-radius, background-color, box-shadow",
+                      ...MOTION, ...NO_MOTION,
+                    }),
+                  },
                   DrawerBody: { style: { marginTop: 0, marginRight: 0, marginBottom: 0, marginLeft: 0, height: "100%" } },
                 }}>
-          {content}
+          {inner(true, `calc(100vw - ${2 * GAP}px)`, `${panelId}-phone`)}
         </Drawer>
       )}
     </>

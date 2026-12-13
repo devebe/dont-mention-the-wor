@@ -9,19 +9,21 @@ Base Web is only used inside these components (ADR 0010, "contain the dependency
 ## Page layout
 
 ```
-┌────┬──────────────────────────────────────────┐   SidePanel expanded (max 400px):
-│ ☰  │ SiteHeader                               │   ┌────────────────────────────┐
-│ ✎  ├──────────────────────────────────────────┤   │ ☰                        ✎ │
-│    │ Thread                                   │   │ ConversationList           │
-│    │   EmptyState  (or)  Turn, Turn, …        │   │   ConversationItem   ⋯     │
-│    │     QuestionHeading · UnderstoodAs       │   │   ConversationItem   ⋯     │
-│    │     GroundedStatus · AnswerText ·        │   │                            │
-│    │     SourceList · AnswerMeta ·            │   ├────────────────────────────┤
-│    │     Disclaimer  (or ErrorNotice)         │   │ UsageMeter (footer)        │
-│    ├──────────────────────────────────────────┤   └────────────────────────────┘
-│    │ QuestionForm                             │
-└────┴──────────────────────────────────────────┘
- SidePanel, collapsed (56px)
+ SidePanel closed: a floating card            SidePanel open (wide screen): a grey
+ (8px from the corner, shadow)               aside in the page, 8px margin, 16px corners
+┌──────────────────────────────────────┐     ┌──────────────┬─────────────────────┐
+│╭────╮ SiteHeader (80px left padding) │     │╭────────────╮│ SiteHeader          │
+││ ☰  │                                │     ││ ☰          ││                     │
+││ ✎  │──────────────────────────────  │     ││ ✎ Nieuw    ││ Thread              │
+│╰────╯ Thread (centred on the page)   │     ││   gesprek  ││                     │
+│   EmptyState  (or)  Turn, Turn, …    │     ││ Conversa-  ││                     │
+│     QuestionHeading · UnderstoodAs   │     ││ tionList   ││                     │
+│     GroundedStatus · AnswerText ·    │     ││  Item  ⋯   ││                     │
+│     SourceList · AnswerMeta ·        │     ││────────────││                     │
+│     Disclaimer  (or ErrorNotice)     │     ││ UsageMeter ││                     │
+│──────────────────────────────────────│     │╰────────────╯│ QuestionForm        │
+│ QuestionForm                         │     └──────────────┴─────────────────────┘
+└──────────────────────────────────────┘     Open on a phone: full screen.
 ```
 
 ## Components
@@ -34,29 +36,54 @@ conversation is open, whether an answer is pending).
 
 ### `SiteHeader`
 Site name, one line saying it is not an official source, the light/dark switch.
+- Takes an `inset` (left padding): 80px while the side panel floats over its corner, so the site
+  name is never covered; it slides along with the panel. On phones the name is one size smaller
+  and may hyphenate ("medezeg-genschap").
 - Later: a link to an "about / how this works" page, and an NL/EN switch for the interface.
 
 ### `SidePanel`
-An independent component: it gets the conversations, the callbacks (select, new, rename, delete)
-and a `footer` as props, and keeps its own open/closed state.
-- **Collapsed**: a 56px strip with two round icon buttons, each with a tooltip on hover and on
-  keyboard focus: ☰ "Menu uitklappen" and a pencil "Nieuw gesprek".
-- **Warning dot**: while collapsed, ☰ gets a small warning-coloured dot when the page passes an
+An independent component: it gets the conversations, the callbacks (select, new, rename, delete),
+a `footer` and an `alert` as props, and keeps its own open/closed state. It tells the page whether
+it takes room (`onDockedChange`), so the header can keep clear of it.
+- **Closed** (every screen): a floating card, 8px from the top and left of the page, 16px corners,
+  white with a shadow (dark mode: a lighter grey, as a shadow hardly shows there). It holds two
+  `IconButton`s with 8px around and between them (so the card is 56×104px and the buttons sit at
+  16px from the top and left): ☰ "Menu uitklappen" and a pencil "Nieuw gesprek", each with a
+  tooltip on hover and keyboard focus. The card takes no room: the conversation is centred on the
+  whole page, and the header gets `FLOATING_CLEARANCE` (80px) left padding.
+- **Warning dot**: while closed, ☰ gets a small warning-coloured dot when the page passes an
   `alert` (questions running low, see `UsageMeter`); the alert text is added to the tooltip and the
-  button's accessible name ("Menu uitklappen. Nog 2 vragen vandaag."). Expanded, the dot goes, as
-  the meter itself is in view.
-- **Expanded**: the same two buttons in a row (☰ now "Menu inklappen"), the `ConversationList`,
-  and the footer at the bottom (the `UsageMeter`, so the space under the question box stays free).
-  At most 400px wide (`min(400px, 40vw)`); the width animates unless the visitor prefers reduced motion.
-- **Wide screens**: the panel sits beside the page and pushes it aside; whether it was open is
-  remembered (`localStorage` key `wor-chat:side-panel`). Starts collapsed on a first visit.
-- **Below 768 px** (phones): the collapsed strip stays; expanding opens the panel **over the page**
-  (Base Web `Drawer`, `role="dialog"`, backdrop, Escape closes, focus stays inside). Choosing a
-  conversation or "Nieuw gesprek" closes it again. Not remembered.
+  button's accessible name ("Menu uitklappen. Nog 2 vragen vandaag."). Open, the dot goes, as the
+  meter itself is in view.
+- **Open on a wide screen**: the card grows into an aside that is part of the page: grey
+  (`backgroundSecondary`), no shadow, 16px corners all round, 8px from the top, left and bottom, at
+  most 400px wide (`min(400px, 40vw)`); the page moves aside. ☰ stays exactly where it was (now
+  "Menu inklappen"); the pencil stays too and grows into a full-width "Nieuw gesprek" button; below
+  them the `ConversationList`, and the footer (the `UsageMeter`, so the space under the question
+  box stays free). List rows, heading, note and footer line up with the icons (text at 18px).
+  Whether it was open is remembered (`localStorage` key `wor-chat:side-panel`); a first visit
+  starts closed.
+- **Open below 768px** (phones): a full-screen takeover (Base Web `Drawer`, `role="dialog"`, focus
+  stays inside, Escape closes). It does not slide in: it starts as the closed card, on top of it,
+  and grows to fill the screen, with the 8px card offset moving inside, so ☰ stays put. Choosing a
+  conversation or "Nieuw gesprek" closes it. Not remembered.
+- **Colours on the grey panel**: hover is `backgroundTertiary` (buttons and rows), the open
+  conversation is a white row (`backgroundPrimary`), the footer line is `backgroundTertiary`;
+  Base Web's own hover grey is the panel's colour and would not show.
+- **Corners**: 8px for controls (buttons, rows), 16px for the card: the controls sit 8px inside it,
+  so the corners are concentric. All are squircles (`corner-shape: squircle`, a superellipse close
+  to Apple's continuous corners) via `corners()` in `theme.ts`; browsers without `corner-shape`
+  (Chrome and Edge have it since 139) show ordinary rounded corners.
+- **Motion**: 400ms, ease-in-out (`MOTION` in `theme.ts`): size, corner radius, colour and shadow
+  change together; the list and the button text fade in. Nothing moves for visitors who prefer
+  reduced motion. The list is kept at its full width while the card grows, so it does not re-wrap;
+  closed, it is `inert` (not reachable by keyboard or screen reader).
 - "New conversation" reuses an empty one instead of piling up empty entries (in `AppShell`).
 
 ### `IconButton`
-A round icon-only button with its name as `aria-label` and as a tooltip. Also holds `WriteIcon`
+A square icon button: 40×40px, 8px corners, a 20px icon centred (no fully rounded buttons on the
+site). Its name is the `aria-label` and the tooltip; with `showLabel` it grows into a text button with
+the icon in the same place (and no tooltip). Optional warning dot. Also holds `WriteIcon`
 (the pencil, drawn after Feather's MIT-licensed "edit" icon).
 
 ### `ConversationList`
@@ -67,6 +94,7 @@ and a short note that conversations stay in this browser.
 One saved conversation.
 - Titled by the first question (or the name the visitor gave it); cut off with "…" on one line,
   the full title on hover (`title`).
+- Rows have 8px corners; the "⋯" button is 32×32px with 8px corners.
 - A "⋯" button appears on hover and on keyboard focus (always on touch screens), with a menu:
   **Naam wijzigen** (the title becomes a text field: Enter or leaving it saves, Escape cancels,
   an empty name keeps the old one) and **Verwijderen** (after a confirmation that names it).

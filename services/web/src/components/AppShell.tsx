@@ -5,7 +5,7 @@ import { askChat, fetchLimits } from "../lib/chatClient";
 import { loadConversations, newestFirst, saveConversations, titleFor } from "../lib/conversationStore";
 import type { Conversation, Limits, Turn } from "../lib/types";
 import { QuestionForm } from "./QuestionForm";
-import { SidePanel } from "./SidePanel";
+import { FLOATING_CLEARANCE, SidePanel } from "./SidePanel";
 import { SiteHeader } from "./SiteHeader";
 import { Thread } from "./Thread";
 import { UsageMeter, usageAlert } from "./UsageMeter";
@@ -20,6 +20,7 @@ export function AppShell({ dark, onDarkChange }: { dark: boolean; onDarkChange: 
   const [busy, setBusy] = useState(false);
   const [limits, setLimits] = useState<Limits | null>(null);
   const [dropped, setDropped] = useState(0);
+  const [docked, setDocked] = useState(false); // the side panel takes room beside the page
 
   useEffect(() => { void fetchLimits().then((l) => l && setLimits(l)); }, []);
   useEffect(() => {
@@ -75,9 +76,9 @@ export function AppShell({ dark, onDarkChange }: { dark: boolean; onDarkChange: 
       backgroundColor: theme.colors.backgroundPrimary, color: theme.colors.contentPrimary,
     })}>
       <SidePanel conversations={sorted} currentId={currentId} onSelect={setCurrentId} onNew={newConversation}
-                 onRename={rename} onDelete={remove} footer={limits && <UsageMeter limits={limits} />} alert={usageAlert(limits)} />
+                 onRename={rename} onDelete={remove} footer={limits && <UsageMeter limits={limits} />} alert={usageAlert(limits)} onDockedChange={setDocked} />
       <main className={css({ display: "flex", flexDirection: "column", flex: 1, minHeight: 0, minWidth: 0 })}>
-        <SiteHeader dark={dark} onDarkChange={onDarkChange} />
+        <SiteHeader dark={dark} onDarkChange={onDarkChange} inset={docked ? undefined : FLOATING_CLEARANCE} />
         {dropped > 0 && (
           <Notification kind={NOTE_KIND.warning} closeable onClose={() => setDropped(0)} overrides={{ Body: { style: { width: "auto", margin: theme.sizing.scale400 } } }}>
             De opslag van deze browser is vol: de {dropped} oudste gesprek(ken) zijn niet bewaard.

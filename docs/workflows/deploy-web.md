@@ -35,8 +35,8 @@ The chat only answers browsers from addresses in `ALLOWED_ORIGINS`. When the sit
 2. Redeploy the chat (`deploy-chat-worker.md`).
 
 ## Verification
-- The page loads at the address above, in Fira Sans. ☰ opens the side panel with the conversations
-  (on a phone over the page); hovering ☰ and the pencil shows "Menu uitklappen" and "Nieuw gesprek".
+- The page loads at the address above, in Fira Sans. The side panel is a small card in the top left;
+  ☰ opens it with the conversations (on a phone full screen); hovering ☰ and the pencil shows "Menu uitklappen" and "Nieuw gesprek".
 - "Nog … van 20 vragen vandaag" shows at the bottom of the expanded side panel.
 - A known question ("Wanneer heeft de ondernemingsraad instemmingsrecht?") gets an answer with
   sources and the disclaimer.

@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { useStyletron } from "baseui";
-import { Button, KIND, SHAPE, SIZE } from "baseui/button";
+import { Button, KIND, SIZE } from "baseui/button";
 import { Overflow } from "baseui/icon";
 import { StatefulMenu } from "baseui/menu";
 import { Popover, PLACEMENT } from "baseui/popover";
 import type { Conversation } from "../lib/types";
+import { corners, RADIUS } from "../theme";
 
 interface Props {
   conversation: Conversation;
@@ -52,9 +53,10 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
   return (
     <li onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
         className={css({
-          display: "flex", alignItems: "center", gap: theme.sizing.scale100, borderRadius: theme.borders.radius200,
+          display: "flex", alignItems: "center", gap: theme.sizing.scale100, ...corners(RADIUS.control),
           paddingRight: theme.sizing.scale100,
-          backgroundColor: active ? theme.colors.backgroundTertiary : hover || menu ? theme.colors.backgroundSecondary : "transparent",
+          // On the grey panel: the open conversation is a white row, hover a darker grey.
+          backgroundColor: active ? theme.colors.backgroundPrimary : hover || menu ? theme.colors.backgroundTertiary : "transparent",
         })}>
       {editing ? (
         <input ref={input} value={draft} aria-label="Nieuwe naam voor het gesprek" maxLength={120}
@@ -62,7 +64,7 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
                onKeyDown={(e) => { if (e.key === "Enter") finish(true); if (e.key === "Escape") finish(false); }}
                className={css({
                  ...theme.typography.ParagraphSmall, flex: 1, minWidth: 0, margin: theme.sizing.scale100,
-                 padding: theme.sizing.scale200, borderRadius: theme.borders.radius200,
+                 padding: theme.sizing.scale200, ...corners(RADIUS.control),
                  border: `2px solid ${theme.colors.borderSelected}`, backgroundColor: theme.colors.backgroundPrimary,
                  color: theme.colors.contentPrimary, outline: "none",
                })} />
@@ -71,7 +73,8 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
                 className={css({
                   ...theme.typography.ParagraphSmall, flex: 1, minWidth: 0, textAlign: "left", border: 0,
                   background: "none", color: theme.colors.contentPrimary, cursor: "pointer",
-                  padding: theme.sizing.scale300, borderRadius: theme.borders.radius200,
+                  paddingTop: theme.sizing.scale300, paddingBottom: theme.sizing.scale300, paddingLeft: "10px", paddingRight: theme.sizing.scale300,
+                  ...corners(RADIUS.control),
                   overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap",
                 })}>
           {title}
@@ -82,10 +85,12 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
                  focusLock autoFocus returnFocus overrides={{ Body: { style: { zIndex: 20 } } }}
                  content={<StatefulMenu items={ACTIONS} onItemSelect={({ item }) => choose(item.id)}
                                         overrides={{ List: { style: { minWidth: "160px" } } }} />}>
-          <Button kind={KIND.tertiary} size={SIZE.mini} shape={SHAPE.circle}
+          <Button kind={KIND.tertiary} size={SIZE.mini}
                   aria-label={`Opties voor "${title}"`} aria-haspopup="menu" aria-expanded={menu}
                   overrides={{ BaseButton: { style: {
-                    flexShrink: 0, opacity: showMore ? 1 : 0,
+                    flexShrink: 0, width: "32px", height: "32px", paddingTop: 0, paddingBottom: 0, paddingLeft: 0, paddingRight: 0,
+                    ...corners(RADIUS.control),
+                    opacity: showMore ? 1 : 0,
                     ":focus": { opacity: 1 },
                     "@media (hover: none)": { opacity: 1 }, // touch screens have no hover: always show it
                   } } }}>
