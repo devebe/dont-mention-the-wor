@@ -11,7 +11,7 @@ interface Props {
   onDelete: (id: string) => void;
 }
 
-/** The saved conversations, newest first; each can be opened, renamed or deleted. */
+/** The heading and the saved conversations, newest first; each can be opened, renamed or deleted. */
 export function ConversationList({ conversations, currentId, onSelect, onRename, onDelete }: Props) {
   const [css, theme] = useStyletron();
   const saved = conversations.filter((c) => c.turns.length > 0);
@@ -25,9 +25,6 @@ export function ConversationList({ conversations, currentId, onSelect, onRename,
                             onSelect={() => onSelect(c.id)} onRename={(t) => onRename(c.id, t)} onDelete={() => onDelete(c.id)} />
         ))}
       </ul>
-      <ParagraphSmall color={theme.colors.contentTertiary} paddingLeft="10px" paddingRight="10px">
-        Gesprekken blijven alleen in deze browser. Bij elke vraag gaan de laatste 3 beurten mee, zodat vervolgvragen werken.
-      </ParagraphSmall>
     </nav>
   );
 }

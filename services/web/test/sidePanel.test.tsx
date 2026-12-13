@@ -80,6 +80,17 @@ describe("SidePanel", () => {
     expect(screen.queryByTestId("warning-dot")).toBeNull();
   });
 
+  it("draws each conversation as a 40px row with a 32px \"⋯\" button", () => {
+    panel();
+    expand();
+    const row = screen.getByRole("button", { name: roosters.title }).closest("li")!;
+    expect(getComputedStyle(row).height).toBe("40px");
+    const more = screen.getByRole("button", { name: `Opties voor "${roosters.title}"` });
+    expect([getComputedStyle(more).width, getComputedStyle(more).height]).toEqual(["32px", "32px"]);
+    // concentric corners: the row has 8px, the button sits 4px inside it, so 4px
+    expect([getComputedStyle(row).borderTopLeftRadius, getComputedStyle(more).borderTopLeftRadius]).toEqual(["8px", "4px"]);
+  });
+
   it("renames a conversation from its ⋯ menu", async () => {
     const { onRename } = panel();
     expand();

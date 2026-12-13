@@ -15,6 +15,11 @@ interface Props {
   onDelete: () => void;
 }
 
+/** Row: 40px high, like the side panel buttons; the "⋯" button inside is 32px, 4px from the edges. */
+const ROW = 40;
+const MORE = 32;
+const INSET = `${(ROW - MORE) / 2}px`; // 4px
+
 const ACTIONS = [{ id: "rename", label: "Naam wijzigen" }, { id: "delete", label: "Verwijderen" }];
 
 /**
@@ -53,8 +58,8 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
   return (
     <li onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
         className={css({
-          display: "flex", alignItems: "center", gap: theme.sizing.scale100, ...corners(RADIUS.control),
-          paddingRight: theme.sizing.scale100,
+          display: "flex", alignItems: "center", gap: INSET, height: `${ROW}px`, boxSizing: "border-box",
+          ...corners(RADIUS.control), paddingRight: INSET,
           // On the grey panel: the open conversation is a white row, hover a darker grey.
           backgroundColor: active ? theme.colors.backgroundPrimary : hover || menu ? theme.colors.backgroundTertiary : "transparent",
         })}>
@@ -63,8 +68,8 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
                onChange={(e) => setDraft(e.target.value)} onBlur={() => finish(true)}
                onKeyDown={(e) => { if (e.key === "Enter") finish(true); if (e.key === "Escape") finish(false); }}
                className={css({
-                 ...theme.typography.ParagraphSmall, flex: 1, minWidth: 0, margin: theme.sizing.scale100,
-                 padding: theme.sizing.scale200, ...corners(RADIUS.control),
+                 ...theme.typography.ParagraphSmall, flex: 1, minWidth: 0, boxSizing: "border-box",
+                 height: `${MORE}px`, marginLeft: INSET, paddingTop: 0, paddingBottom: 0, paddingLeft: "4px", paddingRight: "4px", ...corners(RADIUS.nested),
                  border: `2px solid ${theme.colors.borderSelected}`, backgroundColor: theme.colors.backgroundPrimary,
                  color: theme.colors.contentPrimary, outline: "none",
                })} />
@@ -73,7 +78,7 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
                 className={css({
                   ...theme.typography.ParagraphSmall, flex: 1, minWidth: 0, textAlign: "left", border: 0,
                   background: "none", color: theme.colors.contentPrimary, cursor: "pointer",
-                  paddingTop: theme.sizing.scale300, paddingBottom: theme.sizing.scale300, paddingLeft: "10px", paddingRight: theme.sizing.scale300,
+                  height: `${ROW}px`, paddingTop: 0, paddingBottom: 0, paddingLeft: "10px", paddingRight: 0,
                   ...corners(RADIUS.control),
                   overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap",
                 })}>
@@ -88,13 +93,13 @@ export function ConversationItem({ conversation, active, onSelect, onRename, onD
           <Button kind={KIND.tertiary} size={SIZE.mini}
                   aria-label={`Opties voor "${title}"`} aria-haspopup="menu" aria-expanded={menu}
                   overrides={{ BaseButton: { style: {
-                    flexShrink: 0, width: "32px", height: "32px", paddingTop: 0, paddingBottom: 0, paddingLeft: 0, paddingRight: 0,
-                    ...corners(RADIUS.control),
+                    flexShrink: 0, width: `${MORE}px`, height: `${MORE}px`, paddingTop: 0, paddingBottom: 0, paddingLeft: 0, paddingRight: 0,
+                    ...corners(RADIUS.nested), // 4px inside the 8px row: concentric
                     opacity: showMore ? 1 : 0,
                     ":focus": { opacity: 1 },
                     "@media (hover: none)": { opacity: 1 }, // touch screens have no hover: always show it
                   } } }}>
-            <Overflow size={18} />
+            <Overflow size={20} />
           </Button>
         </Popover>
       )}

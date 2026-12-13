@@ -30,9 +30,10 @@ export const MOTION = { transitionDuration: "400ms", transitionTimingFunction: "
 /** Visitors who ask their system for less motion get none. */
 export const NO_MOTION = { "@media (prefers-reduced-motion: reduce)": { transitionDuration: "0ms" } };
 
-/** Corner radii: 8px for controls (buttons, list rows), 16px for the side panel card. Controls sit
- * 8px inside the card, so 16 − 8 = 8 keeps the corners concentric. */
-export const RADIUS = { control: "8px", card: "16px" };
+/** Corner radii, concentric: the side panel card is 16px; controls sit 8px inside it, so 16 − 8 = 8px;
+ * what sits 4px inside a control (the "⋯" button and the rename field in a conversation row) is
+ * 8 − 4 = 4px. */
+export const RADIUS = { card: "16px", control: "8px", nested: "4px" };
 
 /**
  * Rounded corners as squircles (a superellipse, close to Apple's "continuous" corners) where the
