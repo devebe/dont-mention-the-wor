@@ -164,6 +164,46 @@ against the daily limits; the test uses the chat Worker's fakes).
    logs contain (G10); cost at 100 and 1,000 users (N1); lines of code to maintain.
 6. Write the results here, then an ADR, the contracts, and a privacy statement draft.
 
+## 7b. Results of the local test (2026-12-13)
+Both variants were built as local Workers with a local D1 database (`spikes/sign-in/`, not in git),
+sharing one test page, a fake chat with the 3-question trial, conversation storage, "download my
+data", "delete my account" and the 30-day cleanup. Only sign-in differs. Codes were shown on the
+page instead of emailed. A script (`flow.sh`) runs 28 checks against each.
+
+| | B1: our own code | B2: Better Auth 1.7.30 (email-OTP plugin) |
+|---|---|---|
+| Checks passed | **28 / 28** | 27 / 28 (no limit on codes per address) |
+| Code we maintain for sign-in | 90 lines + 4 lines of SQL | 66 lines + generated tables, plus the library |
+| Size of the Worker | 14 KB | 1,854 KB (338 KB compressed) |
+| Code stored as | HMAC hash | plain text **by default**; hashed after setting `storeOTP: "hashed"` |
+| Session token stored as | SHA-256 hash (a database leak gives no usable sessions) | **the token itself** |
+| Personal data stored beyond email | none | an empty `name`; per session the **IP address and browser** (user agent), unless IP tracking is off |
+| Wrong tries / one use / expiry | 5 / yes / 10 min | 5 / yes / 10 min (after configuration; defaults are 3 and 5 min) |
+| Limit on codes per **email address** | yes (5 an hour) | **no**: its limiter counts per IP address (different IPs each get codes), and **switches itself off** when IP tracking is off |
+| Expired codes and sessions removed | own cleanup (needed in both) | no built-in cleanup; own cleanup needed |
+| Delete account / export / 30-day cleanup | works | works (after using the right delete call) |
+| Telemetry | none | off by default (checked in its code) |
+| Other | — | needs `nodejs_compat`; the schema CLI that ran says it is "no longer supported" |
+
+Shared findings (both variants):
+- The trial is counted per IP address and day on the server, so colleagues on one office network
+  share 3 trial questions, like the daily limit today. Clearing the browser does not reset it (F4).
+- Code rows for addresses that never signed in must be cleaned up too (G5); first runs kept them.
+- Requests from another site and non-JSON form posts are refused (CSRF, N4); one user cannot see or
+  overwrite another's conversations; the cookie is `HttpOnly`, `SameSite=Lax`, host-only, and gets
+  the `__Host-` name and `Secure` once served over HTTPS.
+
+**Conclusion: B1, our own code.** It met every requirement without workarounds, stores less
+personal data (no IP addresses or browser details) and only hashes of codes and sessions, and is
+small enough to review line by line. Better Auth's strengths (social logins, passkeys, two-factor,
+organisations) are features we decided not to use; for email codes alone it adds a large dependency
+whose defaults had to be overridden for security and privacy, and its rate limiting needs IP
+tracking that we want to avoid. B1's security-relevant code is in one file and needs its own tests
+and a review before going live.
+
+Not tested yet (needs the domain and Brevo): real delivery and spam placement (step 1), phones and
+in-app browsers over HTTPS (F7), "sign out everywhere" (F8) and changing the email address (F15).
+
 ## 8. Open questions for the owner
 1. ~~Domain~~: **`devebe.nl` registered at OVHcloud** (2026-12-13), one personal domain for several projects; this project at **`orchat.devebe.nl`** (site, `/api/*` chat, `/auth/*` sign-in). Owner agreed to about €5 a year. Found: SIDN's own price is €4.38/year excl.
    VAT, so no registrar renews below that; OVHcloud renews at €5.84 excl. VAT (about €7.07 incl.),
