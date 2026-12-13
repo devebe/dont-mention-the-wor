@@ -1,8 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { fireEvent, screen } from "@testing-library/react";
-import { ConversationList } from "../src/components/ConversationList";
 import { Turn } from "../src/components/Turn";
-import { UsageMeter } from "../src/components/UsageMeter";
+import { UsageMeter, usageAlert } from "../src/components/UsageMeter";
 import type { Turn as TurnData } from "../src/lib/types";
 import { renderWithTheme } from "./render";
 
@@ -41,22 +40,18 @@ describe("Turn", () => {
   });
 });
 
-describe("ConversationList", () => {
-  it("deletes a conversation only after confirming it by name", () => {
-    const onDelete = vi.fn();
-    const confirm = vi.spyOn(window, "confirm").mockReturnValueOnce(false).mockReturnValueOnce(true);
-    renderWithTheme(<ConversationList conversations={[{ id: "c1", title: "Roosters", turns: [answered] }]} currentId="c1"
-                                      onSelect={() => {}} onNew={() => {}} onDelete={onDelete} />);
-    const del = screen.getByRole("button", { name: '"Roosters" verwijderen' });
-    fireEvent.click(del);
-    expect(onDelete).not.toHaveBeenCalled();
-    fireEvent.click(del);
-    expect(confirm.mock.calls[1][0]).toContain("Roosters");
-    expect(onDelete).toHaveBeenCalledWith("c1");
-  });
-});
-
 describe("UsageMeter", () => {
+  const at = (used: number, siteUsed = 10) => ({ visitor: { used, limit: 20 }, site: { used: siteUsed, limit: 60 }, per_minute: 4, resets_at: "2026-12-13T00:00:00Z" });
+
+  it("warns only when questions run low (the dot on ☰)", () => {
+    expect(usageAlert(null)).toBeNull();
+    expect(usageAlert(at(16))).toBeNull();
+    expect(usageAlert(at(17))).toBe("Nog 3 vragen vandaag.");
+    expect(usageAlert(at(19))).toBe("Nog 1 vraag vandaag.");
+    expect(usageAlert(at(20))).toBe("U heeft vandaag geen vragen meer over.");
+    expect(usageAlert(at(2, 55))).toBe("De hele site heeft vandaag nog 5 vragen.");
+  });
+
   it("says how many questions are left", () => {
     renderWithTheme(<UsageMeter limits={{ visitor: { used: 3, limit: 20 }, site: { used: 10, limit: 60 }, per_minute: 4, resets_at: "2026-12-13T00:00:00Z" }} />);
     expect(screen.getByText("Nog 17 van 20 vragen vandaag.")).toBeTruthy();

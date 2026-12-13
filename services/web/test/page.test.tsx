@@ -15,6 +15,7 @@ describe("the whole page", () => {
           sources: [{ ref: "S1", node_id: "n", kind: "Article", citation: "art. 27 WOR", url: null, excerpt: "…" }],
           limits: { ...limits, visitor: { used: 3, limit: 20 } },
         }))));
+    localStorage.setItem("wor-chat:side-panel", "open");
     renderWithTheme(<AppShell dark={false} onDarkChange={() => {}} />);
     expect(await screen.findByText("Nog 18 van 20 vragen vandaag.")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Wanneer heeft de ondernemingsraad instemmingsrecht?" }));

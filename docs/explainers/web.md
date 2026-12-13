@@ -28,20 +28,30 @@ on a phone.
 The browser loads the page and its fonts from the Worker. The fonts (Fira Sans for text, IBM Plex
 Mono for citations) come from the site itself, so the browser makes no requests to Google or other
 font services. Light or dark is what the visitor chose last; on a first visit it follows the
-computer's own setting. On a narrow screen (a phone) the list of conversations is hidden behind the
-☰ button in the header.
+computer's own setting.
 
 ### 2. Open the saved conversations
-Earlier conversations are read from the browser's own storage (`localStorage`) and listed newest
-first. Conversations asked on the prototype are carried over. They never leave the visitor's
-computer, except as described in step 4. Each one can be deleted (✕), after a confirmation that
-names it.
+Earlier conversations are read from the browser's own storage (`localStorage`). Conversations asked
+on the prototype are carried over. They never leave the visitor's computer, except as described in
+step 4.
+
+They are listed in the side panel on the left. Collapsed, the panel is a narrow strip with two
+buttons: ☰ ("Menu uitklappen") and a pencil ("Nieuw gesprek"); their names appear as a tooltip when
+the mouse rests on them. ☰ opens the panel (at most 400px wide) with the conversations, newest
+first. On a computer the panel sits beside the page and stays open or closed as the visitor left
+it; on a phone it opens over the page and closes again once a conversation is chosen.
+
+A long title is cut off with "…". Resting the mouse on a conversation shows a "⋯" button (on a
+phone it is always there) with two choices: **Naam wijzigen** (type a new name, Enter saves, Escape
+cancels) and **Verwijderen** (after a confirmation that names it).
 
 ### 3. Show how many questions are left
 The page asks the chat how many questions this visitor and the whole site have used today
-(`GET /api/limits`, which does not count as a question) and shows it under the question box:
-"Nog 17 van 20 vragen vandaag". "Hoeveel kan ik vragen?" explains the limits, including that
-everyone on one office network shares the count. After every answer the numbers are updated.
+(`GET /api/limits`, which does not count as a question) and shows it at the bottom of the side
+panel: "Nog 17 van 20 vragen vandaag". When 3 or fewer questions are left (or 5 or fewer for the
+whole site) and the panel is collapsed, a small amber dot on ☰ says so; resting the mouse on ☰
+shows how many are left. "Hoeveel kan ik vragen?" explains the limits, including that everyone on
+one office network shares the count. After every answer the numbers are updated.
 
 ### 4. Ask a question
 The visitor types a question (3 to 1,000 characters; a counter appears near the end) or clicks an

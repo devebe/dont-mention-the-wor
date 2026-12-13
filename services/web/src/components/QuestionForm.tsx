@@ -4,11 +4,9 @@ import { Button } from "baseui/button";
 import { FormControl } from "baseui/form-control";
 import { Textarea } from "baseui/textarea";
 import { MAX_QUESTION, MIN_QUESTION } from "../lib/chatClient";
-import type { Limits } from "../lib/types";
-import { UsageMeter } from "./UsageMeter";
 
 /** The question box. Enter sends, Shift+Enter adds a line; focus comes back after an answer. */
-export function QuestionForm({ busy, limits, onAsk }: { busy: boolean; limits: Limits | null; onAsk: (q: string) => void }) {
+export function QuestionForm({ busy, onAsk }: { busy: boolean; onAsk: (q: string) => void }) {
   const [css, theme] = useStyletron();
   const [question, setQuestion] = useState("");
   const input = useRef<HTMLTextAreaElement>(null);
@@ -48,7 +46,6 @@ export function QuestionForm({ busy, limits, onAsk }: { busy: boolean; limits: L
             <Button type="submit" isLoading={busy} disabled={question.trim().length < MIN_QUESTION}>Vraag stellen</Button>
           </div>
         </FormControl>
-        {limits && <UsageMeter limits={limits} />}
       </div>
     </form>
   );

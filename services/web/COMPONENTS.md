@@ -9,37 +9,68 @@ Base Web is only used inside these components (ADR 0010, "contain the dependency
 ## Page layout
 
 ```
-┌──────────────┬──────────────────────────────────────────────┐
-│ Conversation │ SiteHeader                                   │
-│ List         ├──────────────────────────────────────────────┤
-│              │ Thread                                       │
-│              │   EmptyState  (or)  Turn, Turn, …            │
-│              │     QuestionHeading · UnderstoodAs           │
-│              │     GroundedStatus · AnswerText · SourceList │
-│              │     AnswerMeta · Disclaimer  (or ErrorNotice)│
-│              ├──────────────────────────────────────────────┤
-│              │ QuestionForm · UsageMeter                    │
-└──────────────┴──────────────────────────────────────────────┘
+┌────┬──────────────────────────────────────────┐   SidePanel expanded (max 400px):
+│ ☰  │ SiteHeader                               │   ┌────────────────────────────┐
+│ ✎  ├──────────────────────────────────────────┤   │ ☰                        ✎ │
+│    │ Thread                                   │   │ ConversationList           │
+│    │   EmptyState  (or)  Turn, Turn, …        │   │   ConversationItem   ⋯     │
+│    │     QuestionHeading · UnderstoodAs       │   │   ConversationItem   ⋯     │
+│    │     GroundedStatus · AnswerText ·        │   │                            │
+│    │     SourceList · AnswerMeta ·            │   ├────────────────────────────┤
+│    │     Disclaimer  (or ErrorNotice)         │   │ UsageMeter (footer)        │
+│    ├──────────────────────────────────────────┤   └────────────────────────────┘
+│    │ QuestionForm                             │
+└────┴──────────────────────────────────────────┘
+ SidePanel, collapsed (56px)
 ```
 
 ## Components
 
 ### `AppShell`
-Theme provider (light/dark), the two-column layout, and the state both columns share (which
+Theme provider (light/dark), the layout (side panel beside the page), and the state both columns share (which
 conversation is open, whether an answer is pending).
 - Remembers light/dark; the first visit follows the system setting (`prefers-color-scheme`).
-- Below about 768 px wide the conversation list becomes a drawer opened from the header.
+- Owns the conversations; the side panel only shows them and reports what the visitor did.
 
 ### `SiteHeader`
 Site name, one line saying it is not an official source, the light/dark switch.
 - Later: a link to an "about / how this works" page, and an NL/EN switch for the interface.
 
+### `SidePanel`
+An independent component: it gets the conversations, the callbacks (select, new, rename, delete)
+and a `footer` as props, and keeps its own open/closed state.
+- **Collapsed**: a 56px strip with two round icon buttons, each with a tooltip on hover and on
+  keyboard focus: ☰ "Menu uitklappen" and a pencil "Nieuw gesprek".
+- **Warning dot**: while collapsed, ☰ gets a small warning-coloured dot when the page passes an
+  `alert` (questions running low, see `UsageMeter`); the alert text is added to the tooltip and the
+  button's accessible name ("Menu uitklappen. Nog 2 vragen vandaag."). Expanded, the dot goes, as
+  the meter itself is in view.
+- **Expanded**: the same two buttons in a row (☰ now "Menu inklappen"), the `ConversationList`,
+  and the footer at the bottom (the `UsageMeter`, so the space under the question box stays free).
+  At most 400px wide (`min(400px, 40vw)`); the width animates unless the visitor prefers reduced motion.
+- **Wide screens**: the panel sits beside the page and pushes it aside; whether it was open is
+  remembered (`localStorage` key `wor-chat:side-panel`). Starts collapsed on a first visit.
+- **Below 768 px** (phones): the collapsed strip stays; expanding opens the panel **over the page**
+  (Base Web `Drawer`, `role="dialog"`, backdrop, Escape closes, focus stays inside). Choosing a
+  conversation or "Nieuw gesprek" closes it again. Not remembered.
+- "New conversation" reuses an empty one instead of piling up empty entries (in `AppShell`).
+
+### `IconButton`
+A round icon-only button with its name as `aria-label` and as a tooltip. Also holds `WriteIcon`
+(the pencil, drawn after Feather's MIT-licensed "edit" icon).
+
 ### `ConversationList`
-The saved conversations: "new conversation", select, delete.
-- Newest activity first; titled by the first question.
-- "New conversation" reuses an empty one instead of piling up empty entries.
-- Delete per conversation, with a confirmation that names it; keyboard reachable.
-- A short note that conversations stay in this browser.
+The heading "Gesprekken", the saved conversations (newest activity first) as `ConversationItem`s,
+and a short note that conversations stay in this browser.
+
+### `ConversationItem`
+One saved conversation.
+- Titled by the first question (or the name the visitor gave it); cut off with "…" on one line,
+  the full title on hover (`title`).
+- A "⋯" button appears on hover and on keyboard focus (always on touch screens), with a menu:
+  **Naam wijzigen** (the title becomes a text field: Enter or leaving it saves, Escape cancels,
+  an empty name keeps the old one) and **Verwijderen** (after a confirmation that names it).
+- Renaming does not change the order of the list.
 
 ### `Thread`
 The scrolling list of turns in the open conversation.
@@ -94,9 +125,10 @@ By `code`, not HTTP status: `rate_limited` (shows when to try again, from `Retry
 (a "try again" button that re-asks the same question).
 
 ### `UsageMeter`
-Under the question box: "Nog 17 van 20 vragen vandaag", from chat-api `limits` (read with
+At the bottom of the expanded side panel: "Nog 17 van 20 vragen vandaag", from chat-api `limits` (read with
 `GET /api/limits` when the page opens, then from every answer and limit error).
-- Turns into a warning colour when 3 or fewer questions are left, or the site has 5 or fewer.
+- Turns into a warning colour when 3 or fewer questions are left, or the site has 5 or fewer. The
+  same rule (`usageAlert`) puts the warning dot on ☰ while the side panel is collapsed.
 - Mentions the site total only when it runs low (10 or fewer).
 - A "Hoeveel kan ik vragen?" disclosure explains the rules: per minute, per day, the site total,
   that everyone on one network (an office) shares the visitor count, when it resets, and that

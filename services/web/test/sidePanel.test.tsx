@@ -1,0 +1,105 @@
+import { describe, expect, it, vi } from "vitest";
+import { fireEvent, screen, within } from "@testing-library/react";
+import { SidePanel, type SidePanelProps } from "../src/components/SidePanel";
+import type { Conversation } from "../src/lib/types";
+import { renderWithTheme } from "./render";
+
+const roosters: Conversation = {
+  id: "c1", title: "Mag de OR meebeslissen over nieuwe werkroosters en pauzetijden?",
+  turns: [{ id: "t1", question: "q", at: "2026-12-12T10:00:00Z", response: { status: 200, grounded: true } }],
+};
+
+function panel(props: Partial<SidePanelProps> = {}) {
+  const all: SidePanelProps = {
+    conversations: [roosters], currentId: "c1",
+    onSelect: vi.fn(), onNew: vi.fn(), onRename: vi.fn(), onDelete: vi.fn(), ...props,
+  };
+  renderWithTheme(<SidePanel {...all} />);
+  return all;
+}
+
+const expand = () => fireEvent.click(screen.getByRole("button", { name: "Menu uitklappen" }));
+const openMenu = () => fireEvent.click(screen.getByRole("button", { name: `Opties voor "${roosters.title}"` }));
+
+describe("SidePanel", () => {
+  it("starts collapsed with two named icon buttons and tooltips", async () => {
+    const { onNew } = panel();
+    expect(screen.queryByRole("navigation", { name: "Gesprekken" })).toBeNull();
+    fireEvent.mouseEnter(screen.getByRole("button", { name: "Menu uitklappen" }));
+    expect(await screen.findByRole("tooltip")).toHaveProperty("textContent", "Menu uitklappen");
+    fireEvent.click(screen.getByRole("button", { name: "Nieuw gesprek" }));
+    expect(onNew).toHaveBeenCalledOnce();
+  });
+
+  it("expands to the list and footer, collapses again, and remembers it", () => {
+    panel({ footer: <p>Nog 17 van 20 vragen vandaag.</p> });
+    expand();
+    expect(screen.getByRole("button", { name: roosters.title })).toBeTruthy();
+    expect(screen.getByText("Nog 17 van 20 vragen vandaag.")).toBeTruthy();
+    expect(localStorage.getItem("wor-chat:side-panel")).toBe("open");
+    fireEvent.click(screen.getByRole("button", { name: "Menu inklappen" }));
+    expect(screen.queryByRole("navigation", { name: "Gesprekken" })).toBeNull();
+    expect(localStorage.getItem("wor-chat:side-panel")).toBe("closed");
+  });
+
+  it("shows a warning dot on ☰ while collapsed, with the warning in its name", () => {
+    panel({ alert: "Nog 2 vragen vandaag." });
+    expect(screen.getByTestId("warning-dot")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Menu uitklappen. Nog 2 vragen vandaag." }));
+    expect(screen.queryByTestId("warning-dot")).toBeNull(); // the meter itself is now in view
+  });
+
+  it("shows no dot without an alert", () => {
+    panel();
+    expect(screen.queryByTestId("warning-dot")).toBeNull();
+  });
+
+  it("renames a conversation from its ⋯ menu", async () => {
+    const { onRename } = panel();
+    expand();
+    openMenu();
+    fireEvent.click(await screen.findByText("Naam wijzigen"));
+    const field = screen.getByRole("textbox", { name: "Nieuwe naam voor het gesprek" });
+    fireEvent.change(field, { target: { value: "  Roosters  " } });
+    fireEvent.keyDown(field, { key: "Enter" });
+    expect(onRename).toHaveBeenCalledWith("c1", "Roosters");
+  });
+
+  it("does not rename on Escape", async () => {
+    const { onRename } = panel();
+    expand();
+    openMenu();
+    fireEvent.click(await screen.findByText("Naam wijzigen"));
+    const field = screen.getByRole("textbox", { name: "Nieuwe naam voor het gesprek" });
+    fireEvent.change(field, { target: { value: "Iets anders" } });
+    fireEvent.keyDown(field, { key: "Escape" });
+    expect(onRename).not.toHaveBeenCalled();
+  });
+
+  it("deletes only after confirming it by name", async () => {
+    const { onDelete } = panel();
+    const confirm = vi.spyOn(window, "confirm").mockReturnValueOnce(false).mockReturnValueOnce(true);
+    expand();
+    openMenu();
+    fireEvent.click(await screen.findByText("Verwijderen"));
+    expect(onDelete).not.toHaveBeenCalled();
+    openMenu();
+    fireEvent.click(await screen.findByText("Verwijderen"));
+    expect(confirm.mock.calls[1][0]).toContain("Mag de OR meebeslissen");
+    expect(onDelete).toHaveBeenCalledWith("c1");
+  });
+
+  it("on a phone, opens over the page and closes once a conversation is chosen", async () => {
+    vi.spyOn(window, "matchMedia").mockImplementation((query: string) => ({
+      matches: query.includes("max-width"), media: query, onchange: null,
+      addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {}, dispatchEvent: () => false,
+    }) as unknown as MediaQueryList);
+    const { onSelect } = panel();
+    expand();
+    const dialog = await screen.findByRole("dialog");
+    fireEvent.click(within(dialog).getByRole("button", { name: roosters.title }));
+    expect(onSelect).toHaveBeenCalledWith("c1");
+    expect(localStorage.getItem("wor-chat:side-panel")).toBeNull(); // not remembered on a phone
+    vi.restoreAllMocks();
+  });
+});
