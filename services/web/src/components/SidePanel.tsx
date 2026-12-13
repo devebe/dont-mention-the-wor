@@ -41,6 +41,7 @@ function savedOpen(): boolean {
 
 /**
  * The side panel with the saved conversations.
+ * - Always fixed to the window's top left corner (8px in): it never scrolls away with the page.
  * - Closed: a small floating card (16px squircle corners, shadow) 8px from the top left of the page, holding two
  *   40×40px buttons: ☰ "Menu uitklappen" and a pencil "Nieuw gesprek". It takes no room, so the
  *   conversation stays centred on the whole page.
@@ -107,14 +108,15 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
 
   return (
     <>
-      {/* The room the panel takes in the page: none while it floats, the card plus its margin when docked. */}
+      {/* The room the panel takes in the page: none while it floats, the card plus its margin when docked.
+          The card itself is fixed to the window, so it never scrolls away, whatever the page does. */}
       <div className={css({
         position: "relative", flexShrink: 0, height: "100%",
         width: docked ? `calc(${PANEL_WIDE} + ${GAP}px)` : "0px", transitionProperty: "width", ...MOTION, ...NO_MOTION,
       })}>
         <aside aria-label="Zijpaneel" className={css({
-          position: "absolute", top: `${GAP}px`, left: `${GAP}px`, zIndex: 10, overflow: "hidden",
-          width: docked ? PANEL_WIDE : CARD_WIDTH, height: docked ? `calc(100% - ${2 * GAP}px)` : CARD_HEIGHT,
+          position: "fixed", top: `${GAP}px`, left: `${GAP}px`, zIndex: 10, overflow: "hidden",
+          width: docked ? PANEL_WIDE : CARD_WIDTH, height: docked ? `calc(100dvh - ${2 * GAP}px)` : CARD_HEIGHT,
           ...corners(RADIUS),
           ...(docked ? embedded : floating), ...cardMotion,
         })}>

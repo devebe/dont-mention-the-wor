@@ -67,6 +67,14 @@ describe("SidePanel", () => {
     expect(onDockedChange).toHaveBeenLastCalledWith(true);
   });
 
+  it("is fixed to the window's top left corner, so it never scrolls away", () => {
+    panel();
+    const style = getComputedStyle(screen.getByRole("complementary", { name: "Zijpaneel" }));
+    expect([style.position, style.top, style.left]).toEqual(["fixed", "8px", "8px"]);
+    expand();
+    expect(getComputedStyle(screen.getByRole("complementary", { name: "Zijpaneel" })).position).toBe("fixed");
+  });
+
   it("shows no dot without an alert", () => {
     panel();
     expect(screen.queryByTestId("warning-dot")).toBeNull();

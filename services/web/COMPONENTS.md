@@ -45,6 +45,9 @@ Site name, one line saying it is not an official source, the light/dark switch.
 An independent component: it gets the conversations, the callbacks (select, new, rename, delete),
 a `footer` and an `alert` as props, and keeps its own open/closed state. It tells the page whether
 it takes room (`onDockedChange`), so the header can keep clear of it.
+- **Anchored**: the card is fixed to the window (`position: fixed`), 8px from the top and left, in
+  every state. It never scrolls away, whether the thread or the whole page scrolls. When open on a
+  wide screen, an empty slot in the page layout keeps room for it.
 - **Closed** (every screen): a floating card, 8px from the top and left of the page, 16px corners,
   white with a shadow (dark mode: a lighter grey, as a shadow hardly shows there). It holds two
   `IconButton`s with 8px around and between them (so the card is 56×104px and the buttons sit at
