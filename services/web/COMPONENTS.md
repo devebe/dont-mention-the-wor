@@ -158,7 +158,7 @@ check when a follow-up answer seems off (`services/web/requirements.md`).
 "Uit de bronnen" or "Niet gevonden in de bronnen" (`grounded`).
 
 ### `AnswerText`
-The answer as plain text in Newsreader Light (300) at 18.5px on a 28px line with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Public Sans body text (the sources stay in Public Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
+The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 28px line with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Public Sans body text (the sources stay in Public Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
 API: split on `/(\[S\d+\])/` and build text nodes.
 - `CitationRef`: superscript `[1]` in IBM Plex Mono; moves focus to its `SourceItem`.
 - In code, `QuestionHeading`, `UnderstoodAs`, `GroundedStatus` and `AnswerMeta` live in `Turn.tsx`;

@@ -25,12 +25,13 @@ internal development; releases continue (18.2.0, September 2026).
   Fira Sans. Sora and Public Sans were tried first; Sora was too rounded, and the tightened tracking
   tried with them was dropped).
   A serif for the body text of the AI's answer only: Newsreader Light (300), self-hosted so it
-  looks the same in every browser. Its x-height (0.426 em) is smaller than Public Sans's
+  looks the same in every browser; on phones (below 768px wide) Regular (400), as Light read too
+  thin there. Its x-height (0.426 em) is smaller than Public Sans's
   (0.517 em), so it is set at 18.5px on a 28px line (letter-spacing +0.015em, i.e. 1.5%), which
   brings its x-height (7.9px) close to that of the 16px Public Sans body text (8.3px). An exact
   match (19.4px) looked too big by eye. The serif sets the answer apart from the interface; the
   sources, the question and everything else stay in Public Sans. (Amended 2026-12-14. Regular (400)
-  was tried and read too heavy. Source Serif 4, Literata, Merriweather, IBM Plex Serif, Playfair,
+  was tried on larger screens and read too heavy there. Source Serif 4, Literata, Merriweather, IBM Plex Serif, Playfair,
   Fraunces and DM Serif Text were compared. System serifs were rejected: Apple's New York may not
   be served from a website and appears only in Safari on Apple devices; Times is narrow with a
   small x-height and reads as the browser default.)
