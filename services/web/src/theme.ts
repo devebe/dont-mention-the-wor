@@ -1,7 +1,19 @@
 import { createDarkTheme, createLightTheme, DarkTheme, LightTheme } from "baseui";
 
-/** Our type: Public Sans for everything, IBM Plex Mono for citations (art. 27 lid 1 WOR, ECLI:...). */
+/** Our type: Public Sans for everything, Newsreader Light (300) for the body of the AI's answer
+ * (not the sources), IBM Plex Mono for citations (art. 27 lid 1 WOR, ECLI:...). All self-hosted, so
+ * the answer looks the same in every browser (no system fonts such as New York or Times). */
 export const SANS = "'Public Sans', system-ui, sans-serif";
+export const SERIF = "'Newsreader', Georgia, serif";
+
+/** The type of the answer text: Newsreader Light at 18.5px, close to the x-height of Public Sans at
+ * 16px (the other body text). From the fonts' OS/2 tables: x-height Public Sans 0.517 em, Newsreader
+ * 0.426 em, so an exact match would be 16 × 0.517 / 0.426 ≈ 19.4px; that looked too big by eye, and
+ * 18.5px gives 7.9px against 8.3px. Line height 28px (≈ 1.5); letters 1.5% of the size further
+ * apart. */
+export const ANSWER_FONT = {
+  fontFamily: SERIF, fontWeight: 300, fontSize: "18.5px", lineHeight: "28px", letterSpacing: "0.015em",
+};
 export const PLEX_MONO = "'IBM Plex Mono', ui-monospace, monospace";
 
 type Typography = typeof LightTheme.typography;

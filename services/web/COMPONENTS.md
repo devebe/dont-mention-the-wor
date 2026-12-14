@@ -158,7 +158,7 @@ check when a follow-up answer seems off (`services/web/requirements.md`).
 "Uit de bronnen" or "Niet gevonden in de bronnen" (`grounded`).
 
 ### `AnswerText`
-The answer as plain text; `[S1]` markers become `CitationRef` links. Never renders HTML from the
+The answer as plain text in Newsreader Light (300) at 18.5px on a 28px line with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Public Sans body text (the sources stay in Public Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
 API: split on `/(\[S\d+\])/` and build text nodes.
 - `CitationRef`: superscript `[1]` in IBM Plex Mono; moves focus to its `SourceItem`.
 - In code, `QuestionHeading`, `UnderstoodAs`, `GroundedStatus` and `AnswerMeta` live in `Turn.tsx`;
@@ -208,7 +208,7 @@ Label, textarea, send button.
   found", errors skipped); reads `Retry-After` and `limits`; `GET /api/limits` for the meter.
 - `conversationStore` (`src/lib/conversationStore.ts`): conversations in `localStorage`, with a version number in the stored data so
   the format can change later; handles a full storage quota (drop the oldest conversations, say so); carries over the prototype's saved conversations.
-- `theme`: our Base Web themes (Public Sans, IBM Plex Mono for citations; colours still Base Web's
+- `theme`: our Base Web themes (Public Sans, Newsreader Light for the answer text, IBM Plex Mono for citations; colours still Base Web's
   defaults).
 
 ## Open
