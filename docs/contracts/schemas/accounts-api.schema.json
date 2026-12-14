@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "accounts-api/0.1",
+  "title": "accounts-api 0.1 (see ../accounts-api.md)",
+  "$defs": {
+    "lang": { "enum": ["nl", "en"] },
+    "email": { "type": "string", "minLength": 3, "maxLength": 254, "pattern": "^[^\\s@]+@[^\\s@]+$" },
+    "code": { "type": "string", "pattern": "^[0-9]{6}$" },
+    "uuid": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+    "timestamp": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,3})?Z$" },
+
+    "codeRequest": {
+      "type": "object", "required": ["email"], "additionalProperties": false,
+      "properties": { "email": { "$ref": "#/$defs/email" }, "lang": { "$ref": "#/$defs/lang" } }
+    },
+    "codeResponse": {
+      "type": "object", "required": ["sent", "expires_in"], "additionalProperties": false,
+      "properties": { "sent": { "const": true }, "expires_in": { "type": "integer", "minimum": 1 } }
+    },
+    "verifyRequest": {
+      "type": "object", "required": ["email", "code"], "additionalProperties": false,
+      "properties": { "email": { "$ref": "#/$defs/email" }, "code": { "$ref": "#/$defs/code" }, "lang": { "$ref": "#/$defs/lang" } }
+    },
+    "verifyResponse": {
+      "type": "object", "required": ["user"], "additionalProperties": false,
+      "properties": {
+        "user": {
+          "type": "object", "required": ["email"], "additionalProperties": false,
+          "properties": { "email": { "$ref": "#/$defs/email" }, "created": { "type": "boolean" } }
+        }
+      }
+    },
+    "sessionResponse": {
+      "type": "object", "required": ["user"], "additionalProperties": false,
+      "properties": {
+        "user": {
+          "oneOf": [
+            { "type": "null" },
+            { "type": "object", "required": ["email"], "additionalProperties": false, "properties": { "email": { "$ref": "#/$defs/email" } } }
+          ]
+        }
+      }
+    },
+    "signoutRequest": {
+      "type": "object", "additionalProperties": false,
+      "properties": { "everywhere": { "type": "boolean" }, "lang": { "$ref": "#/$defs/lang" } }
+    },
+    "signoutResponse": {
+      "type": "object", "required": ["signed_out"], "additionalProperties": false,
+      "properties": { "signed_out": { "const": true } }
+    },
+
+    "titleSource": { "enum": ["question", "chat", "user"] },
+    "turn": {
+      "type": "object", "required": ["question", "asked_at", "response"], "additionalProperties": false,
+      "properties": {
+        "question": { "type": "string", "minLength": 3, "maxLength": 1000 },
+        "asked_at": { "$ref": "#/$defs/timestamp" },
+        "response": { "type": "object", "description": "The chat-api answer or error object as the site received it." }
+      }
+    },
+    "conversationPut": {
+      "type": "object", "required": ["title", "title_source", "turns"], "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "maxLength": 120 },
+        "title_source": { "$ref": "#/$defs/titleSource" },
+        "turns": { "type": "array", "maxItems": 100, "items": { "$ref": "#/$defs/turn" } }
+      }
+    },
+    "conversationSummary": {
+      "type": "object", "required": ["id", "title", "title_source", "turn_count", "created_at", "updated_at"], "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/uuid" },
+        "title": { "type": "string", "maxLength": 120 },
+        "title_source": { "$ref": "#/$defs/titleSource" },
+        "turn_count": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "created_at": { "$ref": "#/$defs/timestamp" },
+        "updated_at": { "$ref": "#/$defs/timestamp" }
+      }
+    },
+    "conversation": {
+      "type": "object", "required": ["id", "title", "title_source", "turns", "created_at", "updated_at"], "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/uuid" },
+        "title": { "type": "string", "maxLength": 120 },
+        "title_source": { "$ref": "#/$defs/titleSource" },
+        "turns": { "type": "array", "maxItems": 100, "items": { "$ref": "#/$defs/turn" } },
+        "created_at": { "$ref": "#/$defs/timestamp" },
+        "updated_at": { "$ref": "#/$defs/timestamp" }
+      }
+    },
+    "conversationList": {
+      "type": "object", "required": ["conversations"], "additionalProperties": false,
+      "properties": { "conversations": { "type": "array", "maxItems": 200, "items": { "$ref": "#/$defs/conversationSummary" } } }
+    },
+    "deleted": {
+      "type": "object", "required": ["deleted"], "additionalProperties": false,
+      "properties": { "deleted": { "const": true } }
+    },
+    "export": {
+      "type": "object", "required": ["format", "exported_at", "email", "account_created_at", "conversations"], "additionalProperties": false,
+      "properties": {
+        "format": { "const": "orchat-export/1" },
+        "exported_at": { "$ref": "#/$defs/timestamp" },
+        "email": { "$ref": "#/$defs/email" },
+        "account_created_at": { "$ref": "#/$defs/timestamp" },
+        "conversations": { "type": "array", "items": { "$ref": "#/$defs/conversation" } }
+      }
+    },
+    "emailChangeRequest": { "$ref": "#/$defs/codeRequest" },
+    "emailChangeVerifyRequest": { "$ref": "#/$defs/verifyRequest" },
+
+    "error": {
+      "type": "object", "required": ["error"], "additionalProperties": false,
+      "properties": {
+        "error": {
+          "type": "object", "required": ["code", "message"], "additionalProperties": false,
+          "properties": {
+            "code": { "enum": ["invalid_request", "invalid_code", "not_signed_in", "forbidden", "not_found", "method_not_allowed", "email_in_use", "too_large", "too_many_codes", "rate_limited", "unavailable", "internal"] },
+            "message": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+
+    "internalSession": {
+      "description": "Return value of the internal session() method (service binding).",
+      "oneOf": [
+        { "type": "null" },
+        { "type": "object", "required": ["user_id"], "additionalProperties": false, "properties": { "user_id": { "$ref": "#/$defs/uuid" } } }
+      ]
+    }
+  }
+}

@@ -9,5 +9,6 @@ and must pass `review-checklist.md`.
 | `ingest-to-graph.md` | ingest → graph |
 | `graph-to-chat.md` | graph → chat |
 | `chat-api.md` | chat → web |
+| `accounts-api.md` | accounts → web, accounts → chat (internal) |
 
 Machine-readable schemas can live in `schemas/` next to these docs once defined.

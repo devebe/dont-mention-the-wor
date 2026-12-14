@@ -14,10 +14,10 @@ import { ask, fakeEnv, NODES } from "./fakes";
 // Contract test: every response must match docs/contracts/schemas/chat-api.schema.json.
 const ajv = new Ajv2020({ allErrors: true });
 ajv.addSchema(schema);
-const validAnswer = ajv.getSchema("chat-api/0.4#/$defs/answer")!;
-const validError = ajv.getSchema("chat-api/0.4#/$defs/error")!;
-const validRequest = ajv.getSchema("chat-api/0.4#/$defs/request")!;
-const validLimits = ajv.getSchema("chat-api/0.4#/$defs/limitsResponse")!;
+const validAnswer = ajv.getSchema(`${schema.$id}#/$defs/answer`)!;
+const validError = ajv.getSchema(`${schema.$id}#/$defs/error`)!;
+const validRequest = ajv.getSchema(`${schema.$id}#/$defs/request`)!;
+const validLimits = ajv.getSchema(`${schema.$id}#/$defs/limitsResponse`)!;
 // checkAnswer builds the answer; the endpoint adds search_question.
 const LIMITS = { visitor: { used: 1, limit: 20 }, site: { used: 1, limit: 60 }, per_minute: 4, resets_at: "2026-12-13T00:00:00Z" };
 const asResponse = (answer: object) => ({ ...answer, search_question: "Wat is art. 27?", limits: LIMITS });

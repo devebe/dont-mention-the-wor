@@ -1,8 +1,9 @@
 # Contract: chat-api
 
-- Version: 0.4 (draft)
+- Version: 0.5 (draft)
 - Producer: `services/chat/worker` (Cloudflare Worker)
 - Consumer: `services/web`
+- Uses: `accounts-api` (internal session lookup), from 0.5
 - Schema: `schemas/chat-api.schema.json`
 
 ## Scope
@@ -72,12 +73,27 @@ answer, and are never a source: a claim must still cite this answer's own `sourc
 | `search_question` | The question as the chat understood, searched and answered it. Equal to `question` (trimmed) when there is no `history`; otherwise the follow-up rewritten to stand on its own, in the language of `question`. The web may show it ("understood as: …") so users can see how a follow-up was read. |
 | `title` | **Only on the first question of a conversation** (a request without `history`), and only when it could be made; otherwise absent. A short title for the conversation: 3–6 words naming the subject, at most 60 characters, in the language of `question`, no full stop (e.g. "Instemmingsrecht bij werkroosters"). Written by the chat model from `question` alone; it contains no answer and no citation, and is not a legal claim. The web uses it as the conversation's title; when absent, the web titles the conversation by its first question. |
 
+### Signed in or not (from 0.5)
+The chat answers everyone, but counts differently (ADR 0013):
+
+- **Not signed in: a trial.** At most `TRIAL_QUESTIONS` (3) questions a day per network (salted
+  IP hash), follow-ups included. The next question gets `401 sign_in_required`. That the trial is
+  one conversation is up to the web: the server cannot see conversations, so the web asks to sign
+  in before a second one is started.
+- **Signed in** (a valid session cookie, checked through `accounts-api`'s internal `session()`):
+  counted per account (a salted hash of the account id, never the email), at most
+  `DAILY_LIMIT_PER_ACCOUNT` a day; the per-minute limit is per account too. Each question counts
+  as activity for the account (`touch`), which keeps it from being deleted.
+
+The request does not change: the browser sends the cookie by itself (same address, ADR 0012).
+
 ### Limits
 `limits` tells the user how many questions are left today. Shape:
 
 | Field | Meaning |
 |---|---|
-| `visitor.used` / `visitor.limit` | Questions counted today for this visitor, and the daily maximum. A visitor is one internet address, so people on the same office network share this count. |
+| `visitor.used` / `visitor.limit` | Questions counted today for whoever is asking, and their daily maximum: per network when not signed in (the trial, limit 3; people on the same office network share it), per account when signed in. |
+| `scope` | `"network"` (not signed in: the trial) or `"account"` (signed in). From 0.5. |
 | `site.used` / `site.limit` | Questions counted today for the whole site, and its daily maximum (protects the free model allocation). |
 | `per_minute` | The maximum per visitor per minute. Only the rule is given: the per-minute count itself is not available. |
 | `resets_at` | When the daily counts start again (ISO 8601, UTC midnight). |
@@ -90,7 +106,7 @@ to the per-minute limit.
 
 ### Errors
 Every error response has the shape `{"error": {"code": "...", "message": "..."}, "disclaimer": "..."}`.
-`daily_limit` and `capacity_reached` errors also carry `limits`.
+`sign_in_required`, `daily_limit` and `capacity_reached` errors also carry `limits`.
 
 | HTTP | `code` | When | Web should |
 |---|---|---|---|
@@ -98,7 +114,8 @@ Every error response has the shape `{"error": {"code": "...", "message": "..."},
 | 404 | `not_found` | Unknown path | — |
 | 405 | `method_not_allowed` | Not `POST` on `/api/chat`, not `GET` on `/api/limits` (`OPTIONS` is allowed on both, for CORS) | — |
 | 429 | `rate_limited` | Too many questions from this visitor in a short time | Wait `Retry-After` seconds |
-| 429 | `daily_limit` | This visitor's daily number of questions is used up | Say "try again tomorrow" |
+| 401 | `sign_in_required` | Not signed in and the trial's questions for today are used up (0.5) | Ask the user to sign in (accounts-api) |
+| 429 | `daily_limit` | A signed-in user's daily number of questions is used up | Say "try again tomorrow" |
 | 503 | `capacity_reached` | The site's total daily budget is used up (protects the free model quota) | Say "try again tomorrow" |
 | 503 | `unavailable` | The model, vector index or graph database is unreachable | Offer to retry later |
 | 500 | `internal` | Anything else | Offer to retry later |
@@ -118,9 +135,10 @@ Every error response has the shape `{"error": {"code": "...", "message": "..."},
   interpretation nodes.
 - Follow-ups never widen what counts as a source: `history` only shapes `search_question`; earlier
   answers are not passed to the answering model and cannot be cited.
-- No personal data is stored. `history` is used for the one request and not kept. Rate limiting
-  uses a salted hash of the visitor's IP address, kept at most until the end of the day (UTC);
-  `limits` reports only counts, never the address or its hash.
+- The chat itself stores no personal data. `history` is used for the one request and not kept.
+  Counting uses a salted hash of the IP address (not signed in) or of the account id (signed in),
+  kept at most until the end of the day (UTC); `limits` reports only counts, never an address, id
+  or hash. The chat never sees a user's email address. What accounts store is in `accounts-api`.
 - An answer never ends mid-sentence: when it reaches the length limit it is cut back to the last
   complete sentence and `truncated` is `true`.
 - `title` never carries a claim about the law: it names the subject of the question, is written
@@ -129,6 +147,10 @@ Every error response has the shape `{"error": {"code": "...", "message": "..."},
 - CORS: only origins listed in the Worker's `ALLOWED_ORIGINS` may call the endpoint from a browser.
 
 ## Changelog
+- 0.5 (2026-12-13): accounts (ADR 0013). Not signed in: a trial of 3 questions a day per network,
+  then `401 sign_in_required` (new code); signed in: counted per account. New `limits.scope`.
+  Requests unchanged. Not backward compatible for an anonymous user's 4th question (it was
+  answered; now refused), so web and chat are deployed together.
 - 0.4 (2026-12-13): optional `title` on the answer to the first question of a conversation (no
   `history`), a 3–6 word summary for the conversation list (decision 0011). Backward compatible:
   an optional new field; clients that ignore it title conversations by the question as before.
