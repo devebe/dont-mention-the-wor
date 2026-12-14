@@ -16,7 +16,7 @@ describe("the whole page", () => {
           limits: { ...limits, visitor: { used: 3, limit: 20 } },
         }))));
     localStorage.setItem("wor-chat:side-panel", "open");
-    renderWithTheme(<AppShell dark={false} onDarkChange={() => {}} />);
+    renderWithTheme(<AppShell themePreference="light" onThemeChange={() => {}} />);
     expect(await screen.findByText("Nog 18 van 20 vragen vandaag.")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Wanneer heeft de ondernemingsraad instemmingsrecht?" }));
     expect(await screen.findByText("Niet beoordeeld.")).toBeTruthy();

@@ -28,6 +28,8 @@ export interface SidePanelProps {
   onDelete: (id: string) => void;
   /** Shown at the bottom of the expanded panel (the usage meter). */
   footer?: ReactNode;
+  /** The visitor's profile row (with Instellingen), at the very bottom of the expanded panel. */
+  profile?: ReactNode;
   /** Something the visitor should see while the panel is collapsed (questions running low): adds a
    * warning dot to ☰ and this text to its tooltip and accessible name. */
   alert?: string | null;
@@ -50,7 +52,7 @@ function savedOpen(): boolean {
  *   conversation list and footer fade in. Whether it was open is remembered.
  * - Open on a phone: the card grows to fill the whole screen; closes once a conversation is chosen.
  */
-export function SidePanel({ conversations, currentId, onSelect, onNew, onRename, onDelete, footer, alert, onDockedChange }: SidePanelProps) {
+export function SidePanel({ conversations, currentId, onSelect, onNew, onRename, onDelete, footer, profile, alert, onDockedChange }: SidePanelProps) {
   const [css, theme] = useStyletron();
   const narrow = useMedia(NARROW);
   const panelId = useId();
@@ -100,6 +102,12 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
             paddingLeft: TEXT_INSET, paddingRight: TEXT_INSET, borderTop: `1px solid ${theme.colors.backgroundTertiary}`,
           })}>
             {footer}
+          </div>
+        )}
+        {profile && (
+          // 8px around the row, like the buttons at the top, so its icon lines up with theirs.
+          <div className={css({ flexShrink: 0, padding: `${GAP}px`, borderTop: `1px solid ${theme.colors.backgroundTertiary}` })}>
+            {profile}
           </div>
         )}
       </div>

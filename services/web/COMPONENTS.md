@@ -31,11 +31,14 @@ Base Web is only used inside these components (ADR 0010, "contain the dependency
 ### `AppShell`
 Theme provider (light/dark), the layout (side panel beside the page), and the state both columns share (which
 conversation is open, whether an answer is pending).
-- Remembers light/dark; the first visit follows the system setting (`prefers-color-scheme`).
+- The theme is a preference, `light`, `dark` or `system` (`localStorage` key `wor-chat:theme`); a
+  first visit is `system`, which follows `prefers-color-scheme` and changes along with it. The
+  root (`main.tsx`) keeps it; it is changed under profile › Instellingen (`ProfileMenu`).
 - Owns the conversations; the side panel only shows them and reports what the visitor did.
 
 ### `SiteHeader`
-Site name, one line saying it is not an official source, the light/dark switch.
+Site name and one line saying it is not an official source. (The light/dark switch moved to the
+profile's Instellingen, see `ProfileMenu`.)
 - Takes an `inset` (left padding): 80px while the side panel floats over its corner, so the site
   name is never covered; it slides along with the panel. On phones the name is one size smaller
   and may hyphenate ("medezeg-genschap").
@@ -64,6 +67,8 @@ it takes room (`onDockedChange`), so the header can keep clear of it.
   "Menu inklappen"); the pencil stays too and grows into a full-width "Nieuw gesprek" button; below
   them the `ConversationList`, and the footer (the `UsageMeter`, so the space under the question
   box stays free). List rows, heading, note and footer line up with the icons (text at 18px).
+  At the very bottom, under a line, the `profile` slot (`ProfileMenu`), 8px in like the buttons at
+  the top. It is only reachable while the panel is open.
   Whether it was open is remembered (`localStorage` key `wor-chat:side-panel`); a first visit
   starts closed.
 - **Open below 768px** (phones): a full-screen takeover (Base Web `Drawer`, `role="dialog"`, focus
@@ -82,6 +87,23 @@ it takes room (`onDockedChange`), so the header can keep clear of it.
   reduced motion. The list is kept at its full width while the card grows, so it does not re-wrap;
   closed, it is `inert` (not reachable by keyboard or screen reader).
 - "New conversation" reuses an empty one instead of piling up empty entries (in `AppShell`).
+
+### `ProfileMenu`
+The visitor's profile row at the bottom of the side panel: 40px high, 8px corners, a person icon in
+the same 20px slot as ☰ and the pencil, the name, and a ⌃ chevron. Until sign-in is built
+(accounts-api, ADR 0013) the name is always "Gast". Clicking it opens a menu above it with
+**Instellingen**; signing in and out will join that menu.
+
+### `SettingsDialog`
+A modal "Instellingen" (16px corners, above everything else, Escape or × closes it). One section,
+**Weergave**, with `ThemeChoice`:
+- A segmented control "Thema": **Licht** (sun), **Donker** (moon), **Systeem** (screen). A grey
+  track with 8px corners holds three segments with 4px corners (concentric, 4px inside); the chosen
+  one is raised (white, or a lighter grey in dark mode, with a shadow).
+- Built on native radio buttons, so arrow keys, Tab and screen readers work as for any radio group;
+  a focus ring shows on keyboard focus only.
+- A line under it: "Volgt de instelling van uw computer of telefoon." (Systeem) or "Onthouden in
+  deze browser."
 
 ### `IconButton`
 A square icon button: 40×40px, 8px corners, a 20px icon centred (no fully rounded buttons on the

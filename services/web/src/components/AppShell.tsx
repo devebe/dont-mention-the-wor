@@ -4,6 +4,8 @@ import { Notification, KIND as NOTE_KIND } from "baseui/notification";
 import { askChat, fetchLimits } from "../lib/chatClient";
 import { loadConversations, newestFirst, saveConversations, titleAfterAnswer, titleFor } from "../lib/conversationStore";
 import type { Conversation, Limits, Turn } from "../lib/types";
+import type { ThemePreference } from "../theme";
+import { ProfileMenu } from "./ProfileMenu";
 import { QuestionForm } from "./QuestionForm";
 import { FLOATING_CLEARANCE, SidePanel } from "./SidePanel";
 import { SiteHeader } from "./SiteHeader";
@@ -13,7 +15,7 @@ import { UsageMeter, usageAlert } from "./UsageMeter";
 const newId = (prefix: string) => prefix + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
 /** The page: the side panel with conversations on the left, the open conversation on the right. */
-export function AppShell({ dark, onDarkChange }: { dark: boolean; onDarkChange: (dark: boolean) => void }) {
+export function AppShell({ themePreference, onThemeChange }: { themePreference: ThemePreference; onThemeChange: (value: ThemePreference) => void }) {
   const [css, theme] = useStyletron();
   const [conversations, setConversations] = useState<Conversation[]>(loadConversations);
   const [currentId, setCurrentId] = useState<string | null>(() => newestFirst(conversations)[0]?.id ?? null);
@@ -81,9 +83,10 @@ export function AppShell({ dark, onDarkChange }: { dark: boolean; onDarkChange: 
       backgroundColor: theme.colors.backgroundPrimary, color: theme.colors.contentPrimary,
     })}>
       <SidePanel conversations={sorted} currentId={currentId} onSelect={setCurrentId} onNew={newConversation}
-                 onRename={rename} onDelete={remove} footer={limits && <UsageMeter limits={limits} />} alert={usageAlert(limits)} onDockedChange={setDocked} />
+                 onRename={rename} onDelete={remove} footer={limits && <UsageMeter limits={limits} />}
+                 profile={<ProfileMenu themePreference={themePreference} onThemeChange={onThemeChange} />} alert={usageAlert(limits)} onDockedChange={setDocked} />
       <main className={css({ display: "flex", flexDirection: "column", flex: 1, minHeight: 0, minWidth: 0 })}>
-        <SiteHeader dark={dark} onDarkChange={onDarkChange} inset={docked ? undefined : FLOATING_CLEARANCE} />
+        <SiteHeader inset={docked ? undefined : FLOATING_CLEARANCE} />
         {dropped > 0 && (
           <Notification kind={NOTE_KIND.warning} closeable onClose={() => setDropped(0)} overrides={{ Body: { style: { width: "auto", margin: theme.sizing.scale400 } } }}>
             De opslag van deze browser is vol: de {dropped} oudste gesprek(ken) zijn niet bewaard.

@@ -30,7 +30,9 @@ A visitor on the old address is first sent on to `orchat.devebe.nl`, to the same
 conversations stay behind with the old address, see "When something goes wrong".) The browser loads the page and its fonts from the Worker. The fonts (Public Sans for text, IBM Plex
 Mono for citations) come from the site itself, so the browser makes no requests to Google or other
 font services. Light or dark is what the visitor chose last; on a first visit it follows the
-computer's own setting.
+computer's own setting. The visitor changes it in the side panel: the profile row at the bottom
+("Gast") › **Instellingen** › Weergave › Thema: Licht, Donker or Systeem (follow the computer,
+also when the computer switches later).
 
 ### 2. Open the saved conversations
 Earlier conversations are read from the browser's own storage (`localStorage`). Conversations asked

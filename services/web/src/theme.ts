@@ -22,6 +22,9 @@ export const darkTheme = createDarkTheme({ typography: withFonts(DarkTheme.typog
 /** Background of the question bubble. Light: a pale blue under dark text; dark: a muted navy under
  * light text (both well above WCAG AA contrast). */
 export const QUESTION_BUBBLE = { light: "#E7F0FD", dark: "#1C3150" };
+/** What the visitor picked under Instellingen › Weergave; "system" follows `prefers-color-scheme`. */
+export type ThemePreference = "light" | "dark" | "system";
+
 export const isDark = (theme: { name?: string }) => theme.name?.startsWith("dark") ?? false;
 
 /** Motion for the side panel opening and closing (and what moves with it): 400ms, easing in and out,
