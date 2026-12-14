@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<open-rechtspraak>
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ecli="https://e-justice.europa.eu/ecli" xmlns:tr="http://tuchtrecht.overheid.nl/" xmlns:eu="http://publications.europa.eu/celex/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:bwb="bwb-dl" xmlns:cvdr="http://decentrale.regelgeving.overheid.nl/cvdr/" xmlns:psi="http://psi.rechtspraak.nl/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <rdf:Description>
+      <dcterms:identifier>ECLI:NL:GHAMS:2026:3471</dcterms:identifier>
+      <dcterms:format>text/xml</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-14T13:31:30</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-14</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:creator rdfs:label="Instantie" resourceIdentifier="http://standaarden.overheid.nl/owms/terms/Gerechtshof_Amsterdam" scheme="overheid.RechterlijkeMacht">Gerechtshof Amsterdam</dcterms:creator>
+      <dcterms:date rdfs:label="Uitspraakdatum">2026-12-14</dcterms:date>
+      <psi:zaaknummer rdfs:label="Zaaknr">200.370.220/01 OK en 200.374.616/01 OK</psi:zaaknummer>
+      <dcterms:type rdf:language="nl" resourceIdentifier="http://psi.rechtspraak.nl/uitspraak">Uitspraak</dcterms:type>
+      <psi:procedure rdf:language="nl" rdfs:label="Procedure" resourceIdentifier="http://psi.rechtspraak.nl/procedure#eersteAanlegMeervoudig">Eerste aanleg - meervoudig</psi:procedure>
+      <dcterms:coverage>NL</dcterms:coverage>
+      <dcterms:spatial rdfs:label="Zittingsplaats">Amsterdam</dcterms:spatial>
+      <dcterms:subject rdfs:label="Rechtsgebied" resourceIdentifier="http://psi.rechtspraak.nl/rechtsgebied#civielRecht_ondernemingsrecht">Civiel recht; Ondernemingsrecht</dcterms:subject>
+      <dcterms:hasVersion rdfs:label="Vindplaatsen" resourceIdentifier="http://psi.rechtspraak.nl/vindplaats">
+        <rdf:list>
+          <rdf:li>Rechtspraak.nl</rdf:li>
+        </rdf:list>
+      </dcterms:hasVersion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:3471">
+      <dcterms:identifier>http://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2026:3471</dcterms:identifier>
+      <dcterms:format>text/html</dcterms:format>
+      <dcterms:accessRights>public</dcterms:accessRights>
+      <dcterms:modified>2026-12-14T13:30:59</dcterms:modified>
+      <dcterms:issued rdfs:label="Publicatiedatum">2026-12-14</dcterms:issued>
+      <dcterms:publisher resourceIdentifier="http://rechtspraak.nl/">Raad voor de Rechtspraak</dcterms:publisher>
+      <dcterms:language>nl</dcterms:language>
+      <dcterms:title rdf:language="nl">ECLI:NL:GHAMS:2026:3471 Gerechtshof Amsterdam , 14-12-2026 / 200.370.220/01 OK en 200.374.616/01 OK</dcterms:title>
+      <dcterms:abstract resourceIdentifier="../../rs:inhoudsindicatie" />
+    </rdf:Description>
+  </rdf:RDF>
+  <inhoudsindicatie id="ECLI:NL:GHAMS:2026:3471:INH" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <para>OK; WOR; toewijzing verzoek</para>
+      <para />
+      <para>Deze zaak gaat over de vraag of Aqtis haar ondernemingsraad op grond van artikel 25 van de Wet op de ondernemingsraden (WOR) advies had moeten vragen over in de organisatie verspreide organogrammen. De Ondernemingskamer oordeelt dat sprake is geweest van een als belangrijk aan te merken andere verdeling van bevoegdheden en beantwoordt de vraag dus bevestigend. Er bestaat ook aanleiding om voorzieningen te treffen, maar minder ruim dan door de ondernemingsraad verzocht.</para>
+    </inhoudsindicatie>
+  <uitspraak id="ECLI:NL:GHAMS:2026:3471:DOC" lang="nl" xml:space="preserve" xmlns="http://www.rechtspraak.nl/schema/rechtspraak-1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <uitspraak.info>
+    <para>beschikking</para>
+    <para>___________________________________________________________________ </para>
+    <para />
+    <parablock>
+      <para>
+        <emphasis role="bold">GERECHTSHOF AMSTERDAM</emphasis>
+      </para>
+      <para>
+        <emphasis role="bold">ONDERNEMINGSKAMER</emphasis>
+      </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>zaaknummers: 200.370.220/01 OK  en 200.374.616/01 OK </para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>beschikking van de Ondernemingskamer van 14 december 2026</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>inzake</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de <emphasis role="bold">ONDERNEMINGSRAAD VAN AQTIS MEDICAL B.V.</emphasis></para>
+      <para>gevestigd te Utrecht,</para>
+      <para>
+        <emphasis role="bold">VERZOEKER</emphasis>,</para>
+      <para>advocaat: <emphasis role="bold">mr. A.A.W. Terpstra</emphasis>, kantoorhoudende te Utrecht,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>t e g e n</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>de besloten vennootschap met beperkte aansprakelijkheid</para>
+      <para>
+        <emphasis role="bold">AQTIS MEDICAL B.V.</emphasis>
+      </para>
+      <para>gevestigd te Utrecht,</para>
+      <para>
+        <emphasis role="bold">VERWEERSTER</emphasis>,</para>
+      <para>advocaten: <emphasis role="bold">mr. T. Timmermans </emphasis>en<emphasis role="bold"> mr. G.A.L. Feitsma-Dordregter</emphasis>, kantoorhoudende te Amsterdam,</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Hierna zullen partijen en andere (rechts)personen ook als volgt worden aangeduid:</para>
+    </parablock>
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="colA" />
+        <colspec colname="colB" />
+        <tbody>
+          <row>
+            <entry>
+              <para>verzoeker als:</para>
+            </entry>
+            <entry>
+              <para>de ondernemingsraad</para>
+            </entry>
+          </row>
+          <row>
+            <entry>
+              <para>verweerster als:</para>
+            </entry>
+            <entry>
+              <para>Aqtis</para>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+    <para />
+    <para />
+    <para />
+  </uitspraak.info>
+  <section>
+    <title>
+      <nr>1</nr>De zaak in het kort</title>
+    <para />
+    <paragroup>
+      <nr>1.1.</nr>
+      <para>Deze zaak gaat over de vraag of Aqtis haar ondernemingsraad op grond van artikel 25 van de Wet op de ondernemingsraden (WOR) advies had moeten vragen over in de organisatie verspreide organogrammen. De Ondernemingskamer oordeelt dat sprake is geweest van een als belangrijk aan te merken andere verdeling van bevoegdheden en beantwoordt de vraag dus bevestigend. Er bestaat ook aanleiding om voorzieningen te treffen, maar minder ruim dan door de ondernemingsraad verzocht.  </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>2</nr>Het verloop van het geding</title>
+    <para />
+    <paragroup>
+      <nr>2.1.</nr>
+      <parablock>
+        <para>De ondernemingsraad heeft bij verzoekschrift van 12 juni 2026 de Ondernemingskamer verzocht, samengevat, </para>
+        <para>1. te bepalen dat Aqtis bij afweging van de betrokken belangen niet in redelijkheid heeft kunnen komen tot het besluit zoals kenbaar gemaakt in het organogram van 13 mei 2026, dan wel de veranderingen waarmee de ondernemingsraad op 13 mei 2026 bekend is geraakt;</para>
+        <para>2. Aqtis te gebieden het besluit in te trekken en alle gevolgen daarvan ongedaan te maken;</para>
+        <para>3. Aqtis te verbieden handelingen te verrichten of te doen verrichten ter uitvoering van het onder 1. bedoelde besluit of onderdelen daarvan.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.2.</nr>
+      <parablock>
+        <para>De ondernemingsraad heeft bij verzoekschrift van 17 september 2026 de Ondernemingskamer verzocht, samengevat, </para>
+        <para>1. te bepalen dat Aqtis bij afweging van de betrokken belangen niet in redelijkheid heeft kunnen komen tot het besluit zoals kenbaar gemaakt in het organogram van 18 augustus 2026, dan wel de veranderingen waarmee de ondernemingsraad op 18 augustus 2026 bekend is geraakt;</para>
+        <para>2. Aqtis te gebieden het besluit in te trekken en alle gevolgen daarvan ongedaan te maken;</para>
+        <para>3. Aqtis te verbieden handelingen te verrichten of te doen verrichten ter uitvoering van het onder 1. bedoelde besluit of onderdelen daarvan.</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.3.</nr>
+      <para>Aqtis heeft bij verweerschrift van 13 oktober 2026 de Ondernemingskamer verzocht de verzoeken af te wijzen.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>2.4.</nr>
+      <para>De verzoeken zijn gezamenlijk behandeld op de zitting van de Ondernemingskamer van 3 november 2026. De advocaten hebben toen de standpunten van de verschillende partijen toegelicht aan de hand van overgelegde aantekeningen. De ondernemingsraad heeft voor de zitting nadere producties toegestuurd. Deze zijn aan het dossier toegevoegd. Partijen en hun advocaten hebben vragen van de Ondernemingskamer beantwoord en inlichtingen verstrekt. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section>
+    <title>
+      <nr>3</nr>Feiten</title>
+    <para />
+    <paragroup>
+      <nr>3.1.</nr>
+      <para>Aqtis is een Nederlandse onderneming die zich richt op ontwikkeling, productie en commercialisering van medische hulpmiddelen (vooral fillers en collageenstimulatoren). Sinds 2014 maakt Aqtis deel uit van de wereldwijde Sinclair-groep. Sinclair Holding B.V. is de enig aandeelhouder van Aqtis.  </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.2.</nr>
+      <para>Sinds november 2025 is er een ondernemingsraad ingesteld voor Aqtis. Rond diezelfde tijd is de ondernemingsraad ermee bekend geraakt dat het contract van de medewerker die de functie van Process Technology (PT) manager vervulde niet verlengd zou worden. De PT-afdeling bestaat uit drie teams die een rol spelen bij het waarborgen van technische continuïteit, naleving van voorschriften en operationele veiligheid. De PT-manager coördineert deze taken en stuurt de afdeling aan. De ondernemingsraad heeft zijn bezwaren kenbaar gemaakt en heeft gevraagd advies te mogen uitbrengen. De ondernemer heeft in reactie daarop meegedeeld dat een definitief besluit over de rol van de PT-manager nog genomen moest worden en dat dit zou gebeuren in overeenstemming met de bepalingen van de WOR. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.3.</nr>
+      <para>Op 13 mei 2026 ontvingen alle medewerkers van Aqtis een e-mail zonder toelichting met als bijlage een organogram waarin de functie van PT-manager niet meer voorkwam en dat verder afweek van een eerder organogram met als datum 18 juni 2025. Dit betreft de volgende organogrammen:</para>
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+      <para />
+      <parablock>
+        <para>Organogram 18 juni 2025:</para>
+      </parablock>
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="b5cc0374-810a-47c6-8229-88520edccbd5" depth="298" width="585" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+      <parablock>
+        <para>Organogram 13 mei 2026:</para>
+      </parablock>
+      <para>
+        <inlinemediaobject>
+          <imageobject>
+            <imagedata align="center" scale="100" fileref="1e9d2e9f-09c1-4da6-b5c6-e25e9f13188e" depth="354" width="585" format="image/png" />
+          </imageobject>
+        </inlinemediaobject>
+        <?linebreak?>
+      </para>
+    </paragroup>
+    <paragroup>
+      <nr>3.4.</nr>
+      <parablock>
+        <para>Op 28 mei 2026 heeft de ondernemingsraad een e-mail gestuurd aan zijn contactpersonen binnen de onderneming met (voor zover van belang) de volgende inhoud: </para>
+        <para>
+          <?linebreak?>
+          <emphasis role="italic">“The Works Council notes the recent removal of the PT Manager position from the organizational structure among other changes (16 if we are not mistaken) and the open vacancy for the Director of Manufacturing Excellence. To date, no request for advice regarding these organizational changes has been submitted to the Works Council.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Given that these decisions may fall within the scope of Article 25 of the Works Councils Act (WOR), the Works Council is alarmed that the statutory consultation process may not have been followed.</emphasis>
+        </para>
+        <para>
+          <emphasis role="italic">Accordingly, the Works Council requests that implementation of these changes be suspended and that any decisions already taken be reconsidered until the Works Council has been provided with the opportunity to exercise its advisory rights in accordance with Article 25 WOR.” </emphasis>
+        </para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.5.</nr>
+      <para>In een reactie van 1 juni 2026 schrijft Aqtis aan de ondernemingsraad dat geen sprake is van een besluit als bedoeld in artikel 25 van de WOR. In reactie daarop heeft de advocaat van de ondernemingsraad bij brief aan Aqtis van 9 juni 2026 de positie van de ondernemingsraad kenbaar gemaakt en namens de OR verzocht dat deze alsnog in de gelegenheid zou worden gesteld om advies uit te brengen. Op deze brief heeft de advocaat van Aqtis bij e-mail van 11 juni 2026 gereageerd dat het organogram geen weergave vormt van belangrijke veranderingen in de organisatie als gevolg van daartoe genomen besluiten.    </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.6.</nr>
+      <para>Het op 12 juni 2026 ingediende verzoekschrift van de ondernemingsraad in de zaak met zaaksnummer 200.370.220.01/OK richt zich tegen de veranderingen in de organisatie zoals die (volgens de ondernemingsraad) blijken uit het organogram met als datum 13 mei 2026. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.7.</nr>
+      <para>Op 21 en 29 juni 2026 en op 18 augustus 2026 zijn er opnieuw steeds van elkaar afwijkende organogrammen met de ondernemingsraad gedeeld. Het organogram van 18 augustus 2026 ziet er als volgt uit:</para>
+      <mediaobject>
+        <imageobject>
+          <imagedata align="center" scale="100" fileref="839dd05e-af3f-4843-84cf-ac3ab56fd92a" depth="419" width="585" format="image/png" />
+        </imageobject>
+      </mediaobject>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>3.8.</nr>
+      <para>Ook naar aanleiding van dit organogram van 18 augustus 2026 heeft de ondernemingsraad gevraagd advies te mogen uitbrengen. In de daarop volgende correspondentie hebben partijen de standpunten gewisseld die ook in de processtukken van deze procedure zijn gewisseld en waarop hierna nader zal worden ingegaan. Op 17 september 2026 heeft de ondernemingsraad een verzoekschrift ingediend gericht tegen het organogram van 18 augustus 2026. Dit betreft de procedure met zaaksnummer 200.374.616/01 OK. </para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>4</nr>De gronden van de beslissing</title>
+    <para />
+    <paragroup>
+      <nr>4.1.</nr>
+      <para>De ondernemingsraad stelt dat Aqtis ten onrechte geen advies heeft gevraagd over de in de organisatie doorgevoerde wijzigingen zoals deze blijken uit de organogrammen van 13 mei en 18 augustus 2026. Uit deze organogrammen blijkt van aanzienlijke wijzigingen binnen Aqtis. De daaraan onderliggende (voorgenomen) besluiten hadden op grond van artikel 25 lid 1 onder e WOR ter advisering aan de ondernemingsraad moeten worden voorgelegd. Aangezien er ten onrechte geen advies is gevraagd, is sprake van kennelijk onredelijke besluiten als bedoeld in artikel 26 WOR, aldus de ondernemingsraad. De ondernemingsraad vraagt de Ondernemingskamer ook voorzieningen te treffen om te bewerkstelligen dat Aqtis gevolg zal geven aan de uitspraak.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.2.</nr>
+      <para>Aqtis heeft primair tot haar verweer aangevoerd dat de organogrammen geen voor beroep vatbare besluiten behelzen als bedoeld in artikel 25 lid 5 WOR. Als al sprake zou zijn van besluiten, dan is nog geen sprake van adviesplichtige besluiten, nu er met de organogrammen in ieder geval geen belangrijke wijzigingen in de organisatie zijn doorgevoerd. Mocht de Ondernemingskamer wel concluderen tot adviesplichtige besluiten, dan kunnen deze de toets der redelijkheid doorstaan. De gevraagde voorzieningen kunnen in elk geval niet worden toegewezen omdat deze onuitvoerbaar zijn. De Ondernemingskamer zal hieronder waar nodig nader op de standpunten van partijen ingaan.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Besluit</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.3.</nr>
+      <para>Aqtis stelt zich op het standpunt dat überhaupt geen sprake is van (adviesplichtige) besluiten van Aqtis. Het is aan de ondernemingsraad om een concreet, voldoende bepaalbaar besluit en besluitmoment aan te wijzen en dat heeft hij nagelaten. De organogrammen zijn opgesteld in het kader van het Quality Management System (QMS) en worden daarin bijgehouden voor kwaliteits- en compliancedoeleinden. Het zijn overzichten die de functionele verantwoordelijkheden en samenwerking tussen de afdelingen inzichtelijk maken. Daarnaast bestaan er de organogrammen die door Human Resources (HR) worden bijgehouden en die wel een weergave vormen van de in de organisatie bestaande functies. Daarin zijn geen wijzigingen doorgevoerd. Dat bepaalde functies tijdelijk niet worden opgevuld, maakt ook niet dat sprake is van een besluit. Weliswaar is er sprake van organische ontwikkelingen binnen de organisatie: werknemers zijn vertrokken, tijdelijke arbeidsovereenkomsten zijn geëindigd, vacatures zijn niet onmiddellijk vervuld en taken zijn tijdelijk anders verdeeld. Al deze ontwikkelingen hebben hun eigen aanleiding, maar zijn geen onderdeel van een overkoepelend strategisch plan.   </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.4.</nr>
+      <para>De Ondernemingskamer volgt Aqtis niet in dit betoog. Allereerst neemt dit betoog van Aqtis een te eng besluitbegrip tot uitgangspunt. Voor de toepassing van de WOR hoeft geen sprake te zijn van een aanwijsbaar besluit, maar een dergelijk besluit kan ook worden afgeleid uit verschillende voorbereidingshandelingen, zoals bijvoorbeeld handelingen, correspondentie, mondelinge uitspraken en sheets van presentaties (zie onder meer HR 7 oktober 1998, NJ 1999, 778, NS Reizigers).</para>
+      <para />
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.5.</nr>
+      <para>Daarnaast miskent dit betoog dat besluitvorming gefaseerd kan plaatsvinden en dat het primair de verantwoordelijkheid van de ondernemer is, niet die van de ondernemingsraad, om zorg te dragen voor het goede verloop van het medezeggenschaptraject in zo’n proces. Die verantwoordelijkheid houdt onder meer in dat de ondernemer moet voorkomen dat onduidelijkheid ontstaat over de vormgeving en fasering van besluiten en dat hij moet waarborgen dat fasering geen afbreuk doet aan de effectiviteit van de medezeggenschap (zie Hof Amsterdam (Ondernemingskamer) 19 april 2013, JAR 2013/155, NCRV). Dat het dus aan de ondernemingsraad zou zijn om een concreet, voldoende bepaalbaar besluit en besluitmoment aan te wijzen, berust op een verkeerd uitgangspunt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.6.</nr>
+      <para>Aqtis heeft niet weersproken dat de functie van PT-manager vooralsnog niet is opgevuld. Ter zitting is toegelicht dat nog steeds geen besluit is genomen om de vacature open te stellen, maar ook niet om deze in te trekken. Aqtis heeft evenmin weersproken dat er diverse functies (in ieder geval de facto) zijn verdwenen na het vertrek van medewerkers die deze vervulden. Dit betreft onder meer de functies van PT Analyst, Junior Operator, R&amp;D Project Team Manager en Internal IT Consultant. Daarnaast is tussen partijen niet in geschil dat de rol van de Quality Control (QC) Manager is beoordeeld en dat in plaats daarvoor een vacature voor een QC Supervisor wordt opengesteld, waarmee de functie op een lager niveau wordt ingevuld. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.7.</nr>
+      <para>Met deze wijzigingen wordt een nieuwe organisatiestructuur ingericht waarbij medewerkers andere takenpakketten krijgen en rapportagelijnen veranderen. De in de huidige praktijk door beide partijen ervaren materiële werkelijkheid van de voormelde wijzigingen in de structuur van de organisatie is zichtbaar geworden in de organogrammen waartegen de verzoeken zich richten. Aldus moet worden vastgesteld dat op deze punten sprake is van (voorgenomen) besluiten. Hieraan doet niet af dat – volgens Aqtis – het officiële organogram van de onderneming als bijgehouden door HR nog steeds niet is gewijzigd en dat de ondernemer ook op korte termijn niet voornemens is dat organogram te wijzigen (zie Hof Amsterdam (Ondernemingskamer), 7 maart 1996, JAR 1996/96, Prinses Margrietschool). </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Adviesplichtig besluit</emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.8.</nr>
+      <para>Ter onderbouwing van haar standpunt dat geen sprake is van belangrijke wijzigingen heeft Aqtis aangevoerd dat een enkele optelling van een aantal verschillen de vereiste belangrijkheid niet kan opleveren. Beslissend zijn de aard, samenhang en gevolgen van de onderliggende ontwikkelingen. Nu de verschillen uiteenlopende oorzaken hebben en niet voortvloeien uit een structurele keuze, kunnen zij niet uitsluitend door bundeling als één belangrijke keuze worden aangemerkt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.9.</nr>
+      <parablock>
+        <para>De Ondernemingskamer volgt Aqtis ook niet in dit betoog. Zij stelt in dit verband voorop dat een adviesrecht van de ondernemingsraad bij een andere verdeling van bevoegdheden met zoveel woorden voortvloeit uit artikel 25 lid 1 sub e WOR. Zo volgt uit de wetsgeschiedenis:</para>
+        <para>
+          <emphasis role="italic">“Letter e is aangevuld met het onderwerp verdeling van bevoegdheden binnen de onderneming (…) Het doel van de bepaling is, de ondernemingsraad een adviesrecht te geven ten aanzien van de taakverdeling en de delegatie van bevoegdheden in de onderneming”</emphasis> (Kamerstukken II 13 954, MvT, p. 37).</para>
+      </parablock>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.10.</nr>
+      <para>Hiervoor (onder 4.7) is al overwogen dat sprake is geweest van wijzigingen in de organisatie waardoor takenpakketten en rapportagelijnen zijn veranderd en dat bevoegdheden dus anders zijn verdeeld. De ondernemingsraad heeft aangevoerd dat de andere verdeling van de taken grote gevolgen heeft. Door het vervallen van de functie van PT-manager, zijn diens functies terecht komen bij afzonderlijke teams. Dit leidt tot een verlies van coördinatie van functies die rechtstreeks verband houden met het waarborgen van technische continuïteit, naleving van voorschriften en operationele veiligheid. Het schrappen van de Quality Control manager, heeft volgens de ondernemingsraad tot gevolg dat er geen eindcontrole plaatsvindt op bepaalde interne kwaliteitscontroles. Aqtis heeft dit niet anders weersproken dan door erop te wijzen dat een recent uitgevoerde audit met goed gevolg is doorstaan. De ondernemingsraad heeft verder onbetwist aangevoerd dat de andere verdeling van de takenpakketten aanzienlijke gevolgen heeft gehad in de vorm van een (sterk) toegenomen verantwoordelijkheid en werklast bij de achterblijvende werknemers. Zo zijn medewerkers vertrokken vanwege de toegenomen werkdruk en is er dit jaar voor het tweede jaar op rij sprake van dat werknemers worden beperkt in het opnemen van verlof rond de komende feestdagen. Dit betreft ook buitenlandse werknemers die daardoor hun familie niet kunnen bezoeken. Met de ondernemingsraad komt de Ondernemingskamer dan ook tot de conclusie dat alleen al door het verval van, respectievelijk de wijzigingen in de invulling en inhoud van de functies PT-manager en QC-manager, sprake is van voor advies vatbare beslissingen zoals bedoeld in artikel 25 van de WOR.</para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Redelijkheidstoets </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.11.</nr>
+      <para>Uit het voorgaande volgt dat sprake is geweest van besluiten die ten onrechte niet (tijdig) aan de ondernemingsraad ter advisering zijn voorgelegd. Volgens vaste rechtspraak van de Ondernemingskamer brengt dit alleen al mee dat Aqtis bij afweging van de betrokken belangen niet in redelijkheid tot die besluiten heeft kunnen komen. De gevraagde verklaring voor recht zal daarom als na te noemen worden toegewezen. </para>
+      <para />
+      <parablock>
+        <para>
+          <emphasis role="italic">Voorzieningen </emphasis>
+        </para>
+      </parablock>
+    </paragroup>
+    <paragroup>
+      <nr>4.12.</nr>
+      <para>Het verzoek van de ondernemingsraad tot het treffen van voorzieningen op de voet van artikel 26 lid 5 WOR zal slechts in zoverre worden toegewezen als de Ondernemingskamer voldoende bepaalbaar en daadwerkelijk uitvoerbaar acht. Verzocht is om Aqtis de verplichting op te leggen de (in de organogrammen van 13 mei en 18 augustus 2026 vervatte) besluiten in te trekken, een verbod op te leggen handelingen te verrichten of taken te verrichten ter uitvoering van die besluiten of onderdelen daarvan en Aqtis te verplichten de gevolgen die de tenuitvoerlegging van het besluit hebben veroorzaakt ongedaan te maken. Ter toelichting heeft de ondernemingsraad gesteld dat hij wil bewerkstelligen dat de ondernemingsraad daadwerkelijk vorm kan geven aan de medezeggenschap bij de verandering van de taakverdeling. Overwogen wordt als volgt.</para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.13.</nr>
+      <para>Het verzochte verbod om handelingen te verrichten ter uitvoering van de besluiten kan worden toegewezen. Met de ondernemingsraad is de Ondernemingskamer van oordeel dat Aqtis de medezeggenschap tot op heden onvoldoende vorm heeft gegeven. Zo is er tot op heden geen OR-bestuurder geweest die met de ondernemingsraad overlegvergaderingen houdt. Dit was gedelegeerd aan een gemachtigde HR-medewerker. Deze vergaderingen vinden bovendien plaats aan de hand van een door de ondernemingsraad opgestelde agenda. De functie van overlegvergaderingen is juist ook dat de ondernemer de ondernemingsraad in een vroeg stadium op de hoogte houdt van ontwikkelingen binnen de onderneming, wat niet goed mogelijk is als de ondernemingsraad de agenda bepaalt. Tegen deze achtergrond bestaat er aanleiding om met dit verbod te (ook) bewerkstelligen dat de ondernemingsraad bij verdere uitvoeringshandelingen betrokken wordt. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.14.</nr>
+      <para>Het door de ondernemingsraad gevraagde gebod om de gevolgen van de besluiten ongedaan te maken, is heel algemeen geformuleerd en niet van een nadere toelichting voorzien. Uit artikel 26 lid 5 WOR volgt dat een voorziening van de Ondernemingskamer rechten van derden kan aantasten. De gevraagde voorziening kan er dus niet toe strekken dat werknemers terugkeren naar Aqtis en is in zoverre alleen al om die reden niet mogelijk. Ter zitting heeft de ondernemingsraad op hierop ziende vragen van de Ondernemingskamer toegelicht dat bedoeld is een voorziening te treffen die ziet op het weer openstellen van vacatures voor verdwenen functies. Nu het debat tussen partijen onvoldoende uitgekristalliseerd is op de specifieke gevolgen van alle uit de organogrammen blijkende wijzigingen, kan een voorziening die deze alle zou terugdraaien niet getroffen worden. Onvoldoende duidelijk is immers of dit van Aqtis gevergd kan worden, noodzakelijk en/of uitvoerbaar is. Gelet op het debat dat wel gevoerd is, zal er wel een voorziening worden getroffen tot het terugdraaien van het laten vervallen van de functies van PT-manager en QC-manager, in ieder geval tot de ondernemingsraad hierover heeft kunnen adviseren. </para>
+      <para />
+    </paragroup>
+    <paragroup>
+      <nr>4.15.</nr>
+      <para>De Ondernemingskamer ziet geen aanleiding om een proceskostenveroordeling uit te spreken.</para>
+      <para />
+    </paragroup>
+  </section>
+  <section role="beslissing">
+    <title>
+      <nr>5</nr>De beslissing</title>
+    <para />
+    <parablock>
+      <para>De Ondernemingskamer:</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart voor recht dat Aqtis B.V. bij afweging van de betrokken belangen niet in redelijkheid tot het besluit tot wijziging van de organisatie als weergegeven in organogrammen van 13 mei 2026 en 18 augustus 2026, waaronder de (de facto) opheffing van de functies van PT-manager en QC-manager heeft kunnen komen;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>gebiedt Aqtis de besluiten in te trekken voor zover deze zien op het vervallen van de functies van PT-manager en QC-manager en vacatures open te stellen voor de functies van PT-manager en QC-manager;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verbiedt Aqtis uitvoering te geven aan de besluiten voor zover deze zien op het vervallen van de functies van PT-manager en QC-manager;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>wijst het meer of anders verzochte af;</para>
+    </parablock>
+    <para />
+    <parablock>
+      <para>verklaart deze beschikking uitvoerbaar bij voorraad.</para>
+    </parablock>
+    <para />
+    <para />
+    <parablock>
+      <para>Deze beschikking is gegeven door mr. C.H. Rombouts, voorzitter, mr. E. Loesberg en mr. G.P. Oosterhoff, raadsheren, en drs. A.G. Thomassen RV RT en drs. G. Eikelenboom AAG, raden, in tegenwoordigheid van mr. L. van Hoof, griffier, en in het openbaar uitgesproken door mr. C.H. Rombouts op 14 december 2026. </para>
+    </parablock>
+    <para />
+  </section>
+</uitspraak>
+</open-rechtspraak>
