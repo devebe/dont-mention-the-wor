@@ -1,7 +1,7 @@
 import { createDarkTheme, createLightTheme, DarkTheme, LightTheme } from "baseui";
 
-/** Our type: Fira Sans for everything, IBM Plex Mono for citations (art. 27 lid 1 WOR, ECLI:...). */
-export const SANS = "'Fira Sans', system-ui, sans-serif";
+/** Our type: Public Sans for everything, IBM Plex Mono for citations (art. 27 lid 1 WOR, ECLI:...). */
+export const SANS = "'Public Sans', system-ui, sans-serif";
 export const PLEX_MONO = "'IBM Plex Mono', ui-monospace, monospace";
 
 type Typography = typeof LightTheme.typography;

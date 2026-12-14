@@ -27,7 +27,7 @@ on a phone.
 
 ### 1. Show the page
 A visitor on the old address is first sent on to `orchat.devebe.nl`, to the same page. (Their
-conversations stay behind with the old address, see "When something goes wrong".) The browser loads the page and its fonts from the Worker. The fonts (Fira Sans for text, IBM Plex
+conversations stay behind with the old address, see "When something goes wrong".) The browser loads the page and its fonts from the Worker. The fonts (Public Sans for text, IBM Plex
 Mono for citations) come from the site itself, so the browser makes no requests to Google or other
 font services. Light or dark is what the visitor chose last; on a first visit it follows the
 computer's own setting.

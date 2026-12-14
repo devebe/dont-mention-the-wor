@@ -21,8 +21,9 @@ internal development; releases continue (18.2.0, September 2026).
 - **Our own look:** a theme built with Base Web's theme functions (our colours, type and spacing),
   not Uber's branding or fonts. Light and dark from the start. The site says who makes it and that
   it is not an official source.
-- **Type:** Fira Sans for all text, at its default letter-spacing (Sora and Public Sans were tried
-  first; Sora was too rounded, and the tightened tracking tried with them is not needed for Fira).
+- **Type:** Public Sans for all text, at its default letter-spacing (amended 2026-12-14; until then
+  Fira Sans. Sora and Public Sans were tried first; Sora was too rounded, and the tightened tracking
+  tried with them was dropped).
   IBM Plex Mono for citations (article references, ECLIs, the `[n]` markers). Both self-hosted
   from the site (`@fontsource` packages, SIL Open Font License), so visitors' browsers make no
   requests to Google.

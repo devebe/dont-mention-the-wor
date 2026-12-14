@@ -184,7 +184,7 @@ Label, textarea, send button.
   found", errors skipped); reads `Retry-After` and `limits`; `GET /api/limits` for the meter.
 - `conversationStore` (`src/lib/conversationStore.ts`): conversations in `localStorage`, with a version number in the stored data so
   the format can change later; handles a full storage quota (drop the oldest conversations, say so); carries over the prototype's saved conversations.
-- `theme`: our Base Web themes (Fira Sans, IBM Plex Mono for citations; colours still Base Web's
+- `theme`: our Base Web themes (Public Sans, IBM Plex Mono for citations; colours still Base Web's
   defaults).
 
 ## Open

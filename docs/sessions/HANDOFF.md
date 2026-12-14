@@ -1,6 +1,6 @@
 # Handoff – start here in a new conversation
 
-_Last updated 2026-12-13 (real site live with the side panel; conversation titles, chat-api 0.4). Detailed history: `docs/sessions/2026-12-11-session-log.md`._
+_Last updated 2026-12-13 (real site live with the side panel; conversation titles, chat-api 0.4). Detailed history: `docs/sessions/2026-12-11-session-log.md`, `docs/sessions/2026-12-13-session-log.md`._
 
 **Prompt to start a new session:**
 > Read `CLAUDE.md` and `docs/sessions/HANDOFF.md`, then check the open items below before we continue.
@@ -17,7 +17,7 @@ Repo: `github.com/devebe/dont-mention-the-wor` (public). Python 3.12 via `uv`.
 | `services/caselaw` (`caselaw-ingest`) | Working. Weekly (Mon 05:17 UTC), commits to main. **Backfill from 2015 was running** | `docs/explainers/caselaw-ingest.md`, `.github/workflows/weekly-scrape.yml` |
 | `services/graph` (`wor-graph`) | Layer A built and loaded into Aura. Rebuilds on data changes and after the weekly caselaw job | `docs/explainers/wor-graph.md`, `.github/workflows/build-graph.yml` |
 | `services/chat` | **Deployed** as Worker `wor-llm-config`: `https://wor-llm-config.raadbijmedezeggenschap.workers.dev/api/chat` (chat-api 0.4: follow-ups, daily limits, and a 3–6 word `title` for a new conversation; deployed 2026-12-13, version b7b2f895). Index holds the 394 law passages only (no rulings yet). Worker `services/chat/worker` (Workers AI + Vectorize + Neo4j over HTTPS) and Python `chat-index`. Decisions: ADR 0007, 0008 (follow-ups by rewriting), 0011 (conversation titles by the chat model) | `docs/explainers/chat-worker.md`, `docs/explainers/chat-index.md`, `docs/workflows/deploy-chat-worker.md`, `docs/contracts/chat-api.md` |
-| `services/web` | **Deployed** (2026-12-13, version 9e2630bb): `https://chat.raadbijmedezeggenschap.workers.dev` (Worker `chat`). React + Vite + Base Web in our own theme (Fira Sans / IBM Plex Mono, squircle corners, 400ms motion; ADR 0010). Side panel: a floating card fixed top left that grows into a grey aside (full screen on phones), with the conversations (rename/delete), usage meter and a warning dot when questions run low. Conversations live in the browser only. The prototype (`services/web/prototype`) is replaced: same Worker name, never deploy it | `services/web/COMPONENTS.md`, `docs/explainers/web.md`, `docs/workflows/deploy-web.md`, `services/web/requirements.md` |
+| `services/web` | **Deployed** (2026-12-13, version 9e2630bb): `https://chat.raadbijmedezeggenschap.workers.dev` (Worker `chat`). React + Vite + Base Web in our own theme (Public Sans / IBM Plex Mono, squircle corners, 400ms motion; ADR 0010). Side panel: a floating card fixed top left that grows into a grey aside (full screen on phones), with the conversations (rename/delete), usage meter and a warning dot when questions run low. Conversations live in the browser only. The prototype (`services/web/prototype`) is replaced: same Worker name, never deploy it | `services/web/COMPONENTS.md`, `docs/explainers/web.md`, `docs/workflows/deploy-web.md`, `services/web/requirements.md` |
 
 ## Rules to keep (also in `CLAUDE.md`)
 - Every program/skill gets a plain-language **explainer** in `docs/explainers/` in the same commit.
