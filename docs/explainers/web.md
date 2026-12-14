@@ -68,8 +68,8 @@ subject.
 ### 5. Show the answer
 The question appears as a speech bubble on the right; the answer stays full width on the left. The
 answer comes back as plain text with markers like `[S1]`. The page turns only those markers into
-links to the numbered sources below the answer; it never treats the answer as HTML. Clicking a
-marker jumps to its source. Each source links to the official text (wetten.overheid.nl or
+round buttons with the source's number inside; it never treats the answer as HTML. Clicking a
+button scrolls to that source in the numbered list below the answer. Each source links to the official text (wetten.overheid.nl or
 uitspraken.rechtspraak.nl) and says what it is (a law article, a ruling, …). When the chat rewrote a
 follow-up, the page shows how it understood it ("Begrepen als: …"). The disclaimer is shown under
 every answer and every error.

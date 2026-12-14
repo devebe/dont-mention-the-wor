@@ -23,7 +23,9 @@ describe("Turn", () => {
     const { container } = renderWithTheme(<Turn turn={answered} />);
     expect(screen.getByRole("heading", { level: 3, name: "Wat zegt art. 27?" })).toBeTruthy();
     expect(screen.getByText("Begrepen als: Wat regelt artikel 27 WOR?")).toBeTruthy();
-    expect(screen.getByRole("link", { name: "bron 1" }).getAttribute("href")).toBe("#t1-S1");
+    const marker = screen.getByRole("button", { name: "bron 1" });
+    expect(marker.textContent).toBe("1");
+    expect(marker.getAttribute("aria-controls")).toBe("t1-S1");
     expect(screen.getByRole("link", { name: "art. 27 WOR" }).getAttribute("target")).toBe("_blank");
     expect(screen.getByText("Niet beoordeeld door een jurist.")).toBeTruthy();
     expect(container.querySelector("img")).toBeNull(); // answer text is never HTML

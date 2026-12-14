@@ -1,7 +1,8 @@
 import { createDarkTheme, createLightTheme, DarkTheme, LightTheme } from "baseui";
 
 /** Our type: Public Sans for everything, Newsreader Light (300) for the body of the AI's answer
- * (not the sources), IBM Plex Mono for citations (art. 27 lid 1 WOR, ECLI:...). All self-hosted, so
+ * (not the sources), IBM Plex Mono for citations (art. 27 lid 1 WOR, ECLI:...); the round source
+ * markers in the answer use Public Sans. All self-hosted, so
  * the answer looks the same in every browser (no system fonts such as New York or Times). */
 export const SANS = "'Public Sans', system-ui, sans-serif";
 export const SERIF = "'Newsreader', Georgia, serif";

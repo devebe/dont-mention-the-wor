@@ -1,33 +1,54 @@
 import { useStyletron } from "baseui";
-import { StyledLink } from "baseui/link";
 import { splitRefs } from "../lib/answerText";
-import { Citation } from "./Citation";
-import { ANSWER_FONT } from "../theme";
+import { ANSWER_FONT, SANS } from "../theme";
 
 export const sourceAnchor = (turnId: string, ref: string) => `${turnId}-${ref}`;
 
 /** The answer as plain text in Newsreader Light (300), sized to
- * come close to the x-height of the Public Sans body text (theme.ts; the sources stay in Public Sans), with [S1] markers as links that move focus to the matching source. */
+ * come close to the x-height of the Public Sans body text (theme.ts; the sources stay in Public Sans), with [S1] markers as round
+ * numbered buttons that scroll to the matching source and move focus there. */
 export function AnswerText({ answer, turnId }: { answer: string; turnId: string }) {
   const [css, theme] = useStyletron();
-  const focusSource = (ref: string) => (e: React.MouseEvent) => {
+  const focusSource = (ref: string) => () => {
     const target = document.getElementById(sourceAnchor(turnId, ref));
     if (!target) return;
-    e.preventDefault();
-    target.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    target.scrollIntoView({ block: "center", behavior: "smooth" });
     target.focus({ preventScroll: true });
   };
+  // Fully round: a 24px circle for one digit (the minimum target size), a pill for two. It fits the
+  // answer's 28px line height, and "middle" centres it on the serif text's x-height.
+  const marker = css({
+    display: "inline-flex",
+    alignItems: "center",
+    justifyContent: "center",
+    minWidth: "24px",
+    height: "24px",
+    padding: "0 7px",
+    margin: "0 2px",
+    verticalAlign: "middle",
+    boxSizing: "border-box",
+    border: "none",
+    borderRadius: "999px",
+    backgroundColor: theme.colors.backgroundTertiary,
+    color: theme.colors.contentPrimary,
+    fontFamily: SANS,
+    fontVariantNumeric: "tabular-nums",
+    fontWeight: 500,
+    fontSize: "12px",
+    letterSpacing: 0,
+    lineHeight: 1,
+    cursor: "pointer",
+    ":hover": { backgroundColor: theme.colors.backgroundInversePrimary, color: theme.colors.contentInversePrimary },
+    ":focus-visible": { outline: `2px solid ${theme.colors.borderSelected}`, outlineOffset: "1px" },
+  });
   return (
     <p className={css({ ...theme.typography.ParagraphMedium, ...ANSWER_FONT, whiteSpace: "pre-wrap", marginTop: theme.sizing.scale400 })}>
       {splitRefs(answer).map((part, i) =>
         "ref" in part ? (
-          <sup key={i}>
-            <Citation>
-              <StyledLink href={`#${sourceAnchor(turnId, part.ref)}`} onClick={focusSource(part.ref)} aria-label={`bron ${part.ref.slice(1)}`}>
-                [{part.ref.slice(1)}]
-              </StyledLink>
-            </Citation>
-          </sup>
+          <button key={i} type="button" className={marker} onClick={focusSource(part.ref)}
+                  aria-label={`bron ${part.ref.slice(1)}`} aria-controls={sourceAnchor(turnId, part.ref)}>
+            {part.ref.slice(1)}
+          </button>
         ) : (
           part.text
         ),

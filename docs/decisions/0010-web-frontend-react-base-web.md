@@ -34,7 +34,9 @@ internal development; releases continue (18.2.0, September 2026).
   Fraunces and DM Serif Text were compared. System serifs were rejected: Apple's New York may not
   be served from a website and appears only in Safari on Apple devices; Times is narrow with a
   small x-height and reads as the browser default.)
-  IBM Plex Mono for citations (article references, ECLIs, the `[n]` markers). Public Sans,
+  IBM Plex Mono for citations (article references, ECLIs). The source markers in the answer are
+  round buttons with the number in Public Sans (amended 2026-12-14; until then `[n]` links in
+  IBM Plex Mono). Public Sans,
   Newsreader and IBM Plex Mono are self-hosted from the site (`@fontsource` packages, SIL Open
   Font License), so visitors' browsers make no
   requests to Google.
