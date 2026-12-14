@@ -3,13 +3,22 @@ import { useStyletron } from "baseui";
 import { Icon, type IconProps } from "baseui/icon";
 import { Button, KIND, SIZE } from "baseui/button";
 import { StatefulTooltip, PLACEMENT } from "baseui/tooltip";
+import { NARROW, useMedia } from "../lib/useMedia";
 import { corners, MOTION, NO_MOTION, RADIUS } from "../theme";
 
 type Placement = (typeof PLACEMENT)[keyof typeof PLACEMENT];
 
-/** Side panel buttons: 40×40px, 8px squircle corners, a 20px icon centred. */
+/** Side panel buttons: 40×40px (44×44px on phones, the touch target size), 8px squircle corners, a
+ * 20px icon centred. */
 export const ICON_BUTTON = 40;
+/** The smallest touch target on phones (Apple's guideline; WCAG 2.5.5). */
+export const TOUCH = 44;
 export const ICON = 20;
+
+/** The icon button size for this screen: TOUCH on phones, ICON_BUTTON elsewhere. */
+export function useIconButtonSize(): number {
+  return useMedia(NARROW) ? TOUCH : ICON_BUTTON;
+}
 
 interface Props {
   /** Read out by screen readers; shown as the tooltip, or next to the icon when `showLabel`. */
@@ -27,12 +36,13 @@ interface Props {
 }
 
 /**
- * A square icon button (40×40px, 8px squircle corners, 20px icon) whose name appears as a tooltip on hover and
+ * A square icon button (40×40px, 44×44px on phones, 8px squircle corners, 20px icon) whose name appears as a tooltip on hover and
  * keyboard focus. With `showLabel` it grows into a text button; the icon stays exactly where it was.
  */
 export function IconButton({ label, onClick, children, showLabel = false, placement = PLACEMENT.right, expanded, controls, dot }: Props) {
   const [css, theme] = useStyletron();
-  const inset = `${(ICON_BUTTON - ICON) / 2}px`; // 10px on each side centres the 20px icon
+  const size = useIconButtonSize();
+  const inset = `${(size - ICON) / 2}px`; // 10px (12px on phones) on each side centres the 20px icon
   return (
     <StatefulTooltip content={label} placement={placement} showArrow accessibilityType="tooltip" onMouseEnterDelay={300}
                      stateReducer={(_type, next) => (showLabel ? { ...next, isOpen: false } : next)} // the text already says it
@@ -41,7 +51,7 @@ export function IconButton({ label, onClick, children, showLabel = false, placem
               aria-label={label} aria-expanded={expanded} aria-controls={controls}
               overrides={{ BaseButton: { style: {
                 position: "relative", justifyContent: "flex-start", overflow: "hidden", whiteSpace: "nowrap",
-                width: showLabel ? "100%" : `${ICON_BUTTON}px`, minWidth: `${ICON_BUTTON}px`, height: `${ICON_BUTTON}px`,
+                width: showLabel ? "100%" : `${size}px`, minWidth: `${size}px`, height: `${size}px`,
                 paddingTop: 0, paddingBottom: 0, paddingLeft: inset, paddingRight: inset,
                 ...corners(RADIUS.control),
                 ":hover": { backgroundColor: theme.colors.backgroundTertiary }, // also visible on the grey panel

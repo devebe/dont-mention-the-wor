@@ -26,11 +26,29 @@ Base Web is only used inside these components (ADR 0010, "contain the dependency
 └──────────────────────────────────────┘     Open on a phone: full screen.
 ```
 
+## Text on phones
+Under 768px wide all text is 1px smaller (`PHONE_SHRINK` in `theme.ts`), line heights 1.5px. This is
+a separate phone theme (`phoneLightTheme`, `phoneDarkTheme`, chosen in `main.tsx`), because Base Web's
+text components read only the sizes from the theme and ignore media queries in it. The answer text
+(`ANSWER_FONT`) and the source numbers have their own phone sizes. The question box stays 16px:
+smaller makes iPhones zoom in when it is tapped.
+
+## Touch targets on phones
+Under 768px wide every button is at least 44px high (`TOUCH` in `IconButton.tsx`): the side panel
+buttons, profile row and conversation rows grow from 40 to 44px, with 16px instead of 8px between ☰ and the pencil (the card and the header's
+clearance follow, `useIconButtonSize`), the send button from 36 to 44px (the question box is then
+56px high; its corner is 7px, concentric with the box's 12px), the "⋯" in a row from 32 to 36px (4px inside the row, so the corners stay concentric),
+and the example questions and "Opnieuw proberen" get a 44px minimum height. The source numbers in
+an answer stay 24px to keep the text lines even; an invisible 44px area around each takes the tap.
+
 ## Components
 
 ### `AppShell`
 Theme provider (light/dark), the layout (side panel beside the page), and the state both columns share (which
 conversation is open, whether an answer is pending).
+- The page is as high as the visible part of the window (`useVisibleHeight`: the visual viewport, in
+  `--app-height`), so on phones the question box stays just above the on-screen keyboard instead of
+  being shifted out of view. Android Chrome also gets `interactive-widget=resizes-content` (index.html).
 - The theme is a preference, `light`, `dark` or `system` (`localStorage` key `wor-chat:theme`); a
   first visit is `system`, which follows `prefers-color-scheme` and changes along with it. The
   root (`main.tsx`) keeps it; it is changed under profile › Instellingen (`ProfileMenu`).
@@ -39,6 +57,10 @@ conversation is open, whether an answer is pending).
 ### `SiteHeader`
 Site name and one line saying it is not an official source. (The light/dark switch moved to the
 profile's Instellingen, see `ProfileMenu`.)
+- It is `Thread`'s `header`: it sits at the top of the scrolling area and scrolls away with the
+  conversation, so it takes no room while reading. The side panel card stays fixed.
+- While the card floats, the header is at least as tall as the card plus 8px above and below
+  (`floatingHeaderHeight`: 120px, 136px on phones), so the content starts below the card.
 - Takes an `inset` (left padding): 80px while the side panel floats over its corner, so the site
   name is never covered; it slides along with the panel. On phones the name is one size smaller
   and may hyphenate ("medezeg-genschap").
@@ -52,7 +74,9 @@ it takes room (`onDockedChange`), so the header can keep clear of it.
   every state. It never scrolls away, whether the thread or the whole page scrolls. When open on a
   wide screen, an empty slot in the page layout keeps room for it.
 - **Closed** (every screen): a floating card, 8px from the top and left of the page, 16px corners,
-  white with a shadow (dark mode: a lighter grey, as a shadow hardly shows there). It holds two
+  with a shadow, in frosted glass (`glass()` in `theme.ts`: the
+  page colour at 50% opacity, 32px blur), so the conversation shows blurred through it, and the same
+  1px outline as the question box (`outlineColor()`). It holds two
   `IconButton`s with 8px around and between them (so the card is 56×104px and the buttons sit at
   16px from the top and left): ☰ "Menu uitklappen" and a pencil "Nieuw gesprek", each with a
   tooltip on hover and keyboard focus. The card takes no room: the conversation is centred on the
@@ -195,8 +219,19 @@ At the bottom of the expanded side panel: "Nog 17 van 20 vragen vandaag", from c
 - Hidden when the chat does not report limits (an older chat version).
 
 ### `QuestionForm`
-Label, textarea, send button.
-- Enter sends, Shift+Enter adds a line; disabled with a spinner while an answer is pending.
+One box with 12px corners (the send button inside has 7px, concentric): a textarea that starts at one line and grows while typing (up to 4 lines, then it
+scrolls), with an arrow-up send button inside the box, bottom right.
+- No visible label; while empty it shows the placeholder "Stel een vraag". Screen
+  readers get the name "Uw vraag over de WOR" from `aria-label`, and the send button is named "Vraag stellen".
+- Sticky at the bottom: it is `Thread`'s `footer`, inside the scrolling area, so the turns scroll
+  behind it. Its background fades in from top to bottom: the page colour from 0% to 100% opacity, and a 32px backdrop blur masked from none to full (a `::before` layer), with no line above it. The box has a 1px outline when idle, 2px in the focus colour while typing.
+- Full width on phones (under 768px, 8px margin); at most 760px wide elsewhere. 16px text, so iPhones
+  do not zoom in on focus.
+- Past 2 lines (`STACK_AFTER`) the send button moves below the text, on the right, and the text
+  gets the full width. It moves back beside the text only at 1 line or after sending, so the wider
+  text fitting in fewer lines cannot make it flip back and forth while typing.
+- Enter sends, Shift+Enter adds a line; the send button is disabled until the question is long
+  enough, and shows a spinner while an answer is pending.
 - 3–1000 characters; a counter appears near the limit.
 - Focus returns to the textarea after an answer.
 - Under it, the AI notice (EU AI Act art. 50 lid 1, ADR 0014): one line, "U chat met een

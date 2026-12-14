@@ -1,4 +1,5 @@
 import type { ChatResult, Limits, Turn } from "./types";
+import { UI_TEST_DELAY_MS, UI_TEST_WORD, uiTestAnswer } from "./uiTestAnswer";
 
 /**
  * The chat, on the site's own address (ADR 0012): Cloudflare sends /api/* to the chat Worker, and
@@ -28,6 +29,11 @@ export function buildHistory(turns: Turn[]): { question: string; answer: string 
 
 /** Ask one question. Never throws: a failure comes back as an `error` the page can show. */
 export async function askChat(question: string, previous: Turn[], fetchImpl: typeof fetch = fetch): Promise<ChatResult> {
+  // Dev only (dropped from the live build): a fixed answer for checking the page, no chat call.
+  if (import.meta.env.DEV && question.trim().toLowerCase() === UI_TEST_WORD) {
+    await new Promise((done) => setTimeout(done, UI_TEST_DELAY_MS));
+    return uiTestAnswer(question.trim());
+  }
   const history = buildHistory(previous);
   const started = performance.now();
   try {

@@ -4,20 +4,32 @@ import { Drawer, ANCHOR, SIZE as DRAWER_SIZE } from "baseui/drawer";
 import { Menu } from "baseui/icon";
 import type { Conversation } from "../lib/types";
 import { NARROW, useMedia } from "../lib/useMedia";
-import { corners, isDark, MOTION, NO_MOTION, RADIUS as RADII } from "../theme";
+import { APP_HEIGHT } from "../lib/useVisibleHeight";
+import { corners, glass, MOTION, NO_MOTION, outlineColor, RADIUS as RADII } from "../theme";
 import { ConversationList } from "./ConversationList";
-import { ICON, ICON_BUTTON, IconButton, WriteIcon } from "./IconButton";
+import { ICON, IconButton, useIconButtonSize, WriteIcon } from "./IconButton";
 
 const STATE_KEY = "wor-chat:side-panel"; // "open" | "closed", wide screens only
 const GAP = 8; // around the card, inside the card, and between the buttons
 const RADIUS = RADII.card; // 16px
-const CARD_WIDTH = `${GAP + ICON_BUTTON + GAP}px`; // 56px
-const CARD_HEIGHT = `${GAP + ICON_BUTTON + GAP + ICON_BUTTON + GAP}px`; // 104px
+// Sizes that follow the icon buttons (40px; 44px on phones).
+const cardWidth = (button: number) => `${GAP + button + GAP}px`; // 56px; 60px on phones
+/** Between ☰ and the pencil: 8px, 16px on phones so a thumb does not hit the wrong one. */
+const betweenButtons = (narrow: boolean) => (narrow ? 16 : GAP);
+const cardHeight = (button: number, between: number) => `${GAP + button + between + button + GAP}px`; // 104px; 120px on phones
 const PANEL_WIDE = "min(400px, 40vw)";
-const TEXT_INSET = `${GAP + (ICON_BUTTON - ICON) / 2}px`; // 18px: text lines up with the icons above
+const textInset = (button: number) => `${GAP + (button - ICON) / 2}px`; // 18px (20px on phones): text lines up with the icons above
 
 /** Left padding the page's header needs while the closed card floats over its top left corner. */
-export const FLOATING_CLEARANCE = `${GAP + GAP + ICON_BUTTON + GAP + 16}px`; // 80px
+export function floatingClearance(button: number): string {
+  return `${GAP + GAP + button + GAP + 16}px`; // 80px; 84px on phones
+}
+
+/** Height the page's header needs while the closed card floats over it, so the content below starts
+ * under the card: the card plus 8px above and below. 120px; 136px on phones. */
+export function floatingHeaderHeight(button: number, narrow: boolean): string {
+  return `${GAP + GAP + button + betweenButtons(narrow) + button + GAP + GAP}px`;
+}
 
 export interface SidePanelProps {
   conversations: Conversation[]; // newest first
@@ -45,7 +57,7 @@ function savedOpen(): boolean {
  * The side panel with the saved conversations.
  * - Always fixed to the window's top left corner (8px in): it never scrolls away with the page.
  * - Closed: a small floating card (16px squircle corners, shadow) 8px from the top left of the page, holding two
- *   40×40px buttons: ☰ "Menu uitklappen" and a pencil "Nieuw gesprek". It takes no room, so the
+ *   40×40px buttons (44×44px on phones): ☰ "Menu uitklappen" and a pencil "Nieuw gesprek". It takes no room, so the
  *   conversation stays centred on the whole page.
  * - Open on a wide screen: the card grows (400ms) into a grey aside beside the page, at most 400px wide,
  *   8px from the edges, 16px squircle corners, no shadow. ☰ stays put; the pencil becomes "Nieuw gesprek"; the
@@ -55,6 +67,11 @@ function savedOpen(): boolean {
 export function SidePanel({ conversations, currentId, onSelect, onNew, onRename, onDelete, footer, profile, alert, onDockedChange }: SidePanelProps) {
   const [css, theme] = useStyletron();
   const narrow = useMedia(NARROW);
+  const button = useIconButtonSize();
+  const CARD_WIDTH = cardWidth(button);
+  const BETWEEN = betweenButtons(narrow);
+  const CARD_HEIGHT = cardHeight(button, BETWEEN);
+  const TEXT_INSET = textInset(button);
   const panelId = useId();
   const [wideOpen, setWideOpen] = useState(savedOpen);
   const [phoneOpen, setPhoneOpen] = useState(false);
@@ -68,16 +85,17 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
   }
   const closeOnPhone = () => { if (narrow) setPhoneOpen(false); };
 
-  // Closed, the card lifts off the page: white with a shadow (dark mode: a lighter grey, as a shadow
-  // hardly shows there). Open, it is part of the page: grey, flat.
-  const floating = { backgroundColor: isDark(theme) ? theme.colors.backgroundSecondary : theme.colors.backgroundPrimary, boxShadow: theme.lighting.shadow600 };
-  const embedded = { backgroundColor: theme.colors.backgroundSecondary, boxShadow: "none" };
+  // Closed, the card floats over the page in the same frosted glass as the question box's strip, with
+  // a shadow and the same 1px outline as the question box (an inner shadow, so nothing moves). Open, it
+  // is part of the page: grey, flat.
+  const floating = { ...glass(theme.colors.backgroundPrimary), boxShadow: `inset 0 0 0 1px ${outlineColor(theme.colors)}, ${theme.lighting.shadow600}` };
+  const embedded = { backgroundColor: theme.colors.backgroundSecondary, backdropFilter: "none", WebkitBackdropFilter: "none", boxShadow: "none" };
   const cardMotion = { transitionProperty: "width, height, border-radius, background-color, box-shadow", ...MOTION, ...NO_MOTION };
 
   /** Buttons, list and footer: collapsed (only the buttons show) or expanded at `width`. */
   const inner = (expanded: boolean, width: string, id: string) => (
     <div className={css({ display: "flex", flexDirection: "column", height: "100%", minHeight: 0 })}>
-      <div className={css({ display: "flex", flexDirection: "column", gap: `${GAP}px`, flexShrink: 0, padding: `${GAP}px` })}>
+      <div className={css({ display: "flex", flexDirection: "column", gap: `${BETWEEN}px`, flexShrink: 0, padding: `${GAP}px` })}>
         <IconButton label={expanded ? "Menu inklappen" : alert ? `Menu uitklappen. ${alert}` : "Menu uitklappen"}
                     onClick={() => setOpen(!expanded)} dot={!expanded && !!alert} expanded={expanded}
                     controls={narrow ? `${panelId}-phone` : id}>
@@ -124,7 +142,7 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
       })}>
         <aside aria-label="Zijpaneel" className={css({
           position: "fixed", top: `${GAP}px`, left: `${GAP}px`, zIndex: 10, overflow: "hidden",
-          width: docked ? PANEL_WIDE : CARD_WIDTH, height: docked ? `calc(100dvh - ${2 * GAP}px)` : CARD_HEIGHT,
+          width: docked ? PANEL_WIDE : CARD_WIDTH, height: docked ? `calc(var(${APP_HEIGHT}, 100dvh) - ${2 * GAP}px)` : CARD_HEIGHT,
           ...corners(RADIUS),
           ...(docked ? embedded : floating), ...cardMotion,
         })}>
@@ -144,7 +162,7 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
                     style: ({ $isVisible }: { $isVisible: boolean }) => ({
                       transform: "none", opacity: 1, overflow: "hidden", boxSizing: "border-box",
                       top: $isVisible ? 0 : `${GAP}px`, left: $isVisible ? 0 : `${GAP}px`,
-                      width: $isVisible ? "100vw" : CARD_WIDTH, height: $isVisible ? "100dvh" : CARD_HEIGHT,
+                      width: $isVisible ? "100vw" : CARD_WIDTH, height: $isVisible ? `var(${APP_HEIGHT}, 100dvh)` : CARD_HEIGHT,
                       ...corners($isVisible ? 0 : RADIUS),
                       // the card's own 8px offset moves inside, so the buttons stay where they were
                       paddingTop: $isVisible ? `${GAP}px` : 0, paddingLeft: $isVisible ? `${GAP}px` : 0,

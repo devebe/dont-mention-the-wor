@@ -11,8 +11,8 @@ import "@fontsource/newsreader/400.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import { AppShell } from "./components/AppShell";
-import { useMedia } from "./lib/useMedia";
-import { darkTheme, lightTheme, type ThemePreference } from "./theme";
+import { NARROW, useMedia } from "./lib/useMedia";
+import { darkTheme, lightTheme, phoneDarkTheme, phoneLightTheme, type ThemePreference } from "./theme";
 
 const engine = new Styletron();
 const THEME_KEY = "wor-chat:theme";
@@ -30,13 +30,14 @@ function Root() {
   const [preference, setPreference] = useState(initialPreference);
   const systemDark = useMedia("(prefers-color-scheme: dark)");
   const dark = preference === "system" ? systemDark : preference === "dark";
+  const phone = useMedia(NARROW); // smaller text (PHONE_SHRINK)
   const choose = (value: ThemePreference) => {
     try { localStorage.setItem(THEME_KEY, value); } catch { /* storage full: not remembered */ }
     setPreference(value);
   };
   return (
     <StyletronProvider value={engine}>
-      <BaseProvider theme={dark ? darkTheme : lightTheme}>
+      <BaseProvider theme={phone ? (dark ? phoneDarkTheme : phoneLightTheme) : (dark ? darkTheme : lightTheme)}>
         <AppShell themePreference={preference} onThemeChange={choose} />
       </BaseProvider>
     </StyletronProvider>

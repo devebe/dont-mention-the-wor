@@ -22,7 +22,7 @@ export function EmptyState({ onAsk, disabled }: { onAsk: (q: string) => void; di
       <div className={css({ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: theme.sizing.scale300 })}>
         {EXAMPLES.map((q) => (
           <Button key={q} kind={BUTTON_KIND.secondary} size={SIZE.compact} disabled={disabled} onClick={() => onAsk(q)}
-                  overrides={{ BaseButton: { style: { textAlign: "left", maxWidth: "100%" } } }}>{q}</Button>
+                  overrides={{ BaseButton: { style: { textAlign: "left", maxWidth: "100%", "@media (max-width: 767px)": { minHeight: "44px" } } } }}>{q}</Button>
         ))}
       </div>
     </>

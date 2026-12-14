@@ -6,6 +6,7 @@ import { StatefulMenu } from "baseui/menu";
 import { Popover, PLACEMENT } from "baseui/popover";
 import type { Conversation } from "../lib/types";
 import { corners, RADIUS } from "../theme";
+import { useIconButtonSize } from "./IconButton";
 
 interface Props {
   conversation: Conversation;
@@ -15,10 +16,10 @@ interface Props {
   onDelete: () => void;
 }
 
-/** Row: 40px high, like the side panel buttons; the "⋯" button inside is 32px, 4px from the edges. */
-const ROW = 40;
-const MORE = 32;
-const INSET = `${(ROW - MORE) / 2}px`; // 4px
+/** Row: as high as the side panel buttons (40px; 44px on phones); the "⋯" button inside is 4px from
+ * the edges (32px; 36px on phones), so its 4px corners stay concentric with the row's 8px. */
+const EDGE = 4;
+const INSET = `${EDGE}px`;
 
 const ACTIONS = [{ id: "rename", label: "Naam wijzigen" }, { id: "delete", label: "Verwijderen" }];
 
@@ -28,6 +29,8 @@ const ACTIONS = [{ id: "rename", label: "Naam wijzigen" }, { id: "delete", label
  */
 export function ConversationItem({ conversation, active, onSelect, onRename, onDelete }: Props) {
   const [css, theme] = useStyletron();
+  const ROW = useIconButtonSize();
+  const MORE = ROW - 2 * EDGE;
   const { title } = conversation;
   const [hover, setHover] = useState(false);
   const [menu, setMenu] = useState(false);

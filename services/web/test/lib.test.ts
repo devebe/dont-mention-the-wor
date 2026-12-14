@@ -3,6 +3,7 @@ import { splitRefs } from "../src/lib/answerText";
 import { askChat, buildHistory, fetchLimits } from "../src/lib/chatClient";
 import { loadConversations, newestFirst, saveConversations, STORE_KEY, titleAfterAnswer, titleFor } from "../src/lib/conversationStore";
 import type { Conversation, Turn } from "../src/lib/types";
+import { UI_TEST_DELAY_MS } from "../src/lib/uiTestAnswer";
 
 const turn = (question: string, response: Turn["response"], at = "2026-12-12T10:00:00Z"): Turn => ({ id: question, question, at, response });
 
@@ -98,5 +99,50 @@ describe("answer text", () => {
     expect(splitRefs("Ja [S1], <b>echt</b> [S12].")).toEqual([
       { text: "Ja " }, { ref: "S1" }, { text: ", <b>echt</b> " }, { ref: "S12" }, { text: "." },
     ]);
+  });
+});
+
+describe("UI test answer (dev only)", () => {
+  it("answers 'uitest' with a fixed answer, without calling the chat", async () => {
+    vi.useFakeTimers();
+    const fetchImpl = vi.fn();
+    const pending = askChat("  UITest ", [], fetchImpl as unknown as typeof fetch);
+    await vi.advanceTimersByTimeAsync(UI_TEST_DELAY_MS);
+    const result = await pending;
+    vi.useRealTimers();
+    expect(fetchImpl).not.toHaveBeenCalled();
+    expect(result.grounded).toBe(true);
+    expect(result.answer).toContain("testantwoord");
+    // every marker in the answer has a source
+    const refs = new Set(result.sources!.map((s) => s.ref));
+    for (const [, ref] of result.answer!.matchAll(/\[(S\d+)\]/g)) expect(refs.has(ref)).toBe(true);
+  });
+
+  it("sends any other question to the chat", async () => {
+    const fetchImpl = vi.fn(async () => Response.json({ answer: "x" }));
+    await askChat("uitest graag", [], fetchImpl as unknown as typeof fetch);
+    expect(fetchImpl).toHaveBeenCalledOnce();
+  });
+});
+
+describe("visible height (keyboard on phones)", () => {
+  it("sizes the page to the part above the keyboard and undoes the browser's shift", async () => {
+    const { renderHook } = await import("@testing-library/react");
+    const { APP_HEIGHT, useVisibleHeight } = await import("../src/lib/useVisibleHeight");
+    const listeners: Record<string, () => void> = {};
+    const viewport = { height: 800, addEventListener: (t: string, f: () => void) => { listeners[t] = f; }, removeEventListener: vi.fn() };
+    const scrollTo = vi.fn();
+    const win = { visualViewport: viewport, document, scrollY: 0, scrollTo } as unknown as Window;
+    const { unmount } = renderHook(() => useVisibleHeight(win));
+    expect(document.documentElement.style.getPropertyValue(APP_HEIGHT)).toBe("800px");
+
+    viewport.height = 460.4; // the keyboard opens
+    (win as { scrollY: number }).scrollY = 300; // and the browser shifts the page up
+    listeners.resize();
+    expect(document.documentElement.style.getPropertyValue(APP_HEIGHT)).toBe("460px");
+    expect(scrollTo).toHaveBeenCalledWith(0, 0);
+
+    unmount();
+    expect(document.documentElement.style.getPropertyValue(APP_HEIGHT)).toBe("");
   });
 });

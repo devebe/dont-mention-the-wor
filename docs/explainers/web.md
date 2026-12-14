@@ -65,6 +65,10 @@ last three questions with their answers, so the chat can understand a follow-up 
 OR weigert?". A "not found" answer is sent as empty, because its fixed text says nothing about the
 subject.
 
+Only while developing (`npm run dev`): the question `uitest` is not sent to the chat. After a short
+pause the page shows a fixed, long test answer with sources (`src/lib/uiTestAnswer.ts`), to check
+the layout without using the AI allowance. The live build does not contain it.
+
 ### 5. Show the answer
 The question appears as a speech bubble on the right; the answer stays full width on the left. The
 answer comes back as plain text with markers like `[S1]`. The page turns only those markers into

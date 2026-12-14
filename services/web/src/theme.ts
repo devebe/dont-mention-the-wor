@@ -12,20 +12,30 @@ export const SERIF = "'Newsreader', Georgia, serif";
  * 0.426 em, so an exact match would be 16 × 0.517 / 0.426 ≈ 19.4px; that looked too big by eye, and
  * 18.5px gives 7.9px against 8.3px. Line height 28px (≈ 1.5); letters 1.5% of the size further
  * apart. On phones (the NARROW breakpoint, max-width 767px) Light reads too thin, so there it is
- * Regular (400); the browser downloads only the weight it uses. */
+ * Regular (400), and 1px smaller (17.5px on 26.5px, see PHONE_SHRINK); the browser downloads only the weight it uses. */
 export const ANSWER_FONT = {
   fontFamily: SERIF, fontWeight: 300, fontSize: "18.5px", lineHeight: "28px", letterSpacing: "0.015em",
-  "@media (max-width: 767px)": { fontWeight: 400 },
+  "@media (max-width: 767px)": { fontWeight: 400, fontSize: "17.5px", lineHeight: "26.5px" }, // PHONE_SHRINK smaller
 };
 export const PLEX_MONO = "'IBM Plex Mono', ui-monospace, monospace";
 
 type Typography = typeof LightTheme.typography;
 
-function withFonts(typography: Typography): Typography {
+/** On phones (the NARROW breakpoint) all text is this many px smaller, line heights 1.5× that, so the
+ * spacing stays in proportion. Done with a separate phone theme (phoneLightTheme, phoneDarkTheme), as
+ * Base Web's text components read only the sizes from the theme, not media queries in it. The question
+ * box keeps 16px: smaller makes iPhones zoom in on focus. */
+export const PHONE_SHRINK = 1;
+const px = (value: unknown, by: number) => typeof value === "string" && value.endsWith("px") ? `${Number.parseFloat(value) - by}px` : value;
+
+function withFonts(typography: Typography, shrink = 0): Typography {
   const out: Record<string, unknown> = {};
   for (const [key, value] of Object.entries(typography)) {
     out[key] = value && typeof value === "object" && "fontFamily" in value
-      ? { ...value, fontFamily: key.startsWith("Mono") ? PLEX_MONO : SANS }
+      ? {
+          ...value, fontFamily: key.startsWith("Mono") ? PLEX_MONO : SANS,
+          fontSize: px(value.fontSize, shrink), lineHeight: px(value.lineHeight, shrink * 1.5),
+        }
       : value;
   }
   return out as Typography;
@@ -33,6 +43,8 @@ function withFonts(typography: Typography): Typography {
 
 export const lightTheme = createLightTheme({ typography: withFonts(LightTheme.typography) });
 export const darkTheme = createDarkTheme({ typography: withFonts(DarkTheme.typography) });
+export const phoneLightTheme = createLightTheme({ typography: withFonts(LightTheme.typography, PHONE_SHRINK) });
+export const phoneDarkTheme = createDarkTheme({ typography: withFonts(DarkTheme.typography, PHONE_SHRINK) });
 
 /** Background of the question bubble. Light: a pale blue under dark text; dark: a muted navy under
  * light text (both well above WCAG AA contrast). */
@@ -63,4 +75,22 @@ export function corners(radius: string | number): Record<string, string | number
     borderTopLeftRadius: radius, borderTopRightRadius: radius, borderBottomLeftRadius: radius, borderBottomRightRadius: radius,
     cornerShape: "squircle",
   };
+}
+
+/** Frosted glass: the page colour at 50% opacity with a 32px blur of what lies behind. Used by the
+ * collapsed side panel card. (The question box's strip fades colour and blur in from top to bottom
+ * instead, see QuestionForm.) */
+export function glass(pageColor: string): Record<string, string> {
+  return {
+    backgroundColor: `color-mix(in srgb, ${pageColor} 50%, transparent)`,
+    backdropFilter: "blur(32px)",
+    WebkitBackdropFilter: "blur(32px)",
+  };
+}
+
+/** A thin outline that shows on the page in light and dark mode (the theme's own border grey equals
+ * the input fill, so it would not show): tertiary text grey mixed into the fill, ~#575757 dark,
+ * ~#BFBFBF light. Used by the question box and the collapsed side panel card. */
+export function outlineColor(colors: { contentTertiary: string; inputFill: string }): string {
+  return `color-mix(in srgb, ${colors.contentTertiary} 35%, ${colors.inputFill})`;
 }

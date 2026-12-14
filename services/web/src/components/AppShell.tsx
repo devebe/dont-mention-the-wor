@@ -2,12 +2,15 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useStyletron } from "baseui";
 import { Notification, KIND as NOTE_KIND } from "baseui/notification";
 import { askChat, fetchLimits } from "../lib/chatClient";
+import { APP_HEIGHT, useVisibleHeight } from "../lib/useVisibleHeight";
 import { loadConversations, newestFirst, saveConversations, titleAfterAnswer, titleFor } from "../lib/conversationStore";
 import type { Conversation, Limits, Turn } from "../lib/types";
 import type { ThemePreference } from "../theme";
 import { ProfileMenu } from "./ProfileMenu";
 import { QuestionForm } from "./QuestionForm";
-import { FLOATING_CLEARANCE, SidePanel } from "./SidePanel";
+import { useIconButtonSize } from "./IconButton";
+import { floatingClearance, floatingHeaderHeight, SidePanel } from "./SidePanel";
+import { NARROW, useMedia } from "../lib/useMedia";
 import { SiteHeader } from "./SiteHeader";
 import { Thread } from "./Thread";
 import { UsageMeter, usageAlert } from "./UsageMeter";
@@ -17,6 +20,9 @@ const newId = (prefix: string) => prefix + Date.now().toString(36) + Math.random
 /** The page: the side panel with conversations on the left, the open conversation on the right. */
 export function AppShell({ themePreference, onThemeChange }: { themePreference: ThemePreference; onThemeChange: (value: ThemePreference) => void }) {
   const [css, theme] = useStyletron();
+  useVisibleHeight();
+  const iconButton = useIconButtonSize();
+  const narrow = useMedia(NARROW);
   const [conversations, setConversations] = useState<Conversation[]>(loadConversations);
   const [currentId, setCurrentId] = useState<string | null>(() => newestFirst(conversations)[0]?.id ?? null);
   const [busy, setBusy] = useState(false);
@@ -79,21 +85,22 @@ export function AppShell({ themePreference, onThemeChange }: { themePreference: 
 
   return (
     <div className={css({
-      display: "flex", height: "100dvh",
+      display: "flex", height: `var(${APP_HEIGHT}, 100dvh)`, // the visible part: stays above the keyboard
       backgroundColor: theme.colors.backgroundPrimary, color: theme.colors.contentPrimary,
     })}>
       <SidePanel conversations={sorted} currentId={currentId} onSelect={setCurrentId} onNew={newConversation}
                  onRename={rename} onDelete={remove} footer={limits && <UsageMeter limits={limits} />}
                  profile={<ProfileMenu themePreference={themePreference} onThemeChange={onThemeChange} />} alert={usageAlert(limits)} onDockedChange={setDocked} />
       <main className={css({ display: "flex", flexDirection: "column", flex: 1, minHeight: 0, minWidth: 0 })}>
-        <SiteHeader inset={docked ? undefined : FLOATING_CLEARANCE} />
         {dropped > 0 && (
           <Notification kind={NOTE_KIND.warning} closeable onClose={() => setDropped(0)} overrides={{ Body: { style: { width: "auto", margin: theme.sizing.scale400 } } }}>
             De opslag van deze browser is vol: de {dropped} oudste gesprek(ken) zijn niet bewaard.
           </Notification>
         )}
-        <Thread conversation={current} busy={busy} onAsk={(q) => void ask(q)} />
-        <QuestionForm busy={busy} onAsk={(q) => void ask(q)} />
+        <Thread conversation={current} busy={busy} onAsk={(q) => void ask(q)}
+                header={<SiteHeader inset={docked ? undefined : floatingClearance(iconButton)}
+                                    minHeight={docked ? undefined : floatingHeaderHeight(iconButton, narrow)} />}
+                footer={<QuestionForm busy={busy} onAsk={(q) => void ask(q)} />} />
       </main>
     </div>
   );

@@ -4,7 +4,7 @@ import { ChevronUp, Icon, type IconProps } from "baseui/icon";
 import { StatefulMenu } from "baseui/menu";
 import { Popover, PLACEMENT } from "baseui/popover";
 import { corners, MOTION, NO_MOTION, RADIUS, type ThemePreference } from "../theme";
-import { ICON, ICON_BUTTON } from "./IconButton";
+import { ICON, useIconButtonSize } from "./IconButton";
 import { SettingsDialog } from "./SettingsDialog";
 
 interface Props {
@@ -23,7 +23,8 @@ export function ProfileMenu({ themePreference, onThemeChange }: Props) {
   const [css, theme] = useStyletron();
   const [menu, setMenu] = useState(false);
   const [settings, setSettings] = useState(false);
-  const inset = `${(ICON_BUTTON - ICON) / 2}px`; // 10px: the icon lines up with ☰ and the pencil
+  const size = useIconButtonSize();
+  const inset = `${(size - ICON) / 2}px`; // 10px (12px on phones): the icon lines up with ☰ and the pencil
 
   return (
     <>
@@ -35,7 +36,7 @@ export function ProfileMenu({ themePreference, onThemeChange }: Props) {
         <button type="button" aria-haspopup="menu" aria-expanded={menu} aria-label="Profiel: Gast"
                 className={css({
                   ...theme.typography.LabelMedium, display: "flex", alignItems: "center", width: "100%",
-                  height: `${ICON_BUTTON}px`, paddingTop: 0, paddingBottom: 0, paddingLeft: inset, paddingRight: inset,
+                  height: `${size}px`, paddingTop: 0, paddingBottom: 0, paddingLeft: inset, paddingRight: inset,
                   border: 0, cursor: "pointer", color: theme.colors.contentPrimary, textAlign: "left",
                   ...corners(RADIUS.control),
                   backgroundColor: menu ? theme.colors.backgroundTertiary : "transparent",

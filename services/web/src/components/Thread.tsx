@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { useStyletron } from "baseui";
 import type { Conversation } from "../lib/types";
 import { EmptyState } from "./EmptyState";
@@ -6,8 +6,10 @@ import { Turn } from "./Turn";
 
 const NEAR_BOTTOM = 120; // px: closer than this to the end counts as "following along"
 
-/** The turns of the open conversation. Follows new turns, unless the reader has scrolled up. */
-export function Thread({ conversation, busy, onAsk }: { conversation?: Conversation; busy: boolean; onAsk: (q: string) => void }) {
+/** The turns of the open conversation. Follows new turns, unless the reader has scrolled up.
+ * `header` (the site name) scrolls away with the turns, so it never takes room while reading.
+ * `footer` (the question box) sticks to the bottom of the scrolling area, so the turns scroll behind it. */
+export function Thread({ conversation, busy, onAsk, header, footer }: { conversation?: Conversation; busy: boolean; onAsk: (q: string) => void; header?: ReactNode; footer?: ReactNode }) {
   const [css, theme] = useStyletron();
   const box = useRef<HTMLDivElement>(null);
   const following = useRef(true);
@@ -30,14 +32,16 @@ export function Thread({ conversation, busy, onAsk }: { conversation?: Conversat
     : last.response.grounded ? "Antwoord ontvangen, uit de bronnen" : "Niet gevonden in de bronnen";
 
   return (
-    <div ref={box} onScroll={onScroll} className={css({ flex: 1, overflowY: "auto", padding: `${theme.sizing.scale600} ${theme.sizing.scale600}` })}>
-      <div className={css({ maxWidth: "760px", margin: "0 auto" })}>
+    <div ref={box} onScroll={onScroll} className={css({ flex: 1, minHeight: 0, overflowY: "auto", display: "flex", flexDirection: "column" })}>
+      {header}
+      <div className={css({ flex: 1, width: "100%", boxSizing: "border-box", maxWidth: `calc(760px + 2 * ${theme.sizing.scale600})`, margin: "0 auto", padding: theme.sizing.scale600 })}>
         {turns.length === 0 ? <EmptyState onAsk={onAsk} disabled={busy} />
           : turns.map((t) => <Turn key={t.id} turn={t} onRetry={busy ? undefined : () => onAsk(t.question)} />)}
         <div aria-live="polite" className={css({ position: "absolute", width: "1px", height: "1px", overflow: "hidden", clip: "rect(0 0 0 0)" })}>
           {announcement}
         </div>
       </div>
+      {footer}
     </div>
   );
 }

@@ -22,7 +22,8 @@ export function ErrorNotice({ result, onRetry }: { result: ChatResult; onRetry?:
       {left > 0 && ` Nog ${left} s.`}
       {!TOMORROW.has(code) && onRetry && (
         <div className={css({ marginTop: theme.sizing.scale300 })}>
-          <Button size={SIZE.mini} kind={BUTTON_KIND.secondary} disabled={left > 0} onClick={onRetry}>Opnieuw proberen</Button>
+          <Button size={SIZE.mini} kind={BUTTON_KIND.secondary} disabled={left > 0} onClick={onRetry}
+                  overrides={{ BaseButton: { style: { "@media (max-width: 767px)": { minHeight: "44px" } } } }}>Opnieuw proberen</Button>
         </div>
       )}
     </Banner>

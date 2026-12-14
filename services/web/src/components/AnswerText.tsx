@@ -37,6 +37,10 @@ export function AnswerText({ answer, turnId }: { answer: string; turnId: string 
     fontSize: "12px",
     letterSpacing: 0,
     lineHeight: 1,
+    position: "relative",
+    // On phones the tappable area grows to 44×44px around the 24px marker, without moving the text.
+    // and the number is PHONE_SHRINK (1px) smaller, like all text.
+    "@media (max-width: 767px)": { fontSize: "11px", "::after": { content: "\"\"", position: "absolute", top: "50%", left: "50%", width: "44px", height: "44px", transform: "translate(-50%, -50%)" } },
     cursor: "pointer",
     ":hover": { backgroundColor: theme.colors.backgroundInversePrimary, color: theme.colors.contentInversePrimary },
     ":focus-visible": { outline: `2px solid ${theme.colors.borderSelected}`, outlineOffset: "1px" },
