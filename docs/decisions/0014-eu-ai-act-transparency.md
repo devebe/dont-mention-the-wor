@@ -33,11 +33,13 @@ systems (20 July 2026); Code of Practice on marking and labelling AI-generated c
 adequate means", which this ADR records.
 
 ## Decision
-1. **AI notice under the question box** (art. 50 lid 1): a fixed Dutch text says the user is
-   chatting with an AI system, that a language model writes the answers, that they can be wrong,
-   are not checked by a lawyer and are not legal advice. It is visible before the first question,
-   cannot be dismissed, and is linked to the textarea with `aria-describedby` so screen readers
-   read it with the question box.
+1. **AI notice under the question box** (art. 50 lid 1): one line, "U chat met een AI-systeem.",
+   with a "Meer uitleg" link that opens a dialog. The dialog says that a language model writes
+   the answers, that they can be wrong, are not checked by a lawyer and are not legal advice,
+   and why the notice is there. The line is visible before the first question, cannot be
+   dismissed, and is linked to the textarea with `aria-describedby` so screen readers read it
+   with the question box. (Amended 2026-12-14. At first the full text stood under the box, which
+   took about a fifth of a phone screen. The answers' disclaimer still carries the same warnings.)
 2. **Every answer says it in words**: the disclaimer now starts "Dit antwoord is gegenereerd door
    AI (een taalmodel) …". The line under the answer starts "Gegenereerd door AI".
 3. **Machine-readable mark** (art. 50 lid 2): the chat-api response carries `ai_generated`

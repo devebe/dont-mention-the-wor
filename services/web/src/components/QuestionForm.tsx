@@ -4,19 +4,19 @@ import { Button } from "baseui/button";
 import { FormControl } from "baseui/form-control";
 import { Textarea } from "baseui/textarea";
 import { MAX_QUESTION, MIN_QUESTION } from "../lib/chatClient";
+import { AiNoticeDialog } from "./AiNoticeDialog";
 
-/** The AI notice under the question box (EU AI Act art. 50 lid 1, ADR 0014): visible before the first
- * question, never dismissible, and read out with the question box by screen readers. */
-export const AI_NOTICE =
-  "U chat met een AI-systeem. Antwoorden worden geschreven door een taalmodel op basis van de WOR en " +
-  "gepubliceerde uitspraken. Ze kunnen fouten bevatten, zijn niet gecontroleerd door een jurist en zijn " +
-  "geen juridisch advies. Controleer de bronnen voordat u erop handelt.";
+/** The AI notice under the question box (EU AI Act art. 50 lid 1, ADR 0014): one line, visible before
+ * the first question, never dismissible, read out with the question box by screen readers. "Meer
+ * uitleg" opens the full text (AiNoticeDialog). Keep it short enough for one line on a 320px phone. */
+export const AI_NOTICE = "U chat met een AI-systeem.";
 const AI_NOTICE_ID = "ai-notice";
 
 /** The question box. Enter sends, Shift+Enter adds a line; focus comes back after an answer. */
 export function QuestionForm({ busy, onAsk }: { busy: boolean; onAsk: (q: string) => void }) {
   const [css, theme] = useStyletron();
   const [question, setQuestion] = useState("");
+  const [aboutOpen, setAboutOpen] = useState(false);
   const input = useRef<HTMLTextAreaElement>(null);
   const wasBusy = useRef(busy);
   useEffect(() => {
@@ -38,7 +38,7 @@ export function QuestionForm({ busy, onAsk }: { busy: boolean; onAsk: (q: string
       <div className={css({ maxWidth: "760px", margin: "0 auto" })}>
         <FormControl
           label="Uw vraag over de WOR"
-          caption={near ? `${question.length} / ${MAX_QUESTION} tekens` : "Enter = versturen, Shift+Enter = nieuwe regel"}
+          caption={near ? `${question.length} / ${MAX_QUESTION} tekens` : undefined}
           overrides={{ ControlContainer: { style: { marginBottom: 0 } } }}
         >
           <div className={css({ display: "flex", gap: theme.sizing.scale400, alignItems: "flex-end" })}>
@@ -55,9 +55,14 @@ export function QuestionForm({ busy, onAsk }: { busy: boolean; onAsk: (q: string
             <Button type="submit" isLoading={busy} disabled={question.trim().length < MIN_QUESTION}>Vraag stellen</Button>
           </div>
         </FormControl>
-        <p id={AI_NOTICE_ID} className={css({ ...theme.typography.ParagraphXSmall, color: theme.colors.contentSecondary, margin: `${theme.sizing.scale300} 0 0` })}>
-          {AI_NOTICE}
+        <p className={css({ ...theme.typography.ParagraphXSmall, color: theme.colors.contentSecondary, margin: `${theme.sizing.scale300} 0 0`, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" })}>
+          <span id={AI_NOTICE_ID}>{AI_NOTICE}</span>{" "}
+          <button type="button" onClick={() => setAboutOpen(true)} aria-haspopup="dialog" className={css({
+            ...theme.typography.ParagraphXSmall, color: theme.colors.contentPrimary, textDecoration: "underline",
+            background: "none", border: 0, padding: 0, cursor: "pointer",
+          })}>Meer uitleg</button>
         </p>
+        <AiNoticeDialog isOpen={aboutOpen} onClose={() => setAboutOpen(false)} />
       </div>
     </form>
   );
