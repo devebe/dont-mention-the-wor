@@ -1,4 +1,4 @@
-// Shapes from docs/contracts/chat-api.md (0.4). Only what the site reads.
+// Shapes from docs/contracts/chat-api.md (0.6). Only what the site reads.
 
 export interface Source {
   ref: string; // "S1"
@@ -24,6 +24,7 @@ export interface ChatResult {
   truncated?: boolean;
   sources?: Source[];
   model?: string;
+  ai_generated?: boolean; // EU AI Act art. 50 lid 2 mark (chat-api 0.6); absent in conversations stored before 0.6
   search_question?: string;
   title?: string; // 3–6 word title, only for the first question of a conversation (chat-api 0.4)
   limits?: Limits;
@@ -32,6 +33,12 @@ export interface ChatResult {
   status: number; // HTTP status; 0 when the chat could not be reached
   retryAfter?: string | null;
   seconds?: string;
+}
+
+/** Whether a language model wrote this answer. Answers stored before chat-api 0.6 lack the mark;
+ * every grounded answer was model-written, so that is the fallback (ADR 0014). */
+export function isAiGenerated(r: ChatResult): boolean {
+  return r.ai_generated ?? r.grounded === true;
 }
 
 export interface Turn {

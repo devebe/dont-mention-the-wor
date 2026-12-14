@@ -72,6 +72,12 @@ uitspraken.rechtspraak.nl) and says what it is (a law article, a ruling, …). W
 follow-up, the page shows how it understood it ("Begrepen als: …"). The disclaimer is shown under
 every answer and every error.
 
+The EU AI Act requires two things here (ADR 0014). Under the question box, a fixed notice says
+that the visitor is chatting with an AI system. It is there before the first question and cannot
+be closed. Each answer written by the model says "Gegenereerd door AI" in the line beneath it, and
+the page keeps the chat's `ai_generated` mark on the answer as `data-ai-generated`, so software can
+tell AI-written text apart too.
+
 The thread follows a new answer, unless the visitor has scrolled up to read. Screen readers hear a
 short announcement when an answer arrives.
 

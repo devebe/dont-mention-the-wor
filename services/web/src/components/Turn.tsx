@@ -2,7 +2,7 @@ import { useStyletron } from "baseui";
 import { Banner, KIND as BANNER_KIND, HIERARCHY } from "baseui/banner";
 import { Tag, KIND as TAG_KIND } from "baseui/tag";
 import { ParagraphSmall } from "baseui/typography";
-import type { Turn as TurnData } from "../lib/types";
+import { isAiGenerated, type Turn as TurnData } from "../lib/types";
 import { isDark, QUESTION_BUBBLE } from "../theme";
 import { AnswerText } from "./AnswerText";
 import { ErrorNotice } from "./ErrorNotice";
@@ -25,16 +25,17 @@ export function Turn({ turn, onRetry }: { turn: TurnData; onRetry?: () => void }
       ) : r.error ? (
         <ErrorNotice result={r} onRetry={onRetry} />
       ) : (
-        <>
+        // data-ai-generated keeps the machine-readable AI mark (chat-api ai_generated) in the page.
+        <div data-ai-generated={String(isAiGenerated(r))}>
           <Tag closeable={false} kind={r.grounded ? TAG_KIND.green : TAG_KIND.yellow}>
             {r.grounded ? "Uit de bronnen" : "Niet gevonden in de bronnen"}
           </Tag>
           <AnswerText answer={r.answer ?? ""} turnId={turn.id} />
           <SourceList sources={r.sources ?? []} turnId={turn.id} />
           <ParagraphSmall color={theme.colors.contentTertiary}>
-            {[r.model, r.seconds && `${r.seconds} s`, new Date(turn.at).toLocaleString("nl-NL")].filter(Boolean).join(" · ")}
+            {[isAiGenerated(r) && "Gegenereerd door AI", r.model, r.seconds && `${r.seconds} s`, new Date(turn.at).toLocaleString("nl-NL")].filter(Boolean).join(" · ")}
           </ParagraphSmall>
-        </>
+        </div>
       )}
       {r?.disclaimer && <Banner kind={BANNER_KIND.warning} hierarchy={HIERARCHY.low}>{r.disclaimer}</Banner>}
     </section>

@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { fireEvent, screen } from "@testing-library/react";
+import { AI_NOTICE, QuestionForm } from "../src/components/QuestionForm";
 import { Turn } from "../src/components/Turn";
 import { UsageMeter, usageAlert } from "../src/components/UsageMeter";
 import type { Turn as TurnData } from "../src/lib/types";
@@ -37,6 +38,33 @@ describe("Turn", () => {
     unmount();
     renderWithTheme(<Turn turn={failed("daily_limit")} onRetry={retry} />);
     expect(screen.queryByRole("button", { name: "Opnieuw proberen" })).toBeNull();
+  });
+});
+
+describe("AI disclosure (EU AI Act art. 50, ADR 0014)", () => {
+  it("tells the user under the question box that they are chatting with an AI system", () => {
+    renderWithTheme(<QuestionForm busy={false} onAsk={() => {}} />);
+    const notice = screen.getByText(AI_NOTICE);
+    expect(notice.textContent).toContain("AI-systeem");
+    expect(screen.getByRole("textbox").getAttribute("aria-describedby")).toBe(notice.id);
+  });
+
+  it("marks a model-written answer as AI-generated, in words and in the page", () => {
+    const { container } = renderWithTheme(<Turn turn={{ ...answered, response: { ...answered.response!, ai_generated: true } }} />);
+    expect(container.querySelector('[data-ai-generated="true"]')).not.toBeNull();
+    expect(screen.getByText(/Gegenereerd door AI/)).toBeTruthy();
+  });
+
+  it("treats a grounded answer stored before chat-api 0.6 as AI-generated", () => {
+    const { container } = renderWithTheme(<Turn turn={answered} />); // no ai_generated field
+    expect(container.querySelector('[data-ai-generated="true"]')).not.toBeNull();
+  });
+
+  it("does not mark the fixed 'not found' text as AI-generated", () => {
+    const notFound: TurnData = { ...answered, response: { ...answered.response!, grounded: false, ai_generated: false, sources: [], answer: "Niet gevonden." } };
+    const { container } = renderWithTheme(<Turn turn={notFound} />);
+    expect(container.querySelector('[data-ai-generated="false"]')).not.toBeNull();
+    expect(screen.queryByText(/Gegenereerd door AI/)).toBeNull();
   });
 });
 

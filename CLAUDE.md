@@ -9,6 +9,7 @@ Pipeline: `ingest` → `graph` → `chat` → `web`. Each boundary is defined by
 ## Ground rules
 - **Answers must be grounded**: every legal claim cites an article (e.g. "art. 27 lid 1 WOR"). No citation, no claim.
 - **Not legal advice, not reviewed**: every chat answer carries a disclaimer that the content is generated from public sources, not reviewed by a legal professional, and must be verified before acting on it (see `docs/domain/relationship-model.md` §7).
+- **AI disclosure (EU AI Act art. 50)**: the site always shows the notice under the question box that users are chatting with an AI system, and every answer carries the machine-readable `ai_generated` mark (ADR 0014). Never remove or hide either.
 - **Contracts first**: changing data passed between services means updating the contract in `docs/contracts/` *before* the code, and passing the review checklist.
 - **Document workflows**: any new recurring process gets a file in `docs/workflows/`.
 - **Explain every program and skill**: anything that runs (a program, script, scheduled job or Claude skill) ships with a plain-language explainer in `docs/explainers/` (copy `_template.md`), in the same commit. Keep it current whenever the steps change, and list it in `docs/explainers/README.md`.

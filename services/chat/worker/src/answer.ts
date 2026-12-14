@@ -104,10 +104,10 @@ export function checkAnswer(raw: string, entries: ContextEntry[], env: Pick<Env,
     .trim();
 
   if (sources.length === 0) return notGrounded(env, lang);
-  return { answer, grounded: true, sources, disclaimer: TEXTS[lang].disclaimer, lang, model: env.CHAT_MODEL, truncated: false };
+  return { answer, grounded: true, sources, disclaimer: TEXTS[lang].disclaimer, lang, model: env.CHAT_MODEL, ai_generated: true, truncated: false };
 }
 
 export function notGrounded(env: Pick<Env, "CHAT_MODEL">, lang: Lang): ChatAnswer {
   const t = TEXTS[lang];
-  return { answer: t.noAnswer, grounded: false, sources: [], disclaimer: t.disclaimer, lang, model: env.CHAT_MODEL, truncated: false };
+  return { answer: t.noAnswer, grounded: false, sources: [], disclaimer: t.disclaimer, lang, model: env.CHAT_MODEL, ai_generated: false, truncated: false };
 }

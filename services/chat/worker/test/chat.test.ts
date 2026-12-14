@@ -154,6 +154,7 @@ describe("POST /api/chat", () => {
     expect(validAnswer(data)).toBe(true);
     expect(data.grounded).toBe(true);
     expect(data.disclaimer).toBe(TEXTS.nl.disclaimer);
+    expect(data.ai_generated).toBe(true); // EU AI Act art. 50 lid 2 mark (ADR 0014)
     expect(data.sources.map((s: any) => s.citation)).toEqual(["art. 27 lid 1 onder b WOR", "ECLI:NL:RBMNE:2024:1726"]);
     expect(response.headers.get("Access-Control-Allow-Origin")).toBe("https://example.org");
 
@@ -167,6 +168,7 @@ describe("POST /api/chat", () => {
   it("does not call the chat model when nothing relevant is found", async () => {
     const { data, calls } = await run({ matches: [{ id: "wor:art:27", score: 0.2 }] });
     expect(data.grounded).toBe(false);
+    expect(data.ai_generated).toBe(false); // fixed text, no model wrote it
     expect(calls.chat).toHaveLength(0);
     expect(validAnswer(data)).toBe(true);
   });

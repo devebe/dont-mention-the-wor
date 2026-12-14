@@ -85,6 +85,8 @@ export interface ChatAnswer {
   disclaimer: string;
   lang: Lang;
   model: string;
+  /** EU AI Act art. 50 lid 2 (chat-api 0.6): true when the language model wrote `answer`. */
+  ai_generated: boolean;
   truncated: boolean;
 }
 

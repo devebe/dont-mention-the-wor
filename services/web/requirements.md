@@ -6,6 +6,9 @@ try the deployed chat Worker. Contract: `docs/contracts/chat-api.md` (0.3)._
 ## Must have (from the project rules and the contract)
 - **Disclaimer with every answer and every error**, as the API returns it (`disclaimer`). Never
   hide it behind a toggle.
+- **AI disclosure (EU AI Act art. 50, ADR 0014).** A notice under the question box that the user
+  is chatting with an AI system, visible before the first question. Every model-written answer
+  says "Gegenereerd door AI" and keeps the API's `ai_generated` mark in the page.
 - **Citations are clickable.** The answer is plain text with markers `[S1]`, `[S2]`; each marker
   links to its entry in that answer's source list, and each source links to the official text
   (`sources[].url`, wetten.overheid.nl or uitspraken.rechtspraak.nl). Show `kind`, so law text and

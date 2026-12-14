@@ -177,6 +177,8 @@ Label, textarea, send button.
 - Enter sends, Shift+Enter adds a line; disabled with a spinner while an answer is pending.
 - 3–1000 characters; a counter appears near the limit.
 - Focus returns to the textarea after an answer.
+- Under it, the AI notice (EU AI Act art. 50 lid 1, ADR 0014): "U chat met een AI-systeem …".
+  Always visible, never dismissible, linked to the textarea with `aria-describedby`.
 
 ## Not components: modules
 - `chatClient`: the one place that calls `POST /api/chat`. Types from `docs/contracts/chat-api.md`
