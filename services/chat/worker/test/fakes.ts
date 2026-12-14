@@ -102,6 +102,7 @@ export function fakeEnv(options: FakeOptions = {}): { env: Env; calls: Calls; re
           return { allowed, used: counts[which(name)] };
         },
         peek: async () => counts[which(name)],
+        reset: async () => void (counts[which(name)] = 0),
       }),
     },
     CHAT_MODEL: "@cf/mistralai/mistral-small-3.1-24b-instruct",

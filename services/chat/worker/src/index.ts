@@ -2,6 +2,7 @@ import { answerQuestion, notGrounded } from "./answer";
 import { standaloneQuestion } from "./followup";
 import { detectLang, TEXTS } from "./lang";
 import { currentLimits, enforceLimits } from "./limits";
+import { ADMIN_RESET_PATH, resetLimits } from "./admin";
 import { retrieve } from "./retrieve";
 import { conversationTitle } from "./title";
 import { ChatError, type ChatResponse, type Env, type Lang, type Turn } from "./types";
@@ -24,6 +25,7 @@ export default {
         if (request.method !== "GET") throw new ChatError("method_not_allowed", 405, "use GET");
         return json({ limits: await currentLimits(env, request), disclaimer: TEXTS[lang].disclaimer }, 200, cors);
       }
+      if (url.pathname === ADMIN_RESET_PATH) return json(await resetLimits(request, env), 200, {}); // no CORS: terminal only
       if (url.pathname !== "/api/chat") throw new ChatError("not_found", 404, "not found");
       if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
       if (request.method !== "POST") throw new ChatError("method_not_allowed", 405, "use POST");

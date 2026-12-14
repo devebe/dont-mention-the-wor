@@ -99,6 +99,12 @@ export class UsageCounter extends DurableObject<Env> {
     return stored?.day === day ? stored.count : 0;
   }
 
+  /** Today's count back to 0 (admin reset, chat-api "Admin: reset limits"). */
+  async reset(): Promise<void> {
+    await this.ctx.storage.deleteAlarm();
+    await this.ctx.storage.deleteAll();
+  }
+
   async alarm(): Promise<void> {
     await this.ctx.storage.deleteAll();
   }

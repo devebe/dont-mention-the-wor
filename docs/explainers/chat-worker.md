@@ -66,6 +66,11 @@ can also ask for the counts before the first question (`GET /api/limits`); that 
 question. The per-minute limit can only be explained, not counted: Cloudflare's rate limiter only
 says "allowed" or "not allowed".
 
+The site's owner can set their own daily count back to 0 while testing, with a secret token
+(`POST /api/admin/reset-limits`, `docs/workflows/reset-usage-limit.md`). Without the right token the
+address answers "not found" like any unknown address, and it can only reset the count of whoever
+calls it.
+
 ### 2b. Make a follow-up stand on its own
 In a conversation, people ask follow-ups such as "En als de OR weigert?". On its own that question
 has no subject, so the search would find nothing useful. The website therefore sends the last three

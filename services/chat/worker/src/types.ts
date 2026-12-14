@@ -24,6 +24,8 @@ export interface Env {
   NEO4J_PASSWORD: string;
   NEO4J_DATABASE: string;
   VISITOR_SALT: string;
+  /** Optional: turns on POST /api/admin/reset-limits (chat-api "Admin: reset limits"). Unset, the route does not exist. */
+  ADMIN_TOKEN?: string;
 }
 
 export type Lang = "nl" | "en";

@@ -34,6 +34,7 @@ Questions asked locally count towards the same free daily allocation.
    npx wrangler secret put NEO4J_PASSWORD
    npx wrangler secret put NEO4J_DATABASE    # on Aura Free: the instance id, not "neo4j"
    npx wrangler secret put VISITOR_SALT      # a long random string, e.g. `openssl rand -hex 32`
+   npx wrangler secret put ADMIN_TOKEN       # optional: turns on the limit reset (reset-usage-limit.md)
    ```
    The Neo4j values are the same as `NEO4J_USERNAME`/`NEO4J_PASSWORD`/`NEO4J_DATABASE` in `.env`; the URL is the
    host part of `NEO4J_URI` with `https://` instead of `neo4j+s://`.

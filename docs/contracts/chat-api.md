@@ -1,6 +1,6 @@
 # Contract: chat-api
 
-- Version: 0.7 (draft)
+- Version: 0.7.1 (draft)
 - Producer: `services/chat/worker` (Cloudflare Worker)
 - Consumer: `services/web`
 - Uses: `accounts-api` (internal session lookup), from 0.5
@@ -106,6 +106,22 @@ Every question that passes the per-minute check is counted, also when nothing re
 without counting anything, so the web can show them before the first question. It is not subject
 to the per-minute limit.
 
+### Admin: reset limits (from 0.7.1)
+Not for the web: for the site's owner, from a terminal (`curl`), when testing used up a day's
+questions. See `docs/workflows/reset-usage-limit.md`.
+
+`POST /api/admin/reset-limits` with `Authorization: Bearer <ADMIN_TOKEN>` (a Worker secret).
+Optional JSON body `{"site": true}` to reset the whole site's count as well; empty body or
+`{}` resets only the caller's own count.
+
+| Case | Response |
+|---|---|
+| Right token | `200` `{"reset": ["visitor"], "limits": {...}}` (or `["visitor", "site"]`): today's count for whoever calls (the same network, or later the same account, as their questions) is set back to 0; `limits` shows the counts afterwards |
+| `ADMIN_TOKEN` not set, token missing or wrong, other method, malformed body | `404 not_found`, as for any unknown path, so the route cannot be discovered |
+
+It is not subject to the per-minute limit, sends no CORS headers (a browser page cannot call it),
+and counts nothing. It cannot reset anyone else's count: it only knows the caller's own hash.
+
 ### Errors
 Every error response has the shape `{"error": {"code": "...", "message": "..."}, "disclaimer": "..."}`.
 `sign_in_required`, `daily_limit` and `capacity_reached` errors also carry `limits`.
@@ -153,6 +169,9 @@ Every error response has the shape `{"error": {"code": "...", "message": "..."},
 - CORS: only origins listed in the Worker's `ALLOWED_ORIGINS` may call the endpoint from a browser.
 
 ## Changelog
+- 0.7.1 (2026-12-15): `POST /api/admin/reset-limits` for the site's owner, behind the `ADMIN_TOKEN`
+  secret: sets the caller's daily count (and optionally the site's) back to 0. No change for the
+  web: requests and responses of `/api/chat` and `/api/limits` are unchanged.
 - 0.7 (2026-12-14): sources may be passages from a ruling's full text: `kind` `RulingPassage`,
   citation with paragraph numbers, `url` to the ruling (ADR 0015). Backward compatible: no new
   field; a client that does not know the kind shows it as-is.

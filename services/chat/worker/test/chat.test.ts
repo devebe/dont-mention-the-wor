@@ -428,6 +428,59 @@ describe("limits", () => {
   });
 });
 
+describe("admin reset", () => {
+  const reset = (env: object, init: { token?: string; body?: string; method?: string } = {}) =>
+    worker.fetch(new Request("https://chat.example/api/admin/reset-limits", {
+      method: init.method ?? "POST",
+      headers: { "CF-Connecting-IP": "203.0.113.9", ...(init.token ? { Authorization: `Bearer ${init.token}` } : {}) },
+      body: init.method === "GET" ? undefined : init.body,
+    }), env as never);
+
+  it("sets the caller's count back to 0 with the right token, and only theirs unless asked", async () => {
+    const fake = fakeEnv({ used: { visitor: 20, site: 30 } });
+    restore = fake.restore;
+    const env = { ...fake.env, ADMIN_TOKEN: "s3cret" };
+    const res = await reset(env, { token: "s3cret" });
+    const data = (await res.json()) as any;
+    expect(res.status).toBe(200);
+    expect(data.reset).toEqual(["visitor"]);
+    expect(data.limits).toMatchObject({ visitor: { used: 0, limit: 20 }, site: { used: 30, limit: 60 } });
+    expect(res.headers.get("Access-Control-Allow-Origin")).toBeNull();
+
+    const both = (await (await reset(env, { token: "s3cret", body: '{"site": true}' })).json()) as any;
+    expect(both.reset).toEqual(["visitor", "site"]);
+    expect(both.limits.site.used).toBe(0);
+  });
+
+  it.each([
+    ["no ADMIN_TOKEN set", undefined, { token: "anything" }],
+    ["no token", "s3cret", {}],
+    ["a wrong token", "s3cret", { token: "s3cret!" }],
+    ["GET", "s3cret", { token: "s3cret", method: "GET" }],
+    ["a malformed body", "s3cret", { token: "s3cret", body: '{"site": "yes"}' }],
+  ])("answers 404 like an unknown path with %s, and resets nothing", async (_case, adminToken, init) => {
+    const fake = fakeEnv({ used: { visitor: 20, site: 30 } });
+    restore = fake.restore;
+    const res = await reset({ ...fake.env, ADMIN_TOKEN: adminToken }, init);
+    const data = (await res.json()) as any;
+    expect(res.status).toBe(404);
+    expect(data.error.code).toBe("not_found");
+    expect(validError(data)).toBe(true);
+    const after = (await (await worker.fetch(new Request("https://chat.example/api/limits", { headers: { "CF-Connecting-IP": "203.0.113.9" } }), fake.env)).json()) as any;
+    expect(after.limits.visitor.used).toBe(20);
+  });
+
+  it("the counter forgets today's count and its clean-up alarm", async () => {
+    const store = new Map<string, unknown>([["usage", { day: "2026-12-14", count: 20 }]]);
+    let alarmDeleted = false;
+    const storage = { get: async (k: string) => store.get(k), deleteAll: async () => store.clear(), deleteAlarm: async () => void (alarmDeleted = true) };
+    const counter = new UsageCounter({ storage } as never, {} as never);
+    await counter.reset();
+    expect(await counter.peek("2026-12-14")).toBe(0);
+    expect(alarmDeleted).toBe(true);
+  });
+});
+
 describe("language", () => {
   it.each([
     ["Heeft de ondernemingsraad instemmingsrecht bij een reorganisatie?", "nl"],
