@@ -14,7 +14,7 @@ MAX_ID_BYTES = 64  # Vectorize limit on vector ids
 # Labels whose nodes carry text worth finding. Structure-only nodes (Law, Court, Party, ExternalLaw)
 # are reached through the graph instead.
 INDEXED = {
-    "Article", "Paragraph", "Item", "Chapter", "Term", "Ruling", "Conclusie",
+    "Article", "Paragraph", "Item", "Chapter", "Term", "Ruling", "Conclusie", "RulingPassage",
     "Topic", "LegalQuestion", "Holding", "Opinion",
 }
 
@@ -58,8 +58,19 @@ def citation(node: dict) -> str:
     if node_id.startswith("wor:h:"):
         return f"hoofdstuk {node_id.removeprefix('wor:h:')} WOR"
     if node_id.startswith("ecli:"):
-        return node_id.removeprefix("ecli:")
+        ecli = node_id.removeprefix("ecli:").split(":p:")[0]
+        numbers = node.get("numbers") or []
+        if node.get("label") == "RulingPassage" and numbers:
+            span = numbers[0] if len(numbers) == 1 else f"{numbers[0]}–{numbers[-1]}"
+            return f"{ecli}, r.o. {span}"
+        return ecli
     return ""
+
+
+SECTION_WORDS = {  # the section of a ruling a passage comes from, in the words of a Dutch ruling
+    "facts": "feiten", "proceedings": "procesverloop", "positions": "standpunten van partijen",
+    "reasoning": "beoordeling", "decision": "beslissing", "other": "",
+}
 
 
 def passage_text(node: dict) -> str:
@@ -76,6 +87,11 @@ def passage_text(node: dict) -> str:
         kind = "Conclusie A-G" if label == "Conclusie" else "Uitspraak"
         header = ", ".join(x for x in (s("court"), s("decision_date"), citation(node)) if x)
         body = f"{kind} {header}: {s('summary')}" if s("summary") else ""
+    elif label == "RulingPassage":
+        header = ", ".join(x for x in (s("court"), s("decision_date"), citation(node)) if x)
+        section = SECTION_WORDS.get(s("section"), "") or s("section_title")
+        body = f"Uitspraak {header} ({section}): {s('text')}" if section else f"Uitspraak {header}: {s('text')}"
+        body = body if s("text") else ""
     elif label in ("Article", "Paragraph", "Item"):
         body = f"{citation(node)}: {s('text')}" if s("text") else ""
     else:  # interpretation nodes: their `text` (graph-to-chat contract)

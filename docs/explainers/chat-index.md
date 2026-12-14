@@ -21,16 +21,21 @@ index in step with the graph.
 ## Step by step
 
 ### 1. Choose the texts
-From the graph it takes every article, lid, onderdeel, chapter title, defined term and ruling
-summary, and later also topics, legal questions and holdings. It skips things without their own text
+From the graph it takes every article, lid, onderdeel, chapter title, defined term, ruling
+summary and **passage of a ruling's full text** (about 19,000, ADR 0015), and later also topics,
+legal questions and holdings. It skips things without their own text
 (the law as a whole, courts, parties, other laws), repealed articles, and rulings we only know from
 a reference. Each text starts with its citation ("artikel 27 lid 1 onder b WOR: …", or court, date
-and ECLI), so a question that names an article finds it. Texts are cut at 4,000 characters; long
+and ECLI; for a passage also the paragraph numbers and the section, e.g. "Uitspraak Gerechtshof
+Amsterdam, 2015-01-16, ECLI:NL:GHAMS:2015:46, r.o. 3.4–3.5 (beoordeling): …"), so a question that
+names an article finds it. Texts are cut at 4,000 characters; long
 articles are also indexed per lid.
 
 ### 2. Compare with the last push
 `manifest.json` remembers a fingerprint of every text that was pushed. Only new or changed texts
-are embedded again, which saves the daily free allocation. Texts whose node has disappeared from the
+are embedded again, which saves the daily free allocation. The first push after adding passages
+embeds about 19,000 texts; if it stops on the daily allocation, run it again the next day and it
+continues where it stopped. Texts whose node has disappeared from the
 graph are deleted from the index. `--all` re-embeds everything, for example after changing the
 embedding model.
 

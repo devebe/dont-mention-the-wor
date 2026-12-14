@@ -100,23 +100,28 @@ small model call per new conversation (decision 0011).
 ### 3. Find similar passages (vector search)
 The question is turned into a list of numbers that captures its meaning (an *embedding*), with a
 model that understands many languages (bge-m3). The vector index holds the same kind of numbers for
-every article, lid, onderdeel, definition and ruling summary. The 8 closest are taken, if they are
-close enough (score at least 0.45). If nothing is close enough, the answer is "I can't answer this
+every article, lid, onderdeel, definition, ruling summary and passage of a ruling's full text
+(ADR 0015). Of the 20 closest, the 8 best are taken, if they are close enough (score at least 0.45),
+with at most 2 passages from the same ruling, so one long ruling cannot fill all places. If nothing is close enough, the answer is "I can't answer this
 from the sources" **without calling the language model**.
 
 ### 4. Add what they are connected to (graph)
 A paragraph on its own can be misleading, so for each passage found, the graph adds up to 4
 connected items: the article it belongs to, articles it refers to, rulings that cite it, the
 definition of a term, and (once the graph has them) legal questions and holdings with their
-standing. Relationships a reviewer has *rejected* are never used. People and courts as separate
+standing. A passage of a ruling comes with its ruling (court, date and the court's own summary).
+Passages are only ever found by the search, never added as a neighbour: next to an article they
+would be arbitrary pieces of text. Relationships a reviewer has *rejected* are never used. People and courts as separate
 items are left out; the ruling text already names the court.
 
 ### 5. Number the sources
 Everything found becomes a numbered list, `[S1]`, `[S2]`, …, each with its citation
-("art. 27 lid 1 onder b WOR", or an ECLI) and **what kind of source it is**: law text, a court
-ruling, "our own analysis, not reviewed by a lawyer", or an Advocate-General's opinion
+("art. 27 lid 1 onder b WOR", an ECLI, or for a passage the ECLI with paragraph numbers:
+"ECLI:NL:GHAMS:2015:46, r.o. 3.4–3.5") and **what kind of source it is**: law text, a court
+ruling (for a passage also which part: facts, the court's reasoning, the decision, or what the
+parties argued), "our own analysis, not reviewed by a lawyer", or an Advocate-General's opinion
 (background only). How the items are connected is listed too, with caveats such as "inferred, not
-stated by the court". At most 16 sources and about 14,000 characters.
+stated by the court". At most 20 sources and about 20,000 characters.
 
 ### 6. The model writes the answer
 The model receives fixed instructions (`src/prompt.ts`), the numbered sources and the question.
@@ -128,7 +133,8 @@ overrides the rules, which say, in short:
 - use only the sources, not your own knowledge; if they don't answer it at all, reply only `NO_ANSWER`;
   if they answer part of it, answer that part and say which part they don't cover;
 - put the source number after every statement about the law or a ruling;
-- say what kind of source something is: law is stated plainly; a ruling is "court X held in year Y";
+- say what kind of source something is: law is stated plainly; a ruling is "court X held in year Y",
+  and what a party argued is never presented as the court's view;
   unreviewed analysis is "according to our analysis"; when courts disagree, show both sides;
 - answer in the language of the question; no advice on what the user should do;
 - keep it short: the answer first, a few short paragraphs, and summarise long lists or whole

@@ -41,9 +41,11 @@ ID_PATTERNS = {
     "Term": r"term:.+",
     "Ruling": r"ecli:ECLI:NL:[A-Z]{2,7}:\d{4}:[A-Z0-9]+",
     "Conclusie": r"ecli:ECLI:NL:[A-Z]{2,7}:\d{4}:[A-Z0-9]+",
+    "RulingPassage": r"ecli:ECLI:NL:[A-Z]{2,7}:\d{4}:[A-Z0-9]+:p:[1-9]\d*",
 }
 TEXT_PROPERTY = {"Article": "text", "Paragraph": "text", "Item": "text", "Term": "definition",
-                 "Chapter": "title", "Ruling": "summary"}
+                 "Chapter": "title", "Ruling": "summary",
+                 "RulingPassage": "text"}
 
 
 def test_ids_follow_the_contract(built):
@@ -72,4 +74,18 @@ def test_relationships_carry_review_and_layer(built):
 def test_the_index_covers_law_and_rulings(built):
     graph, _ = built
     labels = {p.label for p in passages(list(graph.nodes.values()))}
-    assert {"Article", "Paragraph", "Ruling"} <= labels
+    assert {"Article", "Paragraph", "Ruling", "RulingPassage"} <= labels
+
+
+def test_passages_belong_to_a_ruling_in_the_collection(built):
+    graph, _ = built
+    incoming = {}
+    for edge in graph.edges.values():
+        if edge["type"] == "HAS_PASSAGE":
+            incoming.setdefault(edge["to"], []).append(edge["from"])
+    for node in graph.nodes.values():
+        if node["label"] == "RulingPassage":
+            (ruling,) = incoming[node["id"]]
+            assert graph.nodes[ruling].get("in_collection") is True
+            assert node["section"] in {"facts", "proceedings", "positions", "reasoning", "decision", "other"}
+            assert isinstance(node["numbers"], list) and node["url"].startswith("https://")

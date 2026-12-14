@@ -3,10 +3,10 @@ import type { ContextEntry, GraphLink, GraphNode, Hit } from "./types";
 /** Turns retrieved hits and their neighbours into the numbered context the model answers from. */
 
 const WOR_BWB = "BWBR0002747";
-const MAX_ENTRIES = 16;
-const HIT_CHARS = 1800;
+const MAX_ENTRIES = 20;
+const HIT_CHARS = 3000; // a passage of a ruling is at most about 3,000 characters
 const NEIGHBOUR_CHARS = 700;
-const MAX_CONTEXT_CHARS = 14000;
+const MAX_CONTEXT_CHARS = 20000;
 
 /** What kind of source an entry is, in words the model must respect (relationship-model §7). */
 const KIND: Record<string, string> = {
@@ -17,6 +17,7 @@ const KIND: Record<string, string> = {
   Item: "law text",
   Term: "definition in the law (art. 1 WOR)",
   Ruling: "court ruling (summary written by the court)",
+  RulingPassage: "court ruling (passage from the full text)",
   Conclusie: "Advocate-General's opinion: background only, not a legal direction",
   Topic: "topic: our own grouping, not a legal source",
   LegalQuestion: "legal question: our own analysis, not reviewed by a lawyer",
@@ -25,6 +26,16 @@ const KIND: Record<string, string> = {
 };
 
 const INTERPRETATION_LAYERS = new Set(["interpretation"]);
+
+/** The section of a ruling a passage comes from, so the model can tell the court's reasoning from
+ * what a party argued. */
+const SECTION_WORDS: Record<string, string> = {
+  facts: "facts established by the court",
+  proceedings: "course of the proceedings",
+  positions: "what the parties argued (not the court's view)",
+  reasoning: "the court's reasoning",
+  decision: "the court's decision",
+};
 
 export function citationFor(node: GraphNode): string {
   const id = node.id;
@@ -41,7 +52,15 @@ export function citationFor(node: GraphNode): string {
   if (id.startsWith("wor:h:")) return `hoofdstuk ${id.slice("wor:h:".length)} WOR`;
   if (id === "wor") return "WOR";
   if (id.startsWith("term:")) return `art. 1 WOR, begrip "${String(node.term ?? id.slice(5))}"`;
-  if (id.startsWith("ecli:")) return id.slice("ecli:".length);
+  if (id.startsWith("ecli:")) {
+    const ecli = id.slice("ecli:".length).split(":p:")[0];
+    const numbers = Array.isArray(node.numbers) ? (node.numbers as string[]) : [];
+    if (node.label === "RulingPassage" && numbers.length) {
+      const span = numbers.length === 1 ? numbers[0] : `${numbers[0]}–${numbers[numbers.length - 1]}`;
+      return `${ecli}, r.o. ${span}`;
+    }
+    return ecli;
+  }
   return `${node.label} ${id}`;
 }
 
@@ -57,7 +76,10 @@ export function urlFor(node: GraphNode): string | null {
   }
   if (id.startsWith("term:")) return `https://wetten.overheid.nl/jci1.3:c:${WOR_BWB}&artikel=1`;
   if (typeof node.url === "string" && node.url.startsWith("https://")) return node.url;
-  if (id.startsWith("ecli:")) return `https://uitspraken.rechtspraak.nl/details?id=${encodeURIComponent(id.slice(5))}`;
+  if (id.startsWith("ecli:")) {
+    const ecli = id.slice("ecli:".length).split(":p:")[0];
+    return `https://uitspraken.rechtspraak.nl/details?id=${encodeURIComponent(ecli)}`;
+  }
   return null;
 }
 
@@ -73,6 +95,11 @@ export function textOf(node: GraphNode): string {
     case "Conclusie": {
       const header = [s("court"), s("decision_date")].filter(Boolean).join(", ");
       return [header, s("summary")].filter(Boolean).join(". ");
+    }
+    case "RulingPassage": {
+      const section = SECTION_WORDS[s("section")] || s("section_title");
+      const header = [s("court"), s("decision_date"), section].filter(Boolean).join(", ");
+      return [header, s("text")].filter(Boolean).join(". ");
     }
     case "LegalQuestion": {
       const status = s("status");

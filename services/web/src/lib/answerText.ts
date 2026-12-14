@@ -20,5 +20,6 @@ export const KIND_LABEL: Record<string, string> = {
   Term: "begrip",
   Chapter: "hoofdstuk",
   Ruling: "uitspraak",
+  RulingPassage: "uitspraak (fragment)",
   Conclusie: "conclusie A-G",
 };

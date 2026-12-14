@@ -25,7 +25,7 @@ derived by tested text patterns (parties and article citations). It contains no 
 ```mermaid
 flowchart LR
   A[WOR XML] --> B[1. Law structure,<br>references, definitions]
-  C[Rulings + XML] --> D[2. Rulings, courts,<br>parties, citations,<br>instance links]
+  C[Rulings + XML] --> D[2. Rulings, passages of<br>the full text, courts,<br>parties, citations,<br>instance links]
   B --> E{3. Fits the<br>relationship model?}
   D --> E
   E -- no --> X[Stop: build fails]
@@ -51,7 +51,17 @@ not guessed.
 
 ### 2. The rulings
 For each collected ruling:
-- the ruling itself, with its details, and the **court** (`DECIDED_BY`);
+- the ruling itself, with its details, and the **court** (`DECIDED_BY`). `cites_wor` says whether
+  its text cites a WOR article: true for about 200 of the 703, false for rulings that mention the
+  works council only in passing;
+- its **full text in passages** (`HAS_PASSAGE`, ADR 0015). The court's published text is split by
+  section ("De feiten", "De beoordeling", "De beslissing", …) into passages of about 1,500
+  characters, never across a section, each keeping the court's paragraph numbers (*r.o.* 3.4) and
+  the kind of section: facts, proceedings, what the parties argued, the court's reasoning, the
+  decision, or other. The header with the parties, footnotes and images are left out. A paragraph
+  longer than 3,000 characters is cut at sentence ends. About 19,000 passages today;
+- **article citations per passage** (`CITES_PROVISION` from the passage), so it is known *where* in
+  a ruling an article is discussed;
 - the **parties** with their role (`PARTY_TO`), as worked out by the rulings collector, including
   its confidence. Low confidence makes the relationship `unreviewed`;
 - **article citations** (`CITES_PROVISION`), each with the quoted citation as evidence, e.g.
@@ -94,6 +104,8 @@ Neo4j is touched; a failed load leaves Neo4j partly filled until the next succes
 | Node / relationship | A thing (article, ruling) / a connection between two things |
 | Layer | How a relationship was made: from the source, by a tested pattern, by a model, by a person |
 | Stub | A ruling known only because another ruling mentions it |
+| Passage | A piece of a ruling's full text, within one section, about 1,500 characters |
+| r.o. | *Rechtsoverweging*: the court's numbered paragraph, e.g. r.o. 3.4 |
 | Neo4j / Aura | The graph database / Neo4j's hosted service (free tier) |
 | Cypher | Neo4j's query language |
 

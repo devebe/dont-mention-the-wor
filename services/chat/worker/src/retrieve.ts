@@ -9,6 +9,7 @@ import { aiFailure, ChatError, type Env, type GraphLink, type GraphNode, type Hi
 /** Relationships worth following from a hit, per docs/domain/relationship-model.md §3. */
 export const FOLLOW = [
   "CONTAINS", // paragraph ↔ article, so a lid comes with its article and vice versa
+  "HAS_PASSAGE", // a passage of a ruling comes with its ruling (court, date, summary)
   "REFERS_TO",
   "DEFINES",
   "CITES_PROVISION",
@@ -32,8 +33,15 @@ export const FOLLOW = [
   "DEPARTED_FROM_OPINION",
 ];
 
-/** Labels that are only structure or bookkeeping and add nothing as context on their own. */
-const SKIP_NEIGHBOURS = ["Law", "Party", "Court", "ExternalLaw"];
+/** Labels that are only structure or bookkeeping and add nothing as context on their own.
+ * Passages of rulings are found by the vector search only: as neighbours of an article or a ruling
+ * they would be arbitrary pieces of text. */
+const SKIP_NEIGHBOURS = ["Law", "Party", "Court", "ExternalLaw", "RulingPassage"];
+
+/** Candidates asked from the index (Vectorize allows at most 20 with metadata), and how many
+ * passages of one ruling may be among the hits, so one long ruling cannot fill the context. */
+export const CANDIDATES = 20;
+export const PASSAGES_PER_RULING = 2;
 
 export async function retrieve(env: Env, question: string): Promise<Hit[]> {
   const vector = await embed(env, question);
@@ -60,17 +68,26 @@ export async function embed(env: Env, text: string): Promise<number[]> {
 export async function search(env: Env, vector: number[]): Promise<{ id: string; score: number }[]> {
   let result: VectorizeMatches;
   try {
-    result = await env.VECTORS.query(vector, { topK: num(env.TOP_K, 8), returnMetadata: "all" });
+    result = await env.VECTORS.query(vector, { topK: Math.max(CANDIDATES, num(env.TOP_K, 8)), returnMetadata: "all" });
   } catch (error) {
     throw unavailable("vector index", error);
   }
   const minScore = num(env.MIN_SCORE, 0.45);
+  const topK = num(env.TOP_K, 8);
   const seen = new Set<string>();
+  const perRuling = new Map<string, number>();
   const hits: { id: string; score: number }[] = [];
-  for (const match of result.matches) {
+  for (const match of [...result.matches].sort((a, b) => b.score - a.score)) {
+    if (hits.length >= topK) break;
     // The node id lives in metadata: vector ids are capped at 64 bytes, so long ids are hashed.
     const id = String(match.metadata?.node_id ?? match.id);
     if (match.score < minScore || seen.has(id)) continue;
+    const ruling = id.includes(":p:") ? id.slice(0, id.indexOf(":p:")) : null;
+    if (ruling) {
+      const count = perRuling.get(ruling) ?? 0;
+      if (count >= PASSAGES_PER_RULING) continue;
+      perRuling.set(ruling, count + 1);
+    }
     seen.add(id);
     hits.push({ id, score: match.score });
   }

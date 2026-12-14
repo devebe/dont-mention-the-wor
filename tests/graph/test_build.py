@@ -42,6 +42,20 @@ def test_ruling_facts(built, edges_of):
     assert all(e["layer"] == "pattern" and "WOR" in e["evidence_quote"] or "ondernemingsraden" in e["evidence_quote"] for e in cites)
     parties = [e for e in edges_of("PARTY_TO") if e["to"] == HR]
     assert {e["role"] for e in parties} == {"verzoeker in cassatie", "verweerder in cassatie"}
+    assert graph.nodes[HR]["cites_wor"] is True
+
+
+def test_ruling_passages(built, edges_of):
+    """Full text in passages (ADR 0015): ids in reading order, one HAS_PASSAGE each, citations per passage."""
+    graph, _ = built
+    mine = sorted((e["to"] for e in edges_of("HAS_PASSAGE") if e["from"] == HR), key=lambda i: int(i.rsplit(":", 1)[1]))
+    assert mine and mine == [f"{HR}:p:{n}" for n in range(1, len(mine) + 1)]
+    passage_ids = {n["id"] for n in graph.nodes.values() if n["label"] == "RulingPassage"}
+    assert passage_ids == {e["to"] for e in edges_of("HAS_PASSAGE")}
+    first = graph.nodes[mine[0]]
+    assert first["ecli"] == graph.nodes[HR]["ecli"] and first["url"] == graph.nodes[HR]["url"] and first["text"]
+    cited = {e["to"] for e in edges_of("CITES_PROVISION") if e["from"] in mine}
+    assert cited and cited <= {"wor:art:25", "wor:art:26"}
 
 
 def test_instance_link_and_ag_opinion_from_metadata(built, edges_of):

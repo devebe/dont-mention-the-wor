@@ -2,11 +2,12 @@ import Ajv2020 from "ajv/dist/2020";
 import { afterEach, describe, expect, it } from "vitest";
 import schema from "../../../../docs/contracts/schemas/chat-api.schema.json";
 import { checkAnswer, lastCompleteSentence, wasCutOff } from "../src/answer";
-import { buildContext, citationFor, urlFor } from "../src/context";
+import { buildContext, citationFor, textOf, urlFor } from "../src/context";
 import { cleanRewrite, rewriteMessage } from "../src/followup";
 import { detectLang, TEXTS } from "../src/lang";
 import { nextUtcMidnight, secondsUntilNextUtcDay, UsageCounter, visitorId } from "../src/limits";
 import { NO_ANSWER } from "../src/prompt";
+import { PASSAGES_PER_RULING, search } from "../src/retrieve";
 import { cleanTitle } from "../src/title";
 import worker from "../src/index";
 import { ask, fakeEnv, NODES } from "./fakes";
@@ -48,6 +49,42 @@ describe("citations", () => {
   it("links law to wetten.overheid.nl and rulings to rechtspraak.nl", () => {
     expect(urlFor(NODES["wor:art:27:lid:1:onder:b"])).toBe("https://wetten.overheid.nl/jci1.3:c:BWBR0002747&artikel=27&lid=1");
     expect(urlFor({ id: "ecli:ECLI:NL:HR:2023:1514", label: "Ruling" })).toBe("https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2023%3A1514");
+  });
+});
+
+describe("passages of rulings (ADR 0015)", () => {
+  const passage = {
+    id: "ecli:ECLI:NL:GHAMS:2015:46:p:13",
+    label: "RulingPassage",
+    numbers: ["3.4", "3.5"],
+    section: "reasoning",
+    court: "Gerechtshof Amsterdam",
+    decision_date: "2015-01-16",
+    text: "3.4 De Ondernemingskamer stelt voorop ...",
+    url: "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:GHAMS:2015:46",
+  };
+
+  it("cites the ECLI with the paragraph numbers and links to the ruling", () => {
+    expect(citationFor(passage)).toBe("ECLI:NL:GHAMS:2015:46, r.o. 3.4–3.5");
+    expect(citationFor({ ...passage, numbers: ["3.4"] })).toBe("ECLI:NL:GHAMS:2015:46, r.o. 3.4");
+    expect(citationFor({ ...passage, numbers: [] })).toBe("ECLI:NL:GHAMS:2015:46");
+    expect(urlFor(passage)).toBe(passage.url);
+    expect(urlFor({ ...passage, url: undefined })).toBe("https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AGHAMS%3A2015%3A46");
+  });
+
+  it("tells the model which court, when, and whether it is the court's reasoning or a party's position", () => {
+    expect(textOf(passage)).toBe("Gerechtshof Amsterdam, 2015-01-16, the court's reasoning. 3.4 De Ondernemingskamer stelt voorop ...");
+    expect(textOf({ ...passage, section: "positions" })).toContain("what the parties argued (not the court's view)");
+  });
+
+  it("keeps at most a few passages of one ruling among the hits", async () => {
+    const matches = [0.9, 0.89, 0.88, 0.87].map((score, i) => ({ id: `ecli:ECLI:NL:X:2020:1:p:${i + 1}`, score }))
+      .concat([{ id: "wor:art:27", score: 0.6 }])
+      .map((m) => ({ ...m, metadata: { node_id: m.id } }));
+    const env = { VECTORS: { query: async () => ({ count: matches.length, matches }) }, TOP_K: "8", MIN_SCORE: "0.45" };
+    const hits = await search(env as never, [0.1]);
+    expect(hits.filter((h) => h.id.includes(":p:"))).toHaveLength(PASSAGES_PER_RULING);
+    expect(hits.map((h) => h.id)).toContain("wor:art:27");
   });
 });
 

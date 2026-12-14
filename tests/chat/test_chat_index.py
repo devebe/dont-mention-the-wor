@@ -32,6 +32,13 @@ def test_citation(node_id, expected):
     assert citation({"id": node_id}) == expected
 
 
+def test_ruling_passage_citation_and_text():
+    node = {"id": "ecli:ECLI:NL:HR:2023:1514:p:7", "label": "RulingPassage", "numbers": ["3.4", "3.6"],
+            "section": "reasoning", "court": "Hoge Raad", "decision_date": "2023-10-27", "text": "3.4 De Hoge Raad ..."}
+    assert citation(node) == "ECLI:NL:HR:2023:1514, r.o. 3.4–3.6"
+    assert passage_text(node) == "Uitspraak Hoge Raad, 2023-10-27, ECLI:NL:HR:2023:1514, r.o. 3.4–3.6 (beoordeling): 3.4 De Hoge Raad ..."
+
+
 def test_passages_skip_structure_stubs_and_repealed():
     got = {p.node_id: p for p in passages(NODES)}
     assert set(got) == {"wor:art:27", "wor:art:27:lid:1:onder:b", "term:ondernemer", "ecli:ECLI:NL:RBMNE:2024:1726"}

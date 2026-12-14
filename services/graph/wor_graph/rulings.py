@@ -11,6 +11,7 @@ from defusedxml import ElementTree as ET
 from caselaw_ingest import extract, parse
 from caselaw_ingest.store import raw_filename
 
+from . import passages
 from .graph import Graph
 from .law import article_id
 
@@ -66,7 +67,7 @@ class RulingsBuilder:
                 case_number=record["case_number"], procedures=record["procedures"],
                 legal_areas=record["legal_areas"], summary=record["summary"], url=record["url"],
                 wor_articles=record["wor_articles"], parties_confidence=record["parties_confidence"],
-                source_modified=record["source_modified"],
+                source_modified=record["source_modified"], cites_wor=bool(record["wor_articles"]),
             )
         for record in records:
             raw = (raw_dir / raw_filename(record["ecli"])).read_bytes()
@@ -109,7 +110,30 @@ class RulingsBuilder:
                                     method="regex:ecli-in-text", evidence_locator="text",
                                     evidence_quote=ruling.body_text[start : match.end() + 20], **evidence)
 
+        self._passages(record, node, raw)
         self._relations(ecli, node, raw, record["document_type"])
+
+    def _passages(self, record: dict, node: str, raw: bytes) -> None:
+        """The full text in passages (ADR 0015), each linked to the WOR articles it cites."""
+        ecli = record["ecli"]
+        for ordinal, passage in enumerate(passages.split(raw), start=1):
+            passage_node = self.graph.add_node(
+                f"{node}:p:{ordinal}", "RulingPassage", ecli=ecli, ordinal=ordinal,
+                section=passage.section, section_title=passage.section_title, numbers=passage.numbers,
+                text=passage.text, court=record["court"], decision_date=record["decision_date"],
+                url=record["url"], cites_wor=bool(record["wor_articles"]),
+            )
+            locator = f"passage {ordinal}" + (f", r.o. {passage.numbers[0]}" if passage.numbers else "")
+            self.graph.add_edge("HAS_PASSAGE", node, passage_node, layer="source",
+                                method="wor_graph.passages.split@1", evidence_source=ecli,
+                                evidence_locator=locator, evidence_quote=passage.text[:120], law_version=None)
+            for article, quote in extract.wor_article_mentions(passage.text):
+                target = article_id(article)
+                if self.graph.has(target):
+                    self.graph.add_edge("CITES_PROVISION", passage_node, target, layer="pattern",
+                                        method="caselaw_ingest.extract.wor_article_mentions@1",
+                                        evidence_locator=locator, evidence_quote=quote,
+                                        evidence_source=ecli, law_version=self.graph.law_version)
 
     def _relations(self, ecli: str, node: str, raw: bytes, document_type: str) -> None:
         """Formal relations from the metadata: earlier/later instance with outcome, and AG opinions."""

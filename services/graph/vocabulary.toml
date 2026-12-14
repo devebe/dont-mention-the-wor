@@ -7,7 +7,7 @@
 #         "if-low-confidence"  needs a check only when extraction_confidence is "low"
 #         "required"           needs a reviewer before the chat may present it as more than "our analysis"
 
-model_version = "1.1"
+model_version = "1.2"
 
 [nodes]
 # Law
@@ -26,6 +26,7 @@ Ruling = "A court decision (Uitspraak), identified by ECLI"
 Conclusie = "An Advocate-General's opinion to the Hoge Raad, identified by ECLI"
 Court = "A court, by the code used in ECLIs (HR, GHAMS, RBAMS, ...)"
 Party = "A party in one ruling"
+RulingPassage = "A passage of a ruling's full text, within one section (ADR 0015)"
 # Interpretation (not yet implemented)
 Topic = "Wide subject tied to a place in the law"
 LegalQuestion = "Narrow legal question about one provision"
@@ -111,8 +112,15 @@ layers = ["pattern"]
 review = "if-low-confidence"
 implemented = true
 
-[relationships.CITES_PROVISION]
+[relationships.HAS_PASSAGE]
 from = ["Ruling", "Conclusie"]
+to = ["RulingPassage"]
+layers = ["source"]
+review = "not-required"
+implemented = true
+
+[relationships.CITES_PROVISION]
+from = ["Ruling", "Conclusie", "RulingPassage"]
 to = ["Article"]
 layers = ["pattern"]
 review = "not-required"
