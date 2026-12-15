@@ -6,13 +6,12 @@ interface Props {
   inset?: string;
   /** Right padding instead, on phones, where the card floats over the top right corner. */
   insetRight?: string;
-  /** Minimum height, so the content starts below the side panel card while it floats over the header. */
-  minHeight?: string;
   /** The open conversation's title; left out for a new, empty conversation. */
   title?: string;
 }
 
-const LOGO = 48; // px
+const LOGO = 32; // px
+const HEIGHT = 48; // px, the header's own height
 
 /** Screen readers only: the site name stays the page's h1, as the logo is a picture. */
 const READER_ONLY = {
@@ -24,18 +23,18 @@ const READER_ONLY = {
  * The logo, then the open conversation's title on one line, centred in the room to its right, (cut off with "…" when too long). The
  * site name is the logo's (and a hidden h1's) text. Sits at the top of the thread and scrolls away with it.
  */
-export function SiteHeader({ inset, insetRight, minHeight, title }: Props) {
+export function SiteHeader({ inset, insetRight, title }: Props) {
   const [css, theme] = useStyletron();
   return (
     <header className={css({
       display: "flex", alignItems: "center", gap: theme.sizing.scale500, flexShrink: 0,
-      boxSizing: "border-box", minHeight: minHeight ?? "auto",
-      paddingTop: theme.sizing.scale500, paddingBottom: theme.sizing.scale500, paddingRight: insetRight ?? theme.sizing.scale600,
-      paddingLeft: inset ?? theme.sizing.scale600, transitionProperty: "padding-left, padding-right, min-height", ...MOTION, ...NO_MOTION,
+      boxSizing: "border-box", height: `${HEIGHT}px`,
+      paddingRight: insetRight ?? theme.sizing.scale600,
+      paddingLeft: inset ?? theme.sizing.scale600, transitionProperty: "padding-left, padding-right", ...MOTION, ...NO_MOTION,
       borderBottom: `1px solid ${theme.colors.borderOpaque}`,
     })}>
       <h1 className={css(READER_ONLY)}>Raad bij medezeggenschap</h1>
-      {/* The logo (public/logo.svg), 48px. */}
+      {/* The logo (public/logo.svg), 32px. */}
       <img src="/logo.svg" alt="Raad bij medezeggenschap" width={LOGO} height={LOGO} className={css({ flexShrink: 0, display: "block" })} />
       {title && (
         <h2 className={css({

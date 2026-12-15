@@ -57,17 +57,16 @@ conversation is open, whether an answer is pending).
 ### `SiteHeader`
 The logo and the open conversation's title (an h2 in body text, ParagraphMedium, centred between the logo and
 the floating menu card, or the right edge where there is none; one line, cut off with "…" when too long; nothing for a new, empty conversation). The logo (`public/logo.svg`: a round navy chat bubble with a square bottom-right corner and a white, condensed
-"OR" about 60% of its width) is 48px and
+"OR" about 60% of its width) is 32px and
 carries the site name as its `alt`; the page's h1 "Raad bij medezeggenschap" is there for screen
 readers only. (The light/dark switch moved to the profile's Instellingen, see `ProfileMenu`.)
 - It is `Thread`'s `header`: it sits at the top of the scrolling area and scrolls away with the
   conversation, so it takes no room while reading. The side panel card stays fixed.
-- While the card floats, the header is at least as tall as the card plus 8px above and below
-  (`floatingHeaderHeight`: 120px, 136px on phones), so the content starts below the card.
-- Takes an `inset` (left padding): 80px while the side panel floats over its corner, so the site
-  name is never covered; it slides along with the panel. On phones the card is top right, so the
-  80px is `insetRight` (right padding) instead. On phones the name is one size smaller
-  and may hyphenate ("medezeg-genschap").
+- The header is 48px high. The floating side panel card is taller and lies over the content
+  below it (on phones over the top right of the conversation); no room is kept free for it.
+- Takes an `inset` (left padding): 80px while the side panel floats over its corner, so the logo
+  is never covered; it slides along with the panel. On phones the card is top right, so the
+  80px is `insetRight` (right padding) instead.
 - Later: a link to an "about / how this works" page, and an NL/EN switch for the interface.
 
 ### `SidePanel`

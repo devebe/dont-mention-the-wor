@@ -9,7 +9,7 @@ import type { ThemePreference } from "../theme";
 import { ProfileMenu } from "./ProfileMenu";
 import { QuestionForm } from "./QuestionForm";
 import { useIconButtonSize } from "./IconButton";
-import { floatingClearance, floatingHeaderHeight, SidePanel } from "./SidePanel";
+import { floatingClearance, SidePanel } from "./SidePanel";
 import { NARROW, useMedia } from "../lib/useMedia";
 import { SiteHeader } from "./SiteHeader";
 import { Thread } from "./Thread";
@@ -100,7 +100,6 @@ export function AppShell({ themePreference, onThemeChange }: { themePreference: 
         <Thread conversation={current} busy={busy} onAsk={(q) => void ask(q)}
                 header={<SiteHeader inset={docked || narrow ? undefined : floatingClearance(iconButton)}
                                     insetRight={narrow ? floatingClearance(iconButton) : undefined}
-                                    minHeight={docked ? undefined : floatingHeaderHeight(iconButton, narrow)}
                                     title={current && current.turns.length > 0 ? current.title : undefined} />}
                 footer={<QuestionForm busy={busy} onAsk={(q) => void ask(q)} />} />
       </main>
