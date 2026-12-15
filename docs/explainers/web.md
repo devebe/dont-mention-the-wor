@@ -27,7 +27,7 @@ on a phone.
 
 ### 1. Show the page
 A visitor on the old address is first sent on to `orchat.devebe.nl`, to the same page. (Their
-conversations stay behind with the old address, see "When something goes wrong".) The browser loads the page and its fonts from the Worker. The fonts (Public Sans for text, IBM Plex
+conversations stay behind with the old address, see "When something goes wrong".) The browser loads the page and its fonts from the Worker. The fonts (Fira Sans for text, IBM Plex
 Mono for citations) come from the site itself, so the browser makes no requests to Google or other
 font services. Light or dark is what the visitor chose last; on a first visit it follows the
 computer's own setting. The visitor changes it in the side panel: the profile row at the bottom
@@ -74,14 +74,16 @@ The question appears as a speech bubble on the right; the answer stays full widt
 answer comes back as plain text with markers like `[S1]`. The page turns only those markers into
 round buttons with the source's number inside; it never treats the answer as HTML. Clicking a
 button scrolls to that source in the numbered list below the answer. Each source links to the official text (wetten.overheid.nl or
-uitspraken.rechtspraak.nl) and says what it is (a law article, a ruling, …). When the chat rewrote a
-follow-up, the page shows how it understood it ("Begrepen als: …"). The disclaimer is shown under
+uitspraken.rechtspraak.nl) and says what it is (a law article, a ruling, …). Above the answer, the time it took
+("12 s nagedacht") opens the steps behind it: how the chat understood a rewritten follow-up
+("Vraag begrepen als: …"), how many sources it used, and that an AI model wrote it. The disclaimer is shown under
 every answer and every error.
 
 The EU AI Act requires two things here (ADR 0014). Under the question box, a one-line notice says
 that the visitor is chatting with an AI system. It is there before the first question and cannot
 be closed. Its "Meer uitleg" link opens a short explanation: a language model writes the answers,
-they can be wrong and are not legal advice. Each answer written by the model says "Gegenereerd door AI" in the line beneath it, and
+they can be wrong and are not legal advice. Each answer written by the model opens with a "Gegenereerd door AI" badge, next to how long it took
+("12 s nagedacht"), and
 the page keeps the chat's `ai_generated` mark on the answer as `data-ai-generated`, so software can
 tell AI-written text apart too.
 

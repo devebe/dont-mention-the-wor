@@ -5,7 +5,7 @@ import { ANSWER_FONT, SANS } from "../theme";
 export const sourceAnchor = (turnId: string, ref: string) => `${turnId}-${ref}`;
 
 /** The answer as plain text in Newsreader Light (300; Regular on phones), sized to
- * come close to the x-height of the Public Sans body text (theme.ts; the sources stay in Public Sans), with [S1] markers as round
+ * come close to the x-height of the Fira Sans body text (theme.ts; the sources stay in Fira Sans), with [S1] markers as round
  * numbered buttons that scroll to the matching source and move focus there. */
 export function AnswerText({ answer, turnId }: { answer: string; turnId: string }) {
   const [css, theme] = useStyletron();

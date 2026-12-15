@@ -33,7 +33,7 @@ try the deployed chat Worker. Contract: `docs/contracts/chat-api.md` (0.3)._
   says nothing about the subject. Skip turns that ended in an error.
 - Show **`search_question`** when it differs from what the user typed ("Understood as: …"). It made
   it obvious during testing how a follow-up was read, and it is the first thing to check when an
-  answer seems off.
+  answer seems off. It is the first of the steps that open from the time above the answer.
 - Saved conversations hold the full responses, so an old conversation can be shown again without
   asking the API. Answers can be long (the 700-token limit was hit once), so keep an eye on the
   `localStorage` size (about 5 MB per site) once there are many conversations.

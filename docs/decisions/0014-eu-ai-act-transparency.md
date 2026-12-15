@@ -41,7 +41,9 @@ adequate means", which this ADR records.
    with the question box. (Amended 2026-12-14. At first the full text stood under the box, which
    took about a fifth of a phone screen. The answers' disclaimer still carries the same warnings.)
 2. **Every answer says it in words**: the disclaimer now starts "Dit antwoord is gegenereerd door
-   AI (een taalmodel) …". The line under the answer starts "Gegenereerd door AI".
+   AI (een taalmodel) …". Each answer opens with a "Gegenereerd door AI" badge, next to the time it
+   took. (Amended 2026-12-15: it was the start of the line under the answer; at the top it is seen
+   before the answer is read.)
 3. **Machine-readable mark** (art. 50 lid 2): the chat-api response carries `ai_generated`
    (chat-api 0.6). It is `true` for model-written answers and `false` for the fixed "not found"
    text. The page keeps it as `data-ai-generated` on each answer, and stored conversations keep

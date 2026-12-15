@@ -1,16 +1,16 @@
 import { createDarkTheme, createLightTheme, DarkTheme, LightTheme } from "baseui";
 
-/** Our type: Public Sans for everything, Newsreader Light (300) for the body of the AI's answer
+/** Our type: Fira Sans for everything, Newsreader Light (300) for the body of the AI's answer
  * (not the sources), IBM Plex Mono for citations (art. 27 lid 1 WOR, ECLI:...); the round source
- * markers in the answer use Public Sans. All self-hosted, so
+ * markers in the answer use Fira Sans. All self-hosted, so
  * the answer looks the same in every browser (no system fonts such as New York or Times). */
-export const SANS = "'Public Sans', system-ui, sans-serif";
+export const SANS = "'Fira Sans', system-ui, sans-serif";
 export const SERIF = "'Newsreader', Georgia, serif";
 
-/** The type of the answer text: Newsreader Light at 18.5px, close to the x-height of Public Sans at
- * 16px (the other body text). From the fonts' OS/2 tables: x-height Public Sans 0.517 em, Newsreader
- * 0.426 em, so an exact match would be 16 × 0.517 / 0.426 ≈ 19.4px; that looked too big by eye, and
- * 18.5px gives 7.9px against 8.3px. Line height 26px (≈ 1.4); letters 1.5% of the size further
+/** The type of the answer text: Newsreader Light at 18.5px, close to the x-height of Fira Sans at
+ * 16px (the other body text). From the fonts' OS/2 tables: x-height Fira Sans 0.527 em, Newsreader
+ * 0.426 em, so an exact match would be 16 × 0.527 / 0.426 ≈ 19.8px; that looked too big by eye, and
+ * 18.5px gives 7.9px against 8.4px. (Chosen with Public Sans, 0.517 em; kept for Fira Sans.) Line height 26px (≈ 1.4); letters 1.5% of the size further
  * apart. On phones (the NARROW breakpoint, max-width 767px) Light reads too thin, so there it is
  * Regular (400), and 1px smaller (17.5px on 24.5px, see PHONE_SHRINK); the browser downloads only the weight it uses. */
 export const ANSWER_FONT = {

@@ -40,7 +40,7 @@ The site and the chat share one address: the site is the custom domain in `wrang
 
 ## Verification
 - `https://chat.raadbijmedezeggenschap.workers.dev/` redirects to `https://orchat.devebe.nl/`.
-- The page loads at `https://orchat.devebe.nl`, in Public Sans. The side panel is a small card in the top left;
+- The page loads at `https://orchat.devebe.nl`, in Fira Sans. The side panel is a small card in the top left;
   ☰ opens it with the conversations (on a phone full screen); hovering ☰ and the pencil shows "Menu uitklappen" and "Nieuw gesprek".
 - "Nog … van 20 vragen vandaag" shows at the bottom of the expanded side panel.
 - A known question ("Wanneer heeft de ondernemingsraad instemmingsrecht?") gets an answer with

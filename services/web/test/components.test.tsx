@@ -19,10 +19,26 @@ const answered: TurnData = {
 };
 
 describe("Turn", () => {
+  it("opens the steps behind the answer from the time, with the question as understood", () => {
+    renderWithTheme(<Turn turn={answered} />);
+    const toggle = screen.getByRole("button", { name: "2 s nagedacht" });
+    const understood = screen.getByText("Vraag begrepen als: “Wat regelt artikel 27 WOR?”");
+    expect(toggle.getAttribute("aria-expanded")).toBe("false");
+    expect(understood.closest("[hidden]")).not.toBeNull(); // closed at first
+    fireEvent.click(toggle);
+    expect(toggle.getAttribute("aria-expanded")).toBe("true");
+    expect(understood.closest("[hidden]")).toBeNull();
+    expect(screen.getByText("Gezocht in de bronnen: 1 bron gebruikt")).toBeTruthy();
+  });
+
+  it("leaves out the understood-as step when the question was searched as typed", () => {
+    renderWithTheme(<Turn turn={{ ...answered, response: { ...answered.response!, search_question: answered.question } }} />);
+    expect(screen.queryByText(/Vraag begrepen als/)).toBeNull();
+  });
+
   it("shows the question as a heading, the answer with source links, and the disclaimer", () => {
     const { container } = renderWithTheme(<Turn turn={answered} />);
     expect(screen.getByRole("heading", { level: 3, name: "Wat zegt art. 27?" })).toBeTruthy();
-    expect(screen.getByText("Begrepen als: Wat regelt artikel 27 WOR?")).toBeTruthy();
     const marker = screen.getByRole("button", { name: "bron 1" });
     expect(marker.textContent).toBe("1");
     expect(marker.getAttribute("aria-controls")).toBe("t1-S1");
@@ -55,6 +71,14 @@ describe("AI disclosure (EU AI Act art. 50, ADR 0014)", () => {
     const { container } = renderWithTheme(<Turn turn={{ ...answered, response: { ...answered.response!, ai_generated: true } }} />);
     expect(container.querySelector('[data-ai-generated="true"]')).not.toBeNull();
     expect(screen.getByText(/Gegenereerd door AI/)).toBeTruthy();
+  });
+
+  it("starts the answer with the time it took and the AI badge, above the text", () => {
+    const { container } = renderWithTheme(<Turn turn={{ ...answered, response: { ...answered.response!, ai_generated: true } }} />);
+    const text = container.textContent ?? "";
+    const time = text.indexOf("2 s nagedacht"), badge = text.indexOf("Gegenereerd door AI"), answer = text.indexOf(answered.response!.answer!.slice(0, 20));
+    expect(time).toBeGreaterThan(-1);
+    expect(time < badge && badge < answer).toBe(true);
   });
 
   it("treats a grounded answer stored before chat-api 0.6 as AI-generated", () => {

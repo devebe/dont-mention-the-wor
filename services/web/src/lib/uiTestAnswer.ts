@@ -30,7 +30,7 @@ export function uiTestAnswer(question: string): ChatResult {
     // Shows everything a model-written answer shows (the AI label included); never leaves dev.
     ai_generated: true,
     model: "ui-test (geen model)",
-    search_question: question,
+    search_question: "Hoe ziet een antwoord met bronnen eruit?", // differs from "uitest", so the "Vraag begrepen als" step shows
     title: "UI-test",
     disclaimer:
       "Dit is een testantwoord in de ontwikkelversie van de site. Echte antwoorden zijn gegenereerd door AI " +

@@ -17,8 +17,8 @@ Base Web is only used inside these components (ADR 0010, "contain the dependency
 ││ ✎  │──────────────────────────────  │     ││ ✎ Nieuw    ││ Thread              │
 │╰────╯ Thread (centred on the page)   │     ││   gesprek  ││                     │
 │   EmptyState  (or)  Turn, Turn, …    │     ││ Conversa-  ││                     │
-│     QuestionHeading · UnderstoodAs   │     ││ tionList   ││                     │
-│     GroundedStatus · AnswerText ·    │     ││  Item  ⋯   ││                     │
+│     QuestionHeading                  │     ││ tionList   ││                     │
+│     AnswerHead · AnswerText ·        │     ││  Item  ⋯   ││                     │
 │     SourceList · AnswerMeta ·        │     ││────────────││                     │
 │     Disclaimer  (or ErrorNotice)     │     ││ UsageMeter ││                     │
 │──────────────────────────────────────│     │╰────────────╯│ QuestionForm        │
@@ -180,18 +180,32 @@ The question as typed, as a heading (so the thread can be navigated by headings)
 bubble on the right: light blue (`#E7F0FD`; dark mode `#1C3150`), 8px/12px padding, all corners
 rounded except the bottom right. The answer below stays full width on the left, without a bubble.
 
-### `UnderstoodAs`
-`search_question`, only when it differs from what was typed ("Begrepen als: …"). The first thing to
-check when a follow-up answer seems off (`services/web/requirements.md`).
+### `AnswerSteps`
+The steps behind an answer, opened from the time in `AnswerHead` ("12 s nagedacht ⌄", a button with
+`aria-expanded`; "Stappen" when no time was saved). Closed at first; a small list with a grey line on
+its left, between the time and the answer. Only what the response shows, nothing guessed:
+1. "Vraag begrepen als: “…”": `search_question`, only when it differs from what was typed (a
+   rewritten follow-up). The first thing to check when a follow-up answer seems off
+   (`services/web/requirements.md`).
+2. "Gezocht in de bronnen: 3 bronnen gebruikt" (the sources the answer cites), or "niets gevonden
+   dat de vraag beantwoordt".
+3. "Antwoord geschreven door een AI-taalmodel, met de bron bij elke bewering" (model-written answers only).
 
-### `GroundedStatus`
-"Uit de bronnen" or "Niet gevonden in de bronnen" (`grounded`).
+### `AnswerHead`
+The line every answer starts with, above the text: how long it took ("12 s nagedacht", the
+browser's own timing, rounded; left out for conversations saved without it), then a neutral
+"Gegenereerd door AI" badge. The time opens `AnswerSteps`. The badge on model-written answers (EU AI Act art. 50, ADR 0014; not on the fixed
+"not found" text). On phones the badge sits at the right end of the line. The time and the badge text share one
+baseline (`alignItems: "baseline"`), though the time is larger. A Base Web tag, text shown
+in full (no "…"). There is no "Uit de bronnen" badge: every answer cites its sources anyway, and the
+"not found" text says so itself. Screen readers still hear which it was when the answer arrives
+(`Thread`).
 
 ### `AnswerText`
-The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 26px line (17.5px on 24.5px on phones) with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Public Sans body text (the sources stay in Public Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
+The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 26px line (17.5px on 24.5px on phones) with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Fira Sans body text (the sources stay in Fira Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
 API: split on `/(\[S\d+\])/` and build text nodes.
 - `CitationRef`: superscript `[1]` in IBM Plex Mono; moves focus to its `SourceItem`.
-- In code, `QuestionHeading`, `UnderstoodAs`, `GroundedStatus` and `AnswerMeta` live in `Turn.tsx`;
+- In code, `QuestionHeading`, `AnswerHead`, `AnswerSteps` and `AnswerMeta` live in `Turn.tsx`;
   `SourceItem` in `SourceList.tsx`; `CitationRef` in `AnswerText.tsx`.
 
 ### `SourceList` / `SourceItem`
@@ -203,7 +217,7 @@ The cited sources, numbered as in the answer.
 - Later: legal standing and "our analysis, not reviewed" labels once the graph has layer C.
 
 ### `AnswerMeta`
-Model, time taken, date. Small; for traceability, not for reading.
+Model and date, under the answer (the time taken and the AI badge are in `AnswerHead`). Small; for traceability, not for reading.
 
 ### `Disclaimer`
 The API's `disclaimer`, on every answer and every error. Never dismissible.
@@ -250,7 +264,7 @@ scrolls), with an arrow-up send button inside the box, bottom right.
   found", errors skipped); reads `Retry-After` and `limits`; `GET /api/limits` for the meter.
 - `conversationStore` (`src/lib/conversationStore.ts`): conversations in `localStorage`, with a version number in the stored data so
   the format can change later; handles a full storage quota (drop the oldest conversations, say so); carries over the prototype's saved conversations.
-- `theme`: our Base Web themes (Public Sans, Newsreader Light for the answer text, IBM Plex Mono for citations; colours still Base Web's
+- `theme`: our Base Web themes (Fira Sans, Newsreader Light for the answer text, IBM Plex Mono for citations; colours still Base Web's
   defaults).
 
 ## Open
