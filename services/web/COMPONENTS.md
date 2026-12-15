@@ -248,7 +248,7 @@ scrolls), with an arrow-up send button inside the box, bottom right.
 - Full width on phones (under 768px, 8px margin); at most 760px wide elsewhere. 16px text, so iPhones
   do not zoom in on focus.
 - Past 2 lines (`STACK_AFTER`) the send button moves below the text, on the right, and the text
-  gets the full width. It moves back beside the text only at 1 line or after sending, so the wider
+  gets the full width. 8px between the text and the button either way (beside or below). It moves back beside the text only at 1 line or after sending, so the wider
   text fitting in fewer lines cannot make it flip back and forth while typing.
 - Enter sends, Shift+Enter adds a line; the send button is disabled until the question is long
   enough, and shows a spinner while an answer is pending.

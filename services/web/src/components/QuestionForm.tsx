@@ -94,7 +94,7 @@ export function QuestionForm({ busy, onAsk }: { busy: boolean; onAsk: (q: string
           onClick={() => input.current?.focus()}
           className={css({
             display: "flex", flexDirection: stacked ? "column" : "row", alignItems: stacked ? "stretch" : "flex-end",
-            gap: stacked ? 0 : theme.sizing.scale300, cursor: "text",
+            gap: theme.sizing.scale300, cursor: "text", // 8px between the text and the button, beside or stacked
             padding: `${INSET}px ${INSET}px ${INSET}px ${theme.sizing.scale600}`,
             backgroundColor: theme.colors.inputFill, border: `${BORDER}px solid ${outlineColor(theme.colors)}`,
             ...corners(BOX_RADIUS),
