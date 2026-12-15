@@ -202,7 +202,7 @@ in full (no "…"). There is no "Uit de bronnen" badge: every answer cites its s
 (`Thread`).
 
 ### `AnswerText`
-The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 26px line (17.5px on 24.5px on phones) with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Fira Sans body text (the sources stay in Fira Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
+The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 26px line (17.5px on 24.5px on phones) with letter-spacing 0.0085em (0.85%), so its x-height is close to that of the 16px Fira Sans body text (the sources stay in Fira Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
 API: split on `/(\[S\d+\])/` and build text nodes.
 - `CitationRef`: superscript `[1]` in IBM Plex Mono; moves focus to its `SourceItem`.
 - In code, `QuestionHeading`, `AnswerHead`, `AnswerSteps` and `AnswerMeta` live in `Turn.tsx`;

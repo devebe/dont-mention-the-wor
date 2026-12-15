@@ -28,7 +28,7 @@ internal development; releases continue (18.2.0, September 2026).
   A serif for the body text of the AI's answer only: Newsreader Light (300), self-hosted so it
   looks the same in every browser; on phones (below 768px wide) Regular (400), as Light read too
   thin there. Its x-height (0.426 em) is smaller than Fira Sans's
-  (0.527 em), so it is set at 18.5px on a 26px line (letter-spacing +0.015em, i.e. 1.5%), which
+  (0.527 em), so it is set at 18.5px on a 26px line (letter-spacing +0.0085em, i.e. 0.85%; 1.5% until 2026-12-15), which
   brings its x-height (7.9px) close to that of the 16px Fira Sans body text (8.4px). An exact
   match (19.8px) looked too big by eye. (The size was chosen against Public Sans, 0.517 em, and kept.) The serif sets the answer apart from the interface; the
   sources, the question and everything else stay in Fira Sans. (Amended 2026-12-14. Regular (400)
