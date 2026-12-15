@@ -1,5 +1,4 @@
 import { useStyletron } from "baseui";
-import { HeadingSmall, ParagraphSmall } from "baseui/typography";
 import { MOTION, NO_MOTION } from "../theme";
 
 interface Props {
@@ -9,10 +8,23 @@ interface Props {
   insetRight?: string;
   /** Minimum height, so the content starts below the side panel card while it floats over the header. */
   minHeight?: string;
+  /** The open conversation's title; left out for a new, empty conversation. */
+  title?: string;
 }
 
-/** Site name and that it is not an official source. Sits at the top of the thread and scrolls away with it. (Light/dark lives under the profile › Instellingen.) */
-export function SiteHeader({ inset, insetRight, minHeight }: Props) {
+const LOGO = 48; // px
+
+/** Screen readers only: the site name stays the page's h1, as the logo is a picture. */
+const READER_ONLY = {
+  position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px",
+  overflow: "hidden", clipPath: "inset(50%)", whiteSpace: "nowrap", border: 0,
+} as const;
+
+/**
+ * The logo, then the open conversation's title on one line, centred in the room to its right, (cut off with "…" when too long). The
+ * site name is the logo's (and a hidden h1's) text. Sits at the top of the thread and scrolls away with it.
+ */
+export function SiteHeader({ inset, insetRight, minHeight, title }: Props) {
   const [css, theme] = useStyletron();
   return (
     <header className={css({
@@ -22,15 +34,17 @@ export function SiteHeader({ inset, insetRight, minHeight }: Props) {
       paddingLeft: inset ?? theme.sizing.scale600, transitionProperty: "padding-left, padding-right, min-height", ...MOTION, ...NO_MOTION,
       borderBottom: `1px solid ${theme.colors.borderOpaque}`,
     })}>
-      <div className={css({ minWidth: 0 })}>
-        <HeadingSmall as="h1" margin="0" overrides={{ Block: { style: {
-          hyphens: "auto", // the page is lang="nl", so "medezeggenschap" can break
-          "@media (max-width: 767px)": theme.typography.HeadingXSmall,
-        } } }}>Raad bij medezeggenschap</HeadingSmall>
-        <ParagraphSmall margin="0" color={theme.colors.contentTertiary}>
-          Vragen over de WOR. Geen officiële bron en geen juridisch advies.
-        </ParagraphSmall>
-      </div>
+      <h1 className={css(READER_ONLY)}>Raad bij medezeggenschap</h1>
+      {/* The logo (public/logo.svg), 48px. */}
+      <img src="/logo.svg" alt="Raad bij medezeggenschap" width={LOGO} height={LOGO} className={css({ flexShrink: 0, display: "block" })} />
+      {title && (
+        <h2 className={css({
+          ...theme.typography.ParagraphMedium, // body text size, regular weight
+          margin: 0, minWidth: 0, color: theme.colors.contentPrimary,
+          flex: 1, textAlign: "center", // centred in the room between the logo and the floating menu card
+          overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap",
+        })} title={title}>{title}</h2>
+      )}
     </header>
   );
 }

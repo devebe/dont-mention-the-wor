@@ -77,7 +77,8 @@ button scrolls to that source in the numbered list below the answer. Each source
 uitspraken.rechtspraak.nl) and says what it is (a law article, a ruling, …). Above the answer, the time it took
 ("12 s nagedacht") opens the steps behind it: how the chat understood a rewritten follow-up
 ("Vraag begrepen als: …"), how many sources it used, and that an AI model wrote it. The disclaimer is shown under
-every answer and every error.
+every answer and every error. When a question is sent it moves to the top of the screen and the answer
+appears right under it, its parts fading in one after another; the page does not jump to the end.
 
 The EU AI Act requires two things here (ADR 0014). Under the question box, a one-line notice says
 that the visitor is chatting with an AI system. It is there before the first question and cannot

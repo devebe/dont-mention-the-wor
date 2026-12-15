@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
-import { fireEvent, screen } from "@testing-library/react";
+import { act, fireEvent, screen } from "@testing-library/react";
 import { AI_NOTICE, QuestionForm } from "../src/components/QuestionForm";
+import { SiteHeader } from "../src/components/SiteHeader";
 import { Turn } from "../src/components/Turn";
 import { UsageMeter, usageAlert } from "../src/components/UsageMeter";
 import type { Turn as TurnData } from "../src/lib/types";
@@ -19,6 +20,28 @@ const answered: TurnData = {
 };
 
 describe("Turn", () => {
+  it("shows \"- \" lines in an answer as a list, with the source markers still working", () => {
+    renderWithTheme(<Turn turn={{ ...answered, response: { ...answered.response!, answer: "Twee punten:\n- een [S1];\n- twee." } }} />);
+    const items = screen.getAllByRole("listitem").filter((li) => li.closest("ul"));
+    expect(items.map((li) => li.textContent)).toEqual(["een 1;", "twee."]);
+    expect(screen.getByRole("button", { name: "bron 1" }).closest("li")).toBe(items[0]);
+  });
+
+  it("keeps the waiting pulse for one full second when the reply comes back sooner", () => {
+    vi.useFakeTimers();
+    try {
+      const quick = { ...answered, at: new Date().toISOString() }; // asked just now, answered at once
+      renderWithTheme(<Turn turn={quick} fresh />);
+      expect(screen.getByText("Bezig met zoeken en antwoorden…")).toBeTruthy();
+      expect(screen.queryByText("Niet beoordeeld door een jurist.")).toBeNull();
+      act(() => { vi.advanceTimersByTime(1000); });
+      expect(screen.queryByText("Bezig met zoeken en antwoorden…")).toBeNull();
+      expect(screen.getByText("Niet beoordeeld door een jurist.")).toBeTruthy();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("opens the steps behind the answer from the time, with the question as understood", () => {
     renderWithTheme(<Turn turn={answered} />);
     const toggle = screen.getByRole("button", { name: "2 s nagedacht" });
@@ -109,5 +132,19 @@ describe("UsageMeter", () => {
   it("says how many questions are left", () => {
     renderWithTheme(<UsageMeter limits={{ visitor: { used: 3, limit: 20 }, site: { used: 10, limit: 60 }, per_minute: 4, resets_at: "2026-12-13T00:00:00Z" }} />);
     expect(screen.getByText("Nog 17 van 20 vragen vandaag.")).toBeTruthy();
+  });
+});
+
+describe("SiteHeader", () => {
+  it("shows the logo and the conversation's title, with the site name for screen readers", () => {
+    renderWithTheme(<SiteHeader title="Instemming bij roosters" />);
+    expect(screen.getByRole("heading", { level: 2 }).textContent).toBe("Instemming bij roosters");
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Raad bij medezeggenschap");
+    expect(screen.getByAltText("Raad bij medezeggenschap")).toBeTruthy();
+  });
+
+  it("shows no title for a new conversation", () => {
+    renderWithTheme(<SiteHeader />);
+    expect(screen.queryByRole("heading", { level: 2 })).toBeNull();
   });
 });

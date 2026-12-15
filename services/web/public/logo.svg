@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Raad bij medezeggenschap">
+  <!-- A round chat bubble: a circle of 92 (r 46, centre 50,50) whose bottom-right quarter is a square
+       corner, like the question bubble on the site. -->
+  <path fill="#1C3150" d="M96 50A46 46 0 0 0 50 4A46 46 0 0 0 4 50A46 46 0 0 0 50 96H96Z"/>
+  <!-- "OR", squeezed in: together 56 wide (about 60% of the circle), 56 tall; strokes 8. -->
+  <!-- The letters are trimmed to their box, so the R's slanted leg ends flat on the baseline. -->
+  <clipPath id="letters"><rect x="22" y="22" width="56" height="56"/></clipPath>
+  <g fill="none" stroke="#FFFFFF" stroke-width="8" clip-path="url(#letters)">
+    <!-- O: a tall stadium, 26 wide (x 22–48) -->
+    <rect x="26" y="26" width="18" height="48" rx="9"/>
+    <!-- R: stem, bowl and leg, 26 wide (x 52–78) -->
+    <path d="M56 22V78"/>
+    <path d="M56 26H66A8 12 0 0 1 66 50H56"/>
+    <path d="M63 50L76 82"/>
+  </g>
+</svg>

@@ -1,41 +1,60 @@
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { useStyletron } from "baseui";
 import { ChevronDown } from "baseui/icon";
 import { Banner, KIND as BANNER_KIND, HIERARCHY } from "baseui/banner";
 import { Tag, KIND as TAG_KIND } from "baseui/tag";
 import { ParagraphSmall } from "baseui/typography";
 import { isAiGenerated, type ChatResult, type Turn as TurnData } from "../lib/types";
-import { isDark, MOTION, NO_MOTION, QUESTION_BUBBLE } from "../theme";
-import { AnswerText } from "./AnswerText";
+import { isDark, MOTION, NO_MOTION, QUESTION_BUBBLE, reveal } from "../theme";
+import { AnswerText, answerSteps } from "./AnswerText";
 import { ErrorNotice } from "./ErrorNotice";
 import { SourceList } from "./SourceList";
 
-/** One question and what came back: pending, an answer, or an error. */
-export function Turn({ turn, onRetry }: { turn: TurnData; onRetry?: () => void }) {
+/**
+ * One question and what came back: pending, an answer, or an error.
+ * `fresh`: the answer arrived while the page was open, so its parts appear one after another (`reveal`):
+ * the time and AI badge, each paragraph and list item, the sources, the disclaimer. Saved answers show at once.
+ * `last`: the newest turn; it is at least `--turn-room` tall (set by `Thread`), so its question can sit at
+ * the top of the screen while the answer is still on its way.
+ */
+export function Turn({ turn, onRetry, fresh = false, last = false }: { turn: TurnData; onRetry?: () => void; fresh?: boolean; last?: boolean }) {
   const [css, theme] = useStyletron();
-  const r = turn.response;
+  // The waiting pulse always runs one full PULSE_MS from the question, also when the reply is quicker
+  // (an error usually is): until then the reply is held back, then shown.
+  const heldFor = turn.response && fresh ? Date.parse(turn.at) + PULSE_MS - Date.now() : 0;
+  const [, rerender] = useState(0);
+  useEffect(() => {
+    if (heldFor <= 0) return;
+    const timer = setTimeout(() => rerender((n) => n + 1), heldFor);
+    return () => clearTimeout(timer);
+  }, [heldFor > 0]); // eslint-disable-line react-hooks/exhaustive-deps
+  const r = heldFor > 0 ? null : turn.response;
+  const appear = (step: number) => css(fresh ? reveal(step) : {});
+  const steps = 1 + answerSteps(r?.answer ?? ""); // the head, then the answer's parts
   return (
-    <section className={css({ marginBottom: theme.sizing.scale1000 })} aria-busy={!r}>
+    <section data-turn className={css({ marginBottom: theme.sizing.scale1000, minHeight: last ? "var(--turn-room, 0px)" : undefined })} aria-busy={!r}>
       {/* the question, then 24px to the answer */}
       <div className={css({ display: "flex", flexDirection: "column", alignItems: "flex-end", marginBottom: theme.sizing.scale800 })}>
         <QuestionHeading question={turn.question} />
       </div>
       {!r ? (
-        <ParagraphSmall color={theme.colors.contentTertiary}>Bezig met zoeken en antwoorden…</ParagraphSmall>
+        <ParagraphSmall color={theme.colors.contentTertiary} overrides={{ Block: { style: WAITING } }}>Bezig met zoeken en antwoorden…</ParagraphSmall>
       ) : r.error ? (
-        <ErrorNotice result={r} onRetry={onRetry} />
+        <div className={appear(0)}><ErrorNotice result={r} onRetry={onRetry} /></div>
       ) : (
         // data-ai-generated keeps the machine-readable AI mark (chat-api ai_generated) in the page.
         <div data-ai-generated={String(isAiGenerated(r))}>
-          <AnswerHead turn={turn} result={r} />
-          <AnswerText answer={r.answer ?? ""} turnId={turn.id} />
-          <SourceList sources={r.sources ?? []} turnId={turn.id} />
-          <ParagraphSmall color={theme.colors.contentTertiary}>
-            {[r.model, new Date(turn.at).toLocaleString("nl-NL")].filter(Boolean).join(" · ")}
-          </ParagraphSmall>
+          <div className={appear(0)}><AnswerHead turn={turn} result={r} /></div>
+          <AnswerText answer={r.answer ?? ""} turnId={turn.id} revealFrom={fresh ? 1 : undefined} />
+          <div className={appear(steps)}>
+            <SourceList sources={r.sources ?? []} turnId={turn.id} />
+            <ParagraphSmall color={theme.colors.contentTertiary}>
+              {[r.model, new Date(turn.at).toLocaleString("nl-NL")].filter(Boolean).join(" · ")}
+            </ParagraphSmall>
+          </div>
         </div>
       )}
-      {r?.disclaimer && <Banner kind={BANNER_KIND.warning} hierarchy={HIERARCHY.low}>{r.disclaimer}</Banner>}
+      {r?.disclaimer && <div className={appear(r.error ? 1 : steps + 1)}><Banner kind={BANNER_KIND.warning} hierarchy={HIERARCHY.low}>{r.disclaimer}</Banner></div>}
     </section>
   );
 }
@@ -111,20 +130,41 @@ function AnswerSteps({ turn, result }: { turn: TurnData; result: ChatResult }) {
 
 const PHONE = "@media (max-width: 767px)"; // the NARROW breakpoint
 
-/** The question as a heading in a speech bubble on the right (all corners round but the bottom right). */
+/** "Bezig met zoeken en antwoorden…" pulses once a second while the answer is on its way (at least
+ * one full pulse, see `Turn`); still with reduced motion. */
+const PULSE_MS = 1000;
+const WAITING = {
+  animationName: { "0%, 100%": { opacity: 1 }, "50%": { opacity: 0.45 } },
+  animationDuration: `${PULSE_MS}ms`, animationTimingFunction: "ease-in-out", animationIterationCount: "infinite",
+  "@media (prefers-reduced-motion: reduce)": { animationName: "none" },
+} as const;
+
+const TAIL = 8; // px, the bubble's tail: as wide as it is high, so its point is 45°
+
+/**
+ * The question as a heading in a speech bubble on the right: all corners round but the bottom right,
+ * which runs out into a tail with a 45° point (`TAIL` wide and high), its tip on the column's right edge.
+ */
 function QuestionHeading({ question }: { question: string }) {
   const [css, theme] = useStyletron();
+  const fill = isDark(theme) ? QUESTION_BUBBLE.dark : QUESTION_BUBBLE.light;
   return (
     <h3 className={css({
       ...theme.typography.ParagraphMedium,
-      margin: 0,
+      margin: `0 ${TAIL}px 0 0`, // room for the tail, so its tip ends where the bubble used to
+      position: "relative",
       padding: "8px 12px",
       borderRadius: "16px 16px 0 16px",
-      backgroundColor: isDark(theme) ? QUESTION_BUBBLE.dark : QUESTION_BUBBLE.light,
+      backgroundColor: fill,
       color: theme.colors.contentPrimary,
       maxWidth: "80%",
       whiteSpace: "pre-wrap",
       overflowWrap: "anywhere",
+      // the tail: a right triangle on the bottom edge, flat along it and 45° from its tip back up to the bubble
+      "::after": {
+        content: '""', position: "absolute", right: `-${TAIL}px`, bottom: 0, width: `${TAIL}px`, height: `${TAIL}px`,
+        backgroundColor: fill, clipPath: "polygon(0 0, 100% 100%, 0 100%)",
+      },
     })}>{question}</h3>
   );
 }

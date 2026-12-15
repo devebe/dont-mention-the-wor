@@ -55,8 +55,11 @@ conversation is open, whether an answer is pending).
 - Owns the conversations; the side panel only shows them and reports what the visitor did.
 
 ### `SiteHeader`
-Site name and one line saying it is not an official source. (The light/dark switch moved to the
-profile's Instellingen, see `ProfileMenu`.)
+The logo and the open conversation's title (an h2 in body text, ParagraphMedium, centred between the logo and
+the floating menu card, or the right edge where there is none; one line, cut off with "…" when too long; nothing for a new, empty conversation). The logo (`public/logo.svg`: a round navy chat bubble with a square bottom-right corner and a white, condensed
+"OR" about 60% of its width) is 48px and
+carries the site name as its `alt`; the page's h1 "Raad bij medezeggenschap" is there for screen
+readers only. (The light/dark switch moved to the profile's Instellingen, see `ProfileMenu`.)
 - It is `Thread`'s `header`: it sits at the top of the scrolling area and scrolls away with the
   conversation, so it takes no room while reading. The side panel card stays fixed.
 - While the card floats, the header is at least as tall as the card plus 8px above and below
@@ -163,7 +166,19 @@ One saved conversation.
 
 ### `Thread`
 The scrolling list of turns in the open conversation.
-- Scrolls to the newest turn when one is added; does not jump while the user is reading higher up.
+- A new question scrolls up (smoothly; at once with reduced motion) to 16px under the top, or on
+  phones to just below the side panel card (`floatingHeaderHeight`, 136px), as the card floats top
+  right over the question bubble. The newest turn is at least `--turn-room` tall (the visible height
+  above the question box, measured with a `ResizeObserver`), so there is room for that.
+- When the answer arrives nothing scrolls: the reader stays where the answer starts. Its parts
+  appear one after another (`Turn` `fresh`, `reveal()` in `theme.ts`): the time and AI badge, each
+  paragraph and list item 70ms apart (from the 12th together), then the sources, then the
+  disclaimer; each fades in over 400ms while rising 6px. Only for answers that arrive while the page
+  is open; saved ones show at once; none with reduced motion. While waiting, "Bezig met zoeken en
+  antwoorden…" pulses once a second (`PULSE_MS`), always for at least one full pulse: a reply that
+  comes back sooner (an error usually does) is held until that second is over.
+- Opening a conversation shows its last question at the top.
+- The chat does not stream (the whole answer arrives at once); this is how it still reads calmly.
 - Announces a new answer to screen readers (`aria-live="polite"`).
 - Shows `EmptyState` for a new conversation.
 
@@ -178,7 +193,8 @@ One question and what came back. Chooses between pending, answer and error.
 ### `QuestionHeading`
 The question as typed, as a heading (so the thread can be navigated by headings), in a speech
 bubble on the right: light blue (`#E7F0FD`; dark mode `#1C3150`), 8px/12px padding, all corners
-rounded except the bottom right. The answer below stays full width on the left, without a bubble.
+rounded except the bottom right, which runs out into an 8px tail with a 45° point (flat along the
+bottom edge, 45° back up to the bubble); the bubble sits 8px in, so the tip is on the column's edge. The answer below stays full width on the left, without a bubble.
 
 ### `AnswerSteps`
 The steps behind an answer, opened from the time in `AnswerHead` ("12 s nagedacht ⌄", a button with
@@ -204,6 +220,10 @@ in full (no "…"). There is no "Uit de bronnen" badge: every answer cites its s
 ### `AnswerText`
 The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 26px line (17.5px on 24.5px on phones) with letter-spacing 0.0085em (0.85%), so its x-height is close to that of the 16px Fira Sans body text (the sources stay in Fira Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
 API: split on `/(\[S\d+\])/` and build text nodes.
+- Lines starting "- " (or "* ", "•") become a real list (`<ul>`, `splitBlocks` in `lib/answerText.ts`):
+  no dash, a 6px round bullet in the text colour 8px in from the text edge, 8px from the bullet to
+  the text, the bullet centred on the line. 8px above the list. Consecutive item lines form one list; the rest stays
+  running text with its line breaks.
 - `CitationRef`: superscript `[1]` in IBM Plex Mono; moves focus to its `SourceItem`.
 - In code, `QuestionHeading`, `AnswerHead`, `AnswerSteps` and `AnswerMeta` live in `Turn.tsx`;
   `SourceItem` in `SourceList.tsx`; `CitationRef` in `AnswerText.tsx`.

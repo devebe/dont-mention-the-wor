@@ -60,6 +60,21 @@ export const MOTION = { transitionDuration: "400ms", transitionTimingFunction: "
 /** Visitors who ask their system for less motion get none. */
 export const NO_MOTION = { "@media (prefers-reduced-motion: reduce)": { transitionDuration: "0ms" } };
 
+/**
+ * How a newly arrived answer appears: each part fades in while rising 6px, one after another
+ * (`step` × 70ms, the 12th step and later together, so a long answer is never slow). None for
+ * visitors who ask for less motion.
+ */
+export const REVEAL_STEP_MS = 70;
+export function reveal(step: number) {
+  return {
+    animationName: { from: { opacity: 0, transform: "translateY(6px)" }, to: { opacity: 1, transform: "none" } },
+    animationDuration: "400ms", animationTimingFunction: MOTION.transitionTimingFunction,
+    animationDelay: `${Math.min(step, 12) * REVEAL_STEP_MS}ms`, animationFillMode: "both",
+    "@media (prefers-reduced-motion: reduce)": { animationName: "none" },
+  } as const;
+}
+
 /** Corner radii, concentric: the side panel card is 16px; controls sit 8px inside it, so 16 − 8 = 8px;
  * what sits 4px inside a control (the "⋯" button and the rename field in a conversation row) is
  * 8 − 4 = 4px. */

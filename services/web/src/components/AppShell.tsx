@@ -100,7 +100,8 @@ export function AppShell({ themePreference, onThemeChange }: { themePreference: 
         <Thread conversation={current} busy={busy} onAsk={(q) => void ask(q)}
                 header={<SiteHeader inset={docked || narrow ? undefined : floatingClearance(iconButton)}
                                     insetRight={narrow ? floatingClearance(iconButton) : undefined}
-                                    minHeight={docked ? undefined : floatingHeaderHeight(iconButton, narrow)} />}
+                                    minHeight={docked ? undefined : floatingHeaderHeight(iconButton, narrow)}
+                                    title={current && current.turns.length > 0 ? current.title : undefined} />}
                 footer={<QuestionForm busy={busy} onAsk={(q) => void ask(q)} />} />
       </main>
     </div>

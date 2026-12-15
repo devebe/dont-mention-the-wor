@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { splitRefs } from "../src/lib/answerText";
+import { splitBlocks, splitRefs } from "../src/lib/answerText";
 import { askChat, buildHistory, fetchLimits } from "../src/lib/chatClient";
 import { loadConversations, newestFirst, saveConversations, STORE_KEY, titleAfterAnswer, titleFor } from "../src/lib/conversationStore";
 import type { Conversation, Turn } from "../src/lib/types";
@@ -98,6 +98,22 @@ describe("answer text", () => {
   it("splits [S1] markers from text and keeps HTML as text", () => {
     expect(splitRefs("Ja [S1], <b>echt</b> [S12].")).toEqual([
       { text: "Ja " }, { ref: "S1" }, { text: ", <b>echt</b> " }, { ref: "S12" }, { text: "." },
+    ]);
+  });
+
+  it("turns consecutive \"- \" lines into one list, without the dashes, and keeps the rest as text", () => {
+    expect(splitBlocks("Twee punten:\n- een [S1];\n* twee.\n\nVerder.")).toEqual([
+      { kind: "text", text: "Twee punten:", spaced: false },
+      { kind: "list", items: ["een [S1];", "twee."], spaced: false },
+      { kind: "text", text: "Verder.", spaced: true },
+    ]);
+    expect(splitBlocks("Geen lijst - ook niet hier.")).toEqual([{ kind: "text", text: "Geen lijst - ook niet hier.", spaced: false }]);
+  });
+
+  it("splits paragraphs on blank lines and keeps single line breaks inside one", () => {
+    expect(splitBlocks("Een\nregel verder.\n\n\nTwee.\n")).toEqual([
+      { kind: "text", text: "Een\nregel verder.", spaced: false },
+      { kind: "text", text: "Twee.", spaced: true },
     ]);
   });
 });
