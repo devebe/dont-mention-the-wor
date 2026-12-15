@@ -37,7 +37,8 @@ also when the computer switches later).
 ### 2. Open the saved conversations
 Earlier conversations are read from the browser's own storage (`localStorage`). Conversations asked
 on the prototype are carried over. They never leave the visitor's computer, except as described in
-step 4.
+step 4. Where the browser refuses storage (a "block site data" setting, common on
+work computers), the site still works, but conversations are not kept after the page is closed.
 
 They are listed in the side panel. Closed, the panel is a small floating card in the top left corner
 with two buttons: ☰ ("Menu uitklappen") and a pencil ("Nieuw gesprek"); their names appear as a

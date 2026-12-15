@@ -8,7 +8,16 @@ export const STORE_VERSION = 1;
 
 interface Stored { version: number; conversations: Conversation[] }
 
-export function loadConversations(storage: Storage = localStorage): Conversation[] {
+/**
+ * The browser's storage, or null where it is refused: a "block site data" policy (common on work
+ * computers) makes even reading `localStorage` throw. Then nothing is kept, and the site still works.
+ */
+function browserStorage(): Storage | null {
+  try { return localStorage; } catch { return null; }
+}
+
+export function loadConversations(storage: Storage | null = browserStorage()): Conversation[] {
+  if (!storage) return [];
   try {
     const raw = storage.getItem(STORE_KEY);
     if (raw) {
@@ -28,7 +37,8 @@ export function loadConversations(storage: Storage = localStorage): Conversation
  * Save, dropping the oldest conversations while the browser's storage is full.
  * Returns how many were dropped, so the page can say so.
  */
-export function saveConversations(conversations: Conversation[], storage: Storage = localStorage): number {
+export function saveConversations(conversations: Conversation[], storage: Storage | null = browserStorage()): number {
+  if (!storage) return 0; // storage refused: nothing is kept, which is not a full storage
   let list = conversations;
   for (;;) {
     try {

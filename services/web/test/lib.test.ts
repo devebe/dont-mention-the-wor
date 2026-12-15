@@ -162,3 +162,19 @@ describe("visible height (keyboard on phones)", () => {
     expect(document.documentElement.style.getPropertyValue(APP_HEIGHT)).toBe("");
   });
 });
+
+describe("conversations where the browser refuses storage", () => {
+  it("loads none and saves nothing, without throwing (a work computer that blocks site data)", () => {
+    const original = Object.getOwnPropertyDescriptor(window, "localStorage")!;
+    Object.defineProperty(window, "localStorage", {
+      configurable: true,
+      get() { throw new DOMException("Access is denied for this document.", "SecurityError"); },
+    });
+    try {
+      expect(loadConversations()).toEqual([]);
+      expect(saveConversations([{ id: "c1", title: "t", turns: [] }])).toBe(0);
+    } finally {
+      Object.defineProperty(window, "localStorage", original);
+    }
+  });
+});
