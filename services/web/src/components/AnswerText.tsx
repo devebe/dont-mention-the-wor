@@ -16,7 +16,7 @@ export function AnswerText({ answer, turnId }: { answer: string; turnId: string 
     target.focus({ preventScroll: true });
   };
   // Fully round: a 24px circle for one digit (the minimum target size), a pill for two. It fits the
-  // answer's 28px line height, and "middle" centres it on the serif text's x-height.
+  // answer's line height (26px; 24.5px on phones), and "middle" centres it on the serif text's x-height.
   const marker = css({
     display: "inline-flex",
     alignItems: "center",

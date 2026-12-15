@@ -10,12 +10,12 @@ export const SERIF = "'Newsreader', Georgia, serif";
 /** The type of the answer text: Newsreader Light at 18.5px, close to the x-height of Public Sans at
  * 16px (the other body text). From the fonts' OS/2 tables: x-height Public Sans 0.517 em, Newsreader
  * 0.426 em, so an exact match would be 16 × 0.517 / 0.426 ≈ 19.4px; that looked too big by eye, and
- * 18.5px gives 7.9px against 8.3px. Line height 28px (≈ 1.5); letters 1.5% of the size further
+ * 18.5px gives 7.9px against 8.3px. Line height 26px (≈ 1.4); letters 1.5% of the size further
  * apart. On phones (the NARROW breakpoint, max-width 767px) Light reads too thin, so there it is
- * Regular (400), and 1px smaller (17.5px on 26.5px, see PHONE_SHRINK); the browser downloads only the weight it uses. */
+ * Regular (400), and 1px smaller (17.5px on 24.5px, see PHONE_SHRINK); the browser downloads only the weight it uses. */
 export const ANSWER_FONT = {
-  fontFamily: SERIF, fontWeight: 300, fontSize: "18.5px", lineHeight: "28px", letterSpacing: "0.015em",
-  "@media (max-width: 767px)": { fontWeight: 400, fontSize: "17.5px", lineHeight: "26.5px" }, // PHONE_SHRINK smaller
+  fontFamily: SERIF, fontWeight: 300, fontSize: "18.5px", lineHeight: "26px", letterSpacing: "0.015em",
+  "@media (max-width: 767px)": { fontWeight: 400, fontSize: "17.5px", lineHeight: "24.5px" }, // PHONE_SHRINK smaller
 };
 export const PLEX_MONO = "'IBM Plex Mono', ui-monospace, monospace";
 

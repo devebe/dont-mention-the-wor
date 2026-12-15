@@ -1,13 +1,12 @@
 import { useEffect, useId, useState, type ReactNode } from "react";
 import { useStyletron } from "baseui";
 import { Drawer, ANCHOR, SIZE as DRAWER_SIZE } from "baseui/drawer";
-import { Menu } from "baseui/icon";
 import type { Conversation } from "../lib/types";
 import { NARROW, useMedia } from "../lib/useMedia";
 import { APP_HEIGHT } from "../lib/useVisibleHeight";
 import { corners, glass, MOTION, NO_MOTION, outlineColor, RADIUS as RADII } from "../theme";
 import { ConversationList } from "./ConversationList";
-import { ICON, IconButton, useIconButtonSize, WriteIcon } from "./IconButton";
+import { ICON, IconButton, MenuIcon, useIconButtonSize, WriteIcon } from "./IconButton";
 
 const STATE_KEY = "wor-chat:side-panel"; // "open" | "closed", wide screens only
 const GAP = 8; // around the card, inside the card, and between the buttons
@@ -55,14 +54,16 @@ function savedOpen(): boolean {
 
 /**
  * The side panel with the saved conversations.
- * - Always fixed to the window's top left corner (8px in): it never scrolls away with the page.
+ * - Always fixed to the window's top left corner (8px in; top right on phones, clear of where lines start): it never
+ *   scrolls away with the page.
  * - Closed: a small floating card (16px squircle corners, shadow) 8px from the top left of the page, holding two
  *   40×40px buttons (44×44px on phones): ☰ "Menu uitklappen" and a pencil "Nieuw gesprek". It takes no room, so the
  *   conversation stays centred on the whole page.
  * - Open on a wide screen: the card grows (400ms) into a grey aside beside the page, at most 400px wide,
  *   8px from the edges, 16px squircle corners, no shadow. ☰ stays put; the pencil becomes "Nieuw gesprek"; the
  *   conversation list and footer fade in. Whether it was open is remembered.
- * - Open on a phone: the card grows to fill the whole screen; closes once a conversation is chosen.
+ * - Open on a phone: the card grows to fill the whole screen; ☰ morphs into × "Menu sluiten"; closes once a
+ *   conversation is chosen.
  */
 export function SidePanel({ conversations, currentId, onSelect, onNew, onRename, onDelete, footer, profile, alert, onDockedChange }: SidePanelProps) {
   const [css, theme] = useStyletron();
@@ -84,6 +85,12 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
     try { localStorage.setItem(STATE_KEY, value ? "open" : "closed"); } catch { /* storage full: not remembered */ }
   }
   const closeOnPhone = () => { if (narrow) setPhoneOpen(false); };
+  // ☰ turns into × in the full-screen panel: one frame after it opens, so the turn is seen; back on close.
+  const [crossed, setCrossed] = useState(false);
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => setCrossed(narrow && phoneOpen));
+    return () => cancelAnimationFrame(frame);
+  }, [narrow, phoneOpen]);
 
   // Closed, the card floats over the page in the same frosted glass as the question box's strip, with
   // a shadow and the same 1px outline as the question box (an inner shadow, so nothing moves). Open, it
@@ -93,13 +100,16 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
   const cardMotion = { transitionProperty: "width, height, border-radius, background-color, box-shadow", ...MOTION, ...NO_MOTION };
 
   /** Buttons, list and footer: collapsed (only the buttons show) or expanded at `width`. */
-  const inner = (expanded: boolean, width: string, id: string) => (
+  const inner = (expanded: boolean, width: string, id: string, fullScreen = false) => (
     <div className={css({ display: "flex", flexDirection: "column", height: "100%", minHeight: 0 })}>
-      <div className={css({ display: "flex", flexDirection: "column", gap: `${BETWEEN}px`, flexShrink: 0, padding: `${GAP}px` })}>
-        <IconButton label={expanded ? "Menu inklappen" : alert ? `Menu uitklappen. ${alert}` : "Menu uitklappen"}
+      <div className={css({
+        display: "flex", flexDirection: "column", gap: `${BETWEEN}px`, flexShrink: 0, padding: `${GAP}px`,
+        alignItems: narrow ? "flex-end" : "flex-start", // phones: the card is top right, so ☰ / × is too
+      })}>
+        <IconButton label={fullScreen ? "Menu sluiten" : expanded ? "Menu inklappen" : alert ? `Menu uitklappen. ${alert}` : "Menu uitklappen"}
                     onClick={() => setOpen(!expanded)} dot={!expanded && !!alert} expanded={expanded}
                     controls={narrow ? `${panelId}-phone` : id}>
-          <Menu size={ICON} />
+          <MenuIcon size={ICON} open={fullScreen && crossed} />
         </IconButton>
         <IconButton label="Nieuw gesprek" showLabel={expanded} onClick={() => { onNew(); closeOnPhone(); }}>
           <WriteIcon size={ICON} />
@@ -141,7 +151,8 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
         width: docked ? `calc(${PANEL_WIDE} + ${GAP}px)` : "0px", transitionProperty: "width", ...MOTION, ...NO_MOTION,
       })}>
         <aside aria-label="Zijpaneel" className={css({
-          position: "fixed", top: `${GAP}px`, left: `${GAP}px`, zIndex: 10, overflow: "hidden",
+          position: "fixed", top: `${GAP}px`, zIndex: 10, overflow: "hidden",
+          ...(narrow ? { right: `${GAP}px`, left: "auto" } : { left: `${GAP}px` }), // phones: top right, clear of where lines start
           width: docked ? PANEL_WIDE : CARD_WIDTH, height: docked ? `calc(var(${APP_HEIGHT}, 100dvh) - ${2 * GAP}px)` : CARD_HEIGHT,
           ...corners(RADIUS),
           ...(docked ? embedded : floating), ...cardMotion,
@@ -152,7 +163,7 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
       {narrow && (
         // A full-screen takeover on a phone. The Drawer starts exactly as the closed card, on top of it,
         // and grows to fill the screen (and back), so ☰ stays put. Gives focus lock and Escape.
-        <Drawer isOpen={phoneOpen} onClose={() => setPhoneOpen(false)} anchor={ANCHOR.left} size={DRAWER_SIZE.auto}
+        <Drawer isOpen={phoneOpen} onClose={() => setPhoneOpen(false)} anchor={ANCHOR.right} size={DRAWER_SIZE.auto}
                 autoFocus showBackdrop={false}
                 overrides={{
                   Root: { style: { zIndex: 15 } }, // above the closed card (10), below menus and tooltips (20)
@@ -161,19 +172,19 @@ export function SidePanel({ conversations, currentId, onSelect, onNew, onRename,
                     props: { role: "dialog", "aria-modal": true, "aria-label": "Gesprekken" },
                     style: ({ $isVisible }: { $isVisible: boolean }) => ({
                       transform: "none", opacity: 1, overflow: "hidden", boxSizing: "border-box",
-                      top: $isVisible ? 0 : `${GAP}px`, left: $isVisible ? 0 : `${GAP}px`,
+                      top: $isVisible ? 0 : `${GAP}px`, right: $isVisible ? 0 : `${GAP}px`, left: "auto",
                       width: $isVisible ? "100vw" : CARD_WIDTH, height: $isVisible ? `var(${APP_HEIGHT}, 100dvh)` : CARD_HEIGHT,
                       ...corners($isVisible ? 0 : RADIUS),
-                      // the card's own 8px offset moves inside, so the buttons stay where they were
-                      paddingTop: $isVisible ? `${GAP}px` : 0, paddingLeft: $isVisible ? `${GAP}px` : 0,
+                      // the card's own 8px offset moves inside, so the buttons stay where they were; 8px on the left too, so the lines are even
+                      paddingTop: $isVisible ? `${GAP}px` : 0, paddingRight: $isVisible ? `${GAP}px` : 0, paddingLeft: $isVisible ? `${GAP}px` : 0,
                       ...($isVisible ? embedded : floating),
-                      transitionProperty: "top, left, width, height, padding, border-radius, background-color, box-shadow",
+                      transitionProperty: "top, right, width, height, padding, border-radius, background-color, box-shadow",
                       ...MOTION, ...NO_MOTION,
                     }),
                   },
                   DrawerBody: { style: { marginTop: 0, marginRight: 0, marginBottom: 0, marginLeft: 0, height: "100%" } },
                 }}>
-          {inner(true, `calc(100vw - ${2 * GAP}px)`, `${panelId}-phone`)}
+          {inner(true, `calc(100vw - ${2 * GAP}px)`, `${panelId}-phone`, true)}
         </Drawer>
       )}
     </>

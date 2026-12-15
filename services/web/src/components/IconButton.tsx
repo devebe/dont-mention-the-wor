@@ -37,15 +37,17 @@ interface Props {
 
 /**
  * A square icon button (40×40px, 44×44px on phones, 8px squircle corners, 20px icon) whose name appears as a tooltip on hover and
- * keyboard focus. With `showLabel` it grows into a text button; the icon stays exactly where it was.
+ * keyboard focus (not on phones, below 768px: no hover there; screen readers still hear the name). With `showLabel` it grows into a text button; the icon stays exactly where it was.
  */
 export function IconButton({ label, onClick, children, showLabel = false, placement = PLACEMENT.right, expanded, controls, dot }: Props) {
   const [css, theme] = useStyletron();
-  const size = useIconButtonSize();
+  const narrow = useMedia(NARROW);
+  const size = narrow ? TOUCH : ICON_BUTTON;
   const inset = `${(size - ICON) / 2}px`; // 10px (12px on phones) on each side centres the 20px icon
   return (
     <StatefulTooltip content={label} placement={placement} showArrow accessibilityType="tooltip" onMouseEnterDelay={300}
-                     stateReducer={(_type, next) => (showLabel ? { ...next, isOpen: false } : next)} // the text already says it
+                     // never when the text already says it, nor on phones: a tap would leave it hanging over the page
+                     stateReducer={(_type, next) => (showLabel || narrow ? { ...next, isOpen: false } : next)}
                      overrides={{ Body: { style: { zIndex: 20 } } }}>
       <Button kind={KIND.tertiary} size={SIZE.compact} onClick={onClick}
               aria-label={label} aria-expanded={expanded} aria-controls={controls}
@@ -85,6 +87,28 @@ export function WriteIcon({ size }: Pick<IconProps, "size">) {
             d="M11 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7" />
       <path fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round"
             d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+    </Icon>
+  );
+}
+
+/**
+ * ☰ that morphs into × (`open`): the top and bottom lines turn 45° about their centres and meet in the
+ * middle, the middle line fades. 400ms, none for visitors who ask for less motion. Lines after
+ * Feather's "menu" icon (MIT).
+ */
+export function MenuIcon({ size, open = false }: Pick<IconProps, "size"> & { open?: boolean }) {
+  const [css] = useStyletron();
+  const line = (origin: string, transform: string, opacity = 1) => css({
+    transformBox: "view-box", transformOrigin: origin, transform, opacity,
+    transitionProperty: "transform, opacity", ...MOTION, ...NO_MOTION,
+  });
+  return (
+    <Icon viewBox="0 0 24 24" size={size}>
+      <g fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round">
+        <line x1="4" y1="6" x2="20" y2="6" className={line("12px 6px", open ? "translateY(6px) rotate(45deg)" : "none")} />
+        <line x1="4" y1="12" x2="20" y2="12" className={line("12px 12px", open ? "scaleX(0)" : "none", open ? 0 : 1)} />
+        <line x1="4" y1="18" x2="20" y2="18" className={line("12px 18px", open ? "translateY(-6px) rotate(-45deg)" : "none")} />
+      </g>
     </Icon>
   );
 }

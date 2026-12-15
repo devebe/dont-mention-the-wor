@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { fireEvent, screen, within } from "@testing-library/react";
+import { fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { SidePanel, type SidePanelProps } from "../src/components/SidePanel";
 import type { Conversation } from "../src/lib/types";
 import { renderWithTheme } from "./render";
@@ -67,7 +67,7 @@ describe("SidePanel", () => {
     expect(onDockedChange).toHaveBeenLastCalledWith(true);
   });
 
-  it("is fixed to the window's top left corner, so it never scrolls away", () => {
+  it("is fixed to the window's top left corner on a wide screen, so it never scrolls away", () => {
     panel();
     const style = getComputedStyle(screen.getByRole("complementary", { name: "Zijpaneel" }));
     expect([style.position, style.top, style.left]).toEqual(["fixed", "8px", "8px"]);
@@ -126,14 +126,34 @@ describe("SidePanel", () => {
     expect(onDelete).toHaveBeenCalledWith("c1");
   });
 
+  it("shows no tooltips on a phone", async () => {
+    vi.spyOn(window, "matchMedia").mockImplementation((query: string) => ({
+      matches: query.includes("max-width"), media: query, onchange: null,
+      addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {}, dispatchEvent: () => false,
+    }) as unknown as MediaQueryList);
+    panel();
+    const menu = screen.getByRole("button", { name: "Menu uitklappen" });
+    fireEvent.mouseEnter(menu);
+    fireEvent.focus(menu);
+    await new Promise((r) => setTimeout(r, 400));
+    expect(screen.queryByRole("tooltip")).toBeNull();
+    vi.restoreAllMocks();
+  });
+
   it("on a phone, opens over the page and closes once a conversation is chosen", async () => {
     vi.spyOn(window, "matchMedia").mockImplementation((query: string) => ({
       matches: query.includes("max-width"), media: query, onchange: null,
       addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {}, dispatchEvent: () => false,
     }) as unknown as MediaQueryList);
     const { onSelect } = panel();
+    const card = getComputedStyle(screen.getByRole("complementary", { name: "Zijpaneel" }));
+    expect([card.right, card.left]).toEqual(["8px", "auto"]); // top right on a phone, clear of where lines start
     expand();
     const dialog = await screen.findByRole("dialog");
+    // ☰ turns into × for closing the full-screen panel
+    const close = await within(dialog).findByRole("button", { name: "Menu sluiten" });
+    await waitFor(() => expect(close.querySelector("line")?.getAttribute("class")).toBeTruthy());
+    await waitFor(() => expect(getComputedStyle(close.querySelector("line")!).transform).toContain("rotate(45deg)"));
     fireEvent.click(within(dialog).getByRole("button", { name: roosters.title }));
     expect(onSelect).toHaveBeenCalledWith("c1");
     expect(localStorage.getItem("wor-chat:side-panel")).toBeNull(); // not remembered on a phone

@@ -62,7 +62,8 @@ profile's Instellingen, see `ProfileMenu`.)
 - While the card floats, the header is at least as tall as the card plus 8px above and below
   (`floatingHeaderHeight`: 120px, 136px on phones), so the content starts below the card.
 - Takes an `inset` (left padding): 80px while the side panel floats over its corner, so the site
-  name is never covered; it slides along with the panel. On phones the name is one size smaller
+  name is never covered; it slides along with the panel. On phones the card is top right, so the
+  80px is `insetRight` (right padding) instead. On phones the name is one size smaller
   and may hyphenate ("medezeg-genschap").
 - Later: a link to an "about / how this works" page, and an NL/EN switch for the interface.
 
@@ -73,14 +74,15 @@ it takes room (`onDockedChange`), so the header can keep clear of it.
 - **Anchored**: the card is fixed to the window (`position: fixed`), 8px from the top and left, in
   every state. It never scrolls away, whether the thread or the whole page scrolls. When open on a
   wide screen, an empty slot in the page layout keeps room for it.
-- **Closed** (every screen): a floating card, 8px from the top and left of the page, 16px corners,
+- **Closed** (every screen): a floating card, 8px from the top and left of the page (top and **right** on
+  phones, below 768px, so it never covers where a line of text starts), 16px corners,
   with a shadow, in frosted glass (`glass()` in `theme.ts`: the
   page colour at 50% opacity, 32px blur), so the conversation shows blurred through it, and the same
   1px outline as the question box (`outlineColor()`). It holds two
   `IconButton`s with 8px around and between them (so the card is 56×104px and the buttons sit at
   16px from the top and left): ☰ "Menu uitklappen" and a pencil "Nieuw gesprek", each with a
   tooltip on hover and keyboard focus. The card takes no room: the conversation is centred on the
-  whole page, and the header gets `FLOATING_CLEARANCE` (80px) left padding.
+  whole page, and the header gets `FLOATING_CLEARANCE` (80px) left padding (right padding on phones).
 - **Warning dot**: while closed, ☰ gets a small warning-coloured dot when the page passes an
   `alert` (questions running low, see `UsageMeter`); the alert text is added to the tooltip and the
   button's accessible name ("Menu uitklappen. Nog 2 vragen vandaag."). Open, the dot goes, as the
@@ -97,7 +99,10 @@ it takes room (`onDockedChange`), so the header can keep clear of it.
   starts closed.
 - **Open below 768px** (phones): a full-screen takeover (Base Web `Drawer`, `role="dialog"`, focus
   stays inside, Escape closes). It does not slide in: it starts as the closed card, on top of it,
-  and grows to fill the screen, with the 8px card offset moving inside, so ☰ stays put. Choosing a
+  and grows to fill the screen from the top right corner, with the 8px card offset moving inside, so ☰
+  stays put; 8px on every side, so the lines are even. As it opens, ☰ morphs into × ("Menu sluiten",
+  `MenuIcon` in `IconButton.tsx`: the outer lines turn 45° and meet, the middle one fades; 400ms, none
+  with reduced motion), and back as it closes. Only here: on a wide screen ☰ stays ☰. Choosing a
   conversation or "Nieuw gesprek" closes it. Not remembered.
 - **Colours on the grey panel**: hover is `backgroundTertiary` (buttons and rows), the open
   conversation is a white row (`backgroundPrimary`), the footer line is `backgroundTertiary`;
@@ -132,7 +137,8 @@ A modal "Instellingen" (16px corners, above everything else, Escape or × closes
 ### `IconButton`
 A square icon button: 40×40px, 8px corners, a 20px icon centred (no fully rounded buttons on the
 site). Its name is the `aria-label` and the tooltip; with `showLabel` it grows into a text button with
-the icon in the same place (and no tooltip). Optional warning dot. Also holds `WriteIcon`
+the icon in the same place (and no tooltip). No tooltips on phones (below 768px): there is no hover,
+and a tap would leave one hanging over the page; screen readers still hear the `aria-label`. Optional warning dot. Also holds `WriteIcon`
 (the pencil, drawn after Feather's MIT-licensed "edit" icon).
 
 ### `ConversationList`
@@ -182,7 +188,7 @@ check when a follow-up answer seems off (`services/web/requirements.md`).
 "Uit de bronnen" or "Niet gevonden in de bronnen" (`grounded`).
 
 ### `AnswerText`
-The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 28px line with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Public Sans body text (the sources stay in Public Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
+The answer as plain text in Newsreader Light (300; Regular (400) on phones, below 768px wide) at 18.5px on a 26px line (17.5px on 24.5px on phones) with letter-spacing 0.015em (1.5%), so its x-height is close to that of the 16px Public Sans body text (the sources stay in Public Sans); `[S1]` markers become `CitationRef` links. Never renders HTML from the
 API: split on `/(\[S\d+\])/` and build text nodes.
 - `CitationRef`: superscript `[1]` in IBM Plex Mono; moves focus to its `SourceItem`.
 - In code, `QuestionHeading`, `UnderstoodAs`, `GroundedStatus` and `AnswerMeta` live in `Turn.tsx`;
